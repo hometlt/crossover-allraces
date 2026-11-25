@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="CButtonScion">
+        <?token id="HotkeySet"?>
+        <?token id="Icon" type="CTexturePath"?>
+        <AlertIcon value="##Icon##"/>
+        <EditorCategories value="Race:Neutral"/>
+        <Icon value="##Icon##"/>
+        <HidesForSimpleText value="0"/>
+        <HotkeySet value="##HotkeySet##"/>
+        <TooltipFlags index="ShowLevel" value="0"/>
+    </CButton>
+    <CButton default="1" id="CButtonGenetron" parent="CButtonScion">
+        <EditorCategories value="Race:Genetron"/>
+    </CButton>
+    <CButton default="1" id="CButtonGenetronAlias" parent="CButtonGenetron">
+        <?token id="HotkeyAlias" type="CButtonLink"?>
+        <HotkeyAlias value="##HotkeyAlias##"/>
+    </CButton>
+    <CButton default="1" id="CButtonGenetronTint" parent="CButtonGenetron">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton default="1" id="CButtonXayid" parent="CButtonScion">
+        <EditorCategories value="Race:Xayid"/>
+    </CButton>
+    <CButton default="1" id="CButtonXayidAlias" parent="CButtonXayid">
+        <?token id="HotkeyAlias" type="CButtonLink"?>
+        <HotkeyAlias value="##HotkeyAlias##"/>
+    </CButton>
+    <CButton default="1" id="CButtonXayidTint" parent="CButtonXayid">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton default="1" id="CButtonKeiron" parent="CButtonScion">
+        <EditorCategories value="Race:Keiron"/>
+    </CButton>
+    <CButton default="1" id="CButtonGenetronIcons" parent="CButtonGenetron">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Genetron\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Genetron\##icon##.dds"/>
+    </CButton>
+    <CButton default="1" id="CButtonKeironIcons" parent="CButtonKeiron">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Keiron\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Keiron\##icon##.dds"/>
+    </CButton>
+    <CButton default="1" id="CButtonXayidIcons" parent="CButtonXayid">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Xayid\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Xayid\##icon##.dds"/>
+    </CButton>
+    <CButton default="1" id="CButtonGenetronTintIcons" parent="CButtonGenetronTint">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Genetron\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Genetron\##icon##.dds"/>
+    </CButton>
+    <CButton default="1" id="CButtonXayidAliasIcons" parent="CButtonXayidAlias">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Xayid\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Xayid\##icon##.dds"/>
+    </CButton>
+    <CButton default="1" id="CButtonGenetronAliasIcons" parent="CButtonGenetronAlias">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Genetron\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Genetron\##icon##.dds"/>
+    </CButton>
+    <CButton default="1" id="CButtonXayidTintIcons" parent="CButtonXayidTint">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Xayid\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Xayid\##icon##.dds"/>
+    </CButton>
+</Catalog>

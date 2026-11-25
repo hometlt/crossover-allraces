@@ -1,0 +1,2489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CBehaviorBuff id="AtriumProduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="AtriumProduction@UserDataNotCapped"/>
+        <DisableValidatorArray value="AtriumProduction@CooldownComplete"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="AtriumProduction@UserDataAdd"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AtriumProduction@Boost">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConverterProductionBoost"/>
+        <DisableValidatorArray value="AtriumProduction@CooldownActive"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="AtriumProduction@BoostPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AtriumProduction@Slow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="AtriumProduction@UserDataGT0"/>
+        <Modification>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BadgerPowershellSpellDamage">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-stetmann-garypersonalstetzone-speed.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <TechAliasArray value="Alias_Powershell"/>
+        <RemoveValidatorArray value="CasterHasPowershell"/>
+        <DamageResponse>
+            <Handled value="BadgerPowershellSpellDamageHandled"/>
+            <ModifyFraction value="0"/>
+            <ModifyMinimumDamage value="1"/>
+            <DamageValue value="Original"/>
+            <HandledValue value="Original"/>
+            <Kind index="Melee" value="0"/>
+            <Kind index="Ranged" value="0"/>
+            <Kind index="Splash" value="0"/>
+            <Kind index="NoProc" value="0"/>
+            <ExcludeEffectArray value="BadgerPowershellRemainingDMG"/>
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BeamTargetCDDummy">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <MaxStackCount value="65535"/>
+        <MaxStackCountPerCaster value="1"/>
+        <TimeScaleSource Value="Caster"/>
+        <Duration value="0.0625">
+            <AccumulatorArray value="ScionCasterAttackCooldownBase"/>
+        </Duration>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Contaminated">
+        <Modification>
+            <AbilTechAliasDisableArray value="Alias_KeironProduction"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ConverterProductionBoost">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EdificeProduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="EdificeProduction@UserDataNotCapped"/>
+        <DisableValidatorArray value="EdificeProduction@CooldownComplete"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="EdificeProduction@UserDataAdd"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EmpyreanProduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="EmpyreanProduction@UserDataNotCapped"/>
+        <DisableValidatorArray value="EmpyreanProduction@CooldownComplete"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="EmpyreanProduction@UserDataAdd"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EmpyreanProduction@Boost">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConverterProductionBoost"/>
+        <DisableValidatorArray value="EmpyreanProduction@CooldownActive"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="EmpyreanProduction@BoostPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EmpyreanProduction@Slow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="EmpyreanProduction@UserDataGT0"/>
+        <Modification>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PantheonProduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="PantheonProduction@UserDataNotCapped"/>
+        <DisableValidatorArray value="PantheonProduction@CooldownComplete"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="PantheonProduction@UserDataAdd"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OutletProduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="OutletProduction@UserDataNotCapped"/>
+        <DisableValidatorArray value="OutletProduction@CooldownComplete"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="OutletProduction@UserDataAdd"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OutletProduction@Boost">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConverterProductionBoost"/>
+        <DisableValidatorArray value="OutletProduction@CooldownActive"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="OutletProduction@BoostPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OutletProduction@Slow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="OutletProduction@UserDataGT0"/>
+        <Modification>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CitadelChargedBuff">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Terran,AbilityorEffectType:Structures"/>
+        <Modification>
+            <RateMultiplierArray index="Queueable" value="1.35"/>
+        </Modification>
+        <Requirements value="AegisNotInProgressAtUnit"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ZenithProduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ZenithProduction@UserDataNotCapped"/>
+        <DisableValidatorArray value="ZenithProduction@CooldownComplete"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="ZenithProduction@UserDataAdd"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ZenithProduction@Boost">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConverterProductionBoost"/>
+        <DisableValidatorArray value="ZenithProduction@CooldownActive"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="ZenithProduction@BoostPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ZenithProduction@Slow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ZenithProduction@UserDataGT0"/>
+        <Modification>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PantheonProduction@Boost">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConverterProductionBoost"/>
+        <DisableValidatorArray value="PantheonProduction@CooldownActive"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="PantheonProduction@BoostPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PantheonProduction@Slow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="PantheonProduction@UserDataGT0"/>
+        <Modification>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SanctumProduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="SanctumProduction@UserDataNotCapped"/>
+        <DisableValidatorArray value="SanctumProduction@CooldownComplete"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="SanctumProduction@UserDataAdd"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ElysiumProduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ElysiumProduction@UserDataNotCapped"/>
+        <DisableValidatorArray value="ElysiumProduction@CooldownComplete"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="ElysiumProduction@UserDataAdd"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ElysiumProduction@Boost">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConverterProductionBoost"/>
+        <DisableValidatorArray value="ElysiumProduction@CooldownActive"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="ElysiumProduction@BoostPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ElysiumProduction@Slow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ElysiumProduction@UserDataGT0"/>
+        <Modification>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SanctumProduction@Boost">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConverterProductionBoost"/>
+        <DisableValidatorArray value="SanctumProduction@CooldownActive"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="SanctumProduction@BoostPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ConduitProduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConduitProduction@UserDataNotCapped"/>
+        <DisableValidatorArray value="ConduitProduction@CooldownComplete"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="ConduitProduction@UserDataAdd"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ConduitProduction@Boost">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConverterProductionBoost"/>
+        <DisableValidatorArray value="ConduitProduction@CooldownActive"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="ConduitProduction@BoostPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ConduitProduction@Slow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConduitProduction@UserDataGT0"/>
+        <Modification>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SanctumProduction@Slow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="SanctumProduction@UserDataGT0"/>
+        <Modification>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FoundryProduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="FoundryProduction@UserDataNotCapped"/>
+        <DisableValidatorArray value="FoundryProduction@CooldownComplete"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="FoundryProduction@UserDataAdd"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FoundryProduction@Boost">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConverterProductionBoost"/>
+        <DisableValidatorArray value="FoundryProduction@CooldownActive"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="FoundryProduction@BoostPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FoundryProduction@Slow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="FoundryProduction@UserDataGT0"/>
+        <Modification>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EdificeProduction@Boost">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ConverterProductionBoost"/>
+        <DisableValidatorArray value="EdificeProduction@CooldownActive"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="EdificeProduction@BoostPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EdificeProduction@Slow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="EdificeProduction@UserDataGT0"/>
+        <Modification>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GenetronPowerChargeDummyGenerator">
+        <Cost>
+            <Charge CountMax="524287.9997" Location="Unit"/>
+        </Cost>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GenetronPowerChargeDummyProcCore">
+        <Cost>
+            <Charge CountMax="524287.9997" Location="Unit"/>
+        </Cost>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GenetronPowerChargeDummyNode">
+        <Cost>
+            <Charge CountMax="524287.9997" Location="Unit"/>
+        </Cost>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="JupiterQueueMod">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="JupiterQueueSizeBombNotDead"/>
+        <MaxStackCount value="0"/>
+        <Modification QueueSize="-1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="JupiterTrainReq">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="CasterHasLT2CargoSpace"/>
+        <Modification>
+            <AbilClassDisableArray index="CAbilTrain" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="JupiterAirstrike">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-airstrike.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <BuffFlags index="Channeled" value="1"/>
+        <Period value="0.0625"/>
+        <InitialEffect value="JupiterAirstrikePeriodic"/>
+        <PeriodicEffect value="JupiterAirstrikePeriodic"/>
+    </CBehaviorBuff>
+    <CBehaviorUnitTracker id="JupiterCargoTracker">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+    </CBehaviorUnitTracker>
+    <CBehaviorBuff id="PrecursorJupiterUnloadUnit">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="5"/>
+        <InitialEffect value="HideTarget"/>
+        <FinalEffect value="ShowTarget"/>
+        <Modification>
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="DisableWeapons" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <ModifyFlags index="SuppressTurning" value="1"/>
+            <StateFlags index="Invulnerable" value="1"/>
+            <StateFlags index="NoDraw" value="1"/>
+            <StateFlags index="Uncommandable" value="1"/>
+            <StateFlags index="Unselectable" value="1"/>
+            <StateFlags index="Untargetable" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PrecursorJupiterUnloadPlaceholder">
+        <InfoFlags index="Hidden" value="1"/>
+        <InitialEffect value="JupiterAirstrikeUnloadPrecursorPlaceholderRemove"/>
+        <FinalEffect value="SuicideRemove"/>
+        <Modification>
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <ModifyFlags index="SuppressTurning" value="1"/>
+            <StateFlags index="Invulnerable" value="1"/>
+            <StateFlags index="Uncommandable" value="1"/>
+            <StateFlags index="Unselectable" value="1"/>
+            <StateFlags index="Untargetable" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="StarBoltCaster">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Modification MoveSpeedMultiplier="0.5" AccelerationMultiplier="0.5">
+            <StateFlags index="SuppressAttack" value="1"/>
+            <StateFlags index="SuppressCombat" value="1"/>
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BlitzerSuperCharger">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-cannonreset.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="14"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="BlitzerSuperChargerPeriod"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FixerHoldFire">
+        <InfoIcon value="Assets\Textures\btn-ability-terran-holdfire.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="CasterIsNotAttackingUnit"/>
+        <Modification WeaponScanLimit="0">
+            <StateFlags index="Passive" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="HeatBurning">
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-fireroach-increasefiredamage.dds"/>
+        <RemoveValidatorArray value="HeatBurningTest"/>
+        <Period value="0.5"/>
+        <PeriodicEffect value="HeatBurningDamage"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DamageTakenNoneBenign">
+        <InfoFlags index="Hidden" value="1"/>
+        <Modification>
+            <StateFlags index="Benign" value="1"/>
+        </Modification>
+        <DamageResponse ModifyFraction="0" ModifyMinimumDamage="1">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ELORProtocolBuff">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-elorprotocol.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <BuffFlags index="Channeling" value="1"/>
+        <DamageResponse ModifyFraction="0.5">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Heat">
+        <Period value="0.5"/>
+        <PeriodicEffect value="HeatDataDecrement"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="LunaMineEnergyDrain">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="SourceEnergyGT0"/>
+        <Period value="0.7"/>
+        <PeriodicEffect value="TorrentLunaMineDrainSwitch"/>
+        <FinalEffect value="Suicide"/>
+        <DisableValidatorArray value="SourceNotHidden"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="LunaMineStun">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-techupgrade-terran-tomahawkpowercell.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="2.8"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ACRPowerDown">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-techupgrade-terran-tomahawkpowercell.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="2.8"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AcidNestEntrenching">
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-dehaka-burrow-color.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="10"/>
+        <Modification>
+            <BehaviorLinkDisableArray value="VolatileAcidFate"/>
+            <BehaviorLinkDisableArray value="AcidNestVolatileAcidSearch"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BoarIgnitionBlastInit">
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-ignitionblast.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Neutral" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <BuffFlags index="Countdown" value="0"/>
+        <Duration value="1"/>
+        <Modification>
+            <StateFlags index="SuppressCollision" value="1"/>
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+            <StateFlags index="Resistant" value="1"/>
+            <LifeArmorBonus value="2"/>
+            <WeaponArray Link="BoarIgnitionBlastDummy"/>
+            <WeaponDisableArray value="TuskMachineGuns"/>
+        </Modification>
+        <RemoveValidatorArray value="BoarIgnitionBlastRemove"/>
+        <FinalEffect value="IgnitionBlast"/>
+        <AINotifyEffect value="IgnitionBlastSA"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="LunaMineMissileData">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <MaxStackCount value="0"/>
+        <InitialEffect value="TorrentLunaMineMissileUserData"/>
+        <RefreshEffect value="TorrentLunaMineMissileUserData"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ExterminatorIncendiaryInfusionMarker">
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <MaxStackCount value="65535"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GuardianShield">
+        <DamageResponse>
+            <Kind index="NoProc" value="0"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GyreAnnexedStun">
+        <Tooltip value="Behavior/Tooltip/GyreAnnexed"/>
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-annex.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="0.25"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+            <StateFlags index="SuppressCollision" value="1"/>
+            <StateFlags index="SuppressPassenger" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EqualizerHardenedFrame">
+        <Tooltip value="Behavior/Tooltip/HardenedShield"/>
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-hardenedshields.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="5.6"/>
+        <DamageResponse ClampMaximum="10" Minimum="10">
+            <Kind index="Spell" value="0"/>
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="JupiterAccelerator">
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-jupiterbooston.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="CasterHasEnergy"/>
+        <RemoveValidatorArray value="GenetronPowerSupplyGE05"/>
+        <RemoveValidatorArray value="CasterNotAbducted"/>
+        <RemoveValidatorArray value="CasterNotShackled"/>
+        <Period value="1"/>
+        <InitialEffect value="JupiterSpeedBuff"/>
+        <PeriodicEffect value="JupiterSpeedBuff"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="KeironStructureCharged">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MassaliskHunkered">
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-ability-massaliskhunker.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DamageResponse ModifyFraction="0.8">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="NaniteEmitterBuff">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-nova-pulsegrenade.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="NotFrenzied"/>
+        <BuffFlags index="RefreshStack" value="1"/>
+        <MaxStackCount value="2"/>
+        <Duration value="0.3125"/>
+        <RefreshEffect value="AquilaNaniteEmitterRemoveBehavior"/>
+        <Modification>
+            <AdditiveMoveSpeedFactor value="-0.25"/>
+            <AdditiveAttackSpeedFactor value="-0.25"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OculusRevealCaster">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <MaxStackCount value="65535"/>
+        <MaxStackCountPerCaster value="1"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.5625"/>
+        <RevealUnit Value="Caster"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AegisShieldedUnmorphProtection">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="0.125"/>
+        <DamageResponse ModifyFraction="0" ModifyMinimumDamage="1">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ProcessingCoreChargingFieldBase">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-stetmann-garystetelliteovercharge-speed.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="GenetronPowerSupplyGE05"/>
+        <DisableValidatorArray value="CasterNotLockedDown"/>
+        <TimeScaleSource Value="Global"/>
+        <Period value="0.5"/>
+        <InitialEffect value="ProcessingCoreChargingFieldSA"/>
+        <PeriodicEffect value="ProcessingCoreChargingFieldSA"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ProcessingCoreChargingField">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-stetmann-garystetelliteovercharge-speed.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="GenetronPowerSupplyGE05"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="1"/>
+        <Period value="0.0625"/>
+        <InitialEffect value="ProcessingCoreChargingFieldDataCheck"/>
+        <PeriodicEffect value="ProcessingCoreChargingFieldDataCheck"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PulsarMovementSpeed">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <BuffFlags index="Channeling" value="1"/>
+        <Modification MoveSpeedBonus="-0.5"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CruxConvergenceBuff">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-convergence.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <MaxStackCount value="65535"/>
+        <Duration value="4.2"/>
+        <Period value="0.21"/>
+        <PeriodicEffect value="CruxConvergenceDMG"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PurificationNovaTargettedTarget">
+        <RemoveValidatorArray value="CasterIsNotAnnexed"/>
+        <RemoveValidatorArray value="CasterIsNotBlindedByProwler"/>
+        <RemoveValidatorArray value="CasterHasNoStagnatingBileBuff"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Scion_BuilderSuppressMovement">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="IsBuildingCombine"/>
+        <Modification MoveSpeedMaximum="0.004" MoveSpeedMultiplier="0.01" AccelerationMultiplier="0.01"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Scion_Overclock">
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-productionmode-overclock.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="28"/>
+        <Modification QueueCount="1">
+            <RateMultiplierArray index="Queueable" value="1.6"/>
+        </Modification>
+        <BuffFlags index="Extend" value="1"/>
+        <RefreshEffect value="Scion_OverclockRefreshQueryDuration"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Scion_OverclockTargetMarker">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="0.125"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpitfireAbilitiesReq">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="GenetronPowerSupplyGE010"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpitfireOverdrive">
+        <Tooltip value="Button/Tooltip/SpitfireOverdrive"/>
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-stetmann-stetelliteoverloadspeed.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <TechAliasArray value="Alias_Overdrive"/>
+        <Duration value="5.6"/>
+        <Modification MoveSpeedMultiplier="1.6"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpitfireDeadeyeModule">
+        <Tooltip value="Button/Tooltip/SpitfireDeadeyeModule"/>
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-detectionconedebuff.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="12.6"/>
+        <Modification RangedWeaponRange="1" WeaponScanBonus="1">
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpitfirePowershell">
+        <InfoIcon value="Assets\Textures\btn-ability-stetmann-garypersonalstetzone-speed.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Modification MoveSpeedMultiplier="0.85">
+            <DamageTakenFraction index="Spell" value="-0.3"/>
+            <DamageTakenFraction index="Melee" value="-0.3"/>
+            <DamageTakenFraction index="Ranged" value="-0.3"/>
+            <DamageTakenFraction index="Splash" value="-0.3"/>
+            <DamageTakenFraction index="NoProc" value="-0.3"/>
+        </Modification>
+        <Duration value="7"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OlympusAbilitiesReq">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="GenetronPowerSupplyGEOlympusDischarge"/>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Detector13p75" parent="Detector">
+        <InfoFlags index="Hidden" value="1"/>
+        <Modification Detect="13.75" DetectFilters="-;-"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Detector6" parent="Detector">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-status-detector.dds"/>
+        <Modification Detect="6"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="KeironShellRestorationDisable">
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-suspension.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Modification>
+            <BehaviorLinkDisableArray value="KeironShellRestoration"/>
+        </Modification>
+        <Alignment value="Negative"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ProcessingCorePower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-computerterminals.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+        <DisableValidatorArray value="StructureNotLockedDown"/>
+        <DisableValidatorArray value="CasterIsNotHidden"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="ProcessingCorePowerETU"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AcidNestVolatileAcidSearch">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="ProwlerAcidNestSearchTarget"/>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="InducerGamutOrbInhibitorBeam">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Modification TimeScale="0.475"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="InducerGamutOrbNaniteEmitter">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Modification TimeScale="0.65"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="InducerGamutOrbTimeWarp">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Modification TimeScale="0.5"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UmbraStealthCompulsion">
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-shieldcompulsion.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="11.2"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <InitialEffect value="UmbraStealthCompulsionBuffInit"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UmbraStealthSuppression">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="SuppressCloak"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="UmbraStealthSuppressionModifyCooldown"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UnfuseDamageReduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="1.4"/>
+        <DamageResponse ModifyFraction="0.25">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BadgerPowershellBase">
+        <InfoIcon value="Assets\Textures\btn-ability-stetmann-garypersonalstetzone-speed.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <TechAliasArray value="Alias_Powershell"/>
+        <RemoveValidatorArray value="hasEnergy"/>
+        <RemoveValidatorArray value="GenetronPowerSupplyGE001"/>
+        <RemoveValidatorArray value="Scion_CasterNoRavenScramblerMissile"/>
+        <Period value="0.375"/>
+        <InitialEffect value="BadgerPowershellBehaviorInit"/>
+        <PeriodicEffect value="BadgerPowershellPowerDrainETU"/>
+        <FinalEffect value="BadgerPowershellCooldown"/>
+        <Modification>
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+        </Modification>
+        <DamageResponse>
+            <Handled value="BadgerPowershellWeaponDamageHandled"/>
+            <ModifyFraction value="0"/>
+            <ModifyMinimumDamage value="1"/>
+            <DamageValue value="Original"/>
+            <HandledValue value="Original"/>
+            <Kind index="Spell" value="0"/>
+            <ExcludeEffectArray value="BadgerPowershellRemainingDMG"/>
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AssemblyArray">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Modification QueueCount="-2"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <Requirements value="AssemblyArrayUnitQueuedOrBetter"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MoleLockTurret">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Modification>
+            <TurretDisableArray value="MoleTurretSieged"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MoleSubterraneanSensors">
+        <InfoIcon value="Assets\Textures\btn-upgrade-terran-nova-detector.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="IsMoleBurrowed"/>
+        <DisableValidatorArray value="GenetronPowerSupplyGE05"/>
+        <Period value="0.125"/>
+        <PeriodicEffect value="MoleSubterraneanSensorsPowerEnum"/>
+        <Modification Radar="30" RadarFilters="Ground;Player,Ally,Neutral,RawResource,HarvestableResource,Missile,Dead,Hidden"/>
+    </CBehaviorBuff>
+    <CBehaviorUnitTracker id="GenetronPowerSupplyTracker">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <Cost>
+            <Charge Location="Unit"/>
+        </Cost>
+    </CBehaviorUnitTracker>
+    <CBehaviorBuff id="Manufacturer">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Modification QueueCount="-2"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <Requirements value="ManufacturerUnitQueuedOrBetter"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Fabricator">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Modification QueueCount="-2"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <Requirements value="FabricatorUnitQueuedOrBetter"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OpticalDisruptionBuff">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-upgrade-integratedoptics.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="1"/>
+        <Modification SightMaximum="3" RangedWeaponRange="-3"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OpticalDisruptionCaster">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="9.1"/>
+        <Modification>
+            <AbilLinkDisableArray value="CourierOpticalDisruption"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Neutral" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <RemoveValidatorArray value="Scion_CasterNoRavenScramblerMissile"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ShellDomeCaster">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <BuffFlags index="Channeled" value="1"/>
+        <FinalEffect value="KeironShellRestorationDelayABSource"/>
+        <Modification>
+            <VitalMaxIncreaseAffectsCurrentArray index="Shields" value="0"/>
+            <VitalMaxFractionArray index="Shields" value="-500000"/>
+            <AbilClassDisableArray index="CAbilAttack" value="1"/>
+            <AbilClassDisableArray index="CAbilMove" value="1"/>
+            <AbilClassDisableArray index="CAbilStop" value="1"/>
+            <BehaviorLinkDisableArray value="KeironShellRestoration"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+        <RemoveValidatorArray value="NotHidden"/>
+        <RemoveValidatorArray value="IsNotStunned"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ShellDomeFused">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Modification>
+            <VitalMaxIncreaseAffectsCurrentArray index="Shields" value="0"/>
+            <VitalMaxArray index="Shields" value="125"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+        <MaxStackCount value="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="WardShellDome">
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-shelldome.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.3125"/>
+        <Modification>
+            <StateFlags index="Invulnerable" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ApertureTeleportTarget">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <RemoveValidatorArray value="NotHidden"/>
+        <RemoveValidatorArray value="CasterIsNotHidden"/>
+        <RemoveValidatorArray value="CasterNotDead"/>
+        <Duration value="2.1"/>
+        <ExpireEffect value="ApertureTeleportSet"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BoreDrill">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-boredrill.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <MaxStackCountPerCaster value="1"/>
+        <Duration value="14"/>
+        <Modification>
+            <LifeArmorBonus value="-1"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+        <StackAlias value="BoreDrill"/>
+        <StackAliasPriority value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BoreDrill2" parent="BoreDrill">
+        <MaxStackCount value="2"/>
+        <StackAliasPriority value="2"/>
+        <Duration value="8"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BoreDrill3" parent="BoreDrill">
+        <MaxStackCount value="3"/>
+        <StackAliasPriority value="3"/>
+        <Duration value="8"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BoreDrill4" parent="BoreDrill">
+        <MaxStackCount value="4"/>
+        <StackAliasPriority value="4"/>
+        <Duration value="8"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BoreDrill5" parent="BoreDrill">
+        <MaxStackCount value="5"/>
+        <StackAliasPriority value="5"/>
+        <Duration value="8"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CloakingGenerator">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-upgrade-processorcloak.dds"/>
+        <BehaviorCategories index="Cloak" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Requirements value="UseCloakingGenerator"/>
+        <Modification>
+            <StateFlags index="Cloak" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Detector14" parent="Detector">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-status-detector.dds"/>
+        <Modification Detect="14"/>
+        <Tooltip value="Behavior/Tooltip/Detector11"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DisableShieldRegen">
+        <InfoFlags index="Hidden" value="1"/>
+        <Modification>
+            <StateFlags index="SuppressShieldsRegen" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DiscordZoneDebuffStructure">
+        <InfoFlags index="Hidden" value="1"/>
+        <BehaviorCategories index="Slow" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.3"/>
+        <Modification MoveSpeedMultiplier="0.75" AccelerationMultiplier="0.75">
+            <ResourceHarvestTimeMultiplier index="Minerals" value="0.5"/>
+            <ResourceHarvestTimeMultiplier index="Vespene" value="0.5"/>
+            <RateMultiplierArray index="Charge" value="0.5"/>
+            <RateMultiplierArray index="Cooldown" value="0.5"/>
+            <RateMultiplierArray index="Morph" value="0.5"/>
+            <RateMultiplierArray index="Progress" value="0.5"/>
+            <RateMultiplierArray index="Queueable" value="0.5"/>
+            <RateMultiplierArray index="Spawn" value="0.5"/>
+            <RateMultiplierArray index="Creep" value="0.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DiscordZoneDebuffMissile">
+        <InfoFlags index="Hidden" value="1"/>
+        <BehaviorCategories index="Slow" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.3"/>
+        <Modification TimeScale="0.5"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DummyUnit">
+        <InfoFlags index="Hidden" value="1"/>
+        <Modification>
+            <StateFlags index="Invulnerable" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GenetronConstruction">
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-structurelockdownmode.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Genetron"/>
+        <RemoveValidatorArray value="IsConstructing"/>
+        <Modification>
+            <DamageTakenFraction index="Spell" value="0.25"/>
+            <DamageTakenFraction index="Melee" value="0.25"/>
+            <DamageTakenFraction index="Ranged" value="0.25"/>
+            <DamageTakenFraction index="Splash" value="0.25"/>
+            <DamageTakenFraction index="NoProc" value="0.25"/>
+        </Modification>
+        <Alignment value="Negative"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GenetronTurretFreeze">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="IsConstructing"/>
+        <Modification>
+            <TurretDisableArray value="Interdictor"/>
+            <TurretDisableArray value="InterdictorMovement"/>
+            <TurretDisableArray value="RepulsorTurret"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FixerReactiveArmor">
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-upgrade-reactivearmor.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DamageResponse>
+            <Kind index="Spell" value="0"/>
+            <Kind index="Melee" value="0"/>
+            <Kind index="Splash" value="0"/>
+            <Kind index="NoProc" value="0"/>
+            <ModifyAmount value="-2"/>
+            <Chance value="1"/>
+        </DamageResponse>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="KeironShellRestoration">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Modification>
+            <VitalRegenArray index="Shields" value="3"/>
+        </Modification>
+        <DamageResponse Handled="KeironShellRestorationControlSet">
+            <Chance value="1"/>
+        </DamageResponse>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="KeironShellRestorationAura">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="KeironShellRestorationSA"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="KeironShellRestorationDelay">
+        <Name value="Behavior/Name/KeironShellRestorationDisable"/>
+        <Tooltip value="Behavior/Tooltip/KeironShellRestorationDisable"/>
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-suspension.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="3.5"/>
+        <Modification>
+            <BehaviorLinkDisableArray value="KeironShellRestoration"/>
+            <BehaviorLinkDisableArray value="KeironShellRestorationDisable"/>
+        </Modification>
+        <DamageResponse Handled="KeironShellRestorationControlSet">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="HornetBoreDrillBase">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-boredrill.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="HasBoreDrillStack"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="LockdownModeDuration">
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-structurelockdownmode.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <BuffFlags index="Countdown" value="0"/>
+        <Duration value="10"/>
+        <Modification>
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="DisableWeapons" value="1"/>
+            <StateFlags index="SuppressDropOff" value="1"/>
+            <StateFlags index="SuppressFoodMade" value="1"/>
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+            <TurretDisableArray value="Interdictor"/>
+            <TurretDisableArray value="InterdictorMovement"/>
+            <TurretDisableArray value="RepulsorTurret"/>
+        </Modification>
+        <DamageResponse ModifyFraction="0.75">
+            <Kind index="Spell" value="0"/>
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GyreAnnexCaster">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="5.6"/>
+        <Period value="0.125"/>
+        <PeriodicEffect value="GyreAnnexSA"/>
+        <BuffFlags index="Extend" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GyreAnnexDummy">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="AnnexCasterToAnnexTargetDistance"/>
+        <RemoveValidatorArray value="CasterIsAnnexing"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="GyreAnnexFollowOrder"/>
+        <FinalEffect value="GyreAnnexFinalSet"/>
+        <Modification>
+            <StateFlags index="SuppressCollision" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GyreAnnexed">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="AnnexDummyUnitIsAlive"/>
+        <RemoveValidatorArray value="AnnexCasterToAnnexTargetDistance"/>
+        <InitialEffect value="GyreAnnexAK"/>
+        <FinalEffect value="GyreAnnexRK"/>
+        <Modification Height="1.5">
+            <StateFlags index="Stun" value="1"/>
+            <StateFlags index="SuppressCollision" value="1"/>
+            <StateFlags index="SuppressPassenger" value="1"/>
+            <HeightTime index="Start" value="1"/>
+            <HeightTime index="Stop" value="0.25"/>
+            <PlaneDelta index="Ground" value="-1"/>
+            <PlaneDelta index="Air" value="1"/>
+        </Modification>
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-annex.dds"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GyreShackled">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-protoss-fenix-scoutchampionaoemissiles.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <MaxStackCount value="5"/>
+        <Duration value="5.6"/>
+        <Modification MoveSpeedMultiplier="0.6"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GyreShackledSuppress">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-protoss-fenix-scoutchampionaoemissiles.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="ShackledMaxStack"/>
+        <Modification>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BlitzerOverdrive">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="4.9"/>
+        <Modification MoveSpeedMultiplier="1.5">
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+        </Modification>
+        <Tooltip value="Button/Tooltip/BlitzerOverdrive"/>
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-stetmann-stetelliteoverloadspeed.dds"/>
+        <TechAliasArray value="Alias_Overdrive"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MyriadElytronRecall">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="MyriadElytronDistance"/>
+        <RemoveValidatorArray value="CasterIsNotHidden"/>
+        <RemoveValidatorArray value="NotHidden"/>
+        <Period value="0.0625"/>
+        <FinalEffect value="MyriadElytronTrackerRecallSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OlympusElectrified">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="10"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="OlympusDischargeDebuffDMG"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-stetmann-ultraliskburrowchargestun.dds"/>
+        <Alignment value="Negative"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OlympusElectrifiedStructure">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="10"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="OlympusDischargeDebuffDMG"/>
+        <Modification>
+            <AbilClassDisableArray index="CAbilAttack" value="1"/>
+            <AbilClassDisableArray index="CAbilEffectInstant" value="1"/>
+            <AbilClassDisableArray index="CAbilEffectTarget" value="1"/>
+            <RateMultiplierArray index="Charge" value="0.001"/>
+            <RateMultiplierArray index="Cooldown" value="0.001"/>
+            <RateMultiplierArray index="Morph" value="0.001"/>
+            <RateMultiplierArray index="Progress" value="0.001"/>
+            <RateMultiplierArray index="Queueable" value="0.001"/>
+            <RateMultiplierArray index="Spawn" value="0.001"/>
+        </Modification>
+        <InfoIcon value="Assets\Textures\btn-upgrade-stetmann-ultraliskburrowchargestun.dds"/>
+        <Alignment value="Negative"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OlympusExplode">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DamageResponse Fatal="1" Handled="OlympusExplodeDelay">
+            <Chance value="1"/>
+        </DamageResponse>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Pause">
+        <Modification TimeScale="0.01"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GeneratorPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-computerterminals.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+        <DisableValidatorArray value="StructureNotLockedDown"/>
+        <DisableValidatorArray value="CasterIsNotHidden"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="GeneratorPowerETU"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SeparationBeamTarget">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <BuffFlags index="Channeling" value="1"/>
+        <MaxStackCount value="65535"/>
+        <MaxStackCountPerCaster value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PulsarDampenerTrigger">
+        <Cost>
+            <Cooldown Location="Unit" TimeUse="14"/>
+        </Cost>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-dampener.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Requirements value="UseDampener"/>
+        <DamageResponse Handled="PulsarDampener" ModifyFraction="0.3">
+            <Kind index="Melee" value="0"/>
+            <Kind index="Ranged" value="0"/>
+            <Kind index="NoProc" value="0"/>
+            <Chance value="1"/>
+            <Cost>
+                <Cooldown Location="Unit" TimeUse="14"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PulsarDampenerAlt">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-dampener.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="2.8"/>
+        <DamageResponse ModifyFraction="0.3">
+            <RequireEffectArray value="InfernalFlameThrower"/>
+            <RequireEffectArray value="HellionTankDamage"/>
+            <RequireEffectArray value="ThermalLancesMU"/>
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PulsarDampenerTriggerAlt">
+        <Cost>
+            <Charge Link="Behavior/PulsarDampenerTrigger"/>
+            <Cooldown Link="Behavior/PulsarDampenerTrigger" Location="Unit" TimeUse="14"/>
+        </Cost>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-dampener.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Requirements value="UseDampener"/>
+        <DamageResponse Handled="PulsarDampener" ModifyFraction="0.3">
+            <RequireEffectArray value="InfernalFlameThrower"/>
+            <RequireEffectArray value="HellionTankDamage"/>
+            <RequireEffectArray value="ThermalLancesMU"/>
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/PulsarDampenerTrigger"/>
+                <Cooldown Link="Behavior/PulsarDampenerTrigger" Location="Unit" TimeUse="14"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PulsarFacingSearch">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Period value="0.125"/>
+        <PeriodicEffect value="PulsarFacingSwitch"/>
+        <DisableValidatorArray value="NotHoldingFire"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="RepulsorInterdictorBurrowCD">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Duration value="3"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ResourceTapSearch">
+        <Tooltip value="Behavior/Tooltip/MiningPrioritySearch"/>
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-miningtap.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="42"/>
+        <Period value="0.5"/>
+        <PeriodicEffect value="MiningPrioritySearchArea"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <BuffFlags index="Extend" value="1"/>
+        <RefreshEffect value="ProcessingCoreMiningPriorityRefreshQueryDuration"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ShellDomeAura">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <BuffFlags index="Channeling" value="1"/>
+        <Period value="0.125"/>
+        <PeriodicEffect value="WardShellDomeSA"/>
+        <FinalEffect value="WardShellDomeEndSet"/>
+        <RemoveValidatorArray value="hasShields"/>
+        <Modification>
+            <BehaviorLinkDisableArray value="KeironShellRestoration"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="TeslaShockChargeOverload">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="TeslaShockChargeResponder">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="CasterEnergyGEShockCharge"/>
+        <FinalEffect value="Suicide"/>
+        <Modification>
+            <StateFlags index="Benign" value="1"/>
+        </Modification>
+        <DamageResponse Handled="TeslaShockChargeOverload" ModifyFraction="0">
+            <Chance value="1"/>
+        </DamageResponse>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="VirtusSelffixProtocolBuff">
+        <InfoIcon value="Assets\Textures\btn-upgrade-swann-regenerativebiosteel.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DamageResponse ModifyFraction="0.75">
+            <Kind index="Spell" value="0"/>
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/LockdownModeDuration"/>
+                <Cooldown Link="Behavior/LockdownModeDuration"/>
+            </Cost>
+        </DamageResponse>
+        <Modification WeaponMinRange="500">
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpitterFate">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DamageResponse Fatal="1" Handled="SpitterVolatileBurstDamage">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="JupiterSpeedStealth">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="1.4"/>
+        <Modification>
+            <StateFlags index="Cloak" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="WardPassiveShellRegen">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <Modification>
+            <BehaviorLinkDisableArray value="KeironShellRestorationDisable"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="WardShellDomeReqDummy">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="WardShellDomeReq"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorUnitTracker id="WardShellDomeTracker">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorUnitTracker>
+    <CBehaviorBuff id="XayidSpawnTimedLife">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-explode.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="35"/>
+        <DurationRandomMax value="0.5"/>
+        <ExpireEffect value="TimedLifeFate"/>
+        <Modification>
+            <StateFlags index="Summoned" value="1"/>
+        </Modification>
+        <KillCredit Value="Caster"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ShockChargeDecloak">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-unit-teslashockcharge.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="IsNotBuried"/>
+        <Duration value="5"/>
+        <Modification>
+            <StateFlags index="SuppressCloak" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Equipped">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Genetron"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EroderEnervate">
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-ability-enervatingspores.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Duration value="5"/>
+        <Modification>
+            <DamageDealtFraction index="Melee" value="-0.2"/>
+            <DamageDealtFraction index="Ranged" value="-0.2"/>
+            <DamageDealtFraction index="Splash" value="-0.2"/>
+        </Modification>
+        <Alignment value="Negative"/>
+        <RemoveValidatorArray value="IsNotEroder"/>
+    </CBehaviorBuff>
+    <CBehaviorResource id="GasRawRichVespeneGeyserBGH" parent="RawRichVespeneGeyserGas">
+        <Name value="Behavior/Name/GasRawRichVespeneGeyserBGH2"/>
+        <Contents value="25000"/>
+    </CBehaviorResource>
+    <CBehaviorResource id="GasRawVespeneGeyserBGH">
+        <Name value="Behavior/Name/GasRawVespeneGeyserBGH2"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\icon-gas.dds"/>
+        <Capacity value="32000"/>
+        <Contents value="25000"/>
+        <HarvestAmount value="4"/>
+        <DepletionVariationCount value="4"/>
+    </CBehaviorResource>
+    <CBehaviorBuff id="Scion_ShellShocked">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-shellshockbomb.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="3.5"/>
+        <Modification>
+            <StateFlags index="Silence" value="1"/>
+            <StateFlags index="Daze" value="1"/>
+            <StateFlags index="SuppressAttack" value="1"/>
+            <StateFlags index="SuppressCombat" value="1"/>
+            <AbilClassEnableArray index="CAbilBuildable" value="1"/>
+            <AbilClassEnableArray index="CAbilMove" value="1"/>
+            <AbilClassEnableArray index="CAbilStop" value="1"/>
+            <AbilClassEnableArray index="CAbilWarpable" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ProwlerFate">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DamageResponse Fatal="1" Handled="BlindingBurst">
+            <Chance value="1"/>
+        </DamageResponse>
+        <DisableValidatorArray value="BlindingBurstCooldownComplete"/>
+    </CBehaviorBuff>
+    <CBehaviorResource id="MineralFieldMineralsBGH" parent="MineralFieldMinerals">
+        <Name value="Behavior/Name/MineralFieldMineralsBGH"/>
+        <Capacity value="20000"/>
+        <Contents value="20000"/>
+        <TechAliasArray value="Alias_ResourceHarvestableMinerals"/>
+    </CBehaviorResource>
+    <CBehaviorResource id="MineralsHighYieldBGH" parent="HighYieldMineralFieldMinerals">
+        <Name value="Behavior/Name/HighYieldMineralFieldMineralsBGH"/>
+        <Capacity value="20000"/>
+        <Contents value="20000"/>
+        <TechAliasArray value="Alias_ResourceHarvestableMinerals"/>
+    </CBehaviorResource>
+    <CBehaviorBuff id="PDDetector">
+        <InfoIcon value="Assets\Textures\btn-status-detector.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Requirements value="IntegratedOpticsNotComplete"/>
+        <RemoveValidatorArray value="hasEnergy"/>
+        <Modification Detect="11" DetectFilters="-;Missile,Dead,Hidden">
+            <VitalRegenArray index="Energy" value="-1.4765"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="IntegratedOptics">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-upgrade-integratedoptics.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Requirements value="UseIntegratedOptics"/>
+        <Modification Detect="12" DetectFilters="-;Missile,Dead"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="IgnitionBlast" parent="BoarIgnitionBlastInit">
+        <Name value="Behavior/Name/IgnitionBlast"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <BuffFlags index="Countdown" value="1"/>
+        <Duration value="2.5"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="BoarIgnitionBlastCreatePersistent"/>
+        <Modification MoveSpeedMultiplier="2.5" AccelerationBonus="100" DecelerationBonus="100"/>
+        <FinalEffect value=""/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SuperChargeCannon">
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-cannonreset.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="5"/>
+        <Alignment value="Positive"/>
+        <RemoveValidatorArray value="NotEMPed"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CourierCloak">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-cloak.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="CanSpendEnergy"/>
+        <RemoveValidatorArray value="hasEnergy"/>
+        <RemoveValidatorArray value="GenetronPowerSupplyGE001"/>
+        <Modification>
+            <StateFlags index="Cloak" value="1"/>
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+        </Modification>
+        <InitialEffect value="CourierCloakingFieldDrainInitETU"/>
+        <Period value="0.5"/>
+        <PeriodicEffect value="CourierCloakingFieldDrainETU"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CloakChargeGenerator">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="hasEnergy"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="TeslaCloakChargeFieldPeriodSet"/>
+        <FinalEffect value="Suicide"/>
+        <DisableValidatorArray value="NotStasis"/>
+        <DisableValidatorArray value="NotHidden"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CloakChargeField">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="NotMothership"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.5417"/>
+        <Modification>
+            <StateFlags index="Cloak" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="LockdownMode">
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-structurelockdownmode.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="LifeLTOneQuarter"/>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+        <Modification>
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="DisableWeapons" value="1"/>
+            <StateFlags index="SuppressDetection" value="1"/>
+            <StateFlags index="SuppressDropOff" value="1"/>
+            <StateFlags index="SuppressFoodMade" value="1"/>
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+            <BehaviorClassDisableArray index="CBehaviorResource" value="1"/>
+            <BehaviorLinkDisableArray value="LockdownModeDuration"/>
+            <TurretDisableArray value="Interdictor"/>
+            <TurretDisableArray value="InterdictorMovement"/>
+            <TurretDisableArray value="RepulsorTurret"/>
+        </Modification>
+        <DamageResponse ModifyFraction="0.75">
+            <Kind index="Spell" value="0"/>
+            <Chance value="1"/>
+        </DamageResponse>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="LockdownModeApplyDuration"/>
+    </CBehaviorBuff>
+    <CBehaviorJump id="InciterJump">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <TriggerHeightDeltaMin value="1.5"/>
+        <TriggerHeightDeltaMax value="4.5"/>
+        <InitiateRangeUp value="4"/>
+        <InitiateRangeDown value="1"/>
+        <JumpRangeMax value="12"/>
+        <Mover value="CliffJumper"/>
+        <MoverUp value="ReaperJumpDown"/>
+        <MoverDown value="ReaperJumpDown"/>
+        <DurationPreLaunch value="0.05"/>
+        <DurationPostLand value="0.1"/>
+        <DurationMoveOut value="0.08"/>
+        <Placeholder value="InciterPlaceholder"/>
+        <LandAdjustmentDown value="1"/>
+        <LandArrivalRange value="0.05"/>
+        <LandCheckRadius value="10"/>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-cliffjump-inciter.dds"/>
+    </CBehaviorJump>
+    <CBehaviorBuff id="ResourceTap">
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Modification>
+            <ResourceHarvestAmountBonus index="Minerals" value="1"/>
+        </Modification>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-miningtap.dds"/>
+        <Duration value="0.5625"/>
+        <Alignment value="Positive"/>
+        <TimeScaleSource Value="Global"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="NodePower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-computerterminals.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+        <DisableValidatorArray value="StructureNotLockedDown"/>
+        <DisableValidatorArray value="CasterIsNotHidden"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="NodePowerETU"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="JupiterNapalm">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-bomberplatform-napalm.dds"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <Duration value="0.4375"/>
+        <Period value="0.3125"/>
+        <InitialEffect value="JupiterHeatPeriodIncrement"/>
+        <PeriodicEffect value="JupiterHeatPeriodIncrement"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="JupiterSpeedBuff">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="CasterNotAbducted"/>
+        <RemoveValidatorArray value="CasterNotShackled"/>
+        <RemoveValidatorArray value="JupiterSpeedBuffDataNotCleared"/>
+        <Modification AccelerationBonus="500" DecelerationBonus="500">
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+            <AdditiveMoveSpeedFactor value="0">
+                <AccumulatorArray value="JupiterSpeedBuffBonus"/>
+            </AdditiveMoveSpeedFactor>
+        </Modification>
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-jupiterbooston.dds"/>
+        <Period value="0.0625"/>
+        <InitialEffect value="JupiterSpeedPeriodic"/>
+        <PeriodicEffect value="JupiterSpeedPeriodic"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpeedCloak">
+        <InfoIcon value="Assets\Icons\Genetron\btn-genetron-ability-blazespeedcloak.dds"/>
+        <BehaviorCategories index="Cloak" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisableValidatorArray value="NotEMPed"/>
+        <Modification MoveSpeedMultiplier="1.4">
+            <StateFlags index="Cloak" value="1"/>
+            <BehaviorCategoriesEnable index="Cloak" value="1"/>
+        </Modification>
+        <Duration value="2"/>
+        <Alignment value="Positive"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ShockChargePulser">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Genetron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Neutral" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <DisableValidatorArray value="NotHidden"/>
+        <DisableValidatorArray value="NotStasis"/>
+        <Duration value="2.1"/>
+        <InitialEffect value="TeslaShockChargeNotificationSearch"/>
+        <ExpireEffect value="TeslaShockChargeExpire"/>
+        <AINotifyEffect value="TeslaShockChargeExpireSearch"/>
+    </CBehaviorBuff>
+    <CBehaviorSpawn id="AvianNestSpawnWasp">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <InfoArray>
+            <Unit value="Wasp"/>
+            <MaxCount value="2"/>
+            <StartCount value="1"/>
+            <Delay value="45"/>
+        </InfoArray>
+        <Center value="0,-1.75"/>
+        <Offset value="3,2"/>
+        <Offset value="3,3"/>
+        <Offset value="2,3"/>
+        <Offset value="1,3"/>
+        <Offset value="0,3"/>
+        <Offset value="-1,3"/>
+        <Offset value="-2,3"/>
+        <Offset value="-3,3"/>
+        <Offset value="-3,2"/>
+        <Offset value="-3,1"/>
+        <Offset value="-3,0"/>
+        <Offset value="-3,-1"/>
+        <Offset value="-3,-2"/>
+        <Offset value="-3,-3"/>
+        <Offset value="-2,-3"/>
+        <Offset value="-1,-3"/>
+        <ConjoinedLink value="SpawnLarvaConjoined"/>
+        <Flags index="KillSpawnedOnDeath" value="1"/>
+    </CBehaviorSpawn>
+    <CBehaviorBuff id="BattleFrenzy">
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-upgrade-battlefrenzy.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <BuffFlags index="RefreshStack" value="1"/>
+        <MaxStackCount value="8"/>
+        <Duration value="6"/>
+        <Modification UnifiedAttackSpeedFactor="0.075"/>
+        <Alignment value="Positive"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BilePitSustain">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-explode.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Duration value="1.6"/>
+        <InitialEffect value="FeedingPoolPowerUserRemove"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BlindingBurstAB">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-zagara-bilebombardment.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Duration value="4"/>
+        <Modification SightMaximum="0">
+            <StateFlags index="Silence" value="1"/>
+            <StateFlags index="Daze" value="1"/>
+            <StateFlags index="SuppressAttack" value="1"/>
+            <StateFlags index="SuppressCloak" value="1"/>
+            <StateFlags index="SuppressCombat" value="1"/>
+        </Modification>
+        <Replace value="FarthestDistance"/>
+        <AINotifyEffect value="BlindingBurst"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DashSpeed">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-upgrade-dexterousjoints.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="CasterNotFungalGrowthed"/>
+        <BuffFlags index="Channeling" value="1"/>
+        <Modification MoveSpeedBonus="12"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ProtectiveCloudAB">
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-ability-dynamiccoating.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Alignment value="Positive"/>
+        <DamageResponse ModifyFraction="0.7">
+            <Chance value="1"/>
+        </DamageResponse>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.6"/>
+    </CBehaviorBuff>
+    <CBehaviorPowerSource id="FeedingPoolPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-building-feedingpool.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Radius value="7.5"/>
+        <CliffLevelFlags index="Lower" value="0"/>
+        <CliffLevelFlags index="Higher" value="0"/>
+    </CBehaviorPowerSource>
+    <CBehaviorPowerSource id="ScavengerNestPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-building-scavengernest.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Radius value="9.5"/>
+        <PowerLink value="FeedingPoolPower"/>
+        <CliffLevelFlags index="Lower" value="0"/>
+        <CliffLevelFlags index="Higher" value="0"/>
+    </CBehaviorPowerSource>
+    <CBehaviorPowerUser id="FeedingPoolPowerUser">
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-building-feedingpool.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <PowerLink value="FeedingPoolPower"/>
+        <PlacementMinPowerLevel value="1"/>
+        <Flags index="HideUnpoweredText" value="1"/>
+        <PowerStageArray/>
+    </CBehaviorPowerUser>
+    <CBehaviorBuff id="IncendiaryInfusionAA">
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-ability-incendiaryinfusion.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Duration value="11.25"/>
+        <Period value="1.4"/>
+        <PeriodicEffect value="IncendiaryInfusionSAA"/>
+        <Alignment value="Negative"/>
+        <AINotifyEffect value="IncendiaryInfusionSAA"/>
+        <PeriodCount value="8"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="IncendiaryInfusionAG">
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-ability-incendiaryinfusion.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Duration value="11.25"/>
+        <Period value="1.4"/>
+        <PeriodicEffect value="IncendiaryInfusionSAG"/>
+        <Alignment value="Negative"/>
+        <AINotifyEffect value="IncendiaryInfusionSAG"/>
+        <PeriodCount value="8"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CoveringSprayAB">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-ability-coveringspray.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="14"/>
+        <Modification>
+            <StateFlags index="Cloak" value="1"/>
+        </Modification>
+        <DurationOverride>
+            <Duration value="56"/>
+            <ValidatorArray value="ReqPersistentSpores"/>
+        </DurationOverride>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FrenzyInjection">
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-frenzy.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Modification RangedWeaponRange="3">
+            <AdditiveAttackSpeedFactor value="0.4"/>
+        </Modification>
+        <Duration value="21"/>
+        <Alignment value="Positive"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FrenzySink">
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-frenzy.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Modification RangedWeaponRange="-3">
+            <AdditiveAttackSpeedFactor value="-0.4"/>
+        </Modification>
+        <Duration value="21"/>
+        <Alignment value="Negative"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ResidualAcid">
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-upgrade-residualacid.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Duration value="0.625"/>
+        <Modification MoveSpeedMultiplier="0.7"/>
+        <Period value="0.5"/>
+        <PeriodicEffect value="ResidualAcidDMG"/>
+        <Alignment value="Negative"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ScorpaliskSnareMultiplier">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Requirements value="UseScorpaliskMetabolics"/>
+        <Modification SnareMultiplier="0.5"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ScourFate">
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <FinalEffect value="ScourCP"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SupplimentationBuff">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-transfusion-color.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <MaxStackCount value="3"/>
+        <Duration value="1.49"/>
+        <Modification>
+            <RateMultiplierArray index="Charge" value="1.07"/>
+            <RateMultiplierArray index="Queueable" value="1.07"/>
+            <RateMultiplierArray index="Spawn" value="1.07"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FeedingPoolHealingAura">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-transfusion-color.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <MaxStackCount value="3"/>
+        <Duration value="1.5625"/>
+        <InitialEffect value="FeedingPoolHealAuraCP"/>
+        <RefreshEffect value="FeedingPoolHealAuraCP"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SupplimentationOutput">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-transfusion-color.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+        <Period value="1.5"/>
+        <PeriodicEffect value="SupportEffectsS"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BilePitPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-transfusion-color.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+        <Period value="1.5"/>
+        <InitialEffect value="BilePitSustainSA"/>
+        <PeriodicEffect value="BilePitSustainSA"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="VenomInjection">
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Duration value="5"/>
+        <Modification MoveSpeedMultiplier="0.6"/>
+        <Alignment value="Negative"/>
+        <BuffFlags index="RefreshStack" value="1"/>
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-ability-venomousinjection.dds"/>
+        <RemoveValidatorArray value="NotMassive"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="VolatileDischargeAB">
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-ability-volatiledischarge.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <Duration value="10"/>
+        <FinalEffect value="Suicide"/>
+        <ExpireEffect value="VolatileDischargeDMG"/>
+        <Modification>
+            <AdditiveMoveSpeedFactor value="-1000"/>
+        </Modification>
+        <Alignment value="Negative"/>
+        <AINotifyEffect value="VolatileDischargeDMG"/>
+    </CBehaviorBuff>
+    <CBehaviorSpawn id="XayidDenSpawnWorm">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <InfoArray>
+            <Unit value="Worm"/>
+            <MaxCount value="3"/>
+            <StartCount value="1"/>
+            <Delay value="35"/>
+        </InfoArray>
+        <Center value="0,-1.75"/>
+        <Offset value="3,2"/>
+        <Offset value="3,3"/>
+        <Offset value="2,3"/>
+        <Offset value="1,3"/>
+        <Offset value="0,3"/>
+        <Offset value="-1,3"/>
+        <Offset value="-2,3"/>
+        <Offset value="-3,3"/>
+        <Offset value="-3,2"/>
+        <Offset value="-3,1"/>
+        <Offset value="-3,0"/>
+        <Offset value="-3,-1"/>
+        <Offset value="-3,-2"/>
+        <Offset value="-3,-3"/>
+        <Offset value="-2,-3"/>
+        <Offset value="-1,-3"/>
+        <Flags index="KillSpawnedOnDeath" value="1"/>
+        <ConjoinedLink value="SpawnLarvaConjoined"/>
+    </CBehaviorSpawn>
+    <CBehaviorSpawn id="BiomassHatcherySpawnGrub">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <InfoArray>
+            <Unit value="Grub"/>
+            <MaxCount value="2"/>
+            <StartCount value="1"/>
+            <Delay value="45"/>
+        </InfoArray>
+        <Center value="0,-1.75"/>
+        <Offset value="3,2"/>
+        <Offset value="3,3"/>
+        <Offset value="2,3"/>
+        <Offset value="1,3"/>
+        <Offset value="0,3"/>
+        <Offset value="-1,3"/>
+        <Offset value="-2,3"/>
+        <Offset value="-3,3"/>
+        <Offset value="-3,2"/>
+        <Offset value="-3,1"/>
+        <Offset value="-3,0"/>
+        <Offset value="-3,-1"/>
+        <Offset value="-3,-2"/>
+        <Offset value="-3,-3"/>
+        <Offset value="-2,-3"/>
+        <Offset value="-1,-3"/>
+        <Flags index="KillSpawnedOnDeath" value="1"/>
+        <ConjoinedLink value="SpawnLarvaConjoined"/>
+    </CBehaviorSpawn>
+    <CBehaviorBuff id="MendBehavior">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-ability-mendlingheal.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <Duration value="2.8"/>
+        <InitialEffect value="MendMU"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SacrificialMutation">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-ultralisk-revive.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="11.2"/>
+        <Period value="1.05"/>
+        <PeriodicEffect value="SacrificialMutationHealSA"/>
+        <ExpireEffect value="Suicide"/>
+        <PeriodCount value="10"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="StagnatingBileStun">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Xayid\btn-xayid-ability-stagnatingbile.dds"/>
+        <BehaviorCategories index="Stun" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Xayid"/>
+        <Duration value="5.6"/>
+        <Modification>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <StateFlags index="Stun" value="1"/>
+            <StateFlags index="SuppressCloak" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="VolatileAcidFate">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-banelingspooge.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DamageResponse Fatal="1" Handled="ProwlerAcidNestFateSet">
+            <ExcludeEffectInChainArray value="NukeSuicide"/>
+            <Chance value="1"/>
+        </DamageResponse>
+        <Modification>
+            <StateFlags index="Bury" value="1"/>
+            <StateFlags index="Cloak" value="1"/>
+        </Modification>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BilePitNotInRangeOfFeedingPool">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-explode.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Structures"/>
+        <DisableValidatorArray value="BilePitNotSustained"/>
+        <DisableValidatorArray value="NotUnderConstruction"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="ZergBuildingNotOnCreepDamage"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AegisShield">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="0.3125"/>
+        <Modification>
+            <StateFlags index="Invulnerable" value="1"/>
+        </Modification>
+        <TimeScaleSource Value="Global"/>
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-aegisshield.dds"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AegisShieldAura">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="AegisShieldAuraSet"/>
+        <Modification RadiusMultiplier="6.8">
+            <ModifyFlags index="DisableWeapons" value="1"/>
+            <StateFlags index="SuppressShieldsRegen" value="1"/>
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+            <VitalMaxArray index="Shields" value="2600"/>
+            <AbilLinkDisableArray value="AegisRelocate"/>
+            <PlaneDelta index="Ground" value="1"/>
+        </Modification>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Neutral" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <Duration value="56"/>
+        <FinalEffect value="AegisShieldedUnmorphSet"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <RemoveValidatorArray value="ShieldGZero"/>
+        <DamageResponse>
+            <Handled value="AegisShieldAuraDamageReceivedSet"/>
+            <ModifyFraction value="0"/>
+            <ModifyMinimumDamage value="1"/>
+            <HandledValue value="Absorbed"/>
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AegisShieldAuraReveal">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.3125"/>
+        <RevealUnit Value="Caster"/>
+        <MaxStackCount value="65535"/>
+        <MaxStackCountPerCaster value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ApertureRequirementDummy">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <DisableValidatorArray value="KeironCasterEnergyGE10"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Beholder">
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-beholder.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="21"/>
+        <Modification SightBonus="3" Detect="14"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CitadelEnergize">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="16.8"/>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="CitadelEnergizedSearch"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CarryHarvestableRichVespeneGeyserGasKeiron">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CarryHarvestableVespeneGeyserGasKeiron">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FuseFused">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <InitialEffect value="FuseFusionSet"/>
+        <Modification>
+            <VitalMaxIncreaseAffectsCurrentArray index="Shields" value="0"/>
+            <VitalMaxArray index="Shields" value="125"/>
+            <VitalRegenArray index="Shields" value="0">
+                <AccumulatorArray value="FuseFusionShieldRegenerationBonusSwitch"/>
+            </VitalRegenArray>
+        </Modification>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-dehaka-essencecollector.dds"/>
+        <MaxStackCount value="0"/>
+        <RefreshEffect value="FuseFusionSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FuseFusedData">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <FinalEffect value="FuseUnfuseData"/>
+        <MaxStackCount value="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="FuseFusedCaster">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Modification>
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <StateFlags index="Invulnerable" value="1"/>
+        </Modification>
+        <DamageResponse Fatal="1" ModifyFraction="0" ModifyMinimumDamage="1">
+            <Chance value="1"/>
+        </DamageResponse>
+        <FinalEffect value="DisableShieldRegen4s"/>
+        <MaxStackCount value="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AegisShieldAuraKBFate">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Duration value="1.3125"/>
+        <FinalEffect value="SuicideRemove"/>
+        <Modification>
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <ModifyFlags index="SuppressTurning" value="1"/>
+            <StateFlags index="Invulnerable" value="1"/>
+            <StateFlags index="SuppressCollision" value="1"/>
+            <StateFlags index="NoDraw" value="1"/>
+            <StateFlags index="Uncommandable" value="1"/>
+            <StateFlags index="Unselectable" value="1"/>
+            <StateFlags index="Untargetable" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EmissaryOrbFate">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="5"/>
+        <FinalEffect value="EmissaryOrbDMG"/>
+        <ExpireEffect value="Suicide"/>
+        <TimeScaleSource Value="Global"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EmissaryOrbTint">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-psionicorb.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="0.2"/>
+        <AINotifyEffect value="EmissaryOrbDMG"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CitadelEnergized">
+        <InfoIcon value="Assets\Textures\btn-progression-protoss-fenix-10-acceleratedtech.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="2.8"/>
+        <Modification MoveSpeedMultiplier="1.25" AccelerationMultiplier="1.75" ShieldArmorBonus="1">
+            <ResourceHarvestTimeMultiplier index="Minerals" value="-0.5"/>
+        </Modification>
+        <InitialEffect value="CitadelEnergizedHealers"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="KeironConstructionFreeze">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <RemoveValidatorArray value="IsConstructing"/>
+        <Modification>
+            <ModifyFlags index="DisableWeapons" value="1"/>
+            <TurretDisableArray value="Nullifier"/>
+            <TurretDisableArray value="NullifierMovement"/>
+            <TurretDisableArray value="Stratus"/>
+            <TurretDisableArray value="StratusMovement"/>
+            <TurretDisableArray value="Titan"/>
+            <TurretDisableArray value="TitanMovement"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PulsarDisableTurning">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.75"/>
+        <Period value="0.1875"/>
+        <PeriodicEffect value="Pulsar4DMUnit"/>
+        <Modification>
+            <ModifyFlags index="SuppressTurning" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DiscordZoneDebuff">
+        <BehaviorCategories index="Slow" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="0.3"/>
+        <Modification MoveSpeedMultiplier="0.75" AccelerationMultiplier="0.75">
+            <ResourceHarvestTimeMultiplier index="Minerals" value="0.5"/>
+            <ResourceHarvestTimeMultiplier index="Vespene" value="0.5"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+        <TimeScaleSource Value="Global"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DiscordZoneRadius">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Period value="0.125"/>
+        <PeriodicEffect value="DiscordZoneSA"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EchoReverbFate">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="EchoReverbFate"/>
+        <FinalEffect value="ReverbFateBounds"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EchoReverbCasterController">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <FinalEffect value="ReverbFateSet"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="HarbingerHeraldEnergyCannonsAOE">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.35"/>
+        <Period value="0.25"/>
+        <InitialEffect value="HarbingerHeraldEnergyCannonsAOEDMG"/>
+        <PeriodicEffect value="HarbingerHeraldEnergyCannonsAOEDMG"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="HarbingerJudgementMode">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <FinalEffect value="HarbingerJudgementModeStop"/>
+        <Modification MoveSpeedMultiplier="0.75" AccelerationMultiplier="0.5">
+            <WeaponDisableArray value="AuguryGuns"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="HarbingerJudgementModeStart">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Duration value="2"/>
+        <Period value="2"/>
+        <FinalEffect value="HarbingerJudgementMode"/>
+        <Modification MoveSpeedMultiplier="0.75" AccelerationMultiplier="0.5">
+            <WeaponArray Link="HarbingerDummyWeapon"/>
+            <WeaponDisableArray value="AuguryGuns"/>
+            <WeaponDisableArray value="HeraldEnergyCannons"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="HarbingerJudgementModeStop">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Duration value="2"/>
+        <Period value="2"/>
+        <Modification MoveSpeedMultiplier="0.75" AccelerationMultiplier="0.5">
+            <WeaponArray Link="HarbingerDummyWeapon"/>
+            <WeaponDisableArray value="AuguryGuns"/>
+            <WeaponDisableArray value="HeraldEnergyCannons"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ParagonDisableAntiAir">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="3.5"/>
+        <Modification>
+            <TurretDisableArray value="Phoenix"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PulsarDampener">
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-ability-dampener.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="2.8"/>
+        <DamageResponse ModifyFraction="0.3">
+            <Kind index="Melee" value="0"/>
+            <Kind index="Ranged" value="0"/>
+            <Kind index="NoProc" value="0"/>
+            <Chance value="1"/>
+        </DamageResponse>
+        <InitialEffect value="PulsarDampenerAlt"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AegisShieldAuraKB">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Duration value="3"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="XayithoanWatcherTimedLife">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-explode.dds"/>
+        <EditorCategories value="Race:Xayid,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="84"/>
+        <DurationRandomMax value="0.5"/>
+        <ExpireEffect value="TimedLifeFate"/>
+        <Modification>
+            <StateFlags index="Summoned" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorResource id="HarvestableRichVespeneGeyserGasKeiron">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\icon-gas.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Capacity value="32000"/>
+        <HarvestTime value="1.981"/>
+        <HarvestAmount value="4"/>
+        <Flags index="HideHarvesters" value="1"/>
+        <RequiredAlliance value="Control"/>
+        <ExhaustedAlert value="ResourceExhausted_Vespene"/>
+        <IdealHarvesterCount value="3"/>
+    </CBehaviorResource>
+    <CBehaviorResource id="HarvestableVespeneGeyserGasKeiron">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\icon-gas.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Capacity value="2500"/>
+        <HarvestTime value="1.981"/>
+        <HarvestAmount value="4"/>
+        <Flags index="HideHarvesters" value="1"/>
+        <RequiredAlliance value="Control"/>
+        <ExhaustedAlert value="ResourceExhausted_Vespene"/>
+        <IdealHarvesterCount value="3"/>
+    </CBehaviorResource>
+    <CBehaviorBuff id="KeironConstructionModifier">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <RemoveValidatorArray value="IsConstructing"/>
+        <Modification SightMaximum="0.0625">
+            <VitalMaxFractionArray index="Shields" value="-1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorPowerSource id="CitadelPowerSource">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-building-citadel.dds"/>
+        <EditorCategories value="AbilityorEffectType:Structures,Race:Keiron"/>
+        <Radius value="10"/>
+        <PowerLink value="PowerSourceKeiron"/>
+        <CliffLevelFlags index="Higher" value="0"/>
+    </CBehaviorPowerSource>
+    <CBehaviorBuff id="ElytraAmmoDummy">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <MaxStackCount value="3"/>
+        <FinalEffect value="ElytronReturn"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EmanatorFate">
+        <InfoFlags index="Hidden" value="1"/>
+        <BehaviorCategories index="Cloak" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="140"/>
+        <ExpireEffect value="Suicide"/>
+        <Modification>
+            <StateFlags index="Cloak" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EmanatorFateDelay">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <BuffFlags index="Countdown" value="0"/>
+        <Duration value="7"/>
+        <ExpireEffect value="EmanatorFate"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <Modification>
+            <StateFlags index="SuppressDetection" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="InducerGamutOrb">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PrisonFast">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <DisableValidatorArray value="InvertFFieldDistanceMinimum"/>
+        <RemoveValidatorArray value="InvertFFieldDistanceMaximum"/>
+        <RemoveValidatorArray value="CasterHasChannel"/>
+        <MaxStackCount value="0"/>
+        <Duration value="12.5"/>
+        <Period value="0.0625"/>
+        <InitialEffect value="GyrePrisonForce"/>
+        <PeriodicEffect value="GyrePrisonForce"/>
+        <Modification MoveSpeedMaximum="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PrisonSlow">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <DisableValidatorArray value="InvertFFieldDistanceMinimum2"/>
+        <RemoveValidatorArray value="InvertFFieldDistanceMaximum"/>
+        <RemoveValidatorArray value="CasterHasChannel"/>
+        <MaxStackCount value="0"/>
+        <Duration value="12.5"/>
+        <Period value="0.0625"/>
+        <InitialEffect value="GyrePrisonForce"/>
+        <PeriodicEffect value="GyrePrisonForce"/>
+        <Modification MoveSpeedMaximum="0.3007"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PrisonChannel">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Duration value="12.5"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ForcedWeaponBackswing">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Modification MoveSpeedMaximum="0.004">
+            <ModifyFlags index="SuppressTurning" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GyreShieldBoost">
+        <InfoIcon value="Assets\Textures\btn-ability-zeratul-warpprism-shieldboosters.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <Duration value="20"/>
+        <RefreshEffect value="GyreShieldMU"/>
+        <Modification ShieldArmorBonus="1">
+            <VitalMaxArray index="Shields" value="100"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PariahProjectionFate">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="1"/>
+        <FinalEffect value="PariahProjectionMorphUnit"/>
+        <Modification MoveSpeedMultiplier="2.25"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EchoReverbTeleportController">
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Duration value="0.15"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorPowerUser id="KeironMaterializing">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Icons\Keiron\btn-keiron-building-citadel.dds"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <PowerLink value="PowerSourceKeiron"/>
+        <PlacementMinPowerLevel value="1"/>
+        <Flags index="KillIfUnpowered" value="1"/>
+        <PoweredWhileUnderConstruction value="1"/>
+        <PowerStageArray LevelGainEffect="KeironShaperSearch"/>
+    </CBehaviorPowerUser>
+    <CBehaviorBuff id="TitanWeapon">
+        <InfoIcon value="Assets\Textures\btn-ability-zeratul-topbar-stasisbeam.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="1.4"/>
+        <Modification AttackSpeedMultiplier="0.5"/>
+        <Alignment value="Negative"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UmbraDamageReduction">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <DisableValidatorArray value="SourceIsNotStationary"/>
+        <DisableValidatorArray value="SourceHasShields"/>
+        <DamageResponse ModifyFraction="0.6667">
+            <Kind index="Melee" value="0"/>
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UmbraStealth">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Keiron,AbilityorEffectType:Units"/>
+        <Modification>
+            <StateFlags index="Cloak" value="1"/>
+            <DamageDealtScaled index="Ranged" value="20"/>
+        </Modification>
+        <Cost>
+            <Cooldown TimeUse="11.2"/>
+        </Cost>
+        <DisableValidatorArray value="UmbraStealthCooldownComplete"/>
+        <DisableValidatorArray value="NotMaterializing"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Pulsar4DMBackward">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\cursor-edgescroll-bottom.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.25"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Pulsar4DMLeft">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\cursor-edgescroll-left.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.25"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Pulsar4DMRight">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\cursor-edgescroll-right.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.25"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Pulsar4DMForward">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\cursor-edgescroll-top.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Keiron"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.25"/>
+    </CBehaviorBuff>
+</Catalog>

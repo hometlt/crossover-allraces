@@ -1,0 +1,584 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    
+    
+    
+    
+    
+    
+    
+    
+    <CButton id="AAMDefenseTurret" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-auxillaryantimissiledefenseturret"/>
+    <CButton id="ACRRepair" parent="CButtonGenetronTint" Icon="Assets\Textures\btn-ability-terran-repair.dds"/>
+    <CButton id="AquilaNaniteEmitter" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-nova-btn-upgrade-nova-pulsegrenade.dds"/>
+    <CButton id="AtriumProduction" parent="CButtonKeironIcons" icon="btn-keiron-building-atrium"/>
+    <CButton id="BadgerPowershell" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-stetmann-garypersonalstetzone-speed.dds"/>
+    <CButton id="BirthScavengerSpawn" parent="CButtonXayidIcons" icon="btn-xayid-ability-scavengerspawn"/>
+    <CButton id="AquilaSupercharge" parent="CButtonGenetronIcons" icon="btn-genetron-ability-cannonreset"/>
+    <CButton id="BlitzerBoreanReactor" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-boreanreactor"/>
+    <CButton id="BlitzerDisableSuperCharger" parent="CButtonGenetronTintIcons" HotkeySet="SuperCharger" icon="btn-genetron-ability-cannonreset"/>
+    <CButton id="BlitzerOverdrive" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-stetmann-stetelliteoverloadspeed.dds"/>
+    <CButton id="BlitzerSuperCharger" parent="CButtonGenetronIcons" HotkeySet="SuperCharger" icon="btn-genetron-ability-cannonreset"/>
+    <CButton id="BuildRevenantBomb" parent="CButtonGenetronIcons" icon="btn-genetron-unit-jupiterbomb"/>
+    <CButton id="ChargeOculus" parent="CButtonKeironIcons" icon="btn-keiron-ability-oculuscharge"/>
+    <CButton id="ConverterSacrifice" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-protoss-sacrifice.dds"/>
+    <CButton id="DeactivateAccelerator" parent="CButtonGenetronIcons" icon="btn-genetron-ability-jupiterboostoff"/>
+    <CButton id="EmpyreanProduction" parent="CButtonKeironIcons" icon="btn-keiron-building-empyrean"/>
+    <CButton id="PantheonProduction" parent="CButtonKeironIcons" icon="btn-keiron-building-pantheon"/>
+    <CButton id="OutletProduction" parent="CButtonKeironIcons" icon="btn-keiron-building-outlet"/>
+    <CButton id="Scion_OverclockManufacturer" parent="CButtonGenetronIcons" icon="btn-genetron-ability-productionmode-overclock">
+        <HotkeyAlias value="Scion_Overclock"/>
+    </CButton>
+    <CButton id="ZenithProduction" parent="CButtonKeironIcons" icon="btn-keiron-building-zenith"/>
+    <CButton id="SanctumProduction" parent="CButtonKeironIcons" icon="btn-keiron-building-sanctum"/>
+    <CButton id="FoundryProduction" parent="CButtonKeironIcons" icon="btn-keiron-building-foundry"/>
+    <CButton id="JupiterLoad" parent="CButtonGenetronAlias" HotkeyAlias="BunkerLoad" Icon="Assets\Textures\btn-ability-terran-load.dds">
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton id="JupiterUnloadAll" parent="CButtonGenetronAlias" HotkeyAlias="BunkerUnloadAll" Icon="Assets\Textures\btn-ability-terran-unloadall.dds">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="Heat" parent="CButtonScion" Icon="Assets\Textures\btn-ability-zerg-fireroach-increasefiredamage.dds"/>
+    <CButton id="JupiterAccelerator" parent="CButtonGenetronIcons" icon="btn-genetron-ability-jupiterbooston"/>
+    <CButton id="JupiterAirstrike" parent="CButtonGenetronIcons" icon="btn-genetron-ability-airstrike"/>
+    <CButton id="EdificeProduction" parent="CButtonKeironIcons" icon="btn-keiron-building-edifice"/>
+    <CButton id="LeapingWorms" parent="CButtonXayidIcons" icon="btn-xayid-ability-acidwormbounce"/>
+    <CButton id="ProcessingCoreChargingField" parent="CButtonGenetron" HotkeySet="ChargingField" Icon="Assets\Textures\btn-ability-stetmann-garystetelliteovercharge-speed.dds"/>
+    <CButton id="ProcessingCoreChargingFieldOff" parent="CButtonGenetron" HotkeySet="ChargingField" Icon="Assets\Textures\btn-ability-stetmann-garystetelliteovercharge-speed.dds">
+        <TooltipFlags index="ShowLevel" value="1"/>
+        <HidesForSimpleText value="1"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="RallyWorkerGen" parent="CButtonGenetronTintIcons" icon="btn-genetron-ability-setworkerrallypoint">
+        <TooltipFlags index="ShowLevel" value="1"/>
+        <EditorCategories value="Race:Neutral"/>
+        <Universal value="1"/>
+        <HidesForSimpleText value="1"/>
+    </CButton>
+    <CButton id="RevenantBombUnit" parent="CButtonGenetron" Icon="Assets\Textures\btn-top-hornerhan-bombers.dds"/>
+    <CButton id="ConduitProduction" parent="CButtonKeironIcons" icon="btn-keiron-building-conduit"/>
+    <CButton id="ElysiumProduction" parent="CButtonKeironIcons" icon="btn-keiron-building-elysium"/>
+    <CButton id="Scion_DisplayCooldownDummy" parent="CButtonScion" Icon="Assets\Textures\btn-ability-protoss-timebomb.dds"/>
+    <CButton id="Scion_Overclock" parent="CButtonGenetronIcons" icon="btn-genetron-ability-productionmode-overclock"/>
+    <CButton id="SelfDestruct" parent="CButtonGenetronIcons" icon="btn-genetron-ability-selfdestruct"/>
+    <CButton id="SpitfireCounterStabilization" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-terran-recalibratedexplosives.dds"/>
+    <CButton id="SpitfireDeadeyeModule" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-terran-detectionconedebuff.dds"/>
+    <CButton id="SpitfireSupercharge" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-stetmann-stetelliteoverloadspeed.dds"/>
+    <CButton id="ChemicalFirm" parent="CButtonGenetronIcons" icon="btn-genetron-building-chemicalfirm"/>
+    <CButton id="ConstructVengeanceMissile" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-genetron-vengeancemissile.dds"/>
+    <CButton id="DevelopInterlacingBond" parent="CButtonScion" Icon="Assets\Textures\btn-upgrade-stetmann-zerglinghardenedshield.dds">
+        <EditorCategories value="Race:Keiron"/>
+    </CButton>
+    <CButton id="ELORProtocol" parent="CButtonGenetronIcons" icon="btn-genetron-ability-elorprotocol"/>
+    <CButton id="FeedingPoolHealingAura" parent="CButtonXayidIcons" icon="btn-xayid-ability-mendlingheal"/>
+    <CButton id="Generator" parent="CButtonGenetronIcons" icon="btn-genetron-building-generator"/>
+    <CButton id="GenetronEnergyNeeded" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-stetmann-garystetelliteovercharge-energy.dds">
+        <ChargeText value="Button/ChargeText/GenetronEnergyNeeded"/>
+    </CButton>
+    <CButton id="GenetronInternalEnergy" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-stetmann-stetelliteoverloadenergy.dds">
+        <ChargeText value="Button/ChargeText/GenetronInternalEnergy"/>
+    </CButton>
+    <CButton id="GenetronPerformanceMode" parent="CButtonGenetronIcons" icon="btn-genetron-ability-productionmode-performance"/>
+    <CButton id="GenetronStandardMode" parent="CButtonGenetronIcons" icon="btn-genetron-ability-productionmode-standard"/>
+    <CButton id="GyreInflux" parent="CButtonKeironIcons" icon="btn-keiron-ability-influx"/>
+    <CButton id="InterlacingBond" parent="CButtonKeiron" Icon="Assets\Textures\btn-upgrade-stetmann-zerglinghardenedshield.dds"/>
+    <CButton id="MaterializeWard" parent="CButtonKeironIcons" icon="btn-keiron-unit-ward">
+        <TooltipAppender Text="Button/Tooltip/Ward"/>
+        <AlertTooltip value="Button/Tooltip/Ward"/>
+    </CButton>
+    <CButton id="MoleSubterraneanSensorsOff" parent="CButtonGenetronTint" Icon="Assets\Textures\btn-upgrade-terran-nova-detector.dds"/>
+    <CButton id="ProcessingCorePowerGrid" parent="CButtonGenetron" Icon="Assets\Textures\btn-tips-computerterminals.dds">
+        <AlertTooltip value="Button/Tooltip/NodePowerGrid2"/>
+        <HotkeyAlias value="NodePowerGrid"/>
+    </CButton>
+    <CButton id="Olympus" parent="CButtonGenetronIcons" icon="btn-genetron-building-olympus"/>
+    <CButton id="OlympusDischarge" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-stetmann-ultraliskburrowchargestun.dds">
+        <TooltipFlags index="ShowRequirements" value="0"/>
+    </CButton>
+    <CButton id="OpticalDisruption" parent="CButtonGenetronIcons" icon="btn-genetron-ability-opticaldisruption"/>
+    <CButton id="OrdnanceCache" parent="CButtonGenetronIcons" icon="btn-genetron-building-ordnancecache"/>
+    <CButton id="ProcessorCancelStaticMode" parent="CButtonGenetronTint" Icon="Assets\Textures\btn-upgrade-tychus-detection.dds"/>
+    <CButton id="ProcessorStaticMode" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-tychus-detection.dds"/>
+    <CButton id="RelayTower" parent="CButtonGenetronIcons" icon="btn-genetron-building-relaytower"/>
+    <CButton id="GeneratorPowerGrid" parent="CButtonGenetron" Icon="Assets\Textures\btn-tips-computerterminals.dds"/>
+    <CButton id="MoleConceal" parent="CButtonGenetronIcons" HotkeySet="MoleConceal" icon="btn-genetron-ability-conceal"/>
+    <CButton id="MoleReveal" parent="CButtonGenetronIcons" HotkeySet="MoleConceal" icon="btn-genetron-ability-ambush"/>
+    <CButton id="Restitution" parent="CButtonKeironIcons" icon="btn-keiron-ability-restitution"/>
+    <CButton id="ResearchBlitzerBoreanReactor" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-boreanreactor"/>
+    <CButton id="EnervatingSpores" parent="CButtonXayidIcons" icon="btn-xayid-ability-enervatingspores"/>
+    <CButton id="Eroder" parent="CButtonXayidIcons" icon="btn-xayid-unit-eroder"/>
+    <CButton id="FabricateFixer" parent="CButtonGenetronIcons" icon="btn-genetron-unit-fixer">
+        <Tooltip value="Button/Tooltip/Fixer"/>
+        <AlertTooltip value="Button/Tooltip/Fixer"/>
+    </CButton>
+    <CButton id="FixerResearchFusionWelders" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-fusionwelders"/>
+    <CButton id="GenetronBuild" parent="CButtonGenetronTint" Icon="Assets\Textures\btn-command-terran-buildstructure.dds"/>
+    <CButton id="HeavyOrdnanceMode" parent="CButtonGenetron" HotkeySet="EqualizerOrdnanceMode" Icon="Assets\Textures\btn-ability-genetron-heavyordnancemode.dds"/>
+    <CButton id="ExplosiveOrdnanceMode" parent="CButtonGenetron" HotkeySet="EqualizerOrdnanceMode" Icon="Assets\Textures\btn-ability-genetron-explosiveordnancemode.dds"/>
+    <CButton id="JupiterNapalm" parent="CButtonGenetron" HotkeySet="" Icon="Assets\Textures\btn-ability-hornerhan-bomberplatform-napalm.dds"/>
+    <CButton id="MutateDexterousJoints" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-dexterousjoints"/>
+    <CButton id="MutateFlyerCarapaceLevel2" parent="CButtonXayidAliasIcons" HotkeyAlias="MutateFlyerCarapace" icon="btn-xayid-upgrade-airarmorlevel2"/>
+    <CButton id="MutateFlyerCarapaceLevel3" parent="CButtonXayidAliasIcons" HotkeyAlias="MutateFlyerCarapace" icon="btn-xayid-upgrade-airarmorlevel3"/>
+    <CButton id="GyreAnnex" parent="CButtonKeironIcons" icon="btn-keiron-ability-annex"/>
+    <CButton id="GyreShackle" parent="CButtonKeiron" Icon="Assets\Textures\btn-upgrade-protoss-fenix-scoutchampionaoemissiles.dds"/>
+    <CButton id="ReactiveArmor" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-reactivearmor"/>
+    <CButton id="ResearchBadgerAAMDefenseTurret" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-auxillaryantimissiledefenseturret"/>
+    <CButton id="AnalyzeWeakness" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds"/>
+    <CButton id="IgnitionBlast" parent="CButtonGenetronIcons" icon="btn-genetron-ability-ignitionblast"/>
+    <CButton id="BoreDrills" parent="CButtonGenetronIcons" icon="btn-genetron-ability-boredrill"/>
+    <CButton id="AnalysisTerminal" parent="CButtonGenetronIcons" icon="btn-genetron-building-analysisterminal"/>
+    <CButton id="AssemblyArray" parent="CButtonGenetronIcons" icon="btn-genetron-building-assemblyarray"/>
+    <CButton id="Interdictor" parent="CButtonGenetronIcons" icon="btn-genetron-building-interdictor"/>
+    <CButton id="Repulsor" parent="CButtonGenetronIcons" icon="btn-genetron-building-repulsor"/>
+    <CButton id="CloakingGenerator" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-processorcloak"/>
+    <CButton id="BlitzerSupercharge" parent="CButtonGenetronIcons" icon="btn-genetron-ability-cannonreset"/>
+    <CButton id="NodePowerGrid" parent="CButtonGenetron" Icon="Assets\Textures\btn-tips-computerterminals.dds"/>
+    <CButton id="FabricateAvengerGenetron" parent="CButtonGenetronIcons" icon="btn-genetron-unit-avenger">
+        <Tooltip value="Button/Tooltip/Scion_Avenger"/>
+        <AlertTooltip value="Button/Tooltip/Scion_Avenger"/>
+    </CButton>
+    <CButton id="FabricateBadger" parent="CButtonGenetronIcons" icon="btn-genetron-unit-badger">
+        <Tooltip value="Button/Tooltip/Badger"/>
+        <AlertTooltip value="Button/Tooltip/Badger"/>
+    </CButton>
+    <CButton id="Fabricator" parent="CButtonGenetronIcons" icon="btn-genetron-building-fabricator"/>
+    <CButton id="FilteringPlant" parent="CButtonGenetronIcons" icon="btn-genetron-building-filteringplant"/>
+    <CButton id="Manufacturer" parent="CButtonGenetronIcons" icon="btn-genetron-building-manufacturer"/>
+    <CButton id="OutfittingStation" parent="CButtonGenetronIcons" icon="btn-genetron-building-outfittingstation"/>
+    <CButton id="ProcessingCore" parent="CButtonGenetronIcons" icon="btn-genetron-building-processingcore"/>
+    <CButton id="Node" parent="CButtonGenetronIcons" icon="btn-genetron-building-node"/>
+    <CButton id="ResearchFixerReactiveArmor" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-reactivearmor"/>
+    <CButton id="ResearchSpitfireMadcapRounds" parent="CButtonGenetron" Icon="Assets\Textures\btn-tips-terran-penetrator.dds"/>
+    <CButton id="SelectGrubs" parent="CButtonXayid" Icon="Assets\Icons\xayidling\btn-xayidling-unit-grub.dds"/>
+    <CButton id="FixerSpeedCloak" parent="CButtonGenetronIcons" icon="btn-genetron-ability-blazeshield"/>
+    <CButton id="ShellDome" parent="CButtonKeironIcons" icon="btn-keiron-ability-shelldome"/>
+    <CButton id="SpawnWatcher" parent="CButtonXayidIcons" icon="btn-xayid-unit-watcher"/>
+    <CButton id="SpitfireMadcapRounds" parent="CButtonGenetron" Icon="Assets\Textures\btn-tips-terran-penetrator.dds"/>
+    <CButton id="StratumMissilePod" parent="CButtonGenetronIcons" icon="btn-genetron-ability-stratummissilepod"/>
+    <CButton id="TechVault" parent="CButtonGenetronIcons" icon="btn-genetron-building-techvault"/>
+    <CButton id="GenetronBuildAdvanced" parent="CButtonGenetronTint" Icon="Assets\Textures\btn-command-terran-buildadvancedstructure.dds"/>
+    <CButton id="TeslaConstructCharge" parent="CButtonGenetronIcons" icon="btn-genetron-ability-constructteslacharge"/>
+    <CButton id="TorrentDroneDetonate" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-mengsk-ghost-staticempblast.dds"/>
+    <CButton id="TorrentPlaceLunaMines" parent="CButtonGenetronIcons" icon="btn-genetron-unit-torrentdrone"/>
+    <CButton id="UmbraDisableStealthCompulsion" parent="CButtonKeironIcons" HotkeySet="StealthCompulsion" icon="btn-keiron-ability-shieldcompulsion">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="UpgradeAircraftPlatingLevel2" parent="CButtonGenetronAliasIcons" HotkeyAlias="UpgradeAircraftPlating" icon="btn-genetron-upgrade-aircraftplating-level2"/>
+    <CButton id="UpgradeAircraftPlatingLevel3" parent="CButtonGenetronAliasIcons" HotkeyAlias="UpgradeAircraftPlating" icon="btn-genetron-upgrade-aircraftplating-level3"/>
+    <CButton id="UpgradeAircraftWeaponsLevel2" parent="CButtonGenetronAliasIcons" HotkeyAlias="UpgradeAircraftWeapons" icon="btn-genetron-upgrade-rocketweapons-level2"/>
+    <CButton id="UpgradeAircraftWeaponsLevel3" parent="CButtonGenetronAliasIcons" HotkeyAlias="UpgradeAircraftWeapons" icon="btn-genetron-upgrade-rocketweapons-level3"/>
+    <CButton id="UpgradeGroundPlatingLevel2" parent="CButtonGenetronAliasIcons" HotkeyAlias="UpgradeGroundPlating" icon="btn-genetron-upgrade-groundmechplating-level2"/>
+    <CButton id="UpgradeGroundPlatingLevel3" parent="CButtonGenetronAliasIcons" HotkeyAlias="UpgradeGroundPlating" icon="btn-genetron-upgrade-groundmechplating-level3"/>
+    <CButton id="UpgradeHeavyWeaponsLevel2" parent="CButtonGenetronAliasIcons" HotkeyAlias="UpgradeHeavyWeapons" icon="btn-genetron-upgrade-heavymechweapons-level2"/>
+    <CButton id="UpgradeHeavyWeaponsLevel3" parent="CButtonGenetronAliasIcons" HotkeyAlias="UpgradeHeavyWeapons" icon="btn-genetron-upgrade-heavymechweapons-level3"/>
+    <CButton id="UpgradeLightWeaponsLevel2" parent="CButtonGenetronAliasIcons" HotkeyAlias="UpgradeLightWeapons" icon="btn-genetron-upgrade-lightmechweapons-level2"/>
+    <CButton id="UpgradeLightWeaponsLevel3" parent="CButtonGenetronAliasIcons" HotkeyAlias="UpgradeLightWeapons" icon="btn-genetron-upgrade-lightmechweapons-level3"/>
+    <CButton id="Uploader" parent="CButtonGenetronIcons" icon="btn-genetron-building-uploader"/>
+    <CButton id="CalibratedEngines" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-calibratedengines"/>
+    <CButton id="CloakOffCourier" parent="CButtonGenetronIcons" HotkeySet="Cloak" icon="btn-genetron-ability-courierdecloak"/>
+    <CButton id="CloakOnCourier" parent="CButtonGenetron" HotkeyAlias="CloakOnBanshee" HotkeySet="Cloak" Icon="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds"/>
+    <CButton id="CourierLoad" parent="CButtonGenetronAlias" HotkeyAlias="BunkerLoad" Icon="Assets\Textures\btn-ability-terran-load.dds">
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton id="CourierUnloadAll" parent="CButtonGenetronAlias" HotkeyAlias="BunkerUnloadAll" Icon="Assets\Textures\btn-ability-terran-unloadall.dds">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="DeployCannon" parent="CButtonGenetron" HotkeySet="MoleDeploy" Icon="Assets\Textures\btn-ability-terran-activatemine.dds"/>
+    <CButton id="EnhancedTargeting" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-enhancedtargeting"/>
+    <CButton id="FabricateAquila" parent="CButtonGenetronIcons" icon="btn-genetron-unit-aquila">
+        <Tooltip value="Button/Tooltip/Scion_Avenger"/>
+        <AlertTooltip value="Button/Tooltip/Scion_Avenger"/>
+    </CButton>
+    <CButton id="Blaze" parent="CButtonGenetronIcons" icon="btn-genetron-unit-blaze"/>
+    <CButton id="FabricateBlitzer" parent="CButtonGenetronIcons" icon="btn-genetron-unit-blitzer">
+        <Tooltip value="Button/Tooltip/Blitzer"/>
+        <AlertTooltip value="Button/Tooltip/Blitzer"/>
+    </CButton>
+    <CButton id="FabricateBoar" parent="CButtonGenetronIcons" icon="btn-genetron-unit-boar">
+        <Tooltip value="Button/Tooltip/Boar"/>
+        <AlertTooltip value="Button/Tooltip/Boar"/>
+    </CButton>
+    <CButton id="FabricateCourier" parent="CButtonGenetronIcons" icon="btn-genetron-unit-courier">
+        <Tooltip value="Button/Tooltip/Courier"/>
+        <AlertTooltip value="Button/Tooltip/Courier"/>
+    </CButton>
+    <CButton id="FabricateEqualizer" parent="CButtonGenetronIcons" icon="btn-genetron-unit-equalizer">
+        <Tooltip value="Button/Tooltip/Equalizer"/>
+        <AlertTooltip value="Button/Tooltip/Equalizer"/>
+    </CButton>
+    <CButton id="FabricateHornet" parent="CButtonGenetronIcons" icon="btn-genetron-unit-hornet">
+        <Tooltip value="Button/Tooltip/Hornet"/>
+        <AlertTooltip value="Button/Tooltip/Hornet"/>
+    </CButton>
+    <CButton id="FabricateInciter" parent="CButtonGenetronIcons" icon="btn-genetron-unit-inciter">
+        <Tooltip value="Button/Tooltip/Inciter"/>
+        <AlertTooltip value="Button/Tooltip/Inciter"/>
+    </CButton>
+    <CButton id="FabricateJupiter" parent="CButtonGenetronIcons" icon="btn-genetron-unit-jupiter">
+        <Tooltip value="Button/Tooltip/Jupiter"/>
+        <AlertTooltip value="Button/Tooltip/Jupiter"/>
+    </CButton>
+    <CButton id="ACR" parent="CButtonGenetronIcons" icon="btn-genetron-unit-acr"/>
+    <CButton id="FabricateMole" parent="CButtonGenetronIcons" icon="btn-genetron-unit-mole">
+        <Tooltip value="Button/Tooltip/Mole"/>
+        <AlertTooltip value="Button/Tooltip/Mole"/>
+    </CButton>
+    <CButton id="FabricateSpitfire" parent="CButtonGenetronIcons" icon="btn-genetron-unit-spitfire">
+        <Tooltip value="Button/Tooltip/Spitfire"/>
+        <AlertTooltip value="Button/Tooltip/Spitfire"/>
+    </CButton>
+    <CButton id="FabricateTesla" parent="CButtonGenetronIcons" icon="btn-genetron-unit-tesla">
+        <Tooltip value="Button/Tooltip/Tesla"/>
+        <AlertTooltip value="Button/Tooltip/Tesla"/>
+    </CButton>
+    <CButton id="FabricateTorrent" parent="CButtonGenetronIcons" icon="btn-genetron-unit-torrent">
+        <Tooltip value="Button/Tooltip/Torrent"/>
+        <AlertTooltip value="Button/Tooltip/Torrent"/>
+    </CButton>
+    <CButton id="FabricateVirtus" parent="CButtonGenetronIcons" icon="btn-genetron-unit-virtus">
+        <Tooltip value="Button/Tooltip/Virtus"/>
+        <AlertTooltip value="Button/Tooltip/Virtus"/>
+    </CButton>
+    <CButton id="Scion_Processor" parent="CButtonGenetronIcons" icon="btn-genetron-unit-processor"/>
+    <CButton id="FirewallShield" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-firewallshield"/>
+    <CButton id="InciterCliffJumper" parent="CButtonGenetronIcons" icon="btn-genetron-ability-cliffjump-inciter"/>
+    <CButton id="IntegratedOptics" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-integratedoptics"/>
+    <CButton id="InternalOptimization" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-terran-optimizedlogistics.dds"/>
+    <CButton id="InternalRepairSystem" parent="CButtonGenetronIcons" icon="btn-genetron-ability-processorregen"/>
+    <CButton id="LaunchCloakCharge" parent="CButtonGenetronIcons" icon="btn-genetron-unit-teslastealthcharge"/>
+    <CButton id="LaunchShockCharge" parent="CButtonGenetronIcons" icon="btn-genetron-unit-teslashockcharge"/>
+    <CButton id="MELESTargetingSystem" parent="CButtonGenetronIcons" icon="btn-genetron-ability-badgertargetingsystems"/>
+    <CButton id="MiningPriority" parent="CButtonGenetronIcons" icon="btn-genetron-ability-miningtap"/>
+    <CButton id="MobilizeCannon" parent="CButtonGenetron" HotkeySet="MoleDeploy" Icon="Assets\Textures\btn-ability-terran-deactivatemine.dds"/>
+    <CButton id="PhalanxReactor" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-phalanxreactor"/>
+    <CButton id="ResearchHornetBoreDrills" parent="CButtonGenetronIcons" icon="btn-genetron-ability-boredrill"/>
+    <CButton id="ResearchProcessorCloakingGenerator" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-processorcloak"/>
+    <CButton id="ResearchCourierStealthSystems" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds"/>
+    <CButton id="ResearchProcessorIntegratedOptics" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-integratedoptics"/>
+    <CButton id="ResearchTeslaInternalOptimization" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-terran-optimizedlogistics.dds"/>
+    <CButton id="ResearchAquilaPhalanxReactor" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-phalanxreactor"/>
+    <CButton id="ResearchBlazeRefittedNozzles" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-refittednozzles"/>
+    <CButton id="RefittedNozzles" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-refittednozzles"/>
+    <CButton id="ReinforcedPlating" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-reinforcedplating"/>
+    <CButton id="ResearchTorrentEnhancedTargeting" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-enhancedtargeting"/>
+    <CButton id="BlazeResearchFirewallShield" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-firewallshield"/>
+    <CButton id="ResearchEqualizerReinforcedPlating" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-reinforcedplating"/>
+    <CButton id="ResearchVirtusSelfFixProtocol" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-swann-regenerativebiosteel.dds"/>
+    <CButton id="ResearchBoarShapedHull" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-shapedhull"/>
+    <CButton id="ResearchMoleSubterraneanSensors" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-terran-nova-detector.dds"/>
+    <CButton id="ResearchAvengerVengeanceMissile" parent="CButtonGenetron" Icon="Assets\Textures\btn-ability-genetron-vengeancemissile.dds"/>
+    <CButton id="ResearchSpitfireCalibratedEngines" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-calibratedengines"/>
+    <CButton id="RevenantBomb" parent="CButtonGenetron" Icon="Assets\Textures\btn-top-hornerhan-bombers.dds"/>
+    <CButton id="SelfFixProtocol" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-swann-regenerativebiosteel.dds"/>
+    <CButton id="ShapedHull" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-shapedhull"/>
+    <CButton id="SpeedCloak" parent="CButtonGenetronIcons" icon="btn-genetron-ability-blazespeedcloak"/>
+    <CButton id="StaticDBurrow" parent="CButtonGenetronIcons" HotkeySet="Conceal" icon="btn-genetron-ability-conceal"/>
+    <CButton id="StaticDUnburrow" parent="CButtonGenetronIcons" HotkeySet="Conceal" icon="btn-genetron-ability-ambush"/>
+    <CButton id="SubterraneanSensors" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-terran-nova-detector.dds"/>
+    <CButton id="BlitzerSupercharged" parent="CButtonGenetronIcons" icon="btn-genetron-ability-cannonreset"/>
+    <CButton id="SystemRecharge" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-terran-nova-snipeenergyrefund.dds"/>
+    <CButton id="CoreSystemRecharge" parent="CButtonGenetron" Icon="Assets\Textures\btn-upgrade-terran-nova-snipeenergyrefund.dds"/>
+    <CButton id="ToggleDetector" parent="CButtonGenetronTint" Icon="Assets\Textures\btn-status-detector.dds"/>
+    <CButton id="UpgradeAircraftPlating" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-aircraftplating-level1"/>
+    <CButton id="UpgradeAircraftWeapons" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-rocketweapons-level1"/>
+    <CButton id="UpgradeGroundPlating" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-groundmechplating-level1"/>
+    <CButton id="UpgradeHeavyWeapons" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-heavymechweapons-level1"/>
+    <CButton id="UpgradeLightWeapons" parent="CButtonGenetronIcons" icon="btn-genetron-upgrade-lightmechweapons-level1"/>
+    <CButton id="StarBolt" parent="CButtonGenetronIcons" icon="btn-genetron-ability-starbolt"/>
+    <CButton id="AdaptiveInjection" parent="CButtonXayidIcons" icon="btn-xayid-ability-dynamicinjection"/>
+    <CButton id="BileDucts" parent="CButtonXayid" Icon="Assets\Textures\btn-upgrade-zerg-bileducts.dds"/>
+    <CButton id="BirthScavenger" parent="CButtonXayidIcons" icon="btn-xayid-unit-scavenger"/>
+    <CButton id="BlindingBurst" parent="CButtonXayid" Icon="Assets\Textures\btn-upgrade-zagara-bilebombardment.dds"/>
+    <CButton id="CoveringSpray" parent="CButtonXayidIcons" icon="btn-xayid-ability-coveringspray"/>
+    <CButton id="IncendiaryInfusion" parent="CButtonXayidIcons" icon="btn-xayid-ability-incendiaryinfusion"/>
+    <CButton id="BilePit" parent="CButtonXayidIcons" icon="btn-xayid-building-bilepit"/>
+    <CButton id="CatalystPit" parent="CButtonXayidIcons" icon="btn-xayid-building-catalystpit"/>
+    <CButton id="MutateGroundAttacksLevel2" parent="CButtonXayidAliasIcons" HotkeyAlias="MutateGroundAttacks" icon="btn-xayid-upgrade-missileweaponslevel2"/>
+    <CButton id="MutateGroundAttacksLevel3" parent="CButtonXayidAliasIcons" HotkeyAlias="MutateGroundAttacks" icon="btn-xayid-upgrade-missileweaponslevel3"/>
+    <CButton id="SunkenWarren" parent="CButtonXayidIcons" icon="btn-xayid-building-sunkenwarren"/>
+    <CButton id="MutateBileDucts" parent="CButtonXayid" Icon="Assets\Textures\btn-upgrade-zerg-bileducts.dds"/>
+    <CButton id="MutateIncendiaryInfusion" parent="CButtonXayidIcons" icon="btn-xayid-ability-incendiaryinfusion"/>
+    <CButton id="MutateRefinedExcretion" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-refinedexcretion"/>
+    <CButton id="MutateFlyerAttacks" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-airweaponslevel1"/>
+    <CButton id="MutateFlyerAttacksLevel2" parent="CButtonXayidAliasIcons" HotkeyAlias="MutateFlyerAttacks" icon="btn-xayid-upgrade-airweaponslevel2"/>
+    <CButton id="MutateFlyerAttacksLevel3" parent="CButtonXayidAliasIcons" HotkeyAlias="MutateFlyerAttacks" icon="btn-xayid-upgrade-airweaponslevel3"/>
+    <CButton id="MutateFlyerCarapace" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-airarmorlevel1"/>
+    <CButton id="Kraken" parent="CButtonXayidIcons" icon="btn-xayid-unit-kraken"/>
+    <CButton id="SpitterVolatile" parent="CButtonXayid" Icon="Assets\Textures\btn-upgrade-zagara-bilebombardment.dds"/>
+    <CButton id="Xayithoan" parent="CButtonXayidIcons" icon="btn-xayid-unit-xayithoan"/>
+    <CButton id="OcularAcuity" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-ocularacuity"/>
+    <CButton id="ProtectiveCloud" parent="CButtonXayidIcons" icon="btn-xayid-ability-dynamiccoating"/>
+    <CButton id="ExplosiveGlob" parent="CButtonXayidIcons" icon="btn-xayid-ability-explosiveglob"/>
+    <CButton id="FormAdvancedStructure" parent="CButtonXayidTintIcons" icon="btn-xayid-ability-advancedformation"/>
+    <CButton id="AvianNest" parent="CButtonXayidIcons" icon="btn-xayid-building-aviannest"/>
+    <CButton id="FormBasicStructure" parent="CButtonXayidTintIcons" icon="btn-xayid-ability-basicformation-color"/>
+    <CButton id="CalcifiedHusk" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-calcifiedhusk"/>
+    <CButton id="BiomassCavern" parent="CButtonXayidIcons" icon="btn-xayid-building-biomasscavern"/>
+    <CButton id="BiomassHatchery" parent="CButtonXayidIcons" icon="btn-xayid-building-biomasshatchery"/>
+    <CButton id="CasnoliskDen" parent="CButtonXayidIcons" icon="btn-xayid-building-casnoliskden"/>
+    <CButton id="FeedingPool" parent="CButtonXayidIcons" icon="btn-xayid-building-feedingpool"/>
+    <CButton id="MutagenChamber" parent="CButtonXayidIcons" icon="btn-xayid-building-mutagenchambernew"/>
+    <CButton id="ScavengerNest" parent="CButtonXayidIcons" icon="btn-xayid-building-scavengernest"/>
+    <CButton id="Siphoner" parent="CButtonXayidIcons" icon="btn-xayid-building-siphoner"/>
+    <CButton id="XayidDen" parent="CButtonXayidIcons" icon="btn-xayid-building-xayidden"/>
+    <CButton id="HunkeredForm" parent="CButtonXayidIcons" HotkeySet="Hunker" icon="btn-xayid-ability-massaliskhunker"/>
+    <CButton id="MobileForm" parent="CButtonXayidIcons" HotkeySet="Hunker" icon="btn-xayid-ability-massaliskhunker-off"/>
+    <CButton id="MutateCalcifiedHusk" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-calcifiedhusk"/>
+    <CButton id="CleavingSpores" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-cleavingspores"/>
+    <CButton id="MutateCleavingSpores" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-cleavingspores"/>
+    <CButton id="Dash" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-dexterousjoints">
+        <TooltipAppender Validator="XayidlingDexterousJoints0" Text="Button/Tooltip/Dash/NoDexterousJoints"/>
+        <TooltipAppender Validator="XayidlingDexterousJoints1" Text="Button/Tooltip/Dash/HasDexterousJoints"/>
+    </CButton>
+    <CButton id="LoadFerrion" parent="CButtonXayidAlias" HotkeyAlias="BunkerLoad" Icon="Assets\Textures\btn-ability-terran-load.dds">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="Mend" parent="CButtonXayidIcons" icon="btn-xayid-ability-mendlingheal"/>
+    <CButton id="MutatePersistentSpores" parent="CButtonXayidIcons" icon="btn-xayid-ability-coveringspray"/>
+    <CButton id="MutateBattleFrenzy" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-battlefrenzy"/>
+    <CButton id="BattleFrenzy" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-battlefrenzy"/>
+    <CButton id="MutateHunker" parent="CButtonXayidIcons" icon="btn-xayid-ability-massaliskhunker"/>
+    <CButton id="MutateProlongedSpores" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-protractivespores"/>
+    <CButton id="MutateGroundCarapace" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-organiccarapace-level1"/>
+    <CButton id="MutateGroundCarapaceLevel2" parent="CButtonXayidAliasIcons" HotkeyAlias="MutateGroundCarapace" icon="btn-xayid-upgrade-organiccarapace-level2"/>
+    <CButton id="MutateGroundCarapaceLevel3" parent="CButtonXayidAliasIcons" HotkeyAlias="MutateGroundCarapace" icon="btn-xayid-upgrade-organiccarapace-level3"/>
+    <CButton id="MutateGroundAttacks" parent="CButtonXayid" Icon="Assets\Textures\btn-upgrade-zerg-hotsgroovedspines.dds"/>
+    <CButton id="Raptor" parent="CButtonXayidIcons" icon="btn-xayid-unit-raptor"/>
+    <CButton id="Assailant" parent="CButtonXayidIcons" icon="btn-xayid-unit-assailant"/>
+    <CButton id="Casnolisk" parent="CButtonXayidIcons" icon="btn-xayid-unit-casnolisk"/>
+    <CButton id="Exterminator" parent="CButtonXayidIcons" icon="btn-xayid-unit-exterminator"/>
+    <CButton id="Ferrion" parent="CButtonXayidIcons" icon="btn-xayid-unit-ferrion"/>
+    <CButton id="Massalisk" parent="CButtonXayidIcons" icon="btn-xayid-unit-massalisk"/>
+    <CButton id="Reviler" parent="CButtonXayidIcons" icon="btn-xayid-unit-reviler"/>
+    <CButton id="MutateintoSacrificialMutation" parent="CButtonXayid" Icon="Assets\Textures\btn-ability-zerg-ultralisk-revive.dds"/>
+    <CButton id="ProlongedSpores" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-protractivespores"/>
+    <CButton id="Mendling" parent="CButtonXayidIcons" icon="btn-xayid-unit-mendling"/>
+    <CButton id="Prowler" parent="CButtonXayidIcons" icon="btn-xayid-unit-prowler"/>
+    <CButton id="Roamer" parent="CButtonXayidIcons" icon="btn-xayid-unit-roamer"/>
+    <CButton id="Scorpalisk" parent="CButtonXayidIcons" icon="btn-xayid-unit-scorpalisk"/>
+    <CButton id="MutateScorpaliskMetabolics" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-scorpaliskmetabolics"/>
+    <CButton id="Spitter" parent="CButtonXayidIcons" icon="btn-xayid-unit-spitter"/>
+    <CButton id="PlaceAcidNest" parent="CButtonXayidIcons" icon="btn-xayid-ability-prowlerexplosive">
+        <Tooltip value="Button/Tooltip/AcidNest"/>
+        <AlertTooltip value="Button/Tooltip/AcidNest"/>
+    </CButton>
+    <CButton id="RefinedExcretion" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-refinedexcretion"/>
+    <CButton id="MutateResidualAcid" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-residualacid"/>
+    <CButton id="MutateOcularAcuity" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-ocularacuity"/>
+    <CButton id="ResidualAcid" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-residualacid"/>
+    <CButton id="SacrificialMutation" parent="CButtonXayidIcons" icon="btn-xayid-ability-mendlingheal"/>
+    <CButton id="ScorpaliskMetabolics" parent="CButtonXayidIcons" icon="btn-xayid-upgrade-scorpaliskmetabolics"/>
+    <CButton id="Xayidling" parent="CButtonXayidIcons" icon="btn-xayid-unit-xayidling"/>
+    <CButton id="PiercingThrust" parent="CButtonXayid" Icon="Assets\Textures\btn-upgrade-zerg-monarchblades.dds"/>
+    <CButton id="MutatePiercingThrust" parent="CButtonXayid" Icon="Assets\Textures\btn-upgrade-zerg-monarchblades.dds"/>
+    <CButton id="Scour" parent="CButtonXayid" Icon="Assets\Textures\btn-ability-zerg-viper-ocularparasite.dds"/>
+    <CButton id="SelectWorms" parent="CButtonXayidAlias" HotkeyAlias="SelectGrubs" Icon="Assets\Textures\btn-unit-zerg-larvalqueen.dds"/>
+    <CButton id="SelectWasp" parent="CButtonXayidAlias" HotkeyAlias="SelectGrubs" Icon="Assets\Textures\btn-unit-zerg-locustflyerex3.dds"/>
+    <CButton id="StagnatingBile" parent="CButtonXayidIcons" icon="btn-xayid-ability-stagnatingbile"/>
+    <CButton id="Supplimentation" parent="CButtonXayidIcons" icon="btn-xayid-ability-supplimentation"/>
+    <CButton id="UnloadAllFerrion" parent="CButtonXayidAlias" HotkeyAlias="BunkerUnloadAll" Icon="Assets\Textures\btn-ability-terran-unloadall.dds">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="VenomousInjection" parent="CButtonXayidIcons" icon="btn-xayid-ability-venomousinjection"/>
+    <CButton id="AcidNest" parent="CButtonXayid" Icon="Assets\Textures\btn-ability-zerg-banelingspooge.dds"/>
+    <CButton id="VolatileDischarge" parent="CButtonXayidIcons" icon="btn-xayid-ability-volatiledischarge"/>
+    <CButton id="MutateVolatileDischarge" parent="CButtonXayidIcons" icon="btn-xayid-ability-volatiledischarge"/>
+    <CButton id="ActivateShield" parent="CButtonKeironIcons" icon="btn-keiron-ability-aegisshield"/>
+    <CButton id="ApertureTeleport" parent="CButtonKeironIcons" icon="btn-keiron-ability-keyhole"/>
+    <CButton id="ApertureUnloadAll" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-terran-unloadall.dds">
+        <HotkeyAlias value="BunkerUnloadAll"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="Beholder" parent="CButtonKeironIcons" icon="btn-keiron-ability-beholder"/>
+    <CButton id="ChargeCitadel" parent="CButtonKeironIcons" icon="btn-keiron-ability-citadelcharge"/>
+    <CButton id="CitadelEnergize" parent="CButtonKeiron" Icon="Assets\Textures\btn-progression-protoss-fenix-10-acceleratedtech.dds"/>
+    <CButton id="CreateElytron" parent="CButtonKeironIcons" icon="btn-keiron-unit-elytron"/>
+    <CButton id="DevelopAmplifiedSphere" parent="CButtonKeiron" Icon="Assets\Textures\btn-upgrade-protoss-fenix-scoutchampionrange.dds"/>
+    <CButton id="DevelopAnisopteraWings" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-anisopterawings"/>
+    <CButton id="AnisopteraWings" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-anisopterawings"/>
+    <CButton id="DevelopKeyhole" parent="CButtonKeironIcons" icon="btn-keiron-ability-keyhole"/>
+    <CButton id="DevelopPulsarDampener" parent="CButtonKeironIcons" icon="btn-keiron-ability-dampener"/>
+    <CButton id="DevelopUmbraShieldCompulsion" parent="CButtonKeironIcons" icon="btn-keiron-ability-shieldcompulsion"/>
+    <CButton id="DevelopWraithChamber" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-wraithchamber"/>
+    <CButton id="DevelopExaltedShields" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-stetmann-banelingmanashield.dds"/>
+    <CButton id="DevelopLatentCharge" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-latentcharge"/>
+    <CButton id="DevelopModifiedGait" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-modifiedgait"/>
+    <CButton id="DevelopConvergence" parent="CButtonKeironIcons" icon="btn-keiron-ability-convergence"/>
+    <CButton id="DevelopDissonanceProjector" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-dissonanceprojector"/>
+    <CButton id="DiscordMode" parent="CButtonKeironIcons" icon="btn-keiron-unit-echo-discord"/>
+    <CButton id="EmissaryOrb" parent="CButtonKeironIcons" icon="btn-keiron-ability-emissaryorb"/>
+    <CButton id="FighterModeEcho" parent="CButtonKeironIcons" icon="btn-keiron-unit-echo"/>
+    <CButton id="Fusion" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-zerg-dehaka-levelup.dds"/>
+    <CButton id="HarbingerExitJudgementMode" parent="CButtonKeironIcons" icon="btn-keiron-unit-harbinger"/>
+    <CButton id="HarbingerJudgementMode" parent="CButtonKeironIcons" icon="btn-keiron-unit-harbinger-judgementmode"/>
+    <CButton id="InhibitorBeam" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-zeratul-topbar-stasisbeam.dds"/>
+    <CButton id="KeironBioArmorLevel1" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-biologicalarmorlevel1"/>
+    <CButton id="KeironBioArmorLevel2" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-biologicalarmorlevel2">
+        <HotkeyAlias value="KeironBioArmorLevel1"/>
+    </CButton>
+    <CButton id="KeironBioArmorLevel3" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-biologicalarmorlevel3">
+        <HotkeyAlias value="KeironBioArmorLevel1"/>
+    </CButton>
+    <CButton id="KeironBioWeaponsLevel1" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-biologicalweaponslevel1"/>
+    <CButton id="KeironBioWeaponsLevel2" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-biologicalweaponslevel2">
+        <HotkeyAlias value="KeironBioWeaponsLevel1"/>
+    </CButton>
+    <CButton id="KeironBioWeaponsLevel3" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-biologicalweaponslevel3">
+        <HotkeyAlias value="KeironBioWeaponsLevel1"/>
+    </CButton>
+    <CButton id="KeironMechArmorLevel1" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-mechanicalarmorlevel1"/>
+    <CButton id="KeironMechArmorLevel2" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-mechanicalarmorlevel2">
+        <HotkeyAlias value="KeironMechArmorLevel1"/>
+    </CButton>
+    <CButton id="KeironMechArmorLevel3" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-mechanicalarmorlevel3">
+        <HotkeyAlias value="KeironMechArmorLevel1"/>
+    </CButton>
+    <CButton id="KeironMechWeaponsLevel1" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-mechanicalweaponslevel1"/>
+    <CButton id="KeironMechWeaponsLevel2" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-mechanicalweaponslevel2">
+        <HotkeyAlias value="KeironMechWeaponsLevel1"/>
+    </CButton>
+    <CButton id="KeironMechWeaponsLevel3" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-mechanicalweaponslevel3">
+        <HotkeyAlias value="KeironMechWeaponsLevel1"/>
+    </CButton>
+    <CButton id="KeironShieldsLevel1" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-shields-level1"/>
+    <CButton id="KeironShieldsLevel2" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-shields-level2">
+        <HotkeyAlias value="KeironShieldsLevel1"/>
+    </CButton>
+    <CButton id="KeironShieldsLevel3" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-shields-level3">
+        <HotkeyAlias value="KeironShieldsLevel1"/>
+    </CButton>
+    <CButton id="LatentCharge" parent="CButtonKeironIcons" icon="btn-keiron-upgrade-latentcharge"/>
+    <CButton id="Aegis" parent="CButtonKeironIcons" icon="btn-keiron-unit-aegis"/>
+    <CButton id="MaterializeAirUnits" parent="CButtonKeironIcons" icon="btn-command-keiron-materializeair">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="MaterializeAperture" parent="CButtonKeironIcons" icon="btn-keiron-unit-aperture">
+        <TooltipAppender Text="Button/Tooltip/Aperture"/>
+        <AlertTooltip value="Button/Tooltip/Aperture"/>
+    </CButton>
+    <CButton id="MaterializeAurora" parent="CButtonKeironIcons" icon="btn-keiron-unit-aurora">
+        <TooltipAppender Text="Button/Tooltip/Aurora"/>
+        <AlertTooltip value="Button/Tooltip/Aurora"/>
+    </CButton>
+    <CButton id="Converter" parent="CButtonKeironIcons" icon="btn-keiron-unit-converter"/>
+    <CButton id="MaterializeEcho" parent="CButtonKeironIcons" icon="btn-keiron-unit-echo">
+        <TooltipAppender Text="Button/Tooltip/Echo"/>
+        <AlertTooltip value="Button/Tooltip/Echo"/>
+    </CButton>
+    <CButton id="MaterializeFuse" parent="CButtonKeironIcons" icon="btn-keiron-unit-fuse">
+        <TooltipAppender Text="Button/Tooltip/MaterializeFuse"/>
+        <TooltipAppender Text="Button/Tooltip/Fuse"/>
+        <Tooltip value=""/>
+        <AlertTooltip value="Button/Tooltip/Fuse"/>
+    </CButton>
+    <CButton id="MaterializeGroundUnits" parent="CButtonKeironIcons" icon="btn-command-keiron-materializeground">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="MaterializeHarbinger" parent="CButtonKeironIcons" icon="btn-keiron-unit-harbinger">
+        <TooltipAppender Text="Button/Tooltip/Harbinger"/>
+        <AlertTooltip value="Button/Tooltip/Harbinger"/>
+    </CButton>
+    <CButton id="MaterializeInducer" parent="CButtonKeironIcons" icon="btn-keiron-unit-inducer">
+        <TooltipAppender Text="Button/Tooltip/Inducer"/>
+        <AlertTooltip value="Button/Tooltip/Inducer"/>
+    </CButton>
+    <CButton id="MaterializeCrux" parent="CButtonKeironIcons" icon="btn-keiron-unit-meridian">
+        <TooltipAppender Text="Button/Tooltip/Crux"/>
+        <AlertTooltip value="Button/Tooltip/Crux"/>
+    </CButton>
+    <CButton id="MaterializeMyriad" parent="CButtonKeironIcons" icon="btn-keiron-unit-myriad">
+        <TooltipAppender Text="Button/Tooltip/Myriad"/>
+        <AlertTooltip value="Button/Tooltip/Myriad"/>
+    </CButton>
+    <CButton id="MaterializeGyre" parent="CButtonKeironIcons" icon="btn-keiron-unit-paradox">
+        <TooltipAppender Text="Button/Tooltip/Gyre"/>
+        <AlertTooltip value="Button/Tooltip/Gyre"/>
+    </CButton>
+    <CButton id="MaterializeParagon" parent="CButtonKeironIcons" icon="btn-keiron-unit-paragon">
+        <TooltipAppender Text="Button/Tooltip/Paragon"/>
+        <AlertTooltip value="Button/Tooltip/Paragon"/>
+    </CButton>
+    <CButton id="MaterializePariah" parent="CButtonKeironIcons" icon="btn-keiron-unit-pariah">
+        <TooltipAppender Text="Button/Tooltip/Pariah"/>
+        <AlertTooltip value="Button/Tooltip/Pariah"/>
+    </CButton>
+    <CButton id="MaterializePulsar" parent="CButtonKeironIcons" icon="btn-keiron-unit-pulsar">
+        <TooltipAppender Text="Button/Tooltip/Pulsar"/>
+        <AlertTooltip value="Button/Tooltip/Pulsar"/>
+    </CButton>
+    <CButton id="MaterializeCataract" parent="CButtonKeironIcons" icon="btn-keiron-unit-cataract">
+        <TooltipAppender Text="Button/Tooltip/Cataract"/>
+        <AlertTooltip value="Button/Tooltip/Cataract"/>
+    </CButton>
+    <CButton id="MaterializeTitan" parent="CButtonKeironIcons" icon="btn-keiron-unit-titan">
+        <TooltipAppender Text="Button/Tooltip/Titan"/>
+        <AlertTooltip value="Button/Tooltip/Titan"/>
+    </CButton>
+    <CButton id="MaterializeVolt" parent="CButtonKeironIcons" icon="btn-keiron-unit-volt">
+        <TooltipAppender Text="Button/Tooltip/Volt"/>
+        <AlertTooltip value="Button/Tooltip/Volt"/>
+    </CButton>
+    <CButton id="CruxConvergence" parent="CButtonKeironIcons" icon="btn-keiron-ability-convergence"/>
+    <CButton id="CruxLightningBolt" parent="CButtonKeironIcons" icon="btn-keiron-ability-lightningbolt"/>
+    <CButton id="CruxSycophant" parent="CButtonKeironIcons" icon="btn-keiron-ability-sycophant"/>
+    <CButton id="GyreShieldBoost" parent="CButtonKeironIcons" icon="btn-keiron-ability-shieldboost"/>
+    <CButton id="KeironCharges" parent="CButtonKeiron" Icon="Assets\Textures\btn-upgrade-karax-unitybarrier.dds">
+        <ChargeText value="Button/ChargeText/KeironProductionStructures"/>
+        <TooltipFlags index="ShowLevel" value="1"/>
+        <TooltipFlags index="ShowRange" value="1"/>
+        <TooltipFlags index="ShowRadius" value="1"/>
+        <TooltipFlags index="ShowDuration" value="1"/>
+    </CButton>
+    <CButton id="PlaceEmanator" parent="CButtonKeironIcons" icon="btn-keiron-unit-emanator"/>
+    <CButton id="GyrePrison" parent="CButtonKeironIcons" icon="btn-keiron-ability-prison"/>
+    <CButton id="PulsarDampener" parent="CButtonKeironIcons" icon="btn-keiron-ability-dampener"/>
+    <CButton id="Relocate" parent="CButtonKeironIcons" icon="btn-keiron-ability-citadelcharge"/>
+    <CButton id="Reveal" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-protoss-envision.dds"/>
+    <CButton id="Reverb" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-zeratul-warpprism-transferlink.dds"/>
+    <CButton id="UmbraShieldCompulsion" parent="CButtonKeironIcons" HotkeySet="StealthCompulsion" icon="btn-keiron-ability-shieldcompulsion"/>
+    <CButton id="SonicImage" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-zeratul-sentry-eclipseprotocol.dds"/>
+    <CButton id="SelectBuilderKeiron" parent="CButtonKeiron" Icon="Assets\Textures\btn-upgrade-terran-weaponrefit.dds">
+        <AlertIcon value="Assets\Icons\Keiron\btn-keiron-unit-converter.dds"/>
+        <HotkeyAlias value="SelectBuilder"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton id="ShapeAdvancedStructure" parent="CButtonKeironIcons" icon="btn-command-keiron-shapeadvancedstructure">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="Conduit" parent="CButtonKeironIcons" icon="btn-keiron-building-conduit"/>
+    <CButton id="Outlet" parent="CButtonKeironIcons" icon="btn-keiron-building-outlet"/>
+    <CButton id="Citadel" parent="CButtonKeironIcons" icon="btn-keiron-building-citadel"/>
+    <CButton id="Empyrean" parent="CButtonKeironIcons" icon="btn-keiron-building-empyrean"/>
+    <CButton id="Elysium" parent="CButtonKeironIcons" icon="btn-keiron-building-elysium"/>
+    <CButton id="Atrium" parent="CButtonKeironIcons" icon="btn-keiron-building-atrium"/>
+    <CButton id="Formulator" parent="CButtonKeironIcons" icon="btn-keiron-building-formulator"/>
+    <CButton id="Nullifier" parent="CButtonKeironIcons" icon="btn-keiron-building-nullifier"/>
+    <CButton id="Stratus" parent="CButtonKeironIcons" icon="btn-keiron-building-stratus"/>
+    <CButton id="Oculus" parent="CButtonKeironIcons" icon="btn-keiron-building-oculus"/>
+    <CButton id="Pantheon" parent="CButtonKeironIcons" icon="btn-keiron-building-pantheon"/>
+    <CButton id="Edifice" parent="CButtonKeironIcons" icon="btn-keiron-building-edifice"/>
+    <CButton id="Reliquary" parent="CButtonKeironIcons" icon="btn-keiron-building-reliquary"/>
+    <CButton id="ShapeStructure" parent="CButtonKeironIcons" icon="btn-command-keiron-shapestructure">
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="Sanctum" parent="CButtonKeironIcons" icon="btn-keiron-building-sanctum"/>
+    <CButton id="Foundry" parent="CButtonKeironIcons" icon="btn-keiron-building-foundry"/>
+    <CButton id="MaterializeUmbra" parent="CButtonKeironIcons" icon="btn-keiron-unit-umbra">
+        <TooltipAppender Text="Button/Tooltip/Umbra"/>
+        <AlertTooltip value="Button/Tooltip/Umbra"/>
+    </CButton>
+    <CButton id="Projection" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-protoss-psionictransfer.dds"/>
+    <CButton id="ApetureLoad" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-terran-load.dds">
+        <HotkeyAlias value="BunkerLoad"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="UmbraCloakingSystems" parent="CButtonKeironIcons" icon="btn-keiron-ability-permanentlycloaked-umbra"/>
+    <CButton id="UmbraDamageReduction" parent="CButtonKeironIcons" icon="btn-keiron-ability-umbramovement"/>
+    <CButton id="Unfuse" parent="CButtonKeiron" Icon="Assets\Textures\btn-ability-zerg-dehaka-levelup.dds">
+        <ChargeText value="Button/ChargeText/Unfuse"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton id="Zenith" parent="CButtonKeironIcons" icon="btn-keiron-building-zenith"/>
+</Catalog>

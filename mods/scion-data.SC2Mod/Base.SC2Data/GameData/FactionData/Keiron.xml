@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorUnit id="Formulator">
+        <On index="80" Terms="Behavior.HarvestableVespeneGeyserGasProtoss.Deplete"/>
+        <On index="81" Terms="Behavior.HarvestableVespeneGeyserGasProtoss.Deplete"/>
+        <On index="82" Terms="Behavior.HarvestableVespeneGeyserGasProtoss.Deplete"/>
+        <On index="83" Terms="Behavior.HarvestableVespeneGeyserGasProtoss.Restore"/>
+        <On index="84" Terms="Behavior.HarvestableVespeneGeyserGasProtoss.Restore"/>
+        <On index="85" Terms="Behavior.HarvestableVespeneGeyserGasProtoss.Restore"/>
+        <On index="90" Terms="Behavior.HarvestableVespeneGeyserGasProtoss.Extract"/>
+    </CActorUnit>
+    <CActorUnit id="FormulatorRich">
+        <On index="80" Terms="Behavior.HarvestableRichVespeneGeyserGasProtoss.Deplete"/>
+        <On index="81" Terms="Behavior.HarvestableRichVespeneGeyserGasProtoss.Deplete"/>
+        <On index="82" Terms="Behavior.HarvestableRichVespeneGeyserGasProtoss.Deplete"/>
+        <On index="83" Terms="Behavior.HarvestableRichVespeneGeyserGasProtoss.Restore"/>
+        <On index="84" Terms="Behavior.HarvestableRichVespeneGeyserGasProtoss.Restore"/>
+        <On index="85" Terms="Behavior.HarvestableRichVespeneGeyserGasProtoss.Restore"/>
+    </CActorUnit>
+    <CUnit id="Formulator">
+        <BehaviorArray index="1" Link="HarvestableVespeneGeyserGasProtoss"/>
+    </CUnit>
+    <CUnit id="FormulatorRich">
+        <BehaviorArray index="1" Link="HarvestableRichVespeneGeyserGasProtoss"/>
+    </CUnit>
+    <CActorUnit id="ShellDome">
+        <GroupIcon>
+            <Image index="0" value="Assets\Icons\Keiron\btn-keiron-ability-shelldome.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Keiron\btn-keiron-ability-shelldome.dds"/>
+        <UnitIcon value="Assets\Icons\Keiron\btn-keiron-ability-shelldome.dds"/>
+    </CActorUnit>
+    <CUnit id="Converter">
+        <Attributes index="Hover" value="1"/>
+    </CUnit>
+    <CUnit id="Elytron">
+        <Attributes index="Hover" value="1"/>
+    </CUnit>
+</Catalog>
