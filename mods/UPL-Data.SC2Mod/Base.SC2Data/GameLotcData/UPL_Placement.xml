@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+    <CModel id="UPLPlacementDistortion" parent="Glaze">
+        <Model value="Assets/Effects/Placement/UPLPlacementDistortion.m3"/>
+    </CModel>
+    <CModel id="UPLPlacementGlaze" parent="Glaze">
+        <Model value="Assets/Effects/Placement/UPLPlacementGlaze.m3"/>
+    </CModel>
+    <CModel id="UPLHeadquartersSharedPreview" parent="UPLHeadquarters">
+        <Model value="Assets\Buildings\UPL\uplheadquarters.m3"/>
+        <TextureDeclares Prefix="UPL_Headquarters_Diffuse" Slot="main">
+            <Adaptions TriggerOnSubstring="UPL_Headquarters_Diffuse" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLGeneratorSharedPreview" parent="UPLGenerator">
+        <Model value="Assets\Buildings\UPL\uplgenerator.m3"/>
+        <TextureDeclares Prefix="UPL_Reactor_Diffuse" Slot="main">
+            <Adaptions TriggerOnSubstring="UPL_Reactor_Diffuse" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLExhumerSharedPreview" parent="UPLExhumer">
+        <Model value="Assets\Buildings\UPL\uplexhumer.m3"/>
+        <TextureDeclares Prefix="UPLExhumer_Diffuse" Slot="main">
+            <Adaptions TriggerOnSubstring="UPLExhumer_Diffuse" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLBilletSharedPreview" parent="UPLBillet">
+        <Model value="Assets\Buildings\UPL\uplbillet.m3"/>
+        <TextureDeclares Prefix="Billet_Diffuse" Slot="main">
+            <Adaptions TriggerOnSubstring="Billet_Diffuse" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLRnDFacilitySharedPreview" parent="UPLRnDFacility">
+        <Model value="Assets\Buildings\UPL\uplrndfacility.m3"/>
+        <TextureDeclares Prefix="UPL_R&amp;D_Diffuse" Slot="main">
+            <Adaptions TriggerOnSubstring="UPL_R&amp;D_Diffuse" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLElectrostaticDefenseTowerSharedPreview" parent="UPLElectrostaticDefenseTower">
+        <Model value="Assets\Buildings\UPL\uplelectrostaticdefensetower.m3"/>
+        <TextureDeclares Prefix="ElectrostaticDefense_Diffuse" Slot="main">
+            <Adaptions TriggerOnSubstring="ElectrostaticDefense_Diffuse" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLNightjarSharedPreview" parent="UPLNightjar">
+        <Model value="Assets\Buildings\UPL\uplnightjar.m3"/>
+        <TextureDeclares Prefix="UnitNightjar_diff" Slot="main">
+            <Adaptions TriggerOnSubstring="UnitNightjar_diff" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLCommStationSharedPreview" parent="UPLCommStation">
+        <Model value="Assets\Buildings\UPL\uplcommstation.m3"/>
+        <TextureDeclares Prefix="CommsArray_Diffuse" Slot="main">
+            <Adaptions TriggerOnSubstring="CommsArray_Diffuse" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLForwardOperatingBaseSharedPreview" parent="UPLForwardOperatingBase">
+        <Model value="Assets\Buildings\UPL\uplforwardoperatingbase.m3"/>
+        <TextureDeclares Prefix="ForwardOperations_Diffuse" Slot="main">
+            <Adaptions TriggerOnSubstring="ForwardOperations_Diffuse" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLManufacturingFacilitySharedPreview" parent="UPLManufacturingFacility">
+        <Model value="Assets\Buildings\UPL\uplmanufacturingfacility.m3"/>
+        <TextureDeclares Prefix="Manufacturing_Diffuse" Slot="main">
+            <Adaptions TriggerOnSubstring="Manufacturing_Diffuse" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLAirstripSharedPreview" parent="UPLAirstrip">
+        <Model value="Assets\Buildings\UPL\uplairstrip.m3"/>
+        <TextureDeclares Prefix="Airstrip_Diffuse" Slot="main">
+            <Adaptions TriggerOnSubstring="Airstrip_Diffuse" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLSolitaireSharedPreview" parent="UPLSolitaire">
+        <Model value="Assets\Buildings\UPL\uplsolitaire.m3"/>
+        <TextureDeclares Prefix="UnitSolitaireCannon_diff" Slot="main">
+            <Adaptions TriggerOnSubstring="UnitSolitaireCannon_diff" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CModel id="UPLBattleStationSharedPreview" parent="UPLBattleStaionModel">
+        <Model value="Assets\Doodads\PortCity_Bridge\PortCity_Bridge_00.m3"/>
+        <TextureDeclares Prefix="PortCityBridge_diff" Slot="main">
+            <Adaptions TriggerOnSubstring="PortCityBridge_diff" Slot="main"/>
+        </TextureDeclares>
+    </CModel>
+    <CTexture id="UPLHeadquartersSharedDiffuse">
+        <File value="Assets/Textures/UPLHeadquarters_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLGeneratorSharedDiffuse">
+        <File value="Assets/Textures/UPLGenerator_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLExhumerSharedDiffuse">
+        <File value="Assets/Textures/UPLExhumer_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLBilletSharedDiffuse">
+        <File value="Assets/Textures/UPLBillet_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLRnDFacilitySharedDiffuse">
+        <File value="Assets/Textures/UPLRnDFacility_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLElectrostaticDefenseTowerSharedDiffuse">
+        <File value="Assets/Textures/UPLElectrostaticDefenseTower_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLNightjarSharedDiffuse">
+        <File value="Assets/Textures/UPLNightjar_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLCommStationSharedDiffuse">
+        <File value="Assets/Textures/UPLCommStation_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLForwardOperatingBaseSharedDiffuse">
+        <File value="Assets/Textures/UPLForwardOperatingBase_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLManufacturingFacilitySharedDiffuse">
+        <File value="Assets/Textures/UPLManufacturingFacility_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLAirstripSharedDiffuse">
+        <File value="Assets/Textures/UPLAirstrip_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLSolitaireSharedDiffuse">
+        <File value="Assets/Textures/UPLSolitaire_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CTexture id="UPLBattleStationSharedDiffuse">
+        <File value="Assets/Textures/UPLBattleStation_PreviewDiffuse.dds"/>
+        <Slot value="main.diffuse"/>
+    </CTexture>
+    <CActorModelMaterial id="UPLPlacementGlaze" parent="GlazeParent">
+        <MaterialType value="Replacement"/>
+        <ModelFlags index="AutomateGlobalLoops" value="1"/>
+    </CActorModelMaterial>
+    <CActorModel id="UPLSharedPlacement" parent="PlacementModel">
+        <On Terms="ActorCreation" Send="SetOpacity 1.0"/>
+        <On Terms="ActorCreation" Send="SetTeamColor {160,235,255 1.0}"/>
+        <On Terms="ActorCreation" Send="ModelMaterialApply UPLPlacementGlaze"/>
+        <On Terms="ActorCreation" Send="Create UPLSharedRefractionHull"/>
+    </CActorModel>
+    <CActorModel id="UPLSharedPlaceholder" parent="PlaceholderModel">
+        <On Terms="ActorCreation" Send="SetOpacity 1.0"/>
+        <On Terms="ActorCreation" Send="SetTeamColor {160,235,255 1.0}"/>
+        <On Terms="ActorCreation" Send="ModelMaterialApply UPLPlacementGlaze"/>
+        <On Terms="ActorCreation" Send="Create UPLSharedRefractionHull"/>
+    </CActorModel>
+    <CActorModel id="UPLSharedRefractionHull" parent="Model">
+        <Host Subject="::Creator"/>
+        <HostSiteOps Ops="SOpAttachOrigin"/>
+        <Model value="UPLPlacementDistortion"/>
+        <ModelFlags index="AutomateGlobalLoops" value="1"/>
+        <On Terms="ActorCreation" Send="SetScale 1.4"/>
+        <On Terms="ActorOrphan" Send="Destroy Immediate"/>
+    </CActorModel>
+    <CActorModel id="UPLHeadquartersSharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLHeadquartersSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLHeadquartersSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLHeadquartersSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLGeneratorSharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLGeneratorSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLGeneratorSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLGeneratorSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLExhumerSharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLExhumerSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLExhumerSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLExhumerSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLBilletSharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLBilletSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLBilletSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLBilletSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLRnDFacilitySharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLRnDFacilitySharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLRnDFacilitySharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLRnDFacilitySharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLElectrostaticDefenseTowerSharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLElectrostaticDefenseTowerSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLElectrostaticDefenseTowerSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLElectrostaticDefenseTowerSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLNightjarSharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLNightjarSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLNightjarSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLNightjarSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLCommStationSharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLCommStationSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLCommStationSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLCommStationSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLForwardOperatingBaseSharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLForwardOperatingBaseSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLForwardOperatingBaseSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLForwardOperatingBaseSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLManufacturingFacilitySharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLManufacturingFacilitySharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLManufacturingFacilitySharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLManufacturingFacilitySharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLAirstripSharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLAirstripSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLAirstripSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLAirstripSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLSolitaireSharedPlacement" parent="UPLSharedPlacement">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLSolitaireSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLSolitaireSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <On Terms="ActorCreation" Send="TextureSelectById UPLSolitaireSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLBattleStationSharedPlacement" parent="UPLSharedPlacement">
+        <Model value="UPLBattleStationSharedPreview"/>
+        <On Terms="ActorCreation" Send="TextureSelectById UPLBattleStationSharedDiffuse"/>
+    </CActorModel>
+    <CActorModel id="UPLBattleStationSharedPlaceholder" parent="UPLSharedPlaceholder">
+        <Model value="UPLBattleStationSharedPreview"/>
+        <On Terms="ActorCreation" Send="TextureSelectById UPLBattleStationSharedDiffuse"/>
+    </CActorModel>
+    <CActorUnit id="UPLSolitaire">
+        <PlacementModel value="UPLSolitaireSharedPreview"/>
+        <PlacementActorModel value="UPLSolitaireSharedPlacement"/>
+        <PlaceholderActorModel value="UPLSolitaireSharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLNightjar">
+        <PlacementModel value="UPLNightjarSharedPreview"/>
+        <PlacementActorModel value="UPLNightjarSharedPlacement"/>
+        <PlaceholderActorModel value="UPLNightjarSharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLExhumer">
+        <PlacementModel value="UPLExhumerSharedPreview"/>
+        <PlacementActorModel value="UPLExhumerSharedPlacement"/>
+        <PlaceholderActorModel value="UPLExhumerSharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLExhumerRich">
+        <PlacementModel value="UPLExhumerSharedPreview"/>
+        <PlacementActorModel value="UPLExhumerSharedPlacement"/>
+        <PlaceholderActorModel value="UPLExhumerSharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLRnDFacility">
+        <PlacementModel value="UPLRnDFacilitySharedPreview"/>
+        <PlacementActorModel value="UPLRnDFacilitySharedPlacement"/>
+        <PlaceholderActorModel value="UPLRnDFacilitySharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLAirstrip">
+        <PlacementModel value="UPLAirstripSharedPreview"/>
+        <PlacementActorModel value="UPLAirstripSharedPlacement"/>
+        <PlaceholderActorModel value="UPLAirstripSharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLElectrostaticDefenseTower">
+        <PlacementModel value="UPLElectrostaticDefenseTowerSharedPreview"/>
+        <PlacementActorModel value="UPLElectrostaticDefenseTowerSharedPlacement"/>
+        <PlaceholderActorModel value="UPLElectrostaticDefenseTowerSharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLCommStation">
+        <PlacementModel value="UPLCommStationSharedPreview"/>
+        <PlacementActorModel value="UPLCommStationSharedPlacement"/>
+        <PlaceholderActorModel value="UPLCommStationSharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLManufacturingFacility">
+        <PlacementModel value="UPLManufacturingFacilitySharedPreview"/>
+        <PlacementActorModel value="UPLManufacturingFacilitySharedPlacement"/>
+        <PlaceholderActorModel value="UPLManufacturingFacilitySharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLGenerator">
+        <PlacementModel value="UPLGeneratorSharedPreview"/>
+        <PlacementActorModel value="UPLGeneratorSharedPlacement"/>
+        <PlaceholderActorModel value="UPLGeneratorSharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLHeadquarters">
+        <PlacementModel value="UPLHeadquartersSharedPreview"/>
+        <PlacementActorModel value="UPLHeadquartersSharedPlacement"/>
+        <PlaceholderActorModel value="UPLHeadquartersSharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLForwardOperatingBase">
+        <PlacementModel value="UPLForwardOperatingBaseSharedPreview"/>
+        <PlacementActorModel value="UPLForwardOperatingBaseSharedPlacement"/>
+        <PlaceholderActorModel value="UPLForwardOperatingBaseSharedPlaceholder"/>
+    </CActorUnit>
+    <CActorUnit id="UPLBillet">
+        <PlacementModel value="UPLBilletSharedPreview"/>
+        <PlacementActorModel value="UPLBilletSharedPlacement"/>
+        <PlaceholderActorModel value="UPLBilletSharedPlaceholder"/>
+    </CActorUnit>
+</Catalog>
