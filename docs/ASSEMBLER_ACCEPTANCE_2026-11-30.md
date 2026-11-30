@@ -1,0 +1,18 @@
+# AllRaces assembler and native acceptance — 2026-11-30
+
+## Current source and artifacts
+
+- Repository: F:/GAMES/Blizzard/StarCraft II/Mods/crossover-allraces. HEAD observed: 74c8111 (scion-data: Genetron (Scion) data mod). tools/build-dist.mjs is staged plus modified (AM), with other active staged and untracked files. HEAD is not a reproducible assembler revision. The current builder passes node --check.
+- Modkit Blizzard commit 1c28b8b90b044c838e7de0c3bd404f4c3168d5a7 is present (Preserve editor metadata and skip regenerated cache reads during merge). This identifies the owner change, not the complete builder revision used by every artifact.
+- Current dist contains AllRaces-PvP-Merged (348 members; 9,892,542 bytes), AllRaces-CNC-Merged (370; 19,656,710; raw; zero materialization diagnostics), AllRaces-CNC-ChangelingNative (370; 19,656,710; raw), and CNC-Assets.build.json (12 packages). Counts are from the existing reports. Matching byte counts for the two CNC variants alone do not prove identical archives. Standard Merged/Resolved and CNC Resolved reports from the 23 November delivery are absent from current dist.
+- Current CNC Merged report lists 19 inputs: filtered scevo-core and scevo-multi, nine AllRaces faction data mods, Hyperwar-Versus-Vise, tib-data, Grey Goo, Generals, Emperor, two WarZone mods, and Battle Aces. Follow the current README and tools/cnc-inputs.mjs for selections.
+
+## Retained native evidence and open work
+
+- F:/MKTEMP/MCP/allraces-resolved-native-20261123/editor-final/reads.json and progress.log record the older ordinary Resolved opening in SC2 Editor 5.0.17, with three Umojan records read and no new XMLAlerts captured in that run. The two earlier Scion empty-requirement warnings disappeared. editor-baseline/audit.json records a failed resource-confirmation phase after catalog traversal, not a full native pass.
+- F:/MKTEMP/MCP/allraces-resolved-native-20261123/game-funded/game.json and game-funded-compact-no-end/game.json record historical SC2 API runs. Both Umojan validator bindings passed in game. The academy accepted the ammo order with a factory and resources, and Compact completed the queue with requeue unavailable. UPLGuardian was not present as a unit type. These probes predate the current CNC composition.
+- F:/MKTEMP/MCP/allraces-bw-resolved-repair-20261122 retains earlier Brood War native reads, editor alerts, API results and archive hashes. E:/MKTEMP/allraces-standard-cnc-20261123 retains the four earlier packing logs.
+- The supplied 23 November CNC Resolved editor log recorded 231 index warnings attributed to the Liberty layer, 28 XML warnings attributed to the bundle, a font-style load warning and four actor events. FontStyles exists in that archived revision and is registered as Type=font. C10CanisterRifle2 appeared before the NodED template in the exported EffectData. Findings were routed to Generals, Grey Goo, Tiberium and SC2 owners. Do not assume those warnings remain in current CNC Merged or have been fixed.
+- Next acceptance: pin exact current archive hashes and dependency order, compare standalone source vs CNC Merged vs any new Resolved using a separate probe per Editor worker, and retain native alerts and game smoke receipts. Check the resource-audit result separately. Do not substitute build success or an older probe for current native acceptance.
+
+This contribution was assembled read-only from current reports and existing receipts. No repository or dist files were edited.
