@@ -16,3 +16,11 @@
 - Next acceptance: pin exact current archive hashes and dependency order, compare standalone source vs CNC Merged vs any new Resolved using a separate probe per Editor worker, and retain native alerts and game smoke receipts. Check the resource-audit result separately. Do not substitute build success or an older probe for current native acceptance.
 
 This contribution was assembled read-only from current reports and existing receipts. No repository or dist files were edited.
+
+## Evidence retained before MKTEMP cleanup
+
+The verified local copy is in `.temp/allraces-native-evidence-2026-11-30/`. Its `relocation-manifest.json` maps 60 retained files (124,597,080 bytes excluding the manifest) from their historical paths and records size and SHA-256. It includes native receipts, the available historical probe maps and package snapshots, scripts, and prior packing logs. Receipts still refer to their original paths. Available snapshots are not a complete set of pinned bytes for every historical run. This evidence is excluded by local Git configuration and must travel independently of Git.
+
+For new checks, build from the current README, run `node --check tools/build-dist.mjs`, then use the verify-sc2-mod probe and Editor audit workflow against exact current archives. Do not use retained results as current CNC acceptance. Old generated build work under the three receipt roots and the historical editor worker scratch are not required for the handoff after verifying the manifest. This does not authorize removing files created by other owners.
+
+Finalization observed AllRaces master 113071cf8621f162d7d3f3427900252600e9b0d9, no local main ref, and one worktree with a shared staged/modified index. No branch, worktree, or shared staging was changed. Blizzard main at observation was cd6049369e85f5d9d0657aa5a723b533df38b35c.
