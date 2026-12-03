@@ -54,3 +54,21 @@ passed SHA-256 readback. The historical RTSShared preimage, probe maps, and
 different CNC package revisions remain available. Comparison with installed
 mods was byte-based. This check covered file recovery. Native build, Editor
 and game results remain historical.
+
+### SCEvo staging after the 3 December storage pass
+
+The [recovery manifest](<C:/Projects/ModKit/.temp/Owners/crossover-allraces/retained/scevo-staging-mpq-recovery-20261203/manifest.json>)
+maps all 5,812 paths from `scevo-assets-build-PMZYGC` and
+`texture-max1024-ZB1yjE`. 5,806 files matched members extracted from two
+retained SCEvo MPQ packages by SHA-256. Their package names, hashes, member
+paths and exact old relative paths are in the manifest. The six remaining
+headers and localization files are stored alongside the manifest.
+Use `mpqcli extract <package> -o <task directory> -k -f <member>` for a
+specific member, then restore its original relative path and check its hash.
+A single-file restore from each package passed. The old staging and the
+extraction work directory were removed.
+
+Another 4,830 exact files in `allraces-common-20261122` matched
+previously retained owner files or ZIP members. The [path ledger](<C:/Projects/ModKit/.temp/finalization-broadcast-20261130/allraces-common-owner-duplicate-retirement-20261203.jsonl>)
+records the retained location and SHA-256 for each path. This includes
+the complete former `scevo-prepared` tree.
