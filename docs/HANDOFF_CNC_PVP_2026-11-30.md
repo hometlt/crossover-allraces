@@ -31,3 +31,11 @@
 `.temp/cnc-pvp-delivery-2026-11-30/relocation-manifest.json` содержит размер и SHA-256 каждого из 31 сохранённого файла (53 980 191 байт без манифеста). Исторические JSON не изменены. Там находятся PvP-readback, контрольные списки Tiberium, 18 музыкальных входов и точный снимок смешанных правок сборщика. Старый каталог `C:/MKTEMP/MCP/cnc-full-rebuild-20261129` уже отсутствовал на момент копирования. Первичные доказательства этого прогона не были найдены в нём. Манифест фиксирует оставшиеся подтверждения и хеши текущего dist. Готовые архивы расположены в `dist/` проекта.
 
 Рабочие каталоги `E:/MKTEMP/MCP/allraces-pvp`, `E:/MKTEMP/MCP/cnc-full-rebuild-20261129` и `F:/MKTEMP/MCP/all-races-pvp-3-publication` больше не требуются этой задаче. В последнем сохранены сценарий диагностики и результат подготовки, а конфигурацию будущего MCP следует восстанавливать у владельца Modkit. Каталоги `F:/MKTEMP/MCP/cnc-assets` и `F:/MKTEMP/MCP/changeling-merged-native-20261129` разделяются с другими работами, решение об их очистке остаётся у владельцев.
+
+On 03 December, two duplicate build pairs were consolidated in the
+[AllRaces retained directory](<C:/Projects/ModKit/.temp/Owners/crossover-allraces/retained/common-build-duplicates-20261203>).
+`mpq-files-Ak30Y1` preserves the 7,007-file staging tree formerly also present
+as `mpq-files-isDFF9`. `rts-final-placement-rebuild` preserves the historical
+RTSShared archive and build manifest formerly duplicated in `rts-placement-refresh`.
+The adjacent manifests map the original paths to retained files and SHA-256 values.
+These are historical copies. No new build, Editor or game run was performed.
