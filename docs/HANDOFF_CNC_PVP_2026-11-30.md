@@ -1,5 +1,15 @@
 # CNC и All Races PvP · 30.11.2026
 
+3 декабря 2026 г. Диагностика из закрытой папки
+`MKTEMP/MCP/allraces-pvp` находится в
+[`allraces-pvp`](../../../../../Projects/ModKit/.temp/Owners/crossover-allraces/retained/allraces-pvp/),
+а файлы заголовков из `MCP/cnc-docinfo` — в
+[`cnc-docinfo`](../../../../../Projects/ModKit/.temp/Owners/crossover-allraces/retained/cnc-docinfo/).
+Для точного восстановления файлов, удалённых из сборочных деревьев,
+используйте [карту MPQ](../../../../../Projects/ModKit/.temp/finalization-broadcast-20261130/allraces-mpq-cleanup-evidence-20261203.zip).
+Она связывает путь с именем члена и SHA-256 пакета в `dist`.
+Рабочие команды и результаты публикации ниже относятся к исходному прогону.
+
 Для CNC используйте `node --max-old-space-size=12288 tools/build-cnc-assets.mjs`, затем `node --max-old-space-size=12288 tools/build-dist.mjs --cnc`. Для PvP используйте `node --max-old-space-size=12288 tools/build-dist.mjs --pvp`. Последняя команда объединяет девять модов AllRaces с Luxoria, два подготовленных модуля SCEvo и AllRaces2-AI из `../all-races-pvp-2`. Galaxy-файлы AllRaces2-AI имеют приоритет при совпадении путей. Для PvP переиспользуются четыре пакета ассетов AllRaces, ThaBombs и Brood War. Общая цепочка маскировок подключена через собранный RTSShared.
 
 Точный снимок изменения сборщика и README находится в `.temp/cnc-pvp-delivery-2026-11-30/working-copy/`. Эти файлы содержат также ранее существовавшие правки из общей рабочей копии. Для воспроизводимости из `main` владелец сборщика должен интегрировать его цепочку, включая `pack-mpq.mjs`, `limit-unit-textures.mjs`, `build-assets.mjs` и остальные входы, которые ещё находятся в общем индексе. Текущему checkout доступны команды выше. Modkit для шаблонных звуков закреплён коммитами Blizzard `6e876fc5` и `7fc16c19`.
