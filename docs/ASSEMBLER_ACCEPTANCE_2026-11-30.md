@@ -72,3 +72,20 @@ Another 4,830 exact files in `allraces-common-20261122` matched
 previously retained owner files or ZIP members. The [path ledger](<C:/Projects/ModKit/.temp/finalization-broadcast-20261130/allraces-common-owner-duplicate-retirement-20261203.jsonl>)
 records the retained location and SHA-256 for each path. This includes
 the complete former `scevo-prepared` tree.
+
+### Historical placement, repack, and sound packages
+
+The [recovery manifest](<C:/Projects/ModKit/.temp/Owners/crossover-allraces/retained/legacy-placement-audio-packages-20261203/manifest.json>)
+maps seven historical MPQ packages and six adjacent files from six work
+directories. The original 1,708,129,800 bytes are held in a 631,510,013-byte
+archive with all original SHA-256 digests. Both a restored placement package
+and a restored RTSShared texture package opened in `mpqcli info`. Current
+installed packages were outside this operation.
+
+This archive uses a 512 MiB Zstandard window. For selective restoration
+use Python 3.14+ and open it with
+`zstd.ZstdFile(archive, "rb", options={zstd.DecompressionParameter.window_log_max: 29})`
+from `compression`, then pass the returned stream to
+`tarfile.open(fileobj=stream, mode="r|")`. Copy the selected member to the
+task directory, verify its size and SHA-256, and open the MPQ as needed.
+The default Zstandard decoder window may reject this archive.
