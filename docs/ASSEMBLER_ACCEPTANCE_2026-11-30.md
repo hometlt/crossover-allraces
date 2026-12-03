@@ -24,3 +24,14 @@ The verified local copy is in `.temp/allraces-native-evidence-2026-11-30/`. Its 
 For new checks, build from the current README, run `node --check tools/build-dist.mjs`, then use the verify-sc2-mod probe and Editor audit workflow against exact current archives. Do not use retained results as current CNC acceptance. Old generated build work under the three receipt roots and the historical editor worker scratch are not required for the handoff after verifying the manifest. This does not authorize removing files created by other owners.
 
 Finalization observed AllRaces master 113071cf8621f162d7d3f3427900252600e9b0d9, no local main ref, and one worktree with a shared staged/modified index. No branch, worktree, or shared staging was changed. Blizzard main at observation was cd6049369e85f5d9d0657aa5a723b533df38b35c.
+
+### Historical native assembly material after the 3 December relocation
+
+The [native staging archive](<C:/Projects/ModKit/.temp/Owners/crossover-allraces/retained/cnc-native-staging-20261123/staging-objects.zip>)
+contains the remaining evidence and inputs from `allraces-resolved-native-20261123`,
+`cnc-fix-20261123` and `cnc-wc3renamed`. Its `manifest.json` maps each
+old path to `objects/<sha256>`. All 540 stored objects passed readback.
+For a replay, restore the selected members into an owned directory under
+`C:/Projects/ModKit/.temp/ModKit/crossover-allraces/` and verify their hashes.
+The F: paths above identify the original runs. This relocation checked
+the archived bytes and does not add a new Editor or game result.
