@@ -39,3 +39,16 @@ as `mpq-files-isDFF9`. `rts-final-placement-rebuild` preserves the historical
 RTSShared archive and build manifest formerly duplicated in `rts-placement-refresh`.
 The adjacent manifests map the original paths to retained files and SHA-256 values.
 These are historical copies. No new build, Editor or game run was performed.
+
+## Retained Changeling replay matrix
+
+The [shared Changeling directory](<C:/Projects/ModKit/.temp/Owners/crossover-allraces/retained/changeling-20261130>)
+holds the original disguise matrix and native receipts. The replay script
+reads them from this directory. Set `CHANGELING_RETENTION_ROOT` to use an
+alternate retained copy. `MODKITX_SC2_ROOT` selects the local game and
+`CHANGELING_RUN_DIR` selects a disposable output directory.
+
+Run `node tools/changeling-acceptance/native.mjs AllRaces-CNC-Merged all 5899 --upgrades --plan-only`
+to verify all 54 entries without opening SC2. With `missing` in place of
+`all`, the script reads passing receipts from the run directory and uses the
+retained receipts when the corresponding current results are absent.
