@@ -35,3 +35,22 @@ For a replay, restore the selected members into an owned directory under
 `C:/Projects/ModKit/.temp/ModKit/crossover-allraces/` and verify their hashes.
 The F: paths above identify the original runs. This relocation checked
 the archived bytes and does not add a new Editor or game result.
+
+### CNC repartition and Changeling probe recovery
+
+The 24 November [Changeling probe manifest](<C:/Projects/ModKit/.temp/Owners/crossover-allraces/retained/changeling-20261124-legacy-recovery-20261203/manifest.json>)
+and [CNC repartition manifest](<C:/Projects/ModKit/.temp/Owners/crossover-allraces/retained/cnc-assets-legacy-recovery-20261203/manifest.json>)
+replace the two old MCP working directories. Each manifest names the adjacent
+`recovery.tar.zst`, its SHA-256, and the original relative paths. For a selected
+`paths` entry, extract its `member` with `tar -xf <archive> -C <owned-scratch> <member>`
+and put it at the original relative path within the scratch directory. Multiple
+paths may point to one member. For an `existing` entry, copy the retained file
+or extract the named member from the existing ZIP. Check the restored size and
+SHA-256 before use. Start from the current tools for a new build and adapt any
+historical absolute paths before replaying old diagnostics.
+
+The manifests cover 217 Changeling files and 39 CNC files. Every stored member
+passed SHA-256 readback. The historical RTSShared preimage, probe maps, and
+different CNC package revisions remain available. Comparison with installed
+mods was byte-based. This check covered file recovery. Native build, Editor
+and game results remain historical.
