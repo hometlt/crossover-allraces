@@ -1,15 +1,26 @@
 """Verify the local UPL placement retention bundle without a game install."""
 
+import argparse
 import hashlib
 import json
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 repo = Path(__file__).resolve().parents[1]
-bundle = repo / ".temp/upl-placement"
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--bundle", type=Path, default=Path(
+    "C:/Projects/ModKit/.temp/Owners/crossover-allraces/retained/upl-placement"
+), help="Retained UPL placement directory")
+bundle = parser.parse_args().bundle.resolve()
 manifest = json.loads((bundle / "manifest.json").read_text())
 for item in manifest["files"]:
-    data = (repo / item["retained"]).read_bytes()
+    relative = Path(item["retained"])
+    if relative.parts[:2] != (".temp", "upl-placement"):
+        raise ValueError(f"Unexpected retained path: {relative}")
+    retained = (bundle / Path(*relative.parts[2:])).resolve()
+    if not retained.is_relative_to(bundle):
+        raise ValueError(f"Retained path escapes the bundle: {relative}")
+    data = retained.read_bytes()
     assert len(data) == item["bytes"], item["retained"]
     assert hashlib.sha256(data).hexdigest() == item["sha256"], item["retained"]
 assert sum(item["bytes"] for item in manifest["files"]) == manifest["bytes"]
