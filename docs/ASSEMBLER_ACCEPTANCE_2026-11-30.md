@@ -89,3 +89,15 @@ from `compression`, then pass the returned stream to
 `tarfile.open(fileobj=stream, mode="r|")`. Copy the selected member to the
 task directory, verify its size and SHA-256, and open the MPQ as needed.
 The default Zstandard decoder window may reject this archive.
+
+### Closure of allraces-common-20261122
+
+The old `allraces-common-20261122` directory has been retired. The
+[AllRaces remainder manifest](<C:/Projects/ModKit/.temp/Owners/crossover-allraces/retained/allraces-common-remainder-20261203/manifest.json>)
+maps 324 remaining paths to 315 archive members. The 50 remaining
+`extension-generic` files went to the
+[Library owner archive](<C:/Projects/ModKit/.temp/Owners/crossover-library/retained/allraces-extension-generic-20261203/manifest.json>).
+All archive members passed SHA-256 readback. For recovery, extract the
+mapped member of the adjacent `recovery.tar.zst` into task scratch and
+verify its SHA-256. Restore aliases to the relative paths in the manifest.
+Earlier recovery archives and maps above still cover previous passes.
