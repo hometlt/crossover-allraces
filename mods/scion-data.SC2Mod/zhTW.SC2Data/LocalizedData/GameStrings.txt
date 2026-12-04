@@ -727,7 +727,7 @@ Button/Name/Xayithoan=變異為賽伊索安
 Button/Name/Zenith=塑造天頂
 Button/Name/ZenithProduction=生產
 Button/Tooltip/AAMDefenseTurret=為<c val="FFFF80">獾</c>加裝以雷射攔截敵方飛彈的炮塔。<n/>射程為<d ref="Weapon,AAMLaser,Range" precision="1"/>，射擊間隔為<d ref="Weapon,AAMLaser,Period" precision="1"/>。<n/>無法以特殊攻擊為目標。<n/><n/><c val="f078ff">每次射擊消耗<d ref="Weapon,AAMLaser,Cost.Vital[Energy]"/>點能量。</c>
-Button/Tooltip/ACR=基礎工作單位。可以採集資源、建造基因機族建築並進行修復。<n/><n/><c val="#ColorAttackInfo">可攻擊地面單位。</c>
+Button/Tooltip/ACR=基礎工作單位。可以採集資源、建造基因機族建築並進行修復。<n/><n/><c val="#ColorAttackInfo">可攻擊地面單位。</c><n/>可以穿越水面。
 Button/Tooltip/ACRRepair=消耗電力恢復機械單位的生命值。
 Button/Tooltip/AcidNest=遁地爆炸地雷。接觸敵方地面單位時造成<d ref="Effect,AcidNestDMG,Amount"/>點傷害，並對周圍其他敵方地面單位造成<d ref="Effect,AcidNestSDMG,Amount"/>點濺射傷害。
 Button/Tooltip/ActivateShield=激活護罩，使其中所有友方單位免受攻擊傷害。敵方單位無法進入護罩區域。
@@ -758,8 +758,8 @@ Button/Tooltip/BileDucts=武器射程提高3。
 Button/Tooltip/BilePit=主要防禦建築。必須放置在<c val="FFFF80">供養池</c>或<c val="FFFF80">拾荒者巢</c>附近。<n/><n/><c val="FFFF80">可攻擊地面和空中單位。</c><n/><c val="FFE303">偵測單位</c>
 Button/Tooltip/BiomassCavern=可研究褻瀆者和噴吐者的升級。<n/><n/><c val="FFFF80">解鎖:</c><n/>- 瑪薩獸 — 來源：生物質孵化所
 Button/Tooltip/BiomassHatchery=生產可變異為各種賽伊德異獸的幼蟲。<n/><n/><c val="FFFF80">解鎖:</c><n/>- 褻瀆者<n/>- 費里昂<n/>- 潛獵者<n/>- 噴吐者
-Button/Tooltip/BirthScavenger=基礎建造和採集單位。<n/><n/><c val="FFFF80">可攻擊地面單位。</c>
-Button/Tooltip/BirthScavengerSpawn=快速生成的限時防禦單位，可以採集資源。<n/><n/><c val="FFFF80">可攻擊地面單位。</c>
+Button/Tooltip/BirthScavenger=基礎建造和採集單位。<n/><n/><c val="FFFF80">可攻擊地面單位。</c><n/>可以穿越水面。
+Button/Tooltip/BirthScavengerSpawn=快速生成的限時防禦單位，可以採集資源。<n/><n/><c val="FFFF80">可攻擊地面單位。</c><n/>可以穿越水面。
 Button/Tooltip/Blaze=近戰反輕甲專精單位，可以使用加速匿蹤。<n/><c val="FFFF80"><n/>可攻擊地面單位。</c>
 Button/Tooltip/BlazeResearchFirewallShield=<c val="FFFF80">烈焰</c>獲得+2點護盾裝甲和+4護盾恢復速度。
 Button/Tooltip/BlindingBurst=使區域內敵方地面單位致盲、恍惚並沈默，揭示匿蹤和遁地單位。效果持續<d ref="Behavior,BlindingBurstAB,Duration" precision="0"/>秒。若可用，會在死亡時自動施放。
@@ -797,7 +797,7 @@ Button/Tooltip/ConduitProduction=該建築生產用於塑造<c val="FFFF80">回�
 Button/Tooltip/ConstructCloakCharge=製造<c val="FFFF80">匿蹤裝藥</c>，準備發射。<c val="FFFF80">匿蹤裝藥</c>可使區域內所有友方單位匿蹤。<n/><n/><c val="FFFF80">匿蹤裝藥</c>的能量會隨時間流失，耗盡後會被摧毀。
 Button/Tooltip/ConstructShockCharge=製造<c val="FFFF80">衝擊裝藥</c>，準備發射。<c val="FFFF80">衝擊裝藥</c>的脈衝對範圍內敵方單位造成<d ref="Effect,ShockChargeDMG,Amount"/>點傷害（對護盾+<d ref="Effect,ShockChargeDMG,ShieldBonus"/>），並移除<d ref="-Effect,ShockChargeZE,VitalArray[Energy].Change"/>點能量。每<d ref="Behavior,ShockCharge,Period" precision="3"/>秒觸發一次，每命中一個敵人消耗<d ref="-Effect,ShockChargeMU,VitalArray[Energy].Change"/>點能量。<n/><n/><c val="FFFF80">衝擊裝藥</c>的能量會隨時間流失，耗盡後會被摧毀。
 Button/Tooltip/ConstructVengeanceMissile=為單位裝填復仇飛彈。
-Button/Tooltip/Converter=基礎工作單位，可以採集資源並塑造凱隆建築。<n/><n/><c val="ffff8a">可攻擊地面單位。</c>
+Button/Tooltip/Converter=基礎工作單位，可以採集資源並塑造凱隆建築。<n/><n/><c val="ffff8a">可攻擊地面單位。</c><n/>可以穿越水面。
 Button/Tooltip/ConverterSacrifice=將目標建築的生產進度快速推進<d ref="-Effect,ConverterProductionBoostDataInit,Amount*Effect,EdificeProduction@BoostCooldown,Cost[0].CooldownTimeUse"/>秒。
 Button/Tooltip/CoreSystemRecharge=為友方基因機族單位補充能量。<n/><n/><c val="78F0FF">每恢復<d ref="1/Effect,ProcessorSystemRechargeCH,DrainVitalCostFactor"/>點能量消耗1點電力。</c>
 Button/Tooltip/Courier=隱秘運輸單位，可以使用匿蹤和光學干擾。<n/><n/><c val="78F0FF">消耗電力。</c>
@@ -842,7 +842,7 @@ Button/Tooltip/Empyrean=<c val="FFFF80">解鎖:</c><n/>- 先驅 — 來源：堡
 Button/Tooltip/EmpyreanProduction=該建築積累塑造<c val="FFFF80">迴旋</c>和<c val="FFFF80">先驅</c>所需的充能次數，由<c val="FFFF80">堡壘</c>進行部署。<n/><n/>存儲至少1次後，生產速度降至原來的<d ref="(1-Behavior,EmpyreanProduction@Slow,Modification.RateMultiplierArray[Cooldown])*100"/>%。
 Button/Tooltip/EnervatingSpores=被侵蝕者攻擊的敵人，其武器傷害降低<d ref="Behavior,EroderEnervate,Modification.DamageDealtFraction[Melee]*(-100)"/>%，持續數秒。
 Button/Tooltip/EnhancedTargeting=<c val="FFFF80">洪流</c>獲得+1槍械射程和+3飛彈射程。
-Button/Tooltip/Equalizer=反重甲飛行器。<n/><n/><c val="FFFF80">可攻擊地面單位。</c>
+Button/Tooltip/Equalizer=反重甲飛行器。<n/><n/><c val="FFFF80">可攻擊地面單位。</c><n/>可以穿越水面。
 Button/Tooltip/Eroder=遠程反重甲異獸。<n/><n/><c val="FFFF80">可攻擊地面單位。</c>
 Button/Tooltip/ExplosiveGlob=發射沿地面滾動的彈體，接觸不可通行區域或敵方單位時爆炸。爆炸對附近單位造成<d ref="Effect,ExplosiveGlobDMG,Amount"/>點傷害並將其擊退。免疫擊退的單位若被直接命中，會額外受到<d ref="Effect,ExplosiveGlobDMGB,Amount"/>點傷害。
 Button/Tooltip/ExplosiveOrdnanceMode=切換至地層飛彈發射器作為當前武器。<n/><n/>地層飛彈發射器射速快，並造成濺射傷害。

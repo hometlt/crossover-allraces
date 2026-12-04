@@ -727,7 +727,7 @@ Button/Name/Xayithoan=Mutieren zu: Xayithoan
 Button/Name/Zenith=Formen: Zenit
 Button/Name/ZenithProduction=Produktion
 Button/Tooltip/AAMDefenseTurret=<c val="FFFF80">Dachse</c> erhalten einen Geschützturm, der gegnerische Raketen mit einem Laser beschießt.<n/>Reichweite: <d ref="Weapon,AAMLaser,Range" precision="1"/>. Feuerrate: <d ref="Weapon,AAMLaser,Period" precision="1"/>.<n/>Kann keine Spezialangriffe anvisieren.<n/><n/><c val="f078ff">Jeder Schuss verbraucht <d ref="Weapon,AAMLaser,Cost.Vital[Energy]"/> Energie.</c>
-Button/Tooltip/ACR=Grundlegende Arbeitereinheit. Sammelt Ressourcen, errichtet Genetron-Gebäude und führt Reparaturen durch.<n/><n/><c val="#ColorAttackInfo">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/ACR=Grundlegende Arbeitereinheit. Sammelt Ressourcen, errichtet Genetron-Gebäude und führt Reparaturen durch.<n/><n/><c val="#ColorAttackInfo">Kann Bodeneinheiten angreifen.</c><n/>Kann Gewässer überqueren.
 Button/Tooltip/ACRRepair=Stellt die Trefferpunkte mechanischer Einheiten auf Kosten von Strom wieder her.
 Button/Tooltip/AcidNest=Eingegrabene Sprengmine. Verursacht bei Kontakt mit einer gegnerischen Bodeneinheit <d ref="Effect,AcidNestDMG,Amount"/> Schaden. Fügt anderen gegnerischen Bodeneinheiten in der Nähe <d ref="Effect,AcidNestSDMG,Amount"/> Flächenschaden zu.
 Button/Tooltip/ActivateShield=Aktiviert einen Schild, der alle verbündeten Einheiten darin gegen Angriffe unverwundbar macht. Gegnerische Einheiten können das geschützte Gebiet nicht betreten.
@@ -758,8 +758,8 @@ Button/Tooltip/BileDucts=Waffenreichweite um 3 erhöht.
 Button/Tooltip/BilePit=Grundlegendes Verteidigungsgebäude. Muss nahe einem <c val="FFFF80">Nährbecken</c> oder <c val="FFFF80">Aasfressernest</c> platziert werden.<n/><n/><c val="FFFF80">Kann Boden- und Lufteinheiten angreifen.</c><n/><c val="FFE303">Detektor</c>
 Button/Tooltip/BiomassCavern=Enthält Upgrades für Lästerer und Spucker.<n/><n/><c val="FFFF80">Schaltet frei:</c><n/>- Massalisk — verfügbar bei „Biomassebrutstätte“
 Button/Tooltip/BiomassHatchery=Erzeugt Larven, die zu verschiedenen Xayid-Bestien mutieren können.<n/><n/><c val="FFFF80">Schaltet frei:</c><n/>- Lästerer<n/>- Ferrion<n/>- Pirscher<n/>- Spucker
-Button/Tooltip/BirthScavenger=Grundlegende Bau- und Arbeitereinheit.<n/><n/><c val="FFFF80">Kann Bodeneinheiten angreifen.</c>
-Button/Tooltip/BirthScavengerSpawn=Schnell erzeugte Verteidigungseinheit mit begrenzter Lebensdauer. Kann Ressourcen sammeln.<n/><n/><c val="FFFF80">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/BirthScavenger=Grundlegende Bau- und Arbeitereinheit.<n/><n/><c val="FFFF80">Kann Bodeneinheiten angreifen.</c><n/>Kann Gewässer überqueren.
+Button/Tooltip/BirthScavengerSpawn=Schnell erzeugte Verteidigungseinheit mit begrenzter Lebensdauer. Kann Ressourcen sammeln.<n/><n/><c val="FFFF80">Kann Bodeneinheiten angreifen.</c><n/>Kann Gewässer überqueren.
 Button/Tooltip/Blaze=Nahkampfspezialist gegen leichte Ziele. Kann Schnelltarnung einsetzen.<n/><c val="FFFF80"><n/>Kann Bodeneinheiten angreifen.</c>
 Button/Tooltip/BlazeResearchFirewallShield=<c val="FFFF80">Feuerstürme</c> erhalten +2 Schildpanzerung und +4 Schildregeneration.
 Button/Tooltip/BlindingBurst=Blendet gegnerische Bodeneinheiten in einem Gebiet und hindert sie am Angreifen und am Einsatz von Fähigkeiten. Deckt getarnte und eingegrabene Einheiten auf. Der Effekt hält <d ref="Behavior,BlindingBurstAB,Duration" precision="0"/> Sek. lang an. Wird beim Tod eingesetzt, sofern verfügbar.
@@ -797,7 +797,7 @@ Button/Tooltip/ConduitProduction=Dieses Gebäude produziert Aufladungen zum Form
 Button/Tooltip/ConstructCloakCharge=Baut eine <c val="FFFF80">Tarnladung</c> und bereitet sie zum Abschuss vor. Die <c val="FFFF80">Tarnladung</c> tarnt alle verbündeten Einheiten in einem Gebiet.<n/><n/>Die <c val="FFFF80">Tarnladung</c> verliert fortlaufend Energie und wird zerstört, wenn diese erschöpft ist.
 Button/Tooltip/ConstructShockCharge=Baut eine <c val="FFFF80">Schockladung</c> und bereitet sie zum Abschuss vor. Die <c val="FFFF80">Schockladung</c> verursacht <d ref="Effect,ShockChargeDMG,Amount"/> Schaden (+<d ref="Effect,ShockChargeDMG,ShieldBonus"/> gegen Schilde) und entzieht gegnerischen Einheiten im Gebiet <d ref="-Effect,ShockChargeZE,VitalArray[Energy].Change"/> Energie mit einem Impuls alle <d ref="Behavior,ShockCharge,Period" precision="3"/> Sek. Pro getroffenem Gegner werden <d ref="-Effect,ShockChargeMU,VitalArray[Energy].Change"/> Energie verbraucht.<n/><n/>Die <c val="FFFF80">Schockladung</c> verliert fortlaufend Energie und wird zerstört, wenn diese erschöpft ist.
 Button/Tooltip/ConstructVengeanceMissile=Bestückt die Einheit mit einer Vergeltungsrakete.
-Button/Tooltip/Converter=Grundlegende Arbeitereinheit. Sammelt Ressourcen und formt Keiron-Gebäude.<n/><n/><c val="ffff8a">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/Converter=Grundlegende Arbeitereinheit. Sammelt Ressourcen und formt Keiron-Gebäude.<n/><n/><c val="ffff8a">Kann Bodeneinheiten angreifen.</c><n/>Kann Gewässer überqueren.
 Button/Tooltip/ConverterSacrifice=Bringt die Produktion des Zielgebäudes rasch um <d ref="-Effect,ConverterProductionBoostDataInit,Amount*Effect,EdificeProduction@BoostCooldown,Cost[0].CooldownTimeUse"/> Sek. voran.
 Button/Tooltip/CoreSystemRecharge=Lädt die Energie einer verbündeten Genetron-Einheit wieder auf.<n/><n/><c val="78F0FF">Stellt <d ref="1/Effect,ProcessorSystemRechargeCH,DrainVitalCostFactor"/> Energie pro 1 Strom wieder her.</c>
 Button/Tooltip/Courier=Tarntransporter. Kann Tarnung und Optische Störung einsetzen.<n/><n/><c val="78F0FF">Stromverbraucher.</c>
@@ -842,7 +842,7 @@ Button/Tooltip/Empyrean=<c val="FFFF80">Schaltet frei:</c><n/>- Vorbote — verf
 Button/Tooltip/EmpyreanProduction=Dieses Gebäude produziert Aufladungen zum Formen von <c val="FFFF80">Wirbeln</c> und <c val="FFFF80">Vorboten</c>. Die <c val="FFFF80">Zitadelle</c> setzt diese Aufladungen ein.<n/><n/>Sobald mindestens 1 Aufladung gespeichert ist, sinkt die Produktionsgeschwindigkeit auf <d ref="(1-Behavior,EmpyreanProduction@Slow,Modification.RateMultiplierArray[Cooldown])*100"/>%.
 Button/Tooltip/EnervatingSpores=Gegner, die vom Zersetzer angegriffen wurden, verursachen einige Sekunden lang <d ref="Behavior,EroderEnervate,Modification.DamageDealtFraction[Melee]*(-100)"/>% weniger Waffenschaden.
 Button/Tooltip/EnhancedTargeting=<c val="FFFF80">Sturzfluten</c> erhalten +1 Geschützreichweite und +3 Raketenreichweite.
-Button/Tooltip/Equalizer=Fahrzeug gegen gepanzerte Ziele.<n/><n/><c val="FFFF80">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/Equalizer=Fahrzeug gegen gepanzerte Ziele.<n/><n/><c val="FFFF80">Kann Bodeneinheiten angreifen.</c><n/>Kann Gewässer überqueren.
 Button/Tooltip/Eroder=Weitreichende Bestie gegen gepanzerte Ziele.<n/><n/><c val="FFFF80">Kann Bodeneinheiten angreifen.</c>
 Button/Tooltip/ExplosiveGlob=Rollt ein Geschoss über den Boden, das bei Kontakt mit unpassierbarem Gelände oder einer gegnerischen Einheit explodiert. Die Explosion verursacht <d ref="Effect,ExplosiveGlobDMG,Amount"/> Schaden an nahen Einheiten und stößt sie zurück. Gegen Rückstoß immune Einheiten erleiden bei einem direkten Treffer zusätzlich <d ref="Effect,ExplosiveGlobDMGB,Amount"/> Schaden.
 Button/Tooltip/ExplosiveOrdnanceMode=Macht den Stratum-Raketenwerfer zur aktiven Waffe.<n/><n/>Der Stratum-Raketenwerfer hat eine hohe Feuerrate und verursacht Flächenschaden.

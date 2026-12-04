@@ -727,7 +727,7 @@ Button/Name/Xayithoan=Мутировать в: Ксайитоан
 Button/Name/Zenith=Сформировать: Зенит
 Button/Name/ZenithProduction=Производство
 Button/Tooltip/AAMDefenseTurret=<c val="FFFF80">Барсуки</c> получают турель, обстреливающую вражеские ракеты лазером.<n/>Дальность атаки: <d ref="Weapon,AAMLaser,Range" precision="1"/>. Скорострельность: <d ref="Weapon,AAMLaser,Period" precision="1"/>.<n/>Не действует на особые атаки.<n/><n/><c val="f078ff">Каждый выстрел расходует <d ref="Weapon,AAMLaser,Cost.Vital[Energy]"/> ед. энергии.</c>
-Button/Tooltip/ACR=Основной рабочий. Собирает ресурсы, возводит строения Генетрона и выполняет ремонт.<n/><n/><c val="#ColorAttackInfo">Атакует наземные цели.</c>
+Button/Tooltip/ACR=Основной рабочий. Собирает ресурсы, возводит строения Генетрона и выполняет ремонт.<n/><n/><c val="#ColorAttackInfo">Атакует наземные цели.</c><n/>Может пересекать воду.
 Button/Tooltip/ACRRepair=Восстанавливает здоровье механических боевых единиц, расходуя электроэнергию.
 Button/Tooltip/AcidNest=Закопанная взрывная мина. Наносит <d ref="Effect,AcidNestDMG,Amount"/> ед. урона при контакте с вражеской наземной боевой единицей. Наносит <d ref="Effect,AcidNestSDMG,Amount"/> ед. урона по области другим вражеским наземным боевым единицам поблизости.
 Button/Tooltip/ActivateShield=Активирует щит, делая все союзные боевые единицы внутри неуязвимыми к атакам. Вражеские боевые единицы не могут войти в защищенную область.
@@ -758,8 +758,8 @@ Button/Tooltip/BileDucts=Дальность оружия увеличена на
 Button/Tooltip/BilePit=Основное оборонительное строение. Необходимо разместить рядом с <c val="FFFF80">питательным омутом</c> или <c val="FFFF80">гнездом падальщиков</c>.<n/><n/><c val="FFFF80">Атакует наземные и воздушные цели.</c><n/><c val="FFE303">Детектор</c>
 Button/Tooltip/BiomassCavern=Позволяет исследовать улучшения хулителей и плевунов.<n/><n/><c val="FFFF80">Открывает:</c><n/>- Массалиск — доступно в «Инкубатор биомассы»
 Button/Tooltip/BiomassHatchery=Создает личинок, способных мутировать в различных зверей ксайидов.<n/><n/><c val="FFFF80">Открывает:</c><n/>- Хулитель<n/>- Феррион<n/>- Рыскач<n/>- Плевун
-Button/Tooltip/BirthScavenger=Основной строитель и рабочий.<n/><n/><c val="FFFF80">Атакует наземные цели.</c>
-Button/Tooltip/BirthScavengerSpawn=Быстро создаваемая оборонительная боевая единица с ограниченным сроком жизни. Может собирать ресурсы.<n/><n/><c val="FFFF80">Атакует наземные цели.</c>
+Button/Tooltip/BirthScavenger=Основной строитель и рабочий.<n/><n/><c val="FFFF80">Атакует наземные цели.</c><n/>Может пересекать воду.
+Button/Tooltip/BirthScavengerSpawn=Быстро создаваемая оборонительная боевая единица с ограниченным сроком жизни. Может собирать ресурсы.<n/><n/><c val="FFFF80">Атакует наземные цели.</c><n/>Может пересекать воду.
 Button/Tooltip/Blaze=Боец ближнего боя против легких целей. Может использовать ускоренную маскировку.<n/><c val="FFFF80"><n/>Атакует наземные цели.</c>
 Button/Tooltip/BlazeResearchFirewallShield=<c val="FFFF80">Полыхатели</c> получают +2 к броне щитов и +4 к восстановлению щитов.
 Button/Tooltip/BlindingBurst=Ослепляет вражеские наземные боевые единицы в области, запрещая им атаковать и применять способности. Обнаруживает замаскированные и закопанные боевые единицы. Эффект длится <d ref="Behavior,BlindingBurstAB,Duration" precision="0"/> сек. Автоматически применяется при смерти, если доступен.
@@ -797,7 +797,7 @@ Button/Tooltip/ConduitProduction=Это строение производит з
 Button/Tooltip/ConstructCloakCharge=Создает <c val="FFFF80">маскирующий заряд</c>, подготавливая его к запуску. <c val="FFFF80">Маскирующий заряд</c> маскирует все союзные боевые единицы в области.<n/><n/><c val="FFFF80">Маскирующий заряд</c> постепенно теряет энергию и уничтожается, когда она иссякает.
 Button/Tooltip/ConstructShockCharge=Создает <c val="FFFF80">электрошоковый заряд</c>, подготавливая его к запуску. <c val="FFFF80">Электрошоковый заряд</c> наносит <d ref="Effect,ShockChargeDMG,Amount"/> ед. урона (+<d ref="Effect,ShockChargeDMG,ShieldBonus"/> по щитам) и отнимает <d ref="-Effect,ShockChargeZE,VitalArray[Energy].Change"/> ед. энергии у вражеских боевых единиц в области импульсом, возникающим каждые <d ref="Behavior,ShockCharge,Period" precision="3"/> сек. За каждого пораженного противника расходуется <d ref="-Effect,ShockChargeMU,VitalArray[Energy].Change"/> ед. энергии.<n/><n/><c val="FFFF80">Электрошоковый заряд</c> постепенно теряет энергию и уничтожается, когда она иссякает.
 Button/Tooltip/ConstructVengeanceMissile=Вооружает боевую единицу ракетой «Отмщение».
-Button/Tooltip/Converter=Основной рабочий. Собирает ресурсы и формирует строения Кейрона.<n/><n/><c val="ffff8a">Атакует наземные цели.</c>
+Button/Tooltip/Converter=Основной рабочий. Собирает ресурсы и формирует строения Кейрона.<n/><n/><c val="ffff8a">Атакует наземные цели.</c><n/>Может пересекать воду.
 Button/Tooltip/ConverterSacrifice=Мгновенно продвигает производство в указанном строении на <d ref="-Effect,ConverterProductionBoostDataInit,Amount*Effect,EdificeProduction@BoostCooldown,Cost[0].CooldownTimeUse"/> сек.
 Button/Tooltip/CoreSystemRecharge=Восполняет энергию союзной боевой единицы Генетрона.<n/><n/><c val="78F0FF">Восстанавливает <d ref="1/Effect,ProcessorSystemRechargeCH,DrainVitalCostFactor"/> ед. энергии за 1 ед. электроэнергии.</c>
 Button/Tooltip/Courier=Скрытный транспорт. Может использовать маскировку и оптические помехи.<n/><n/><c val="78F0FF">Потребляет электроэнергию.</c>
@@ -842,7 +842,7 @@ Button/Tooltip/Empyrean=<c val="FFFF80">Открывает:</c><n/>- Предв�
 Button/Tooltip/EmpyreanProduction=Это строение производит заряды для формирования <c val="FFFF80">водоворотов</c> и <c val="FFFF80">предвестников</c>. Заряды использует <c val="FFFF80">цитадель</c>.<n/><n/>При накоплении хотя бы 1 заряда скорость производства снижается до <d ref="(1-Behavior,EmpyreanProduction@Slow,Modification.RateMultiplierArray[Cooldown])*100"/>%.
 Button/Tooltip/EnervatingSpores=У противников, пораженных разъедателем, на несколько секунд снижается урон оружия на <d ref="Behavior,EroderEnervate,Modification.DamageDealtFraction[Melee]*(-100)"/>%.
 Button/Tooltip/EnhancedTargeting=<c val="FFFF80">Потоки</c> получают +1 к дальности пушек и +3 к дальности ракет.
-Button/Tooltip/Equalizer=Боевая машина против бронированных целей.<n/><n/><c val="FFFF80">Атакует наземные цели.</c>
+Button/Tooltip/Equalizer=Боевая машина против бронированных целей.<n/><n/><c val="FFFF80">Атакует наземные цели.</c><n/>Может пересекать воду.
 Button/Tooltip/Eroder=Дальнобойный зверь против бронированных целей.<n/><n/><c val="FFFF80">Атакует наземные цели.</c>
 Button/Tooltip/ExplosiveGlob=Катит по земле снаряд, взрывающийся при столкновении с непроходимой местностью или вражеской боевой единицей. Взрыв наносит <d ref="Effect,ExplosiveGlobDMG,Amount"/> ед. урона ближайшим боевым единицам и отбрасывает их. Цели, невосприимчивые к отбрасыванию, при прямом попадании получают еще <d ref="Effect,ExplosiveGlobDMGB,Amount"/> ед. урона.
 Button/Tooltip/ExplosiveOrdnanceMode=Делает ракетную установку «Стратум» активным оружием.<n/><n/>Ракетная установка «Стратум» обладает высокой скорострельностью и наносит урон по области.

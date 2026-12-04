@@ -727,7 +727,7 @@ Button/Name/Xayithoan=Muta in: Xayithoan
 Button/Name/Zenith=Plasma: Zenit
 Button/Name/ZenithProduction=Produzione
 Button/Tooltip/AAMDefenseTurret=I <c val="FFFF80">Tassi</c> ricevono una torretta che spara con un laser sui missili nemici.<n/>Ha una portata di <d ref="Weapon,AAMLaser,Range" precision="1"/> e una cadenza di fuoco di <d ref="Weapon,AAMLaser,Period" precision="1"/>.<n/>Non può bersagliare attacchi speciali.<n/><n/><c val="f078ff">Ogni colpo consuma <d ref="Weapon,AAMLaser,Cost.Vital[Energy]"/> energia.</c>
-Button/Tooltip/ACR=Unità operaia di base. Può raccogliere risorse, costruire strutture Genetron e riparare.<n/><n/><c val="#ColorAttackInfo">Può attaccare unità terrestri.</c>
+Button/Tooltip/ACR=Unità operaia di base. Può raccogliere risorse, costruire strutture Genetron e riparare.<n/><n/><c val="#ColorAttackInfo">Può attaccare unità terrestri.</c><n/>Può attraversare l'acqua.
 Button/Tooltip/ACRRepair=Ripristina la vita delle unità meccaniche consumando potenza.
 Button/Tooltip/AcidNest=Mina esplosiva interrata. Infligge <d ref="Effect,AcidNestDMG,Amount"/> danni al contatto con un'unità terrestre nemica. Infligge <d ref="Effect,AcidNestSDMG,Amount"/> danni ad area alle altre unità terrestri nemiche vicine.
 Button/Tooltip/ActivateShield=Attiva uno scudo che rende tutte le unità alleate al suo interno invulnerabili agli attacchi. Le unità nemiche non possono entrare nell'area protetta.
@@ -758,8 +758,8 @@ Button/Tooltip/BileDucts=Portata dell'arma aumentata di 3.
 Button/Tooltip/BilePit=Struttura difensiva principale. Deve essere piazzata vicino a una <c val="FFFF80">Pozza nutritiva</c> o a un <c val="FFFF80">Nido dei saprofagi</c>.<n/><n/><c val="FFFF80">Può attaccare unità terrestri e aeree.</c><n/><c val="FFE303">Individuatore</c>
 Button/Tooltip/BiomassCavern=Contiene potenziamenti per i Vilipendiatori e gli Sputatori.<n/><n/><c val="FFFF80">Sblocca:</c><n/>- Massalisca — disponibile in «Vivaio di biomassa»
 Button/Tooltip/BiomassHatchery=Crea larve che possono mutare in varie bestie Xayid.<n/><n/><c val="FFFF80">Sblocca:</c><n/>- Vilipendiatore<n/>- Ferrion<n/>- Predatore<n/>- Sputatore
-Button/Tooltip/BirthScavenger=Unità di base per costruzione e raccolta.<n/><n/><c val="FFFF80">Può attaccare unità terrestri.</c>
-Button/Tooltip/BirthScavengerSpawn=Unità difensiva di creazione rapida e durata limitata. Può raccogliere risorse.<n/><n/><c val="FFFF80">Può attaccare unità terrestri.</c>
+Button/Tooltip/BirthScavenger=Unità di base per costruzione e raccolta.<n/><n/><c val="FFFF80">Può attaccare unità terrestri.</c><n/>Può attraversare l'acqua.
+Button/Tooltip/BirthScavengerSpawn=Unità difensiva di creazione rapida e durata limitata. Può raccogliere risorse.<n/><n/><c val="FFFF80">Può attaccare unità terrestri.</c><n/>Può attraversare l'acqua.
 Button/Tooltip/Blaze=Specialista da mischia contro unità leggere. Può usare Occultamento rapido.<n/><c val="FFFF80"><n/>Può attaccare unità terrestri.</c>
 Button/Tooltip/BlazeResearchFirewallShield=Le <c val="FFFF80">Vampe</c> ottengono +2 corazza degli scudi e +4 rigenerazione degli scudi.
 Button/Tooltip/BlindingBurst=Acceca, frastorna e silenzia le unità terrestri nemiche in un'area. Rivela le unità occultate e interrate. L'effetto dura <d ref="Behavior,BlindingBurstAB,Duration" precision="0"/> secondi. Si attiva alla morte se l'abilità è disponibile.
@@ -797,7 +797,7 @@ Button/Tooltip/ConduitProduction=Questa struttura produce cariche per plasmare <
 Button/Tooltip/ConstructCloakCharge=Costruisce una <c val="FFFF80">Carica occultante</c> e la prepara al lancio. La <c val="FFFF80">Carica occultante</c> occulta tutte le unità alleate in un'area.<n/><n/>La <c val="FFFF80">Carica occultante</c> perde energia nel tempo e viene distrutta quando la esaurisce.
 Button/Tooltip/ConstructShockCharge=Costruisce una <c val="FFFF80">Carica d'urto</c> e la prepara al lancio. La <c val="FFFF80">Carica d'urto</c> infligge <d ref="Effect,ShockChargeDMG,Amount"/> danni (+<d ref="Effect,ShockChargeDMG,ShieldBonus"/> contro gli scudi) e rimuove <d ref="-Effect,ShockChargeZE,VitalArray[Energy].Change"/> energia alle unità nemiche in un'area con un impulso ogni <d ref="Behavior,ShockCharge,Period" precision="3"/> secondi. Ogni nemico colpito consuma <d ref="-Effect,ShockChargeMU,VitalArray[Energy].Change"/> energia.<n/><n/>La <c val="FFFF80">Carica d'urto</c> perde energia nel tempo e viene distrutta quando la esaurisce.
 Button/Tooltip/ConstructVengeanceMissile=Arma l'unità con un Missile Vendetta.
-Button/Tooltip/Converter=Unità operaia di base. Può raccogliere risorse e plasmare strutture Keiron.<n/><n/><c val="ffff8a">Può attaccare unità terrestri.</c>
+Button/Tooltip/Converter=Unità operaia di base. Può raccogliere risorse e plasmare strutture Keiron.<n/><n/><c val="ffff8a">Può attaccare unità terrestri.</c><n/>Può attraversare l'acqua.
 Button/Tooltip/ConverterSacrifice=Fa avanzare rapidamente la produzione della struttura bersaglio di <d ref="-Effect,ConverterProductionBoostDataInit,Amount*Effect,EdificeProduction@BoostCooldown,Cost[0].CooldownTimeUse"/> secondi.
 Button/Tooltip/CoreSystemRecharge=Ricarica l'energia di un'unità Genetron alleata.<n/><n/><c val="78F0FF">Ripristina <d ref="1/Effect,ProcessorSystemRechargeCH,DrainVitalCostFactor"/> energia per 1 potenza.</c>
 Button/Tooltip/Courier=Trasporto furtivo. Può usare Occultamento e Disturbo ottico.<n/><n/><c val="78F0FF">Consuma potenza.</c>
@@ -842,7 +842,7 @@ Button/Tooltip/Empyrean=<c val="FFFF80">Sblocca:</c><n/>- Araldo — disponibile
 Button/Tooltip/EmpyreanProduction=Questa struttura produce cariche per plasmare <c val="FFFF80">Vortici</c> e <c val="FFFF80">Araldi</c>. Le cariche vengono schierate dalla <c val="FFFF80">Cittadella</c>.<n/><n/>Quando è immagazzinata almeno 1 carica, la produzione rallenta a un ritmo del <d ref="(1-Behavior,EmpyreanProduction@Slow,Modification.RateMultiplierArray[Cooldown])*100"/>%.
 Button/Tooltip/EnervatingSpores=I nemici attaccati dall'Erosore subiscono una riduzione del <d ref="Behavior,EroderEnervate,Modification.DamageDealtFraction[Melee]*(-100)"/>% ai danni della loro arma per alcuni secondi.
 Button/Tooltip/EnhancedTargeting=I <c val="FFFF80">Torrenti</c> ottengono +1 portata dei cannoni e +3 portata dei missili.
-Button/Tooltip/Equalizer=Velivolo anticorazza.<n/><n/><c val="FFFF80">Può attaccare unità terrestri.</c>
+Button/Tooltip/Equalizer=Velivolo anticorazza.<n/><n/><c val="FFFF80">Può attaccare unità terrestri.</c><n/>Può attraversare l'acqua.
 Button/Tooltip/Eroder=Bestia anticorazza a lungo raggio.<n/><n/><c val="FFFF80">Può attaccare unità terrestri.</c>
 Button/Tooltip/ExplosiveGlob=Fa rotolare sul terreno un proiettile che esplode al contatto con un'area inaccessibile o un'unità nemica. L'esplosione infligge <d ref="Effect,ExplosiveGlobDMG,Amount"/> danni alle unità vicine e le respinge. Le unità immuni alla respinta subiscono <d ref="Effect,ExplosiveGlobDMGB,Amount"/> danni aggiuntivi se colpite direttamente.
 Button/Tooltip/ExplosiveOrdnanceMode=Attiva il Lanciamissili Stratum come arma.<n/><n/>Il Lanciamissili Stratum ha un'alta cadenza di fuoco e infligge danni ad area.

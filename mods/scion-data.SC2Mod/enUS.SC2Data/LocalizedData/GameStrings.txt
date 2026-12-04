@@ -727,7 +727,7 @@ Button/Name/Xayithoan=Mutate into Xayithoan
 Button/Name/Zenith=Shape Zenith
 Button/Name/ZenithProduction=Production
 Button/Tooltip/AAMDefenseTurret=<c val="FFFF80">Badgers</c> gain a turret, which uses a laser to fire upon enemy missiles.<n/>Has <d ref="Weapon,AAMLaser,Range" precision="1"/> range,and a fire rate of <d ref="Weapon,AAMLaser,Period" precision="1"/>.<n/>Cannot target special attacks.<n/><n/><c val="f078ff">Each shot consumes <d ref="Weapon,AAMLaser,Cost.Vital[Energy]"/> energy.</c>
-Button/Tooltip/ACR=Basic worker unit. Can gather resources, build Genetron structures, and repair.<n/><n/><c val="#ColorAttackInfo">Can attack ground units.</c>
+Button/Tooltip/ACR=Basic worker unit. Can gather resources, build Genetron structures, and repair.<n/><n/><c val="#ColorAttackInfo">Can attack ground units.</c><n/>Can cross water.
 Button/Tooltip/ACRRepair=Restores life to mechanical units at the cost of power.
 Button/Tooltip/AcidNest=Burrowed explosive mine. Deals <d ref="Effect,AcidNestDMG,Amount"/> damage on contact with an enemy ground unit. Deals <d ref="Effect,AcidNestSDMG,Amount"/> splash damage to other enemy ground units around it.
 Button/Tooltip/ActivateShield=Activates a shield, rendering all friendly units within it invulnerable to attack. Enemy units are unable to enter the shielded area.
@@ -758,8 +758,8 @@ Button/Tooltip/BileDucts=Weapon range increased by 3.
 Button/Tooltip/BilePit=Primary defensive structure. Must be placed near a <c val="FFFF80">Feeding Pool</c> or <c val="FFFF80">Scavenger Nest</c>.<n/><n/><c val="FFFF80">Can attack ground and air units.</c><n/><c val="FFE303">Detector</c>
 Button/Tooltip/BiomassCavern=Contains upgrades for Revilers and Spitters.<n/><n/><c val="FFFF80">Enables:</c><n/>- Massalisks at the Biomass Hatchery
 Button/Tooltip/BiomassHatchery=Creates larva, which can mutate into various Xayid beasts.<n/><n/><c val="FFFF80">Enables:</c><n/>- Revilers<n/>- Ferrions<n/>- Prowlers<n/>- Spitters
-Button/Tooltip/BirthScavenger=Basic builder and worker unit.<n/><n/><c val="FFFF80">Can attack ground units.</c>
-Button/Tooltip/BirthScavengerSpawn=Rapid spawn defense unit with timed life. Can harvest resources.<n/><n/><c val="FFFF80">Can attack ground units.</c>
+Button/Tooltip/BirthScavenger=Basic builder and worker unit.<n/><n/><c val="FFFF80">Can attack ground units.</c><n/>Can cross water.
+Button/Tooltip/BirthScavengerSpawn=Rapid spawn defense unit with timed life. Can harvest resources.<n/><n/><c val="FFFF80">Can attack ground units.</c><n/>Can cross water.
 Button/Tooltip/Blaze=Melee anti-light specialist. Can use Speed Cloak.<n/><c val="FFFF80"><n/>Can attack ground units.</c>
 Button/Tooltip/BlazeResearchFirewallShield=<c val="FFFF80">Blazes</c> gain +2 shield armor, and +4 shield regeneration.
 Button/Tooltip/BlindingBurst=Blinds, dazes and silences enemy ground units in an area. Reveals cloaked and burrowed units. The effect lasts <d ref="Behavior,BlindingBurstAB,Duration" precision="0"/> seconds. Will be casted upon death if available.
@@ -797,7 +797,7 @@ Button/Tooltip/ConduitProduction=This structure produces charges for shaping <c 
 Button/Tooltip/ConstructCloakCharge=Constructs a <c val="FFFF80">Cloak Charge</c>, preparing it for launch. The <c val="FFFF80">Cloak Charge</c> cloaks all friendly units in an area.<n/><n/>The <c val="FFFF80">Cloak Charge</c> degenerates energy over time, and is destroyed when its energy is exhausted.
 Button/Tooltip/ConstructShockCharge=Construct a <c val="FFFF80">Shock Charge</c>, preparing it for launch. The <c val="FFFF80">Shock Charge</c> deals <d ref="Effect,ShockChargeDMG,Amount"/> (+<d ref="Effect,ShockChargeDMG,ShieldBonus"/> vs Shields) and removes <d ref="-Effect,ShockChargeZE,VitalArray[Energy].Change"/> energy from enemy units in an area with a pulse, which occurs every <d ref="Behavior,ShockCharge,Period" precision="3"/> seconds. For each enemy hit, <d ref="-Effect,ShockChargeMU,VitalArray[Energy].Change"/> energy is consumed.<n/><n/>The <c val="FFFF80">Shock Charge</c> degenerates energy over time, and is destroyed when its energy is exhausted.
 Button/Tooltip/ConstructVengeanceMissile=Arms the unit with a Vengeance Missile.
-Button/Tooltip/Converter=Basic worker unit. Can gather resources and shape Keiron structures.<n/><n/><c val="ffff8a">Can attack ground units.</c>
+Button/Tooltip/Converter=Basic worker unit. Can gather resources and shape Keiron structures.<n/><n/><c val="ffff8a">Can attack ground units.</c><n/>Can cross water.
 Button/Tooltip/ConverterSacrifice=Rapidly advances production at the target structure by <d ref="-Effect,ConverterProductionBoostDataInit,Amount*Effect,EdificeProduction@BoostCooldown,Cost[0].CooldownTimeUse"/> seconds.
 Button/Tooltip/CoreSystemRecharge=Recharges the energy of a friendly Genetron unit.<n/><n/><c val="78F0FF">Restores <d ref="1/Effect,ProcessorSystemRechargeCH,DrainVitalCostFactor"/> energy per 1 power.</c>
 Button/Tooltip/Courier=Stealth transport. Can use Cloak and Optical Disruption.<n/><n/><c val="78F0FF">Power user.</c>
@@ -842,7 +842,7 @@ Button/Tooltip/Empyrean=<c val="FFFF80">Enables:</c><n/>- Harbingers from Citade
 Button/Tooltip/EmpyreanProduction=This structure produces charges for shaping <c val="FFFF80">Gyres</c> and <c val="FFFF80">Harbingers</c>. Charges are deployed by the <c val="FFFF80">Citadel</c>.<n/><n/>When at least 1 charge is stored, production is slowed to a rate of <d ref="(1-Behavior,EmpyreanProduction@Slow,Modification.RateMultiplierArray[Cooldown])*100"/>%.
 Button/Tooltip/EnervatingSpores=Enemies which have been attacked by the Eroder will have their weapon damage reduced by <d ref="Behavior,EroderEnervate,Modification.DamageDealtFraction[Melee]*(-100)"/>% for a few seconds.
 Button/Tooltip/EnhancedTargeting=<c val="FFFF80">Torrents</c> gain +1 gun range and +3 missile range.
-Button/Tooltip/Equalizer=Anti-armor craft.<n/><n/><c val="FFFF80">Can attack ground units.</c>
+Button/Tooltip/Equalizer=Anti-armor craft.<n/><n/><c val="FFFF80">Can attack ground units.</c><n/>Can cross water.
 Button/Tooltip/Eroder=Long ranged anti-armor beast.<n/><n/><c val="FFFF80">Can attack ground units.</c>
 Button/Tooltip/ExplosiveGlob=Rolls a projectile across the ground which explodes upon contact with an unpathable area or an enemy unit. The explosion deals <d ref="Effect,ExplosiveGlobDMG,Amount"/> damage to and knocks back nearby units. Units immune to the knock-back take an additional <d ref="Effect,ExplosiveGlobDMGB,Amount"/> damage if struck directly.
 Button/Tooltip/ExplosiveOrdnanceMode=Makes the Stratum Missile Launcher the active weapon.<n/><n/>The Stratum Missile Launcher has a fast fire rate, and deals splash damage.

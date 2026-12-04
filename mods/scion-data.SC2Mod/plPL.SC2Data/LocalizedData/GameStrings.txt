@@ -727,7 +727,7 @@ Button/Name/Xayithoan=Zmutuj w: Xayithoan
 Button/Name/Zenith=Ukształtuj: Zenit
 Button/Name/ZenithProduction=Produkcja
 Button/Tooltip/AAMDefenseTurret=<c val="FFFF80">Borsuki</c> zyskują wieżyczkę, która ostrzeliwuje wrogie pociski laserem.<n/>Zasięg: <d ref="Weapon,AAMLaser,Range" precision="1"/>. Szybkostrzelność: <d ref="Weapon,AAMLaser,Period" precision="1"/>.<n/>Nie może namierzać ataków specjalnych.<n/><n/><c val="f078ff">Każdy strzał zużywa <d ref="Weapon,AAMLaser,Cost.Vital[Energy]"/> pkt. energii.</c>
-Button/Tooltip/ACR=Podstawowy robotnik. Zbiera surowce, wznosi budowle Genetronu i dokonuje napraw.<n/><n/><c val="#ColorAttackInfo">Może atakować cele naziemne.</c>
+Button/Tooltip/ACR=Podstawowy robotnik. Zbiera surowce, wznosi budowle Genetronu i dokonuje napraw.<n/><n/><c val="#ColorAttackInfo">Może atakować cele naziemne.</c><n/>Może pokonywać wodę.
 Button/Tooltip/ACRRepair=Przywraca życie jednostkom mechanicznym, zużywając moc.
 Button/Tooltip/AcidNest=Zagrzebana mina wybuchowa. Przy kontakcie z wrogą jednostką naziemną zadaje <d ref="Effect,AcidNestDMG,Amount"/> pkt. obrażeń. Zadaje <d ref="Effect,AcidNestSDMG,Amount"/> pkt. obrażeń obszarowych innym pobliskim wrogim jednostkom naziemnym.
 Button/Tooltip/ActivateShield=Aktywuje osłonę, czyniąc wszystkie znajdujące się w niej sojusznicze jednostki niewrażliwymi na ataki. Wrogie jednostki nie mogą wejść do chronionego obszaru.
@@ -758,8 +758,8 @@ Button/Tooltip/BileDucts=Zasięg broni zwiększony o 3.
 Button/Tooltip/BilePit=Podstawowa budowla obronna. Musi zostać umieszczona obok <c val="FFFF80">sadzawki odżywczej</c> lub <c val="FFFF80">gniazda padlinożerców</c>.<n/><n/><c val="FFFF80">Może atakować cele naziemne i powietrzne.</c><n/><c val="FFE303">Wykrywacz</c>
 Button/Tooltip/BiomassCavern=Pozwala badać ulepszenia Plugawców i Plujców.<n/><n/><c val="FFFF80">Odblokowuje:</c><n/>- Massalisk — dostępne w „Wylęgarnia biomasy”
 Button/Tooltip/BiomassHatchery=Tworzy larwy mogące mutować w różne bestie Xayidów.<n/><n/><c val="FFFF80">Odblokowuje:</c><n/>- Plugawiec<n/>- Ferrion<n/>- Tropiciel<n/>- Plujec
-Button/Tooltip/BirthScavenger=Podstawowa jednostka budowlana i robotnicza.<n/><n/><c val="FFFF80">Może atakować cele naziemne.</c>
-Button/Tooltip/BirthScavengerSpawn=Szybko tworzona jednostka obronna o ograniczonym czasie życia. Może zbierać surowce.<n/><n/><c val="FFFF80">Może atakować cele naziemne.</c>
+Button/Tooltip/BirthScavenger=Podstawowa jednostka budowlana i robotnicza.<n/><n/><c val="FFFF80">Może atakować cele naziemne.</c><n/>Może pokonywać wodę.
+Button/Tooltip/BirthScavengerSpawn=Szybko tworzona jednostka obronna o ograniczonym czasie życia. Może zbierać surowce.<n/><n/><c val="FFFF80">Może atakować cele naziemne.</c><n/>Może pokonywać wodę.
 Button/Tooltip/Blaze=Specjalista walki wręcz przeciw lekkim celom. Może używać szybkiego maskowania.<n/><c val="FFFF80"><n/>Może atakować cele naziemne.</c>
 Button/Tooltip/BlazeResearchFirewallShield=<c val="FFFF80">Pożogi</c> zyskują +2 do pancerza osłon i +4 do regeneracji osłon.
 Button/Tooltip/BlindingBurst=Oślepia wrogie jednostki naziemne w obszarze i uniemożliwia im atakowanie oraz używanie zdolności. Ujawnia jednostki zamaskowane i zagrzebane. Efekt trwa <d ref="Behavior,BlindingBurstAB,Duration" precision="0"/> sek. Zostaje użyty w chwili śmierci, jeśli jest dostępny.
@@ -797,7 +797,7 @@ Button/Tooltip/ConduitProduction=Ta budowla produkuje ładunki do kształtowania
 Button/Tooltip/ConstructCloakCharge=Tworzy <c val="FFFF80">ładunek maskujący</c> i przygotowuje go do wystrzelenia. <c val="FFFF80">Ładunek maskujący</c> maskuje wszystkie sojusznicze jednostki w obszarze.<n/><n/><c val="FFFF80">Ładunek maskujący</c> stopniowo traci energię i zostaje zniszczony, gdy się ona wyczerpie.
 Button/Tooltip/ConstructShockCharge=Tworzy <c val="FFFF80">ładunek porażający</c> i przygotowuje go do wystrzelenia. <c val="FFFF80">Ładunek porażający</c> zadaje <d ref="Effect,ShockChargeDMG,Amount"/> pkt. obrażeń (+<d ref="Effect,ShockChargeDMG,ShieldBonus"/> przeciw osłonom) i odbiera <d ref="-Effect,ShockChargeZE,VitalArray[Energy].Change"/> pkt. energii wrogim jednostkom w obszarze impulsem pojawiającym się co <d ref="Behavior,ShockCharge,Period" precision="3"/> sek. Każdy trafiony wróg zużywa <d ref="-Effect,ShockChargeMU,VitalArray[Energy].Change"/> pkt. energii.<n/><n/><c val="FFFF80">Ładunek porażający</c> stopniowo traci energię i zostaje zniszczony, gdy się ona wyczerpie.
 Button/Tooltip/ConstructVengeanceMissile=Uzbraja jednostkę w rakietę Zemsta.
-Button/Tooltip/Converter=Podstawowy robotnik. Zbiera surowce i kształtuje budowle Keironu.<n/><n/><c val="ffff8a">Może atakować cele naziemne.</c>
+Button/Tooltip/Converter=Podstawowy robotnik. Zbiera surowce i kształtuje budowle Keironu.<n/><n/><c val="ffff8a">Może atakować cele naziemne.</c><n/>Może pokonywać wodę.
 Button/Tooltip/ConverterSacrifice=Gwałtownie przyspiesza postęp produkcji wskazanej budowli o <d ref="-Effect,ConverterProductionBoostDataInit,Amount*Effect,EdificeProduction@BoostCooldown,Cost[0].CooldownTimeUse"/> sek.
 Button/Tooltip/CoreSystemRecharge=Uzupełnia energię sojuszniczej jednostki Genetronu.<n/><n/><c val="78F0FF">Przywraca <d ref="1/Effect,ProcessorSystemRechargeCH,DrainVitalCostFactor"/> pkt. energii za 1 pkt. mocy.</c>
 Button/Tooltip/Courier=Skryty transportowiec. Może używać maskowania i zakłócenia optycznego.<n/><n/><c val="78F0FF">Zużywa moc.</c>
@@ -842,7 +842,7 @@ Button/Tooltip/Empyrean=<c val="FFFF80">Odblokowuje:</c><n/>- Zwiastun — dost�
 Button/Tooltip/EmpyreanProduction=Ta budowla produkuje ładunki do kształtowania <c val="FFFF80">Wirów</c> i <c val="FFFF80">Zwiastunów</c>. Ładunki wykorzystuje <c val="FFFF80">cytadela</c>.<n/><n/>Gdy zgromadzony jest co najmniej 1 ładunek, szybkość produkcji spada do <d ref="(1-Behavior,EmpyreanProduction@Slow,Modification.RateMultiplierArray[Cooldown])*100"/>%.
 Button/Tooltip/EnervatingSpores=Wrogowie zaatakowani przez Żracza przez kilka sekund zadają o <d ref="Behavior,EroderEnervate,Modification.DamageDealtFraction[Melee]*(-100)"/>% mniej obrażeń bronią.
 Button/Tooltip/EnhancedTargeting=<c val="FFFF80">Potoki</c> zyskują +1 do zasięgu dział i +3 do zasięgu rakiet.
-Button/Tooltip/Equalizer=Maszyna przeciw opancerzonym celom.<n/><n/><c val="FFFF80">Może atakować cele naziemne.</c>
+Button/Tooltip/Equalizer=Maszyna przeciw opancerzonym celom.<n/><n/><c val="FFFF80">Może atakować cele naziemne.</c><n/>Może pokonywać wodę.
 Button/Tooltip/Eroder=Bestia dalekiego zasięgu przeciw opancerzonym celom.<n/><n/><c val="FFFF80">Może atakować cele naziemne.</c>
 Button/Tooltip/ExplosiveGlob=Toczy po ziemi pocisk wybuchający po kontakcie z nieprzejezdnym terenem lub wrogą jednostką. Wybuch zadaje pobliskim jednostkom <d ref="Effect,ExplosiveGlobDMG,Amount"/> pkt. obrażeń i odrzuca je. Jednostki niewrażliwe na odrzucenie otrzymują przy bezpośrednim trafieniu dodatkowe <d ref="Effect,ExplosiveGlobDMGB,Amount"/> pkt. obrażeń.
 Button/Tooltip/ExplosiveOrdnanceMode=Ustawia wyrzutnię rakiet Stratum jako aktywną broń.<n/><n/>Wyrzutnia rakiet Stratum ma dużą szybkostrzelność i zadaje obrażenia obszarowe.
