@@ -649,6 +649,7 @@
     </CUnit>
     <CUnit id="Equalizer" parent="CUnitGenetron">
         <Attributes index="Light" value="1"/>
+        <Attributes index="Hover" value="1"/>
         <LifeStart value="110"/>
         <LifeMax value="110"/>
         <LifeArmor value="0"/>
@@ -827,6 +828,7 @@
     <CUnit id="Inciter" parent="CUnitGenetron">
         <Collide index="Flying5" value="1"/>
         <Attributes index="Armored" value="1"/>
+        <Attributes index="Hover" value="1"/>
         <LifeStart value="180"/>
         <LifeMax value="180"/>
         <EnergyStart value="75"/>
@@ -1073,6 +1075,7 @@
         <FlagArray index="Worker" value="1"/>
         <FlagArray index="ArmySelect" value="0"/>
         <Attributes index="Light" value="1"/>
+        <Attributes index="Hover" value="1"/>
         <LifeStart value="100"/>
         <LifeMax value="100"/>
         <Speed value="3.5"/>
@@ -1292,6 +1295,7 @@
         <DefaultAcquireLevel value="Defensive"/>
         <Response value="Flee"/>
         <Attributes index="Light" value="1"/>
+        <Attributes index="Hover" value="1"/>
         <LifeStart value="45"/>
         <LifeMax value="45"/>
         <LifeArmor value="0"/>
@@ -2909,6 +2913,7 @@
         </CardLayouts>
         <Description value="Button/Tooltip/BirthScavenger"/>
         <Attributes index="Light" value="1"/>
+        <Attributes index="Hover" value="1"/>
         <LifeStart value="45"/>
         <LifeMax value="45"/>
         <Speed value="2.8125"/>
@@ -4236,6 +4241,7 @@
         <Attributes index="Light" value="1"/>
         <Attributes index="Biological" value="1"/>
         <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Hover" value="1"/>
         <Acceleration value="2.5"/>
         <AbilArray index="3" Link="FuseUnfuse"/>
         <AbilArray Link="ProbeHarvest"/>
@@ -4367,6 +4373,7 @@
         <GlossaryPriority value="24"/>
         <Attributes index="Light" value="1"/>
         <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Hover" value="1"/>
         <LifeArmorName value="Unit/LifeArmorName/KeironMechanicalArmor"/>
         <StationaryTurningRate value="1080"/>
         <TurningRate value="1080"/>
