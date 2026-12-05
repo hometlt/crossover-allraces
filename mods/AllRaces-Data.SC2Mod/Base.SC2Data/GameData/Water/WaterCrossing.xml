@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <!-- Water crossing for units of several races (RTSNaval shore morph). Each unit below gets a water form: the same
+         unit with an amphibious mover, used only while it crosses water (see RTSNaval Water.xml). Both forms carry
+         the tech alias Alias_<unit>, so the unit type validators of the land form also accept the water form; upgrades
+         and unit-count requirements that name the land form are repeated for the water form below. -->
+    <!-- Reaper (tib-data.SC2Mod): CliffJumper mover on land, RTSAmphibious on water. -->
+    <CUnit id="Reaper">
+        <BehaviorArray Link="RTSShoreMorph"/>
+        <TechAliasArray value="Alias_Reaper"/>
+    </CUnit>
+    <CUnit id="ReaperRTSWater" parent="Reaper">
+        <Mover value="RTSAmphibious"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSShoreWaterForm"/>
+    </CUnit>
+    <CActorUnit id="ReaperRTSWater" parent="Reaper" unitName="ReaperRTSWater"/>
+    <CValidatorUnitType id="RTSShoreIsReaper" parent="RTSShoreUnitType"><Value value="Reaper"/></CValidatorUnitType>
+    <CValidatorUnitType id="RTSShoreIsReaperRTSWater" parent="RTSShoreUnitType"><Value value="ReaperRTSWater"/></CValidatorUnitType>
+    <CEffectMorph id="RTSShoreToWaterReaper" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsReaper"/><MorphUnit value="ReaperRTSWater"/></CEffectMorph>
+    <CEffectMorph id="RTSShoreToLandReaper" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsReaperRTSWater"/><MorphUnit value="Reaper"/></CEffectMorph>
+    <!-- ZOCOMEngineer (tib-data.SC2Mod): CliffJumper mover on land, RTSAmphibious on water. -->
+    <CUnit id="ZOCOMEngineer">
+        <BehaviorArray Link="RTSShoreMorph"/>
+        <TechAliasArray value="Alias_ZOCOMEngineer"/>
+    </CUnit>
+    <CUnit id="ZOCOMEngineerRTSWater" parent="ZOCOMEngineer">
+        <Mover value="RTSAmphibious"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSShoreWaterForm"/>
+    </CUnit>
+    <CActorUnit id="ZOCOMEngineerRTSWater" parent="ZOCOMEngineer" unitName="ZOCOMEngineerRTSWater"/>
+    <CValidatorUnitType id="RTSShoreIsZOCOMEngineer" parent="RTSShoreUnitType"><Value value="ZOCOMEngineer"/></CValidatorUnitType>
+    <CValidatorUnitType id="RTSShoreIsZOCOMEngineerRTSWater" parent="RTSShoreUnitType"><Value value="ZOCOMEngineerRTSWater"/></CValidatorUnitType>
+    <CEffectMorph id="RTSShoreToWaterZOCOMEngineer" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsZOCOMEngineer"/><MorphUnit value="ZOCOMEngineerRTSWater"/></CEffectMorph>
+    <CEffectMorph id="RTSShoreToLandZOCOMEngineer" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsZOCOMEngineerRTSWater"/><MorphUnit value="ZOCOMEngineer"/></CEffectMorph>
+    <!-- CABALEngineer (tib-data.SC2Mod): CliffJumper mover on land, RTSAmphibious on water. -->
+    <CUnit id="CABALEngineer">
+        <BehaviorArray Link="RTSShoreMorph"/>
+        <TechAliasArray value="Alias_CABALEngineer"/>
+    </CUnit>
+    <CUnit id="CABALEngineerRTSWater" parent="CABALEngineer">
+        <Mover value="RTSAmphibious"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSShoreWaterForm"/>
+    </CUnit>
+    <CActorUnit id="CABALEngineerRTSWater" parent="CABALEngineer" unitName="CABALEngineerRTSWater"/>
+    <CValidatorUnitType id="RTSShoreIsCABALEngineer" parent="RTSShoreUnitType"><Value value="CABALEngineer"/></CValidatorUnitType>
+    <CValidatorUnitType id="RTSShoreIsCABALEngineerRTSWater" parent="RTSShoreUnitType"><Value value="CABALEngineerRTSWater"/></CValidatorUnitType>
+    <CEffectMorph id="RTSShoreToWaterCABALEngineer" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsCABALEngineer"/><MorphUnit value="CABALEngineerRTSWater"/></CEffectMorph>
+    <CEffectMorph id="RTSShoreToLandCABALEngineer" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsCABALEngineerRTSWater"/><MorphUnit value="CABALEngineer"/></CEffectMorph>
+    <!-- ZOCOMZoneRaider (tib-data.SC2Mod): CliffJumper mover on land, RTSAmphibious on water. -->
+    <CUnit id="ZOCOMZoneRaider">
+        <BehaviorArray Link="RTSShoreMorph"/>
+        <TechAliasArray value="Alias_ZOCOMZoneRaider"/>
+    </CUnit>
+    <CUnit id="ZOCOMZoneRaiderRTSWater" parent="ZOCOMZoneRaider">
+        <Mover value="RTSAmphibious"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSShoreWaterForm"/>
+    </CUnit>
+    <CActorUnit id="ZOCOMZoneRaiderRTSWater" parent="ZOCOMZoneRaider" unitName="ZOCOMZoneRaiderRTSWater"/>
+    <CValidatorUnitType id="RTSShoreIsZOCOMZoneRaider" parent="RTSShoreUnitType"><Value value="ZOCOMZoneRaider"/></CValidatorUnitType>
+    <CValidatorUnitType id="RTSShoreIsZOCOMZoneRaiderRTSWater" parent="RTSShoreUnitType"><Value value="ZOCOMZoneRaiderRTSWater"/></CValidatorUnitType>
+    <CEffectMorph id="RTSShoreToWaterZOCOMZoneRaider" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsZOCOMZoneRaider"/><MorphUnit value="ZOCOMZoneRaiderRTSWater"/></CEffectMorph>
+    <CEffectMorph id="RTSShoreToLandZOCOMZoneRaider" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsZOCOMZoneRaiderRTSWater"/><MorphUnit value="ZOCOMZoneRaider"/></CEffectMorph>
+    <!-- GDICommando (tib-data.SC2Mod): CliffJumper mover on land, RTSAmphibious on water, swims. -->
+    <CUnit id="GDICommando">
+        <BehaviorArray Link="RTSShoreMorph"/>
+        <TechAliasArray value="Alias_GDICommando"/>
+    </CUnit>
+    <CUnit id="GDICommandoRTSWater" parent="GDICommando">
+        <Mover value="RTSAmphibious"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSShoreWaterForm"/>
+        <BehaviorArray Link="RTSSwimmer"/>
+    </CUnit>
+    <CActorUnit id="GDICommandoRTSWater" parent="GDICommando" unitName="GDICommandoRTSWater"/>
+    <CValidatorUnitType id="RTSShoreIsGDICommando" parent="RTSShoreUnitType"><Value value="GDICommando"/></CValidatorUnitType>
+    <CValidatorUnitType id="RTSShoreIsGDICommandoRTSWater" parent="RTSShoreUnitType"><Value value="GDICommandoRTSWater"/></CValidatorUnitType>
+    <CEffectMorph id="RTSShoreToWaterGDICommando" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsGDICommando"/><MorphUnit value="GDICommandoRTSWater"/></CEffectMorph>
+    <CEffectMorph id="RTSShoreToLandGDICommando" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsGDICommandoRTSWater"/><MorphUnit value="GDICommando"/></CEffectMorph>
+    <!-- ZHBRDominator (Hybrids-Data.SC2Mod): Colossus mover on land, RTSAmphibiousGlide on water. -->
+    <CUnit id="ZHBRDominator">
+        <BehaviorArray Link="RTSShoreMorph"/>
+        <TechAliasArray value="Alias_ZHBRDominator"/>
+    </CUnit>
+    <CUnit id="ZHBRDominatorRTSWater" parent="ZHBRDominator">
+        <Mover value="RTSAmphibiousGlide"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSShoreWaterForm"/>
+    </CUnit>
+    <CActorUnit id="ZHBRDominatorRTSWater" parent="ZHBRDominator" unitName="ZHBRDominatorRTSWater"/>
+    <CValidatorUnitType id="RTSShoreIsZHBRDominator" parent="RTSShoreUnitType"><Value value="ZHBRDominator"/></CValidatorUnitType>
+    <CValidatorUnitType id="RTSShoreIsZHBRDominatorRTSWater" parent="RTSShoreUnitType"><Value value="ZHBRDominatorRTSWater"/></CValidatorUnitType>
+    <CEffectMorph id="RTSShoreToWaterZHBRDominator" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsZHBRDominator"/><MorphUnit value="ZHBRDominatorRTSWater"/></CEffectMorph>
+    <CEffectMorph id="RTSShoreToLandZHBRDominator" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsZHBRDominatorRTSWater"/><MorphUnit value="ZHBRDominator"/></CEffectMorph>
+    <!-- ZHBRDominatorAdvanced (Hybrids-Data.SC2Mod): Colossus mover on land, RTSAmphibiousGlide on water. -->
+    <CUnit id="ZHBRDominatorAdvanced">
+        <BehaviorArray Link="RTSShoreMorph"/>
+        <TechAliasArray value="Alias_ZHBRDominatorAdvanced"/>
+    </CUnit>
+    <CUnit id="ZHBRDominatorAdvancedRTSWater" parent="ZHBRDominatorAdvanced">
+        <Mover value="RTSAmphibiousGlide"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSShoreWaterForm"/>
+    </CUnit>
+    <CActorUnit id="ZHBRDominatorAdvancedRTSWater" parent="ZHBRDominatorAdvanced" unitName="ZHBRDominatorAdvancedRTSWater"/>
+    <CValidatorUnitType id="RTSShoreIsZHBRDominatorAdvanced" parent="RTSShoreUnitType"><Value value="ZHBRDominatorAdvanced"/></CValidatorUnitType>
+    <CValidatorUnitType id="RTSShoreIsZHBRDominatorAdvancedRTSWater" parent="RTSShoreUnitType"><Value value="ZHBRDominatorAdvancedRTSWater"/></CValidatorUnitType>
+    <CEffectMorph id="RTSShoreToWaterZHBRDominatorAdvanced" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsZHBRDominatorAdvanced"/><MorphUnit value="ZHBRDominatorAdvancedRTSWater"/></CEffectMorph>
+    <CEffectMorph id="RTSShoreToLandZHBRDominatorAdvanced" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsZHBRDominatorAdvancedRTSWater"/><MorphUnit value="ZHBRDominatorAdvanced"/></CEffectMorph>
+    <!-- DesertMonkey (Luxoria-Data.SC2Mod): CliffJumper mover on land, RTSAmphibious on water. -->
+    <CUnit id="DesertMonkey">
+        <BehaviorArray Link="RTSShoreMorph"/>
+        <TechAliasArray value="Alias_DesertMonkey"/>
+    </CUnit>
+    <CUnit id="DesertMonkeyRTSWater" parent="DesertMonkey">
+        <Mover value="RTSAmphibious"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSShoreWaterForm"/>
+    </CUnit>
+    <CActorUnit id="DesertMonkeyRTSWater" parent="DesertMonkey" unitName="DesertMonkeyRTSWater"/>
+    <CValidatorUnitType id="RTSShoreIsDesertMonkey" parent="RTSShoreUnitType"><Value value="DesertMonkey"/></CValidatorUnitType>
+    <CValidatorUnitType id="RTSShoreIsDesertMonkeyRTSWater" parent="RTSShoreUnitType"><Value value="DesertMonkeyRTSWater"/></CValidatorUnitType>
+    <CEffectMorph id="RTSShoreToWaterDesertMonkey" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsDesertMonkey"/><MorphUnit value="DesertMonkeyRTSWater"/></CEffectMorph>
+    <CEffectMorph id="RTSShoreToLandDesertMonkey" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsDesertMonkeyRTSWater"/><MorphUnit value="DesertMonkey"/></CEffectMorph>
+    <!-- Inciter (scion-data.SC2Mod): CliffJumper mover on land, RTSAmphibious on water. -->
+    <CUnit id="Inciter">
+        <BehaviorArray Link="RTSShoreMorph"/>
+        <TechAliasArray value="Alias_Inciter"/>
+    </CUnit>
+    <CUnit id="InciterRTSWater" parent="Inciter">
+        <Mover value="RTSAmphibious"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSShoreWaterForm"/>
+    </CUnit>
+    <CActorUnit id="InciterRTSWater" parent="Inciter" unitName="InciterRTSWater"/>
+    <CValidatorUnitType id="RTSShoreIsInciter" parent="RTSShoreUnitType"><Value value="Inciter"/></CValidatorUnitType>
+    <CValidatorUnitType id="RTSShoreIsInciterRTSWater" parent="RTSShoreUnitType"><Value value="InciterRTSWater"/></CValidatorUnitType>
+    <CEffectMorph id="RTSShoreToWaterInciter" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsInciter"/><MorphUnit value="InciterRTSWater"/></CEffectMorph>
+    <CEffectMorph id="RTSShoreToLandInciter" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsInciterRTSWater"/><MorphUnit value="Inciter"/></CEffectMorph>
+    <!-- A CEffectSet runs only its first 8 effects: the morphs are grouped by source mod, at most 8 per set. -->
+    <CEffectSet id="RTSShoreToWaterTib">
+        <EffectArray value="RTSShoreToWaterReaper"/>
+        <EffectArray value="RTSShoreToWaterZOCOMEngineer"/>
+        <EffectArray value="RTSShoreToWaterCABALEngineer"/>
+        <EffectArray value="RTSShoreToWaterZOCOMZoneRaider"/>
+        <EffectArray value="RTSShoreToWaterGDICommando"/>
+    </CEffectSet>
+    <CEffectSet id="RTSShoreToWaterHybrids">
+        <EffectArray value="RTSShoreToWaterZHBRDominator"/>
+        <EffectArray value="RTSShoreToWaterZHBRDominatorAdvanced"/>
+    </CEffectSet>
+    <CEffectSet id="RTSShoreToWaterLuxoria">
+        <EffectArray value="RTSShoreToWaterDesertMonkey"/>
+    </CEffectSet>
+    <CEffectSet id="RTSShoreToWaterScion">
+        <EffectArray value="RTSShoreToWaterInciter"/>
+    </CEffectSet>
+    <CEffectSet id="RTSShoreToWater">
+        <EffectArray value="RTSShoreToWaterTib"/>
+        <EffectArray value="RTSShoreToWaterHybrids"/>
+        <EffectArray value="RTSShoreToWaterLuxoria"/>
+        <EffectArray value="RTSShoreToWaterScion"/>
+    </CEffectSet>
+    <CEffectSet id="RTSShoreToLandTib">
+        <EffectArray value="RTSShoreToLandReaper"/>
+        <EffectArray value="RTSShoreToLandZOCOMEngineer"/>
+        <EffectArray value="RTSShoreToLandCABALEngineer"/>
+        <EffectArray value="RTSShoreToLandZOCOMZoneRaider"/>
+        <EffectArray value="RTSShoreToLandGDICommando"/>
+    </CEffectSet>
+    <CEffectSet id="RTSShoreToLandHybrids">
+        <EffectArray value="RTSShoreToLandZHBRDominator"/>
+        <EffectArray value="RTSShoreToLandZHBRDominatorAdvanced"/>
+    </CEffectSet>
+    <CEffectSet id="RTSShoreToLandLuxoria">
+        <EffectArray value="RTSShoreToLandDesertMonkey"/>
+    </CEffectSet>
+    <CEffectSet id="RTSShoreToLandScion">
+        <EffectArray value="RTSShoreToLandInciter"/>
+    </CEffectSet>
+    <CEffectSet id="RTSShoreToLand">
+        <EffectArray value="RTSShoreToLandTib"/>
+        <EffectArray value="RTSShoreToLandHybrids"/>
+        <EffectArray value="RTSShoreToLandLuxoria"/>
+        <EffectArray value="RTSShoreToLandScion"/>
+    </CEffectSet>
+    <!-- Unit type validators of these units check the tech alias, which both forms carry. -->
+    <CValidatorUnitType id="NotReaper"><Type value="TechAlias"/><Value value="Alias_Reaper"/></CValidatorUnitType>
+    <CValidatorUnitType id="Reaper"><Type value="TechAlias"/><Value value="Alias_Reaper"/></CValidatorUnitType>
+    <CValidatorUnitType id="ZOCOMEngineer"><Type value="TechAlias"/><Value value="Alias_ZOCOMEngineer"/></CValidatorUnitType>
+    <CValidatorUnitType id="CABALEngineer"><Type value="TechAlias"/><Value value="Alias_CABALEngineer"/></CValidatorUnitType>
+    <CValidatorUnitType id="ZOCOMZoneRaider"><Type value="TechAlias"/><Value value="Alias_ZOCOMZoneRaider"/></CValidatorUnitType>
+    <CValidatorUnitType id="GDIIsZOCOMZoneRaider"><Type value="TechAlias"/><Value value="Alias_ZOCOMZoneRaider"/></CValidatorUnitType>
+    <CValidatorUnitType id="GDICommando"><Type value="TechAlias"/><Value value="Alias_GDICommando"/></CValidatorUnitType>
+    <CValidatorUnitType id="ZHBRCommon@IsDominator"><Type value="TechAlias"/><Value value="Alias_ZHBRDominator"/></CValidatorUnitType>
+    <CValidatorUnitType id="ZHBRCommon@IsAdvancedDominator"><Type value="TechAlias"/><Value value="Alias_ZHBRDominatorAdvanced"/></CValidatorUnitType>
+    <CValidatorUnitType id="IsInciter"><Type value="TechAlias"/><Value value="Alias_Inciter"/></CValidatorUnitType>
+    <!-- Upgrades of these units also apply to their water forms. -->
+    <CUpgrade id="CABALCNC4MedicalTraining">
+        <AffectedUnitArray value="CABALEngineerRTSWater"/>
+        <EffectArray Operation="AddBaseMultiply" Reference="Unit,CABALEngineerRTSWater,LifeMax" Value="0.2"/>
+        <EffectArray Operation="AddBaseMultiply" Reference="Unit,CABALEngineerRTSWater,LifeStart" Value="0.2"/>
+    </CUpgrade>
+    <CUpgrade id="CABALCNC4RangeBoost">
+        <AffectedUnitArray value="CABALEngineerRTSWater"/>
+        <EffectArray Reference="Unit,CABALEngineerRTSWater,Sight" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="CABALCNC4RefireBoost">
+        <AffectedUnitArray value="CABALEngineerRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="CABALCNC4SpeedBoost">
+        <AffectedUnitArray value="CABALEngineerRTSWater"/>
+        <EffectArray Operation="AddBaseMultiply" Reference="Unit,CABALEngineerRTSWater,Speed" Value="0.15"/>
+    </CUpgrade>
+    <CUpgrade id="CABALInfantryArmorLevel1">
+        <EffectArray Reference="Unit,CABALEngineerRTSWater,LifeArmor" Value="1"/>
+        <EffectArray Reference="Unit,CABALEngineerRTSWater,LifeArmorLevel" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="CABALInfantryArmorsLevel1">
+        <EffectArray Reference="Unit,CABALEngineerRTSWater,LifeArmorLevel" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="CABALInfantryArmorsLevel2">
+        <EffectArray Reference="Unit,CABALEngineerRTSWater,LifeArmorLevel" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="CABALInfantryArmorsLevel3">
+        <EffectArray Reference="Unit,CABALEngineerRTSWater,LifeArmorLevel" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="CombatDrugs">
+        <AffectedUnitArray value="ReaperRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="FeralSensesLU">
+        <AffectedUnitArray value="DesertMonkeyRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="GDIInfantryArmorsLevel1">
+        <AffectedUnitArray value="GDICommandoRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="GDIInfantryArmorsLevel2">
+        <AffectedUnitArray value="GDICommandoRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="GDIInfantryArmorsLevel3">
+        <AffectedUnitArray value="GDICommandoRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="GDIInfantryWeaponsLevel1">
+        <AffectedUnitArray value="GDICommandoRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="GDIInfantryWeaponsLevel2">
+        <AffectedUnitArray value="GDICommandoRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="GDIInfantryWeaponsLevel3">
+        <AffectedUnitArray value="GDICommandoRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="GenetronGroundPlatingLevel1">
+        <AffectedUnitArray value="InciterRTSWater"/>
+        <EffectArray Reference="Unit,InciterRTSWater,LifeArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,InciterRTSWater,LifeArmor" Value="1"/>
+        <EffectArray Operation="Set" Reference="Actor,InciterRTSWater,LifeArmorIcon" Value="Assets\Icons\Genetron\btn-genetron-upgrade-groundmechplating-level1.dds"/>
+    </CUpgrade>
+    <CUpgrade id="GenetronGroundPlatingLevel2">
+        <AffectedUnitArray value="InciterRTSWater"/>
+        <EffectArray Reference="Unit,InciterRTSWater,LifeArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,InciterRTSWater,LifeArmor" Value="1"/>
+        <EffectArray Operation="Set" Reference="Actor,InciterRTSWater,LifeArmorIcon" Value="Assets\Icons\Genetron\btn-genetron-upgrade-groundmechplating-level2.dds"/>
+    </CUpgrade>
+    <CUpgrade id="GenetronGroundPlatingLevel3">
+        <AffectedUnitArray value="InciterRTSWater"/>
+        <EffectArray Reference="Unit,InciterRTSWater,LifeArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,InciterRTSWater,LifeArmor" Value="1"/>
+        <EffectArray Operation="Set" Reference="Actor,InciterRTSWater,LifeArmorIcon" Value="Assets\Icons\Genetron\btn-genetron-upgrade-groundmechplating-level3.dds"/>
+    </CUpgrade>
+    <CUpgrade id="GenetronGroundPlatingRevert">
+        <AffectedUnitArray value="InciterRTSWater"/>
+        <EffectArray Operation="Set" Reference="Actor,InciterRTSWater,LifeArmorIcon" Value="Assets\Icons\Genetron\btn-genetron-upgrade-groundmechplating-level0.dds"/>
+    </CUpgrade>
+    <CUpgrade id="GenetronHeavyWeaponsLevel1">
+        <AffectedUnitArray value="InciterRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="GenetronHeavyWeaponsLevel2">
+        <AffectedUnitArray value="InciterRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="GenetronHeavyWeaponsLevel3">
+        <AffectedUnitArray value="InciterRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="GenetronHeavyWeaponsRevert">
+        <AffectedUnitArray value="InciterRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="LuxoriaCommanderEconomyLU">
+        <AffectedUnitArray value="DesertMonkeyRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ReaperJump">
+        <AffectedUnitArray value="ReaperRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ReaperSpeed">
+        <EffectArray Reference="Unit,ReaperRTSWater,Speed" Value="0.875000"/>
+    </CUpgrade>
+    <CUpgrade id="TerranInfantryArmorsLevel1">
+        <AffectedUnitArray value="ReaperRTSWater"/>
+        <EffectArray Reference="Unit,ReaperRTSWater,LifeArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,ReaperRTSWater,LifeArmor" Value="1"/>
+        <EffectArray Operation="Set" Reference="Actor,ReaperRTSWater,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel1.dds"/>
+    </CUpgrade>
+    <CUpgrade id="TerranInfantryArmorsLevel2">
+        <AffectedUnitArray value="ReaperRTSWater"/>
+        <EffectArray Reference="Unit,ReaperRTSWater,LifeArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,ReaperRTSWater,LifeArmor" Value="1"/>
+        <EffectArray Operation="Set" Reference="Actor,ReaperRTSWater,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel2.dds"/>
+    </CUpgrade>
+    <CUpgrade id="TerranInfantryArmorsLevel3">
+        <AffectedUnitArray value="ReaperRTSWater"/>
+        <EffectArray Reference="Unit,ReaperRTSWater,LifeArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,ReaperRTSWater,LifeArmor" Value="1"/>
+        <EffectArray Operation="Set" Reference="Actor,ReaperRTSWater,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel3.dds"/>
+    </CUpgrade>
+    <CUpgrade id="TerranInfantryWeaponsLevel1">
+        <AffectedUnitArray value="ReaperRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="TerranInfantryWeaponsLevel2">
+        <AffectedUnitArray value="ReaperRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="TerranInfantryWeaponsLevel3">
+        <AffectedUnitArray value="ReaperRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ZHBRGroundArmorUpgradeLevel1">
+        <AffectedUnitArray value="ZHBRDominatorRTSWater"/>
+        <AffectedUnitArray value="ZHBRDominatorAdvancedRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ZHBRGroundArmorUpgradeLevel2">
+        <AffectedUnitArray value="ZHBRDominatorRTSWater"/>
+        <AffectedUnitArray value="ZHBRDominatorAdvancedRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ZHBRGroundArmorUpgradeLevel3">
+        <AffectedUnitArray value="ZHBRDominatorRTSWater"/>
+        <AffectedUnitArray value="ZHBRDominatorAdvancedRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ZHBRGroundWeaponUpgradeLevel1">
+        <AffectedUnitArray value="ZHBRDominatorRTSWater"/>
+        <AffectedUnitArray value="ZHBRDominatorAdvancedRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ZHBRGroundWeaponUpgradeLevel2">
+        <AffectedUnitArray value="ZHBRDominatorRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ZHBRGroundWeaponUpgradeLevel3">
+        <AffectedUnitArray value="ZHBRDominatorRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ZHBRPhaseShift">
+        <AffectedUnitArray value="ZHBRDominatorRTSWater"/>
+        <AffectedUnitArray value="ZHBRDominatorAdvancedRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ZHBRUpgradeToAdvancedDominator">
+        <AffectedUnitArray value="ZHBRDominatorRTSWater"/>
+        <AffectedUnitArray value="ZHBRDominatorAdvancedRTSWater"/>
+        <EffectArray Reference="Unit,ZHBRDominatorRTSWater,ShieldsMax" Value="100"/>
+        <EffectArray Reference="Unit,ZHBRDominatorRTSWater,EnergyMax" Value="100"/>
+        <EffectArray Reference="Unit,ZHBRDominatorRTSWater,Sight" Value="3"/>
+        <EffectArray Reference="Unit,ZHBRDominatorRTSWater,EnergyStart" Value="50"/>
+        <EffectArray Operation="Set" Reference="Actor,ZHBRDominatorRTSWater,CustomUnitStatusFrame" Value="UnitStatus/UnitStatusFrame_HybridDominatorAdvanced"/>
+    </CUpgrade>
+    <CUpgrade id="ZHBRVoidShield">
+        <EffectArray Reference="Unit,ZHBRDominatorRTSWater,ShieldArmorLevel" Value="2"/>
+        <EffectArray Reference="Unit,ZHBRDominatorRTSWater,ShieldArmor" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="ZOCOMInfantryArmorsLevel1">
+        <EffectArray Reference="Unit,ZOCOMEngineerRTSWater,LifeArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,ZOCOMZoneRaiderRTSWater,LifeArmorLevel" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="ZOCOMInfantryArmorsLevel2">
+        <EffectArray Reference="Unit,ZOCOMEngineerRTSWater,LifeArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,ZOCOMZoneRaiderRTSWater,LifeArmorLevel" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="ZOCOMInfantryArmorsLevel3">
+        <EffectArray Reference="Unit,ZOCOMEngineerRTSWater,LifeArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,ZOCOMZoneRaiderRTSWater,LifeArmorLevel" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="ZOCOMmedicaltraining">
+        <AffectedUnitArray value="ZOCOMEngineerRTSWater"/>
+        <AffectedUnitArray value="ZOCOMZoneRaiderRTSWater"/>
+        <EffectArray Operation="AddBaseMultiply" Reference="Unit,ZOCOMEngineerRTSWater,LifeMax" Value="0.2"/>
+        <EffectArray Operation="AddBaseMultiply" Reference="Unit,ZOCOMEngineerRTSWater,LifeStart" Value="0.2"/>
+        <EffectArray Operation="AddBaseMultiply" Reference="Unit,ZOCOMZoneRaiderRTSWater,LifeMax" Value="0.2"/>
+        <EffectArray Operation="AddBaseMultiply" Reference="Unit,ZOCOMZoneRaiderRTSWater,LifeStart" Value="0.2"/>
+    </CUpgrade>
+    <CUpgrade id="ZOCOMrangeboost">
+        <AffectedUnitArray value="ZOCOMEngineerRTSWater"/>
+        <EffectArray Reference="Unit,ZOCOMEngineerRTSWater,Sight" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="ZOCOMrefireboost">
+        <AffectedUnitArray value="ZOCOMEngineerRTSWater"/>
+    </CUpgrade>
+    <CUpgrade id="ZOCOMspeedboost">
+        <AffectedUnitArray value="ZOCOMEngineerRTSWater"/>
+        <EffectArray Operation="AddBaseMultiply" Reference="Unit,ZOCOMEngineerRTSWater,Speed" Value="0.15"/>
+    </CUpgrade>
+    <!-- Unique units: a water form on the map also blocks training another one. -->
+    <CRequirementCountUnit parent="UQ" id="UQ_GDICommandoRTSWater" unit="GDICommandoRTSWater"/>
+    <CRequirementEq parent="UN" id="GDICommandoRTSWater@UN" unit="GDICommandoRTSWater"><Tooltip value="RequirementNode/Tooltip/GDICommando@UN"/></CRequirementEq>
+    <CRequirementAnd id="TrainGDICommando"><OperandArray value="GDICommandoRTSWater@UN"/></CRequirementAnd>
+    <!-- Swimmers: ground units that swim across water. -->
+    <CUnit id="NodCommando">
+        <Mover value="RTSAmphibious"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSSwimmer"/>
+    </CUnit>
+    <CUnit id="ScrinMastermind">
+        <Mover value="RTSAmphibious"/>
+        <BehaviorArray Link="RTSAmphibious"/>
+        <BehaviorArray Link="RTSSwimmer"/>
+    </CUnit>
+</Catalog>
