@@ -50,6 +50,8 @@ node --max-old-space-size=12288 tools/build-dist.mjs --pvp
 
 Для All Races PvP 2 используйте отдельный профиль:
 
+[Сборка PvP 2 с нуля и настройка GitHub Actions / ModKit Publisher](docs/BUILD_PVP2.md).
+
 ```powershell
 node --max-old-space-size=12288 tools/build-cnc-assets.mjs --pvp2-integrated
 node --max-old-space-size=12288 tools/build-dist.mjs --pvp2-integrated

@@ -2,7 +2,7 @@
 
 ## Local build
 
-Use PowerShell 7 and Node 24 or newer on Windows. The build uses a local StarCraft II installation with CASC data and sibling checkouts under its `Mods` directory. Install the authored asset directories separately on the build machine. The repository does not contain a complete redistributable copy of the game or the asset source tree.
+Use PowerShell 7 and Node 24 or newer on Windows. The build uses a local StarCraft II installation with CASC data and sibling checkouts under its `Mods` directory. Provision the SC Evo inputs and any locally maintained asset or AI inputs outside Git on the build machine.
 
 Use a dedicated build installation with these sibling projects.
 
