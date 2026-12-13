@@ -21,7 +21,7 @@ pwsh -File tools/build-pvp2.ps1 -GameRoot /srv/sc2 -ModKitArchive /srv/pvp2/pvp2
 
 For a previously extracted Linux runtime, pass `-ModKitRoot` in place of `-ModKitArchive`. On Windows, pass a built ModKit workspace that includes `references/VovanSC2GameToolkit/tools/mpqcli/mpqcli.exe`. Linux uses the compressed MPQ writer shipped in ModKit. Pass `-PreparedScevo` to reuse a prepared SC Evo input under the game installation. Use a fresh work folder on the same filesystem as the game installation and run one build at a time against each installation.
 
-The `release` folder contains the extension and its asset packages at their `Mods` paths. The build checks package contents and a 300 MB limit per archive. `pvp2-release.json` records hashes, sizes, dependencies and the four mod repository revisions. The intermediate Data archive feeds the extension and stays outside the release.
+The `release` folder contains the extension and its asset packages at their `Mods` paths. The build checks package contents and a 300 MB limit per archive. `pvp2-release.json` records hashes, sizes, dependencies and the four mod repository revisions. The build stages shared packages in `Mods/crossover-library/dist`, where the source asset dependencies resolve. Intermediate shared and Data archives stay outside the release.
 
 ## Recreate the Linux runtime archive
 

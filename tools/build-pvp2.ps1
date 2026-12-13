@@ -16,7 +16,8 @@ $broodwar = Join-Path $mods 'crossover-broodwar'
 $work = [IO.Path]::GetFullPath($WorkRoot)
 if (Test-Path -LiteralPath $work) { throw "Use a fresh build folder: $work" }
 $tmp = Join-Path $work 'tmp'
-$shared = Join-Path $work 'shared'
+# Authored asset packages resolve RTSShared through file:Mods/crossover-library/dist.
+$shared = Join-Path $library 'dist'
 $release = Join-Path $work 'release'
 New-Item -ItemType Directory -Path $tmp,$shared,$release -Force | Out-Null
 $env:TMP = $tmp
