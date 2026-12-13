@@ -19,7 +19,7 @@ concurrency:
 jobs:
   release:
     if: github.repository == 'hometlt/crossover-allraces' && github.ref == 'refs/heads/main'
-    runs-on: [self-hosted, Windows, X64, pvp2-release]
+    runs-on: [self-hosted, Linux, X64, pvp2-linux]
     timeout-minutes: 150
     defaults:
       run:
@@ -27,13 +27,14 @@ jobs:
     env:
       SC2_ROOT: ${{ vars.PVP2_SC2_ROOT }}
       MODKIT_ROOT: ${{ vars.PVP2_MODKIT_ROOT }}
+      MODKIT_ARCHIVE: ${{ vars.PVP2_MODKIT_ARCHIVE }}
       PVP2_WORK: ${{ vars.PVP2_WORK_ROOT }}
       PVP2_PREPARED_SCEVO: ${{ vars.PVP2_PREPARED_SCEVO }}
     steps:
       - name: Synchronize the dedicated build checkout
         run: |
           $ErrorActionPreference = 'Stop'
-          if (!$env:SC2_ROOT -or !$env:MODKIT_ROOT -or !$env:PVP2_WORK) { throw 'Configure the PvP 2 runner paths' }
+          if (!$env:SC2_ROOT -or !$env:PVP2_WORK -or !([bool]$env:MODKIT_ROOT -xor [bool]$env:MODKIT_ARCHIVE)) { throw 'Configure the game, work and one ModKit runtime path' }
           $installed = Join-Path $env:SC2_ROOT 'Mods/crossover-allraces'
           $dirty = git -C $installed status --porcelain --untracked-files=no
           if ($LASTEXITCODE -or $dirty) { throw 'The dedicated build checkout has tracked changes' }
@@ -49,7 +50,9 @@ jobs:
       - name: Build and verify release archives
         run: |
           $build = Join-Path $env:SC2_ROOT 'Mods/crossover-allraces/tools/build-pvp2.ps1'
-          $parameters = @{GameRoot=$env:SC2_ROOT; ModKitRoot=$env:MODKIT_ROOT; WorkRoot=$env:PVP2_RELEASE_WORK}
+          $parameters = @{GameRoot=$env:SC2_ROOT; WorkRoot=$env:PVP2_RELEASE_WORK}
+          if ($env:MODKIT_ARCHIVE) { $parameters.ModKitArchive = $env:MODKIT_ARCHIVE }
+          else { $parameters.ModKitRoot = $env:MODKIT_ROOT }
           if ($env:PVP2_PREPARED_SCEVO) { $parameters.PreparedScevo=$env:PVP2_PREPARED_SCEVO }
           & $build @parameters
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -58,15 +61,24 @@ jobs:
           path: ${{ env.PVP2_RELEASE_WORK }}/release
           compression-level: 0
           if-no-files-found: error
-      - name: Prepare or publish the extension through ModKit
-        if: (github.event_name == 'workflow_dispatch' && inputs.prepare_publication) || (github.event_name == 'push' && github.run_attempt == 1 && vars.BNET_AUTOPUBLISH == 'true')
+      - name: Prepare the owned extension revision through ModKit
+        if: github.event_name == 'workflow_dispatch' && inputs.prepare_publication
         env:
-          BNET_REGION: ${{ vars.BNET_REGION }}
-          BNET_PVP2_ID: ${{ vars.BNET_PVP2_ID }}
-          BNET_PVP2_NAME: ${{ vars.BNET_PVP2_NAME }}
-          BNET_ASSET_SHA256_JSON: ${{ vars.BNET_ASSET_SHA256_JSON }}
+          BNET_REGION: eu
+          BNET_PVP2_ID: '252735'
+          BNET_PVP2_NAME: ALL RACES PVP 2
+          BNET_ACCOUNT_ID: ${{ vars.BNET_ACCOUNT_ID }}
+          BNET_EU_TICKET: ${{ secrets.BNET_EU_TICKET }}
+          BNET_PYTHON: ${{ vars.PVP2_BNET_PYTHON }}
+          BNET_DECODER: ${{ vars.PVP2_BNET_DECODER }}
         run: |
-          $mode = if ($env:GITHUB_EVENT_NAME -eq 'push') { 'publish' } else { 'prepare' }
-          $script = Join-Path $env:SC2_ROOT 'Mods/crossover-allraces/tools/publish-pvp2.mjs'
-          node $script $env:MODKIT_ROOT $env:SC2_ROOT (Join-Path $env:PVP2_RELEASE_WORK 'release') (Join-Path $env:PVP2_WORK 'publication-journal') $mode
+          $script = Join-Path $env:SC2_ROOT 'Mods/crossover-allraces/tools/prepare-pvp2-publication.mjs'
+          $kit = if ($env:MODKIT_ARCHIVE) { Join-Path $env:PVP2_RELEASE_WORK 'modkit-runtime' } else { $env:MODKIT_ROOT }
+          node $script $kit (Join-Path $env:PVP2_RELEASE_WORK 'release') (Join-Path $env:PVP2_RELEASE_WORK 'publication-review')
           exit $LASTEXITCODE
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: github.event_name == 'workflow_dispatch' && inputs.prepare_publication
+        with:
+          name: pvp2-publication-review-${{ github.sha }}
+          path: ${{ env.PVP2_RELEASE_WORK }}/publication-review/pvp2-publication-review.json
+          if-no-files-found: error

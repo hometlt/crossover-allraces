@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
 import { constants, createReadStream } from 'node:fs'
-import { copyFile, mkdir, stat, writeFile } from 'node:fs/promises'
+import { copyFile, mkdir, readFile, stat, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 
@@ -71,5 +71,11 @@ assert(seen.has(shared), 'Missing shared assets')
 for (const group of groups) assert([...seen].some(file => groupPath(group).test(file)), 'Missing asset group ' + group)
 const revisions = Object.fromEntries(['crossover-allraces', 'crossover-library', 'crossover-broodwar', 'all-races-pvp-2']
   .map(repo => [repo, execFileSync('git', ['-C', path.join(game, 'Mods', repo), 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim()]))
-await writeFile(path.join(output, 'pvp2-release.json'), JSON.stringify({ entry, packages, revisions }, null, 2) + '\n', { flag: 'wx' })
+const runtimeManifest = path.join(blizzard, '..', 'pvp2-modkit-runtime.json')
+const runtimeText = await readFile(runtimeManifest, 'utf8').catch(error => {
+  if (error.code !== 'ENOENT') throw error
+})
+const release = { entry, packages, revisions }
+if (runtimeText) release.modkitRuntime = JSON.parse(runtimeText)
+await writeFile(path.join(output, 'pvp2-release.json'), JSON.stringify(release, null, 2) + '\n', { flag: 'wx' })
 console.log(`Verified ${packages.length} release packages`)
