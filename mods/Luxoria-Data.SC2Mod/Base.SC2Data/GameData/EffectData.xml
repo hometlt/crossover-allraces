@@ -1,0 +1,2341 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <CEffectApplyBehavior id="DuneMawStickySnareApplyGroundPlaneLU">
+    <Behavior value="DuneMawStickySnareGroundPlaneLU" />
+    <WhichUnit Value="Target" />
+  </CEffectApplyBehavior>
+  <CEffectCancelOrder id="DuneMawStickySnareStopChannelLU">
+    <ValidatorArray value="UnitIsChanneling" />
+    <Flags index="Uninterruptible" value="1" />
+  </CEffectCancelOrder>
+  <CEffectTeleport id="DuneMawStickySnareRelocateIfUnwalkableLU">
+    <ValidatorArray value="TargetPointIsNotWalkable" />
+    <MinDistance value="0" />
+    <PlacementAround Value="CasterUnit" />
+    <PlacementRange value="10" />
+    <SourceLocation Value="TargetUnit" />
+    <TeleportFlags index="TestFog" value="0" />
+  </CEffectTeleport>
+  <CEffectApplyBehavior id="DuneMawStickySnareApplyLU">
+    <Behavior value="DuneMawStickySnaredLU" />
+    <Marker>
+      <MatchFlags index="Id" value="1" />
+    </Marker>
+    <WhichUnit Value="Target" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="DuneMawStickySnareImpactSetLU">
+    <EffectArray value="DuneMawStickySnareStopChannelLU" />
+    <EffectArray value="DuneMawStickySnareReserveRemoveLU" />
+    <EffectArray value="DuneMawStickySnareApplyGroundPlaneLU" />
+    <EffectArray value="DuneMawStickySnareApplyLU" />
+  </CEffectSet>
+  <CEffectLaunchMissile id="DuneMawStickySnareLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactEffect value="DuneMawStickySnareImpactSetLU" />
+    <AmmoUnit value="FungalGrowthMissile" />
+    <LaunchEffect value="DuneMawStickySnareReserveApplyLU" />
+    <ValidatorArray index="0" value="DuneMawStickySnareResearchedLU" />
+    <ValidatorArray index="1" value="DuneMawStickySnareTargetAirLU" />
+    <ValidatorArray index="2" value="DuneMawStickySnareTargetNotAffectedLU" />
+    <ValidatorArray index="3" value="DuneMawStickySnareTargetNotReservedLU" />
+  </CEffectLaunchMissile>
+  <CEffectModifyUnit id="TowerClearEnergyLU">
+    <EditorCategories value="Race:Terran" />
+    <VitalArray index="Energy">
+      <ChangeFraction value="-1" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectApplyBehavior id="TowerApplyFireModeLU">
+    <WhichUnit Value="Caster" />
+    <Behavior value="TowerFireModeLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="TowerApplyWaterModeLU">
+    <WhichUnit Value="Caster" />
+    <Behavior value="TowerWaterModeLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="TowerRemoveFireModeLU">
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="TowerFireModeLU" />
+  </CEffectRemoveBehavior>
+  <CEffectRemoveBehavior id="TowerRemoveWaterModeLU">
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="TowerWaterModeLU" />
+  </CEffectRemoveBehavior>
+  <CEffectSet id="TowerAttuneFireSetLU">
+    <EffectArray value="TowerRemoveFireModeLU" />
+    <EffectArray value="TowerRemoveWaterModeLU" />
+    <EffectArray value="TowerApplyFireModeLU" />
+    <EffectArray value="TowerClearEnergyLU" />
+  </CEffectSet>
+  <CEffectSet id="TowerAttuneWaterSetLU">
+    <EffectArray value="TowerRemoveFireModeLU" />
+    <EffectArray value="TowerRemoveWaterModeLU" />
+    <EffectArray value="TowerApplyWaterModeLU" />
+    <EffectArray value="TowerClearEnergyLU" />
+  </CEffectSet>
+  <CEffectModifyUnit id="TowerDrainEnergyLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactUnit Value="Caster" />
+    <VitalArray index="Energy">
+      <Change value="-5" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectDamage id="TowerSunspikeDamageFaintLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Amount value="12" />
+    <Death value="Fire" />
+  </CEffectDamage>
+  <CEffectDamage id="TowerSunspikeDamageChargedLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Amount value="16" />
+    <Death value="Fire" />
+  </CEffectDamage>
+  <CEffectDamage id="TowerSunspikeDamageEmpoweredLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Amount value="20" />
+    <Death value="Fire" />
+  </CEffectDamage>
+  <CEffectDamage id="TowerSunspikeDamageOverchargedLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Amount value="24" />
+    <Death value="Fire" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="TowerSunspikeBurnApplyLU">
+    <Behavior value="FlameLobberBurningLU" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="TowerSunspikeFaintSetLU">
+    <EffectArray value="TowerSunspikeDamageFaintLU" />
+    <EffectArray value="TowerSunspikeBurnApplyLU" />
+  </CEffectSet>
+  <CEffectSet id="TowerSunspikeChargedSetLU">
+    <EffectArray value="TowerSunspikeDamageChargedLU" />
+    <EffectArray value="TowerSunspikeBurnApplyLU" />
+    <EffectArray value="TowerSunspikeBurnApplyLU" />
+  </CEffectSet>
+  <CEffectSet id="TowerSunspikeEmpoweredSetLU">
+    <EffectArray value="TowerSunspikeDamageEmpoweredLU" />
+    <EffectArray value="TowerSunspikeBurnApplyLU" />
+    <EffectArray value="TowerSunspikeBurnApplyLU" />
+    <EffectArray value="TowerSunspikeBurnApplyLU" />
+  </CEffectSet>
+  <CEffectSet id="TowerSunspikeOverchargedSetLU">
+    <EffectArray value="TowerSunspikeDamageOverchargedLU" />
+    <EffectArray value="TowerSunspikeBurnApplyLU" />
+    <EffectArray value="TowerSunspikeBurnApplyLU" />
+    <EffectArray value="TowerSunspikeBurnApplyLU" />
+    <EffectArray value="TowerSunspikeBurnApplyLU" />
+  </CEffectSet>
+  <CEffectSwitch id="TowerSunspikeTierSwitchLU">
+    <CaseArray Validator="TowerEnergyGE70LU" Effect="TowerSunspikeOverchargedSetLU" />
+    <CaseArray Validator="TowerEnergyGE45LU" Effect="TowerSunspikeEmpoweredSetLU" />
+    <CaseArray Validator="TowerEnergyGE20LU" Effect="TowerSunspikeChargedSetLU" />
+    <CaseDefault value="TowerSunspikeFaintSetLU" />
+  </CEffectSwitch>
+  <CEffectLaunchMissile id="TowerSunspikeLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactEffect value="LuxoriaCommanderTowerSunspikeTierSwitch" />
+    <AmmoUnit value="TowerFireMissileUnitLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectSet id="TowerSunspikeWeaponSetLU">
+    <ValidatorArray value="TowerEnergyAtLeast5LU" />
+    <EffectArray value="TowerSunspikeLMLU" />
+    <EffectArray value="TowerDrainEnergyLU" />
+  </CEffectSet>
+  <CEffectDamage id="TowerOasisDamageFaintLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Amount value="10" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="TowerOasisSlowFaintApplyLU">
+    <Behavior value="TowerOasisSlowFaintLU" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="TowerOasisFaintSetLU">
+    <EffectArray value="TowerOasisDamageFaintLU" />
+    <EffectArray value="TowerOasisSlowFaintApplyLU" />
+  </CEffectSet>
+  <CEffectDamage id="TowerOasisDamageChargedLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Amount value="12" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="TowerOasisSlowChargedApplyLU">
+    <Behavior value="TowerOasisSlowChargedLU" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="TowerOasisChargedSetLU">
+    <EffectArray value="TowerOasisDamageChargedLU" />
+    <EffectArray value="TowerOasisSlowChargedApplyLU" />
+  </CEffectSet>
+  <CEffectDamage id="TowerOasisDamageEmpoweredLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Amount value="14" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="TowerOasisSlowEmpoweredApplyLU">
+    <Behavior value="TowerOasisSlowEmpoweredLU" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="TowerOasisEmpoweredSetLU">
+    <EffectArray value="TowerOasisDamageEmpoweredLU" />
+    <EffectArray value="TowerOasisSlowEmpoweredApplyLU" />
+  </CEffectSet>
+  <CEffectDamage id="TowerOasisDamageOverchargedLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Amount value="16" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="TowerOasisSlowOverchargedApplyLU">
+    <Behavior value="TowerOasisSlowOverchargedLU" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="TowerOasisOverchargedSetLU">
+    <EffectArray value="TowerOasisDamageOverchargedLU" />
+    <EffectArray value="TowerOasisSlowOverchargedApplyLU" />
+  </CEffectSet>
+  <CEffectSwitch id="TowerOasisTierSwitchLU">
+    <CaseArray Validator="TowerEnergyGE70LU" Effect="TowerOasisOverchargedSetLU" />
+    <CaseArray Validator="TowerEnergyGE45LU" Effect="TowerOasisEmpoweredSetLU" />
+    <CaseArray Validator="TowerEnergyGE20LU" Effect="TowerOasisChargedSetLU" />
+    <CaseDefault value="TowerOasisFaintSetLU" />
+  </CEffectSwitch>
+  <CEffectLaunchMissile id="TowerOasisLanceLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactEffect value="LuxoriaCommanderTowerOasisTierSwitch" />
+    <AmmoUnit value="TowerWaterMissileUnitLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectSet id="TowerOasisWeaponSetLU">
+    <ValidatorArray value="TowerEnergyAtLeast5LU" />
+    <EffectArray value="TowerOasisLanceLMLU" />
+    <EffectArray value="TowerDrainEnergyLU" />
+  </CEffectSet>
+  <CEffectDamage id="TowerUnattunedDamageLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Luxoria" />
+    <Visibility value="Visible" />
+    <Amount value="15" />
+  </CEffectDamage>
+  <CEffectLaunchMissile id="TowerUnattunedLMLU">
+    <EditorCategories value="Race:Luxoria" />
+    <ImpactEffect value="TowerUnattunedDamageLU" />
+    <AmmoUnit value="TowerUnattunedMissileUnitLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectDamage id="DuneSovereignCrownfireDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Kind value="Spell" />
+    <KindSplash value="Splash" />
+    <Amount value="20" />
+    <ArmorReduction value="0" />
+    <Death value="Fire" />
+  </CEffectDamage>
+  <CEffectSet id="DuneSovereignCrownfireHitSetLU">
+    <EffectArray value="DuneSovereignCrownfireDamageLU" />
+    <EffectArray value="DuneSovereignBurningApplyLU" />
+  </CEffectSet>
+  <CEffectEnumArea id="DuneSovereignCrownfireSearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Value="SourceUnit" />
+    <SearchFilters value="Air,Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Arc="69.994" Radius="6.5" Effect="DuneSovereignCrownfireHitSetLU" />
+    <SearchFlags index="CallForHelp" value="1" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+    <SearchFlags index="OffsetAreaByAngle" value="0" />
+  </CEffectEnumArea>
+  <CEffectSet id="DuneSovereignCrownfireSetLU">
+    <EffectArray value="DuneSovereignCrownfireSearchLU" />
+    <TargetLocationType value="Point" />
+  </CEffectSet>
+  <CEffectRemoveBehavior id="DuneMawRemoveGroundModeLU">
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="DuneMawGroundModeLU" />
+    <Count value="1" />
+  </CEffectRemoveBehavior>
+  <CEffectApplyBehavior id="DuneMawApplyGroundModeLU">
+    <WhichUnit Value="Caster" />
+    <Behavior value="DuneMawGroundModeLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="DuneMawRemoveAntiAirModeLU">
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="DuneMawAntiAirModeLU" />
+    <Count value="1" />
+  </CEffectRemoveBehavior>
+  <CEffectApplyBehavior id="DuneMawApplyAntiAirModeLU">
+    <WhichUnit Value="Caster" />
+    <Behavior value="DuneMawAntiAirModeLU" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="DuneMawEnterAntiAirModeSetLU">
+    <EffectArray value="DuneMawRemoveGroundModeLU" />
+    <EffectArray value="DuneMawApplyAntiAirModeLU" />
+  </CEffectSet>
+  <CEffectSet id="DuneMawExitAntiAirModeSetLU">
+    <EffectArray value="DuneMawRemoveAntiAirModeLU" />
+    <EffectArray value="DuneMawApplyGroundModeLU" />
+  </CEffectSet>
+  <CEffectSwitch id="DuneMawToggleModeSwitchLU">
+    <CaseArray Validator="DuneMawAntiAirModeActiveLU" Effect="DuneMawExitAntiAirModeSetLU" />
+    <CaseDefault value="DuneMawEnterAntiAirModeSetLU" />
+  </CEffectSwitch>
+  <CEffectDamage id="DuneMawGroundDamageLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Amount value="13" />
+  </CEffectDamage>
+  <CEffectDamage id="DuneMawAirDamageLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Amount value="15" />
+  </CEffectDamage>
+  <CEffectLaunchMissile id="DuneMawGroundLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactEffect value="DuneMawGroundDamageLU" />
+    <AmmoUnit value="RavagerWeaponMissile" />
+    <Movers Link="MissileDefault" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectLaunchMissile id="DuneMawAirLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactEffect value="DuneMawAirDamageLU" />
+    <AmmoUnit value="RavagerWeaponMissile" />
+    <Movers Link="MissileDefault" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectLaunchMissile id="PhotonCannonLM2">
+    <ValidatorArray index="0" value="PhotonCannonTargetFilters" />
+    <EditorCategories value="Race:Protoss" />
+    <ImpactEffect value="PhotonCannonU2" />
+    <AmmoUnit value="Towermissilelu" />
+  </CEffectLaunchMissile>
+  <CEffectDamage id="PhotonCannonU2" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Kind value="Ranged" />
+    <Amount value="20" />
+  </CEffectDamage>
+  <CEffectDamage id="TombshellClawDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Amount value="22" />
+    <ImpactLocation Value="TargetUnit" />
+    <Death value="Eviscerate" />
+  </CEffectDamage>
+  <CEffectDamage id="TombshellSpikedShellReflectDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Kind value="Spell" />
+    <Amount value="10" />
+    <ArmorReduction value="0" />
+    <ImpactLocation Value="TargetUnit" />
+    <Death value="Eviscerate" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="TombshellPowerballApplyLU">
+    <WhichUnit Value="Caster" />
+    <Behavior value="TombshellPowerballLU" />
+    <ValidatorArray value="TombshellPowerballNotActiveLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="TombshellPowerballCollisionDriverApplyLU">
+    <WhichUnit Value="Caster" />
+    <Behavior value="TombshellPowerballCollisionDriverLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="TombshellPowerballSpeedStackApplyLU">
+    <WhichUnit Value="Caster" />
+    <Behavior value="TombshellPowerballSpeedStackLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="TombshellPowerballSpeedClearLU">
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="TombshellPowerballSpeedStackLU" />
+    <Count value="5" />
+  </CEffectRemoveBehavior>
+  <CEffectRemoveBehavior id="TombshellPowerballCollisionDriverRemoveLU">
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="TombshellPowerballCollisionDriverLU" />
+    <Count value="1" />
+  </CEffectRemoveBehavior>
+  <CEffectSet id="TombshellPowerballStartSetLU">
+    <EffectArray value="TombshellPowerballApplyLU" />
+    <EffectArray value="TombshellPowerballCollisionDriverApplyLU" />
+  </CEffectSet>
+  <CEffectDamage id="TombshellPowerballDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Kind value="Spell" />
+    <KindSplash value="Splash" />
+    <Amount value="35" />
+    <ArmorReduction value="0" />
+    <Death value="Eviscerate" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="TombshellPowerballSlowApplyLU">
+    <Behavior value="TombshellPowerballSlowLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyForce id="TombshellPowerballKnockbackForceLU">
+    <EditorCategories value="Race:Protoss" />
+    <WhichLocation Value="CasterUnit" />
+    <Amount value="800" />
+    <ValidatorArray value="NotStructure" />
+  </CEffectApplyForce>
+  <CEffectApplyBehavior id="TombshellPowerballApplyKnockbackLU">
+    <EditorCategories value="Race:Protoss" />
+    <ValidatorArray value="NotStructure" />
+    <Behavior value="TombshellPowerballKnockbackingLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="TombshellPowerballRemoveLU">
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="TombshellPowerballLU" />
+    <Count value="1" />
+  </CEffectRemoveBehavior>
+  <CEffectDamage id="TombshellPowerballStructureDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Kind value="Spell" />
+    <KindSplash value="Splash" />
+    <Amount value="80" />
+    <ArmorReduction value="0" />
+    <Death value="Eviscerate" />
+  </CEffectDamage>
+  <CEffectSet id="TombshellPowerballUnitTargetSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <EffectArray value="TombshellPowerballDamageLU" />
+    <EffectArray value="TombshellPowerballStunApplyLU" />
+    <EffectArray value="TombshellPowerballSlowApplyLU" />
+    <EffectArray value="TombshellPowerballApplyKnockbackLU" />
+  </CEffectSet>
+  <CEffectSet id="TombshellPowerballStructureTargetSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <EffectArray value="TombshellPowerballStructureDamageLU" />
+  </CEffectSet>
+  <CEffectEnumArea id="TombshellPowerballUnitImpactSearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Value="TargetUnit" />
+    <SearchFilters value="Ground,Visible;Self,Player,Ally,Structure,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="1.75" Effect="TombshellPowerballUnitTargetSetLU" />
+    <SearchFlags index="CallForHelp" value="1" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+    <SearchFlags index="SameCliff" value="1" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="TombshellPowerballStructureImpactSearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Value="TargetUnit" />
+    <SearchFilters value="Ground,Structure,Visible;Self,Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="1.75" Effect="TombshellPowerballStructureTargetSetLU" />
+    <SearchFlags index="CallForHelp" value="1" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+    <SearchFlags index="SameCliff" value="1" />
+  </CEffectEnumArea>
+  <CEffectSet id="TombshellPowerballImpactSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <EffectArray value="TombshellPowerballUnitImpactSearchLU" />
+    <EffectArray value="TombshellPowerballStructureImpactSearchLU" />
+  </CEffectSet>
+  <CEffectSet id="TombshellPowerballCollisionSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <EffectArray value="TombshellPowerballImpactSetLU" />
+    <EffectArray value="TombshellPowerballRemoveLU" />
+    <EffectArray value="TombshellPowerballCollisionDriverRemoveLU" />
+  </CEffectSet>
+  <CEffectEnumArea id="TombshellPowerballCollisionSearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Value="SourceUnit" />
+    <SearchFilters value="Ground,Visible;Self,Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <TargetSorts>
+      <SortArray value="TSDistanceToTarget" />
+    </TargetSorts>
+    <AreaArray MaxCount="1" Radius="0.35" Effect="TombshellPowerballCollisionSetLU" />
+    <SearchFlags index="CallForHelp" value="1" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+    <SearchFlags index="SameCliff" value="1" />
+  </CEffectEnumArea>
+  <CEffectCreatePersistent id="DuneSovereignChargeContactLingerLU">
+    <EditorCategories value="Race:Protoss" />
+    <WhichLocation Value="CasterUnit" />
+    <ExpireDelay value="0.5" />
+    <FinalEffect value="DuneSovereignRemoveChargingLU" />
+  </CEffectCreatePersistent>
+  <CEffectApplyBehavior id="DuneSovereignLungeLU">
+    <EditorCategories value="Race:Protoss" />
+    <Behavior value="DuneSovereignChargingLU" />
+    <WhichUnit Value="Caster" />
+    <ValidatorArray index="0" value="DuneSovereignLungeMinTriggerDistanceLU" />
+    <ValidatorArray value="DuneSovereignLungeMaxDistanceLU" />
+    <ValidatorArray value="DuneSovereignLungeTargetAirLU" />
+    <ValidatorArray value="DuneSovereignNotChargingLU" />
+    <ValidatorArray value="DuneSovereignLungeNotPrimedLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="DuneSovereignApplyLungePrimedLU">
+    <WhichUnit Value="Caster" />
+    <Behavior value="DuneSovereignLungePrimedLU" />
+  </CEffectApplyBehavior>
+  <CEffectDamage id="DuneSovereignTalonsDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Amount value="32" />
+    <ImpactLocation Value="TargetUnit" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="DuneSovereignLungeSlowApplyLU">
+    <Behavior value="DuneSovereignLungeSlowLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="DuneSovereignRemoveLungePrimedLU">
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="DuneSovereignLungePrimedLU" />
+  </CEffectRemoveBehavior>
+  <CEffectRemoveBehavior id="DuneSovereignRemoveChargingLU">
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="DuneSovereignChargingLU" />
+  </CEffectRemoveBehavior>
+  <CEffectSet id="DuneSovereignTalonsChargedHitLU">
+    <EffectArray value="DuneSovereignTalonsDamageLU" />
+    <EffectArray value="DuneSovereignLungeSlowApplyLU" />
+    <EffectArray value="DuneSovereignRemoveLungePrimedLU" />
+    <EffectArray value="DuneSovereignChargeContactLingerLU" />
+  </CEffectSet>
+  <CEffectSwitch id="DuneSovereignTalonsImpactLU">
+    <CaseArray Validator="DuneSovereignLungePrimedActiveLU" Effect="DuneSovereignTalonsChargedHitLU" />
+    <CaseDefault value="DuneSovereignTalonsDamageLU" />
+  </CEffectSwitch>
+  <CEffectApplyBehavior id="DuneSovereignBurningApplyLU">
+    <Behavior value="FlameLobberBurningLU" />
+  </CEffectApplyBehavior>
+  <CEffectDamage id="DuneSovereignBombDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Kind value="Ranged" />
+    <KindSplash value="Splash" />
+    <Amount value="2" />
+    <ArmorReduction value="0" />
+    <Death value="Fire" />
+  </CEffectDamage>
+  <CEffectEnumArea id="DuneSovereignBombDamageSearchLU">
+    <ImpactLocation Value="TargetPoint" />
+    <SearchFilters value="Ground,Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="1.15" Effect="DuneSovereignBombDamageLU" />
+    <SearchFlags index="CallForHelp" value="1" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="DuneSovereignBombBurnSearchLU">
+    <ImpactLocation Value="TargetPoint" />
+    <SearchFilters value="Ground,Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="1.25" Effect="DuneSovereignBurningApplyLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectCreatePersistent id="DuneSovereignBombPatchCPLU">
+    <EditorCategories value="Race:Protoss" />
+    <InitialEffect value="DuneSovereignBombBurnSearchLU" />
+    <PeriodCount value="5" />
+    <PeriodicEffectArray value="DuneSovereignBombBurnSearchLU" />
+    <PeriodicPeriodArray value="0.5" />
+  </CEffectCreatePersistent>
+  <CEffectSet id="DuneSovereignBombImpactSetLU">
+    <EffectArray value="DuneSovereignBombDamageSearchLU" />
+    <EffectArray value="DuneSovereignBombPatchCPLU" />
+    <TargetLocationType value="Point" />
+  </CEffectSet>
+  <CEffectLaunchMissile id="DuneSovereignBombLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <LaunchLocation Value="CasterUnit" />
+    <ImpactLocation Value="TargetPoint" />
+    <ImpactEffect value="DuneSovereignBombImpactSetLU" />
+    <AmmoUnit value="FlameLobberMissileUnitLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="1" />
+    <Movers Link="CatapultMoverLU" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectCreatePersistent id="DuneSovereignBombardmentCPLU">
+    <EditorCategories value="Race:Protoss" />
+    <PeriodCount value="3" />
+    <PeriodicEffectArray value="DuneSovereignBombLMLU" />
+    <PeriodicOffsetArray value="0,0,0" />
+    <PeriodicOffsetArray value="-1.1,-0.65,0" />
+    <PeriodicOffsetArray value="1.05,0.75,0" />
+    <PeriodicPeriodArray value="0.000000" />
+    <PeriodicPeriodArray value="0.160000" />
+    <PeriodicPeriodArray value="0.160000" />
+  </CEffectCreatePersistent>
+  <CEffectSet id="DuneSovereignCrownfireVisualNearLU" />
+  <CEffectSet id="DuneSovereignCrownfireVisualMidLU" />
+  <CEffectSet id="DuneSovereignCrownfireVisualFarLU" />
+  <CEffectCreatePersistent id="DuneSovereignCrownfireVisualCPLU">
+    <WhichLocation Value="SourcePoint" />
+    <PeriodCount value="9" />
+    <PeriodicEffectArray value="DuneSovereignCrownfireVisualNearLU" />
+    <PeriodicEffectArray value="DuneSovereignCrownfireVisualMidLU" />
+    <PeriodicEffectArray value="DuneSovereignCrownfireVisualMidLU" />
+    <PeriodicEffectArray value="DuneSovereignCrownfireVisualMidLU" />
+    <PeriodicEffectArray value="DuneSovereignCrownfireVisualFarLU" />
+    <PeriodicEffectArray value="DuneSovereignCrownfireVisualFarLU" />
+    <PeriodicEffectArray value="DuneSovereignCrownfireVisualFarLU" />
+    <PeriodicEffectArray value="DuneSovereignCrownfireVisualFarLU" />
+    <PeriodicEffectArray value="DuneSovereignCrownfireVisualFarLU" />
+    <PeriodicOffsetArray value="0,-1.25,0" />
+    <PeriodicOffsetArray value="-0.5,-2.8,0" />
+    <PeriodicOffsetArray value="0,-2.8,0" />
+    <PeriodicOffsetArray value="0.5,-2.8,0" />
+    <PeriodicOffsetArray value="-1.2,-5,0" />
+    <PeriodicOffsetArray value="-0.6,-5,0" />
+    <PeriodicOffsetArray value="0,-5,0" />
+    <PeriodicOffsetArray value="0.6,-5,0" />
+    <PeriodicOffsetArray value="1.2,-5,0" />
+    <PeriodicPeriodArray value="0" />
+  </CEffectCreatePersistent>
+  <CEffectTeleport id="SandSharkDeepTunnelTeleportLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <TargetLocation Value="TargetPoint" />
+    <PlacementRange value="4" />
+    <ClearQueuedOrders value="0" />
+    <TeleportFlags index="TestFog" value="0" />
+  </CEffectTeleport>
+  <CEffectDamage id="SandSharkBiteDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Terran" />
+    <Amount value="34" />
+    <Death value="Eviscerate" />
+  </CEffectDamage>
+  <CEffectSet id="SandstoneGiantBoulderImpactSetLU">
+    <EditorCategories value="Race:Terran" />
+    <EffectArray value="SandstoneGiantBoulderDamageLU" />
+  </CEffectSet>
+  <CEffectCreatePersistent id="PhoenixDawnLaunchDelayLU">
+    <EditorCategories value="Race:Zerg" />
+    <ExpireDelay value="1" />
+    <FinalEffect value="PhoenixDawnLaunchLU" />
+  </CEffectCreatePersistent>
+  <CEffectEnumArea id="PhoenixDuskCursorSearchLU">
+    <EditorCategories value="Race:Zerg" />
+    <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="2" Effect="PhoenixDawnExplosionDamageLU" />
+  </CEffectEnumArea>
+  <CEffectApplyBehavior id="SandstoneGiantDisableBombardmentLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <Behavior value="SandstoneGiantBombardmentDisabledLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="SandstoneGiantEnableBombardmentLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="SandstoneGiantBombardmentDisabledLU" />
+  </CEffectRemoveBehavior>
+  <CEffectSwitch id="SandstoneGiantToggleBombardmentSwitchLU">
+    <EditorCategories value="Race:Terran" />
+    <CaseArray Validator="SandstoneGiantBombardmentIsDisabledLU" Effect="SandstoneGiantEnableBombardmentLU" />
+    <CaseDefault value="SandstoneGiantDisableBombardmentLU" />
+  </CEffectSwitch>
+  <CEffectApplyBehavior id="SandstoneGiantDisableMeleeLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <Behavior value="SandstoneGiantMeleeDisabledLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="SandstoneGiantEnableMeleeLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="SandstoneGiantMeleeDisabledLU" />
+  </CEffectRemoveBehavior>
+  <CEffectSwitch id="SandstoneGiantToggleMeleeSwitchLU">
+    <EditorCategories value="Race:Terran" />
+    <CaseArray Validator="SandstoneGiantMeleeIsDisabledLU" Effect="SandstoneGiantEnableMeleeLU" />
+    <CaseDefault value="SandstoneGiantDisableMeleeLU" />
+  </CEffectSwitch>
+  <CEffectDamage id="SandstoneGiantFistDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Terran" />
+    <KindSplash value="Splash" />
+    <Amount value="32" />
+    <Death value="Eviscerate" />
+    <AreaArray Radius="1.5" Fraction="0.5" />
+    <ExcludeArray Value="Target" />
+    <ExcludeArray Value="Outer" />
+    <SearchFilters value="Ground;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+  </CEffectDamage>
+  <CEffectLaunchMissile id="SandstoneGiantBoulderLaunchLU">
+    <EditorCategories value="Race:Terran" />
+    <ImpactLocation Value="TargetPoint" />
+    <ImpactEffect value="SandstoneGiantBoulderImpactSetLU" />
+    <AmmoUnit value="SandstoneGiantBoulderMissileLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="1" />
+    <Movers Link="CatapultMoverLU" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectDamage id="SandstoneGiantBoulderDamageLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Terran" />
+    <Visibility value="Visible" />
+    <KindSplash value="Splash" />
+    <Amount value="60" />
+    <Death value="Blast" />
+    <AreaArray Radius="0.75" Fraction="1" />
+    <AreaArray Radius="1.5" Fraction="0.5" />
+    <AreaArray Radius="2.25" Fraction="0.25" />
+    <ExcludeArray Value="Target" />
+    <ExcludeArray Value="Outer" />
+    <SearchFilters value="Ground;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+  </CEffectDamage>
+  <CEffectEnumArea id="SandfallCursorSearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <SearchFilters value="Ground;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="1.5" Effect="SandfallDamageLU" />
+  </CEffectEnumArea>
+  <CEffectLaunchMissile id="SorcererAttackLaunchLU">
+    <EditorCategories value="Race:Terran" />
+    <AmmoUnit value="SorcererAttackMissileLU" />
+    <ImpactEffect value="SorcererAttackDamageLU" />
+  </CEffectLaunchMissile>
+  <CEffectDamage id="SorcererAttackDamageLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Terran" />
+    <Visibility value="Visible" />
+    <Amount value="12" />
+  </CEffectDamage>
+  <CEffectCreatePersistent id="SandfallDelayLU">
+    <EditorCategories value="Race:Terran" />
+    <ExpireDelay value="1.5" />
+    <FinalEffect value="SandfallDamageLU" />
+  </CEffectCreatePersistent>
+  <CEffectDamage id="SandfallDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Terran" />
+    <ImpactLocation Effect="SandfallDelayLU" Value="TargetPoint" />
+    <Visibility value="Visible" />
+    <Kind value="Spell" />
+    <KindSplash value="Splash" />
+    <Amount value="40" />
+    <Death value="Blast" />
+    <SearchFilters value="Ground;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="1.5" Fraction="1" />
+    <SearchFlags index="SameCliff" value="0" />
+  </CEffectDamage>
+  <CEffectCreatePersistent id="SandstormPersistentLU">
+    <EditorCategories value="Race:Terran" />
+    <InitialEffect value="SandstormSearchLU" />
+    <PeriodCount value="12" />
+    <PeriodicEffectArray value="SandstormSearchLU" />
+    <PeriodicPeriodArray value="0.5" />
+  </CEffectCreatePersistent>
+  <CEffectEnumArea id="SandstormSearchLU">
+    <EditorCategories value="Race:Terran" />
+    <ImpactLocation Effect="SandstormPersistentLU" Value="TargetPoint" />
+    <SearchFilters value="-;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="3.5" Effect="SandstormApplyStackLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectApplyBehavior id="SandstormApplyStackLU">
+    <EditorCategories value="Race:Terran" />
+    <Behavior value="SandstormStackLU" />
+  </CEffectApplyBehavior>
+  <CEffectEnumArea id="Thunderstaff2ReboundSearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Effect="Thunderstaff2DelayLU" Value="TargetPoint" />
+    <ExcludeArray Value="Target" />
+    <SearchFilters value="Visible;Player,Ally,Neutral,Missile,Item,Stasis,Dead,Hidden,Invulnerable" />
+    <TargetSorts>
+      <SortArray value="TSDistanceToTarget" />
+    </TargetSorts>
+    <AreaArray MaxCount="1" Radius="4" Effect="Thunderstaff2ReboundImpactSetLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectSet id="Thunderstaff2ReboundImpactSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <EffectArray value="Thunderstaff3DelayLU" />
+    <EffectArray value="Thunderstaff2DamageLU" />
+  </CEffectSet>
+  <CEffectEnumArea id="Thunderstaff3ReboundSearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Effect="Thunderstaff3DelayLU" Value="TargetPoint" />
+    <ExcludeArray Value="Target" />
+    <SearchFilters value="Visible;Player,Ally,Neutral,Missile,Item,Stasis,Dead,Hidden,Invulnerable" />
+    <TargetSorts>
+      <SortArray value="TSDistanceToTarget" />
+    </TargetSorts>
+    <AreaArray MaxCount="1" Radius="4" Effect="Thunderstaff3ReboundImpactSetLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectSet id="Thunderstaff3ReboundImpactSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <EffectArray value="Thunderstaff4DelayLU" />
+    <EffectArray value="Thunderstaff3DamageLU" />
+  </CEffectSet>
+  <CEffectEnumArea id="Thunderstaff4ReboundSearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Effect="Thunderstaff4DelayLU" Value="TargetPoint" />
+    <ExcludeArray Value="Target" />
+    <SearchFilters value="Visible;Player,Ally,Neutral,Missile,Item,Stasis,Dead,Hidden,Invulnerable" />
+    <TargetSorts>
+      <SortArray value="TSDistanceToTarget" />
+    </TargetSorts>
+    <AreaArray MaxCount="1" Radius="4" Effect="Thunderstaff4ReboundImpactSetLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectSet id="Thunderstaff4ReboundImpactSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <EffectArray value="Thunderstaff4DamageLU" />
+  </CEffectSet>
+  <CEffectSwitch id="Thunderstaff2RouteLU">
+    <EditorCategories value="Race:Protoss" />
+    <CaseArray Validator="ThunderstaffFreshTargetAvailableLU" Effect="Thunderstaff2SearchLU" />
+    <CaseArray Validator="TempleGuardHasClosedCircuitLU" Effect="Thunderstaff2ReboundSearchLU" />
+  </CEffectSwitch>
+  <CEffectSwitch id="Thunderstaff3RouteLU">
+    <EditorCategories value="Race:Protoss" />
+    <CaseArray Validator="ThunderstaffFreshTargetAvailableLU" Effect="Thunderstaff3SearchLU" />
+    <CaseArray Validator="TempleGuardHasClosedCircuitLU" Effect="Thunderstaff3ReboundSearchLU" />
+  </CEffectSwitch>
+  <CEffectSwitch id="Thunderstaff4RouteLU">
+    <EditorCategories value="Race:Protoss" />
+    <CaseArray Validator="ThunderstaffFreshTargetAvailableLU" Effect="Thunderstaff4SearchLU" />
+    <CaseArray Validator="TempleGuardHasClosedCircuitLU" Effect="Thunderstaff4ReboundSearchLU" />
+  </CEffectSwitch>
+  <CEffectSet id="ThunderstaffInitialSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <EffectArray value="Thunderstaff2DelayLU" />
+    <EffectArray value="ThunderstaffMainDamageLU" />
+    <Marker>
+      <MatchFlags index="Id" value="1" />
+    </Marker>
+  </CEffectSet>
+  <CEffectDamage id="ThunderstaffMainDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="22" />
+  </CEffectDamage>
+  <CEffectCreatePersistent id="Thunderstaff2DelayLU">
+    <EditorCategories value="Race:Protoss" />
+    <WhichLocation Value="TargetUnit" />
+    <ExpireDelay value="0.125" />
+    <FinalEffect value="Thunderstaff2RouteLU" />
+  </CEffectCreatePersistent>
+  <CEffectEnumArea id="Thunderstaff2SearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Effect="Thunderstaff2DelayLU" Value="TargetPoint" />
+    <ExcludeArray Value="Target" />
+    <SearchFilters value="Visible;Player,Ally,Neutral,Missile,Item,Stasis,Dead,Hidden,Invulnerable" />
+    <TargetSorts>
+      <SortArray value="TSDistanceToTarget" />
+    </TargetSorts>
+    <AreaArray MaxCount="1" Radius="4" Effect="Thunderstaff2ImpactSetLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectSet id="Thunderstaff2ImpactSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <ValidatorArray value="noMarkers" />
+    <EffectArray value="Thunderstaff3DelayLU" />
+    <EffectArray value="Thunderstaff2DamageLU" />
+  </CEffectSet>
+  <CEffectDamage id="Thunderstaff2DamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="16" />
+  </CEffectDamage>
+  <CEffectCreatePersistent id="Thunderstaff3DelayLU">
+    <EditorCategories value="Race:Protoss" />
+    <WhichLocation Value="TargetUnit" />
+    <ExpireDelay value="0.125" />
+    <FinalEffect value="Thunderstaff3RouteLU" />
+  </CEffectCreatePersistent>
+  <CEffectEnumArea id="Thunderstaff3SearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Effect="Thunderstaff3DelayLU" Value="TargetPoint" />
+    <ExcludeArray Value="Target" />
+    <SearchFilters value="Visible;Player,Ally,Neutral,Missile,Item,Stasis,Dead,Hidden,Invulnerable" />
+    <TargetSorts>
+      <SortArray value="TSDistanceToTarget" />
+    </TargetSorts>
+    <AreaArray MaxCount="1" Radius="4" Effect="Thunderstaff3ImpactSetLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectSet id="Thunderstaff3ImpactSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <ValidatorArray value="noMarkers" />
+    <EffectArray value="Thunderstaff4DelayLU" />
+    <EffectArray value="Thunderstaff3DamageLU" />
+  </CEffectSet>
+  <CEffectDamage id="Thunderstaff3DamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="10" />
+  </CEffectDamage>
+  <CEffectCreatePersistent id="Thunderstaff4DelayLU">
+    <EditorCategories value="Race:Protoss" />
+    <WhichLocation Value="TargetUnit" />
+    <ExpireDelay value="0.125" />
+    <FinalEffect value="Thunderstaff4RouteLU" />
+  </CEffectCreatePersistent>
+  <CEffectEnumArea id="Thunderstaff4SearchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Effect="Thunderstaff4DelayLU" Value="TargetPoint" />
+    <ExcludeArray Value="Target" />
+    <SearchFilters value="Visible;Player,Ally,Neutral,Missile,Item,Stasis,Dead,Hidden,Invulnerable" />
+    <TargetSorts>
+      <SortArray value="TSDistanceToTarget" />
+    </TargetSorts>
+    <AreaArray MaxCount="1" Radius="4" Effect="Thunderstaff4ImpactSetLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectSet id="Thunderstaff4ImpactSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <ValidatorArray value="noMarkers" />
+    <EffectArray value="Thunderstaff4DamageLU" />
+  </CEffectSet>
+  <CEffectDamage id="Thunderstaff4DamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="4" />
+  </CEffectDamage>
+  <CEffectLaunchMissile id="FireBlastPhoenixLM">
+    <EditorCategories value="Race:Terran" />
+    <ImpactEffect value="FireBlastPhoenixSet" />
+    <AmmoUnit value="FireBlastPhoenixUnit" />
+  </CEffectLaunchMissile>
+  <CEffectSet id="FireBlastPhoenixSet">
+    <EditorCategories value="Race:Zerg" />
+    <EffectArray value="FireBlastPhoenixDamage" />
+  </CEffectSet>
+  <CEffectDamage id="FireBlastPhoenixDamage" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Zerg" />
+    <Visibility value="Visible" />
+    <Amount value="18" />
+    <Death value="Fire" />
+  </CEffectDamage>
+  <CEffectSet id="PhoenixDuskStartSetLU">
+    <ValidatorArray value="PhoenixCanDuskLU" />
+    <EditorCategories value="Race:Zerg" />
+    <EffectArray value="PhoenixRemoveDawnReadyCasterLU" />
+    <EffectArray value="PhoenixApplyDawningMarkerCasterLU" />
+    <EffectArray value="PhoenixDawnLaunchDelayLU" />
+  </CEffectSet>
+  <CEffectSet id="PhoenixDawnAutoStartSetLU">
+    <EditorCategories value="Race:Zerg" />
+    <EffectArray value="PhoenixRemoveDawnReadyCasterLU" />
+    <EffectArray value="PhoenixApplyDawningMarkerCasterLU" />
+    <EffectArray value="PhoenixDawnLaunchDelayLU" />
+  </CEffectSet>
+  <CEffectRemoveBehavior id="PhoenixRemoveDawnReadyCasterLU">
+    <EditorCategories value="" />
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="PhoenixDawnReadyLU" />
+  </CEffectRemoveBehavior>
+  <CEffectApplyBehavior id="PhoenixApplyDawningMarkerCasterLU">
+    <EditorCategories value="" />
+    <WhichUnit Value="Caster" />
+    <Behavior value="PhoenixDawningMarkerLU" />
+  </CEffectApplyBehavior>
+  <CEffectLaunchMissile id="PhoenixDawnLaunchLU">
+    <EditorCategories value="Race:Zerg" />
+    <ImpactLocation Value="TargetPoint" />
+    <ImpactEffect value="PhoenixDawnImpactSetLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="1" />
+    <Movers Link="CatapultMoverLU" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectSet id="PhoenixDawnImpactSetLU">
+    <EditorCategories value="Race:Zerg" />
+    <EffectArray value="PhoenixDawnCreateEggLU" />
+    <EffectArray value="PhoenixDawnExplosionSearchLU" />
+    <EffectArray value="PhoenixDawnFirePatchCPLU" />
+  </CEffectSet>
+  <CEffectEnumArea id="PhoenixDawnExplosionSearchLU">
+    <EditorCategories value="Race:Zerg" />
+    <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="2" Effect="PhoenixDawnExplosionDamageLU" />
+  </CEffectEnumArea>
+  <CEffectDamage id="PhoenixDawnExplosionDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Zerg" />
+    <Kind value="Ranged" />
+    <Amount value="35" />
+    <Death value="Fire" />
+  </CEffectDamage>
+  <CEffectCreatePersistent id="PhoenixDawnFirePatchCPLU">
+    <EditorCategories value="Race:Zerg" />
+    <PeriodCount value="8" />
+    <PeriodicEffectArray value="PhoenixDawnBurningSearchLU" />
+    <PeriodicPeriodArray value="0.5" />
+  </CEffectCreatePersistent>
+  <CEffectEnumArea id="PhoenixDawnBurningSearchLU">
+    <EditorCategories value="Race:Zerg" />
+    <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="2" Effect="BurningABLU" />
+  </CEffectEnumArea>
+  <CEffectSet id="PhoenixEggHatchSetLU">
+    <EditorCategories value="Race:Zerg" />
+    <EffectArray value="PhoenixEggCreatePhoenixLU" />
+    <EffectArray value="PhoenixRebornSearchLU" />
+    <EffectArray value="PhoenixEggRemoveProtectedLU" />
+    <EffectArray value="PhoenixEggKillLU" />
+  </CEffectSet>
+  <CEffectRemoveBehavior id="PhoenixEggRemoveProtectedLU">
+    <EditorCategories value="" />
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="PhoenixEggProtectedLU" />
+  </CEffectRemoveBehavior>
+  <CEffectCreateUnit id="PhoenixEggCreatePhoenixLU">
+    <EditorCategories value="Race:Zerg" />
+    <SpawnUnit value="PhoenixLU" />
+    <SpawnOwner Value="Caster" />
+    <SpawnRange value="0" />
+    <CreateFlags index="SelectControlGroups" value="1" />
+    <SelectUnit Value="Caster" />
+  </CEffectCreateUnit>
+  <CEffectEnumArea id="PhoenixRebornSearchLU">
+    <EditorCategories value="Race:Zerg" />
+    <SearchFilters value="Air;Ally,Neutral,Enemy,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="1.25" Effect="PhoenixRebornInitSetLU" />
+  </CEffectEnumArea>
+  <CEffectSet id="PhoenixRebornInitSetLU">
+    <EditorCategories value="Race:Zerg" />
+    <EffectArray value="PhoenixRemoveDawnReadyTargetLU" />
+    <EffectArray value="PhoenixApplyDawnCooldownTargetLU" />
+  </CEffectSet>
+  <CEffectRemoveBehavior id="PhoenixRemoveDawnReadyTargetLU">
+    <EditorCategories value="" />
+    <BehaviorLink value="PhoenixDawnReadyLU" />
+  </CEffectRemoveBehavior>
+  <CEffectDamage id="PhoenixEggKillLU" parent="Suicide">
+    <ImpactLocation Value="TargetUnit" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="PhoenixApplyDawnCooldownTargetLU">
+    <EditorCategories value="" />
+    <Behavior value="PhoenixDawnCooldownLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="PhoenixDawnCooldownFinishedLU">
+    <EditorCategories value="" />
+    <Behavior value="PhoenixDawnReadyLU" />
+  </CEffectApplyBehavior>
+  <CEffectCreateUnit id="PhoenixDawnCreateEggLU">
+    <EditorCategories value="Race:Zerg" />
+    <SpawnUnit value="PhoenixEggLU" />
+    <SpawnOwner Value="Source" />
+    <SpawnRange value="0" />
+    <WhichLocation Value="TargetPoint" />
+    <CreateFlags index="SelectControlGroups" value="1" />
+    <SelectUnit Value="Caster" />
+  </CEffectCreateUnit>
+  <CEffectLaunchMissile id="KeepWaterLobberLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Value="TargetPoint" />
+    <ImpactEffect value="KeepWaterLobberCPLU" />
+    <AmmoUnit value="WaterLobberMissileUnitLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="1" />
+    <Movers Link="CatapultMoverLU" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectCreatePersistent id="KeepWaterLobberCPLU">
+    <EditorCategories value="" />
+    <InitialEffect value="KeepWaterLobberImpactSetLU" />
+    <PeriodCount value="8" />
+    <PeriodicEffectArray value="KeepWaterLobberPullSearchLU" />
+    <PeriodicPeriodArray value="0.05" />
+  </CEffectCreatePersistent>
+  <CEffectSet id="KeepWaterLobberImpactSetLU">
+    <EditorCategories value="" />
+    <EffectArray value="KeepWaterLobberEnemySearchLU" />
+    <EffectArray value="KeepWaterLobberFriendlySearchLU" />
+  </CEffectSet>
+  <CEffectEnumArea id="KeepWaterLobberEnemySearchLU">
+    <EditorCategories value="" />
+    <SearchFilters value="-;Player,Ally,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="2" Effect="KeepWaterLobberEnemySetLU" />
+  </CEffectEnumArea>
+  <CEffectSet id="KeepWaterLobberEnemySetLU">
+    <EditorCategories value="" />
+    <EffectArray value="KeepWaterLobberDamageLU" />
+  </CEffectSet>
+  <CEffectEnumArea id="KeepWaterLobberPullSearchLU">
+    <EditorCategories value="" />
+    <SearchFilters value="-;Player,Ally,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="2.5" Effect="KeepWaterLobberPullForceLU" />
+  </CEffectEnumArea>
+  <CEffectApplyForce id="KeepWaterLobberPullForceLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichLocation Value="SourcePoint" />
+    <Amount value="-650" />
+    <ValidatorArray value="NotStructure" />
+  </CEffectApplyForce>
+  <CEffectDamage id="KeepWaterLobberDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="12" />
+  </CEffectDamage>
+  <CEffectEnumArea id="KeepWaterLobberFriendlySearchLU">
+    <EditorCategories value="" />
+    <SearchFilters value="-;Neutral,Enemy,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="2" Effect="KeepWaterApplyMysticWaterLU" />
+  </CEffectEnumArea>
+  <CEffectApplyBehavior id="KeepWaterApplyMysticWaterLU">
+    <EditorCategories value="" />
+    <Behavior value="MysticWater" />
+  </CEffectApplyBehavior>
+  <CEffectLaunchMissile id="KeepFireLobberLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Value="TargetPoint" />
+    <ImpactEffect value="KeepFireLobberCPLU" />
+    <AmmoUnit value="FlameLobberMissileUnitLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="1" />
+    <Movers Link="CatapultMoverLU" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectCreatePersistent id="KeepFireLobberCPLU">
+    <EditorCategories value="" />
+    <InitialEffect value="KeepFireLobberImpactSearchLU" />
+    <PeriodCount value="6" />
+    <PeriodicEffectArray value="KeepFireLobberBurningSearchLU" />
+    <PeriodicPeriodArray value="0.5" />
+  </CEffectCreatePersistent>
+  <CEffectEnumArea id="KeepFireLobberImpactSearchLU">
+    <EditorCategories value="" />
+    <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="1.5" Effect="KeepFireLobberDamageLU" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="KeepFireLobberBurningSearchLU">
+    <EditorCategories value="" />
+    <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="1.5" Effect="BurningABLU" />
+  </CEffectEnumArea>
+  <CEffectSet id="KeepFireLobberImpactSet">
+    <EffectArray value="KeepFireLobberDamageLU" />
+    <EffectArray value="BurningABLU" />
+  </CEffectSet>
+  <CEffectDamage id="KeepFireLobberDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="15" />
+  </CEffectDamage>
+  <CEffectSet id="KeepAttuneFireSet">
+    <ValidatorArray value="KeepNearFireLU" />
+    <EffectArray value="KeepFireModeAB" />
+    <EffectArray value="KeepRemoveWater" />
+  </CEffectSet>
+  <CEffectSet id="KeepAttuneWaterSet">
+    <ValidatorArray value="KeepNearWaterLU" />
+    <EffectArray value="KeepWaterModeAB" />
+    <EffectArray value="KeepRemoveFire" />
+  </CEffectSet>
+  <CEffectApplyBehavior id="KeepFireModeAB">
+    <Behavior value="KeepFireModeLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="KeepWaterModeAB">
+    <Behavior value="KeepWaterModeLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="KeepRemoveWater">
+    <BehaviorLink value="KeepWaterModeLU" />
+  </CEffectRemoveBehavior>
+  <CEffectRemoveBehavior id="KeepRemoveFire">
+    <BehaviorLink value="KeepFireModeLU" />
+  </CEffectRemoveBehavior>
+  <CEffectApplyBehavior id="BlindedABLUq">
+    <ValidatorArray index="0" removed="1" />
+    <EditorCategories value="" />
+    <Behavior value="BlindedLU" />
+  </CEffectApplyBehavior>
+  <CEffectCreateHealer id="ChannelAttunement">
+    <ValidatorArray value="noMarkers" />
+    <ValidatorArray value="NotWarpingIn" />
+    <ValidatorArray value="NotVortexd" />
+    <ValidatorArray value="NotUncommandable" />
+    <ValidatorArray value="SourceNotHidden" />
+    <ValidatorArray value="TargetIsPlayer" />
+    <ValidatorArray value="TargetEnergyNotFulllu" />
+    <EditorCategories value="Race:Terran" />
+    <DrainVital value="Energy" />
+    <DrainVitalCostFactor value="1" />
+    <RechargeVital value="Energy" />
+    <RechargeVitalRate value="9" />
+  </CEffectCreateHealer>
+  <CEffectEnumArea id="OasisConduitSearchLU">
+    <ValidatorArray value="HasOasisConduitlu" />
+    <EditorCategories value="" />
+    <SearchFilters value="Ground;Ally,Neutral,Enemy,Structure,Missile,Stasis,Dead" />
+    <AreaArray Radius="13" Effect="OasisConduitluAB" />
+  </CEffectEnumArea>
+  <CEffectApplyBehavior id="OasisConduitluAB">
+    <ValidatorArray index="0" value="IsWaterElementallu" />
+    <EditorCategories value="" />
+    <Behavior value="OasisConduitlu" />
+  </CEffectApplyBehavior>
+  <CEffectSwitch id="PreservingRitesABLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <CaseArray Validator="HasImmortalizationRitesLU" Effect="PreservingRitesImmortalABLU" />
+    <CaseDefault value="PreservingRitesBaseABLU" />
+  </CEffectSwitch>
+  <CEffectApplyBehavior id="PreservingRitesBaseABLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <ValidatorArray value="TargetIsAllyorPlayer" />
+    <Behavior value="PreservingRitesLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="PreservingRitesImmortalABLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <ValidatorArray value="TargetIsAllyorPlayer" />
+    <Behavior value="PreservingRitesImmortalLU" />
+  </CEffectApplyBehavior>
+  <CEffectModifyUnit id="PreservingRiteHealLU">
+    <EditorCategories value="" />
+    <ImpactUnit Value="Source" />
+    <VitalArray index="Life">
+      <Change value="30" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectApplyBehavior id="GuardianJackalRebukeApplyKnockbackLU">
+    <EditorCategories value="Race:Terran" />
+    <ValidatorArray value="NotStructure" />
+    <Behavior value="GuardianJackalRebukeKnockbackLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyForce id="GuardianJackalRebukeKnockbackForceLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichLocation Value="CasterUnit" />
+    <Amount value="650" />
+    <ValidatorArray value="NotStructure" />
+  </CEffectApplyForce>
+  <CEffectApplyBehavior id="GuardianJackalApplyPursuitLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <ValidatorArray value="GuardianJackalHasRelentlessPursuitLU" />
+    <Behavior value="GuardianJackalRelentlessPursuitLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="GuardianJackalApplyChannelProtectionLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <ValidatorArray value="GuardianJackalHasUnyieldingJudgmentLU" />
+    <Behavior value="GuardianJackalChannelProtectionLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="GuardianJackalApplyAfterProtectionLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <ValidatorArray value="GuardianJackalHasUnyieldingJudgmentLU" />
+    <Behavior value="GuardianJackalAfterProtectionLU" />
+  </CEffectApplyBehavior>
+  <CEffectDamage id="GuardianBladeDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Zerg" />
+    <Amount value="30" />
+    <AttributeBonus index="Armored" value="20" />
+    <Death value="Eviscerate" />
+  </CEffectDamage>
+  <CEffectCreatePersistent id="GuardianJackalRebukePersistentLU">
+    <EditorCategories value="Race:Terran" />
+    <Flags index="Channeled" value="1" />
+    <InitialEffect value="GuardianJackalRebukeWindupSetLU" />
+    <PeriodCount value="1" />
+    <PeriodicPeriodArray value="1" />
+    <PeriodicEffectArray value="GuardianJackalRebukeImpactSetLU" />
+  </CEffectCreatePersistent>
+  <CEffectSet id="GuardianJackalRebukeWindupSetLU">
+    <EditorCategories value="Race:Terran" />
+    <EffectArray value="GuardianJackalApplyChannelProtectionLU" />
+  </CEffectSet>
+  <CEffectSet id="GuardianJackalRebukeImpactSetLU">
+    <EditorCategories value="Race:Terran" />
+    <EffectArray value="GuardianJackalRebukeSearchLU" />
+    <EffectArray value="GuardianJackalApplyPursuitLU" />
+    <EffectArray value="GuardianJackalApplyAfterProtectionLU" />
+  </CEffectSet>
+  <CEffectEnumArea id="GuardianJackalRebukeSearchLU">
+    <EditorCategories value="Race:Terran" />
+    <ImpactLocation Value="SourceUnit" />
+    <SearchFilters value="Ground,Visible;Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Arc="119.9926" Radius="3.25" Effect="GuardianJackalRebukeTargetSetLU" />
+    <SearchFlags index="CallForHelp" value="1" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+    <SearchFlags index="SameCliff" value="1" />
+  </CEffectEnumArea>
+  <CEffectSet id="GuardianJackalRebukeTargetSetLU">
+    <EditorCategories value="Race:Terran" />
+    <EffectArray value="GuardianJackalRebukeDamageLU" />
+    <EffectArray value="GuardianJackalRebukeApplyKnockbackLU" />
+  </CEffectSet>
+  <CEffectDamage id="GuardianJackalRebukeDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Terran" />
+    <Kind value="Spell" />
+    <Amount value="60" />
+    <Death value="Eviscerate" />
+  </CEffectDamage>
+  <CEffectSet id="SolarLensSetLU">
+    <EditorCategories value="" />
+    <EffectArray value="BurningABLU" />
+    <EffectArray value="SolarLensSwarmDamage" />
+    <EffectArray value="BlindedABLUq" />
+  </CEffectSet>
+  <CEffectCreatePersistent id="SolarLensSwarm">
+    <EditorCategories value="Race:Protoss" />
+    <WhichLocation Value="TargetUnit" />
+    <TimeScaleSource Value="Caster" />
+    <Flags index="Channeled" value="1" />
+    <Flags index="PersistUntilDestroyed" value="1" />
+    <InitialEffect value="SolarLensSetLU" />
+    <PeriodicEffectArray value="SolarLensSetLU" />
+    <PeriodicPeriodArray value="0.5" />
+  </CEffectCreatePersistent>
+  <CEffectDamage id="SolarLensSwarmDamage" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <DamageModifierSource Value="Caster" />
+    <AttributeBonus index="Light" value="4" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="6" />
+  </CEffectDamage>
+  <CEffectLaunchMissile id="WaterCannonLMLeftLU">
+    <EditorCategories value="Race:Terran" />
+    <ImpactEffect value="WaterCannonSetlu" />
+    <AmmoUnit value="WaterCannonMissileUnitlu" />
+    <Movers Link="WaterCannonWeaponMoverlu" />
+  </CEffectLaunchMissile>
+  <CEffectLaunchMissile id="WaterCannonLMRightLU">
+    <EditorCategories value="Race:Terran" />
+    <ImpactEffect value="WaterCannonSetlu" />
+    <AmmoUnit value="WaterCannonMissileUnitlu" />
+    <Movers Link="WaterCannonWeaponMoverlu" />
+  </CEffectLaunchMissile>
+  <CEffectApplyBehavior id="WaterElementalSetNextRightArmLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <Behavior value="WaterElementalNextRightArmLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="WaterElementalClearNextRightArmLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="WaterElementalNextRightArmLU" />
+  </CEffectRemoveBehavior>
+  <CEffectSet id="WaterCannonLeftShotSetLU">
+    <EditorCategories value="Race:Terran" />
+    <EffectArray value="WaterCannonLMLeftLU" />
+    <EffectArray value="WaterElementalSetNextRightArmLU" />
+  </CEffectSet>
+  <CEffectSet id="WaterCannonRightShotSetLU">
+    <EditorCategories value="Race:Terran" />
+    <EffectArray value="WaterCannonLMRightLU" />
+    <EffectArray value="WaterElementalClearNextRightArmLU" />
+  </CEffectSet>
+  <CEffectSwitch id="WaterCannonSwitchLU">
+    <EditorCategories value="Race:Terran" />
+    <CaseArray Validator="WaterElementalUseLeftArmLU" Effect="WaterCannonLeftShotSetLU" />
+    <CaseArray Validator="WaterElementalUseRightArmLU" Effect="WaterCannonRightShotSetLU" />
+  </CEffectSwitch>
+  <CEffectApplyForce id="WaterCannonKnockbackForceLU">
+    <EditorCategories value="Race:Terran" />
+    <WhichLocation Value="CasterUnit" />
+    <Amount value="800" />
+    <ValidatorArray value="NotStructure" />
+  </CEffectApplyForce>
+  <CEffectApplyBehavior id="WaterCannonSplashSlowABLU">
+    <EditorCategories value="Race:Terran" />
+    <ValidatorArray index="0" removed="1" />
+    <Behavior value="WaterCannonSplashSlowLU" />
+  </CEffectApplyBehavior>
+  <CEffectEnumArea id="WaterCannonSplashSlowSearchLU">
+    <EditorCategories value="Race:Terran" />
+    <SearchFilters value="-;Player,Ally,Structure,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="2" Effect="WaterCannonSplashSlowABLU" />
+    <ValidatorArray value="HasNumbingWaterslu" />
+  </CEffectEnumArea>
+  <CEffectApplyBehavior id="WaterCannonApplyKnockbackLU">
+    <EditorCategories value="Race:Terran" />
+    <ValidatorArray value="NotStructure" />
+    <Behavior value="WaterCannonKnockbackingLU" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="WaterCannonSetlu">
+    <EditorCategories value="Race:Terran" />
+    <EffectArray value="WaterCannonDamagelu" />
+    <EffectArray value="WaterCannonApplyKnockbackLU" />
+    <EffectArray value="WaterCannonSplashSlowSearchLU" />
+  </CEffectSet>
+  <CEffectDamage id="WaterCannonDamagelu" parent="DU_WEAP">
+    <EditorCategories value="Race:Terran" />
+    <Kind value="Ranged" />
+    <Amount value="28" />
+    <Death value="Blast" />
+  </CEffectDamage>
+  <CEffectCreatePersistent id="WaterCannonKnockbackPersistentLU">
+    <EditorCategories value="Race:Terran" />
+    <PeriodCount value="8" />
+    <PeriodicEffectArray value="WaterCannonKnockbackForceLU" />
+    <PeriodicPeriodArray value="0.05" />
+  </CEffectCreatePersistent>
+  <CEffectApplyBehavior id="RekindledPowerLU">
+    <EditorCategories value="" />
+    <Behavior value="RekindlePowerLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="ScornedABLU">
+    <EditorCategories value="" />
+    <Behavior value="ScornedLU" />
+  </CEffectApplyBehavior>
+  <CEffectCancelOrder id="LUCancelOrderAdvancedConstructionAuto">
+    <EditorCategories value="Race:Terran" />
+    <AbilCmd value="LUAdvancedConstructionAuto,Execute" />
+    <Flags index="Queued" value="1" />
+    <Flags index="Uninterruptible" value="1" />
+  </CEffectCancelOrder>
+  <CEffectSet id="LUAdvancedConstructionAuto">
+    <ValidatorArray value="LUAdvancedConstructionAutoTarget" />
+    <EditorCategories value="Race:Terran" />
+  </CEffectSet>
+  <CEffectIssueOrder id="LUAdvancedConstructionAutoOrder">
+    <EditorCategories value="Race:Terran" />
+    <WhichUnit Value="Caster" />
+    <CmdFlags index="Preempt" value="1" />
+    <CmdFlags index="SmartClick" value="1" />
+    <Target Value="TargetUnit" />
+  </CEffectIssueOrder>
+  <CEffectSet id="BrazierPeriodicSet">
+    <EditorCategories value="" />
+    <EffectArray value="BrazierApplyGlobeNearBrazierLU" />
+    <EffectArray value="SunsBlessingABLU" />
+  </CEffectSet>
+  <CEffectApplyBehavior id="ConstructionVisualsABLU">
+    <ValidatorArray index="0" removed="1" />
+    <EditorCategories value="" />
+    <Behavior value="LuxoriaConstructorDummy" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="MysticWellPeriodicSet">
+    <EditorCategories value="" />
+    <EffectArray value="MysticWellApplyGlobeNearMysticWellLU" />
+    <EffectArray value="OasisBlessingABLU" />
+  </CEffectSet>
+  <CEffectSwitch id="CatapultRefuelSwitchLU">
+    <ValidatorArray value="CatapultCanRefuelLU" />
+    <EditorCategories value="Race:Protoss" />
+    <CaseArray Validator="CatapultRefuelFireMatchLU" Effect="CatapultRefuelSetLU" />
+    <CaseArray Validator="CatapultRefuelWaterMatchLU" Effect="CatapultRefuelSetLU" />
+  </CEffectSwitch>
+  <CEffectModifyUnit id="CatapultRefuelDrainTargetLU">
+    <EditorCategories value="Race:Protoss" />
+    <VitalArray index="Energy">
+      <Change value="-10" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectModifyUnit id="CatapultRefuelGainCasterLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactUnit Value="Caster" />
+    <VitalArray index="Energy">
+      <Change value="10" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectSet id="CatapultRefuelSetLU">
+    <EditorCategories value="Race:Protoss" />
+    <EffectArray value="CatapultRefuelDrainTargetLU" />
+    <EffectArray value="CatapultRefuelGainCasterLU" />
+  </CEffectSet>
+  <CEffectApplyBehavior id="BlessingofFireStructureABLU">
+    <ValidatorArray index="0" value="IsStructureTarget" />
+    <EditorCategories value="" />
+    <Behavior value="BlessingofFireLUStructure" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="BlessingofWaterABLU">
+    <EditorCategories value="" />
+    <Behavior value="BlessingofWaterLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="BlessingofFireABLU">
+    <ValidatorArray index="0" value="NotStructureTarget" />
+    <EditorCategories value="" />
+    <Behavior value="BlessingOfFireLUUnit" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="BlessingofWaterStructureABLU">
+    <ValidatorArray index="0" value="IsStructureTarget" />
+    <EditorCategories value="" />
+    <Behavior value="BlessingofWaterLUStructure" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="CatapultAttuneFireSet">
+    <ValidatorArray value="CatapultNearFireLU" />
+    <EditorCategories value="" />
+    <EffectArray value="CatapultFireModeAb" />
+    <EffectArray value="CatapultremoveWater" />
+  </CEffectSet>
+  <CEffectSet id="CatapultAttuneWaterSet">
+    <ValidatorArray value="CatapultNearWater" />
+    <EditorCategories value="" />
+    <EffectArray value="CatapultWaterModeAb" />
+    <EffectArray value="CatapultRemoveFire" />
+  </CEffectSet>
+  <CEffectApplyBehavior id="CatapultWaterModeAb">
+    <ValidatorArray index="0" removed="1" />
+    <EditorCategories value="" />
+    <Behavior value="CatapultWaterModeLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="CatapultFireModeAb">
+    <ValidatorArray index="0" removed="1" />
+    <EditorCategories value="" />
+    <Behavior value="CatapultFireModeLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="CatapultremoveWater">
+    <EditorCategories value="" />
+    <BehaviorLink value="CatapultWaterModeLU" />
+  </CEffectRemoveBehavior>
+  <CEffectRemoveBehavior id="CatapultRemoveFire">
+    <ValidatorArray index="0" value="CatapultremoveWaterTargetFilters" />
+    <EditorCategories value="" />
+    <BehaviorLink value="CatapultFireModeLU" />
+  </CEffectRemoveBehavior>
+  <CEffectApplyBehavior id="FireAttunementNearGlobeAB">
+    <EditorCategories value="" />
+    <Behavior value="NearFireAttunedGlobeLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="IntimidatingAuraABLU">
+    <EditorCategories value="" />
+    <Behavior value="IntimidatedSaber" />
+  </CEffectApplyBehavior>
+  <CEffectEnumArea id="IntimidatingAuraSearchSaber">
+    <EditorCategories value="" />
+    <SearchFilters value="-;Player,Ally,Missile,Stasis,Dead" />
+    <AreaArray Radius="3" Effect="IntimidatingAuraABLU" />
+  </CEffectEnumArea>
+  <CEffectApplyBehavior id="OasisBlessingABLU">
+    <EditorCategories value="" />
+    <Behavior value="OasisBlessingLU" />
+  </CEffectApplyBehavior>
+  <CEffectDamage id="EnergyLashDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <ArmorReduction value="0" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="5" />
+  </CEffectDamage>
+  <CEffectLaunchMissile id="EnergyLashLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactEffect value="EnergyLashSetLU" />
+    <AmmoUnit value="EnergyLashMissileUnitLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="1" />
+    <Movers Link="ArbiterMPWeaponMissile" IfRangeLTE="4" />
+  </CEffectLaunchMissile>
+  <CEffectSet id="EnergyLashSetLU">
+    <EditorCategories value="" />
+    <EffectArray value="EnergyLashDamageLU" />
+    <EffectArray value="ScornedABLU" />
+  </CEffectSet>
+  <CEffectApplyBehavior id="SunsBlessingABLU">
+    <ValidatorArray index="0" value="NotStructure" />
+    <EditorCategories value="" />
+    <Behavior value="SunBlessingLU" />
+  </CEffectApplyBehavior>
+  <CEffectModifyUnit id="Refuel2DrainEnergy">
+    <EditorCategories value="" />
+    <VitalArray index="Energy">
+      <Change value="10" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectModifyUnit id="Refuel2GainEnergy">
+    <EditorCategories value="" />
+    <ImpactUnit Value="Caster" />
+  </CEffectModifyUnit>
+  <CEffectSet id="Refuel2Set">
+    <EditorCategories value="" />
+    <EffectArray value="Refuel2DrainEnergy" />
+    <EffectArray value="Refuel2GainEnergy" />
+  </CEffectSet>
+  <CEffectEnumArea id="SaberSlashSearchLU">
+    <EditorCategories value="" />
+    <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Invulnerable" />
+    <AreaArray Arc="135" Radius="2" Effect="SaberDamageLU" />
+  </CEffectEnumArea>
+  <CEffectDamage id="SaberDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Zerg" />
+    <Amount value="22" />
+    <AreaArray>
+      <Arc value="135" />
+      <Radius value="2" />
+      <Fraction value="0.33" />
+      <Validator value="TargetIsEnemyOrNeutral" />
+    </AreaArray>
+  </CEffectDamage>
+  <CEffectEnumArea id="WaterAttunementSearchAllied">
+    <EditorCategories value="" />
+    <SearchFilters value="-;Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="6" Effect="WaterAttunementNearGlobeAB" />
+  </CEffectEnumArea>
+  <CEffectSet id="WaterAttunementSearchSet">
+    <EditorCategories value="" />
+    <EffectArray value="WaterAttunementSearchlu" />
+    <EffectArray value="WaterAttunementSearchAllied" />
+    <EffectArray value="OasisConduitSearchLU" />
+  </CEffectSet>
+  <CEffectApplyBehavior id="WaterAttunementNearGlobeAB">
+    <ValidatorArray index="0" value="FireAttunementNearGlobeABTargetFilters" />
+    <EditorCategories value="" />
+    <Behavior value="NearWaterAttunedGlobeLU" />
+  </CEffectApplyBehavior>
+  <CEffectEnumArea id="FireAttunementSearchAllied">
+    <EditorCategories value="" />
+    <SearchFilters value="-;Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="6" Effect="FireAttunementNearGlobeAB" />
+  </CEffectEnumArea>
+  <CEffectSet id="FireAttunementSearchSet">
+    <EditorCategories value="" />
+    <EffectArray value="FireAttunementSearchStructures" />
+    <EffectArray value="FireAttunementSearchAllied" />
+  </CEffectSet>
+  <CEffectCreatePersistent id="WaterLobberCPLU2">
+    <EditorCategories value="" />
+    <InitialEffect value="WaterLobberImpactSearch3" />
+    <PeriodCount value="6" />
+    <PeriodicEffectArray value="WaterLobberEnemySearch" />
+    <PeriodicPeriodArray value="0.5" />
+  </CEffectCreatePersistent>
+  <CEffectDamage id="WaterLobberDamageLU2" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <ArmorReduction value="0" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="10" />
+  </CEffectDamage>
+  <CEffectDamage id="WaterLobberDoTDamage2" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <ArmorReduction value="0" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="3" />
+  </CEffectDamage>
+  <CEffectEnumArea id="WaterLobberEnemySearch">
+    <EditorCategories value="" />
+    <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="1.5" Effect="WaterLoberABLU2" />
+  </CEffectEnumArea>
+  <CEffectApplyBehavior id="WaterLobberFriendlyAB">
+    <ValidatorArray index="0" removed="1" />
+    <EditorCategories value="" />
+    <Behavior value="MysticWaterAllied" />
+  </CEffectApplyBehavior>
+  <CEffectEnumArea id="WaterLobberFriendlySearch">
+    <EditorCategories value="" />
+    <SearchFilters value="Ground;Neutral,Enemy,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="1.5" Effect="WaterLobberFriendlyAB" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="WaterLobberImpactSearch3">
+    <EditorCategories value="" />
+    <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="1.5" Effect="WaterLobberDamageLU2" />
+  </CEffectEnumArea>
+  <CEffectLaunchMissile id="WaterLobberLMLU2">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Value="TargetPoint" />
+    <ImpactEffect value="WaterLobberSet" />
+    <AmmoUnit value="WaterLobberMissileUnitLU2" />
+    <Movers Link="MissileDefault" IfRangeLTE="1" />
+    <Movers Link="CatapultMoverLU" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectApplyBehavior id="BurningABLU">
+    <ValidatorArray index="0" value="ErodingSandsABTargetFilters" />
+    <EditorCategories value="" />
+    <Behavior value="FlameLobberBurningLU" />
+  </CEffectApplyBehavior>
+  <CEffectDamage id="CatapultFireMissileDamageLU">
+    <EditorCategories value="" />
+    <Amount value="30" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="ErodingSandsAB2">
+    <EditorCategories value="" />
+    <Behavior value="SearingSands" />
+  </CEffectApplyBehavior>
+  <CEffectEnumArea id="FireAttunementSearchStructures">
+    <EditorCategories value="" />
+    <SearchFilters value="Structure;Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="6" Effect="BlessingofFireStructureABLU" />
+  </CEffectEnumArea>
+  <CEffectLaunchMissile id="CatapultFireMissileLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactEffect value="CatapultFireMissileDamageLU" />
+    <AmmoUnit value="CatapultMissileUnitFireLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="1" />
+    <Movers Link="ArbiterMPWeaponMissile" IfRangeLTE="4" />
+  </CEffectLaunchMissile>
+  <CEffectCreatePersistent id="FlameLobberCPLU">
+    <EditorCategories value="" />
+    <InitialEffect value="FlameLobberImpactSearch" />
+    <PeriodCount value="6" />
+    <PeriodicEffectArray value="FlameLobberImpactSearch2" />
+    <PeriodicPeriodArray value="0.5" />
+  </CEffectCreatePersistent>
+  <CEffectDamage id="FlameLobberDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <ArmorReduction value="0" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="25" />
+  </CEffectDamage>
+  <CEffectDamage id="BurningDoTDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <ArmorReduction value="0" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="1" />
+  </CEffectDamage>
+  <CEffectEnumArea id="FlameLobberImpactSearch2">
+    <EditorCategories value="" />
+    <AreaArray Radius="1.5" Effect="BurningABLU" />
+    <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Invulnerable" />
+  </CEffectEnumArea>
+  <CEffectLaunchMissile id="FlameLobberLMLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactLocation Value="TargetPoint" />
+    <ImpactEffect value="FlameLobberCPLU" />
+    <AmmoUnit value="FlameLobberMissileUnitLU" />
+    <Movers Link="MissileDefault" IfRangeLTE="1" />
+    <Movers Link="CatapultMoverLU" IfRangeLTE="99" />
+  </CEffectLaunchMissile>
+  <CEffectEnumArea id="FlameLobberImpactSearch">
+    <EditorCategories value="" />
+    <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Invulnerable" />
+    <AreaArray Radius="1.5" Effect="FlameLobberDamageLU" />
+  </CEffectEnumArea>
+  <CEffectSet id="WaterLobberSet">
+    <EditorCategories value="" />
+    <EffectArray value="WaterLobberEnemySearch" />
+    <EffectArray value="WaterLobberImpactSearch3" />
+    <EffectArray value="WaterLobberFriendlySearch" />
+  </CEffectSet>
+  <CEffectApplyBehavior id="WaterLoberABLU2">
+    <ValidatorArray index="0" value="ErodingSandsABTargetFilters" />
+    <EditorCategories value="" />
+    <Behavior value="MysticWater" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="ScorchingSandsSet2">
+    <EditorCategories value="" />
+    <EffectArray value="FlameLobberDamageLU" />
+    <EffectArray value="BurningABLU" />
+    <EffectArray value="ErodingSandsAB2" />
+  </CEffectSet>
+  <CEffectEnumArea id="WaterAttunementSearchlu">
+    <EditorCategories value="" />
+    <SearchFilters value="Structure;Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="6" Effect="BlessingofWaterStructureABLU" />
+  </CEffectEnumArea>
+  <CEffectModifyUnit id="GlobeClearEnergyLU">
+    <EditorCategories value="Race:Terran" />
+    <VitalArray index="Energy">
+      <ChangeFraction value="-1" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectRemoveBehavior id="GlobeRemoveFireModeLU">
+    <EditorCategories value="Race:Terran" />
+    <BehaviorLink value="GlobeFireModeLU" />
+  </CEffectRemoveBehavior>
+  <CEffectRemoveBehavior id="GlobeRemoveWaterModeLU">
+    <EditorCategories value="Race:Terran" />
+    <BehaviorLink value="GlobeWaterModeLU" />
+  </CEffectRemoveBehavior>
+  <CEffectApplyBehavior id="GlobeApplyFireModeLU">
+    <EditorCategories value="Race:Terran" />
+    <Behavior value="GlobeFireModeLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="GlobeApplyWaterModeLU">
+    <EditorCategories value="Race:Terran" />
+    <Behavior value="GlobeWaterModeLU" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="GlobeAttuneFireSetLU">
+    <EditorCategories value="Race:Terran" />
+    <EffectArray value="GlobeRemoveFireModeLU" />
+    <EffectArray value="GlobeRemoveWaterModeLU" />
+    <EffectArray value="GlobeApplyFireModeLU" />
+    <EffectArray value="GlobeClearEnergyLU" />
+    <ValidatorArray value="LuxoriaGlobeCanManualAttuneFireValidator" index="0" />
+  </CEffectSet>
+  <CEffectSet id="GlobeAttuneWaterSetLU">
+    <EditorCategories value="Race:Terran" />
+    <EffectArray value="GlobeRemoveFireModeLU" />
+    <EffectArray value="GlobeRemoveWaterModeLU" />
+    <EffectArray value="GlobeApplyWaterModeLU" />
+    <EffectArray value="GlobeClearEnergyLU" />
+    <ValidatorArray value="LuxoriaGlobeCanManualAttuneWaterValidator" index="0" />
+  </CEffectSet>
+  <CEffectApplyBehavior id="BrazierApplyGlobeNearBrazierLU">
+    <EditorCategories value="Race:Terran" />
+    <Behavior value="GlobeNearBrazierLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="MysticWellApplyGlobeNearMysticWellLU">
+    <EditorCategories value="Race:Terran" />
+    <Behavior value="GlobeNearMysticWellLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="SearingSandsAB">
+    <EditorCategories value="" />
+    <Behavior value="FlameLobberBurningLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="KineticFeedbackABLU">
+    <ValidatorArray index="0" value="ErodingSandsABTargetFilters" />
+    <EditorCategories value="" />
+    <WhichUnit Value="Caster" />
+    <Behavior value="KineticFeedbackLU" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="MysticWellAuraSet">
+    <EditorCategories value="" />
+    <EffectArray value="MysticWellApplyGlobeNearMysticWellLU" />
+    <EffectArray value="BlessingofWaterABLU" />
+  </CEffectSet>
+  <CEffectSet id="SerpentBrazierAuraSet">
+    <EditorCategories value="" />
+    <EffectArray value="BrazierApplyGlobeNearBrazierLU" />
+    <EffectArray value="BlessingofFireABLU" />
+  </CEffectSet>
+  <CEffectLaunchMissile id="ScorchingSandLaunchLU">
+    <EditorCategories value="Race:Protoss" />
+    <ImpactEffect value="ScorchingSandsSet" />
+    <AmmoUnit value="ScorchingSandMissileUnit" />
+    <Movers Link="MissileDefault" IfRangeLTE="1" />
+    <Movers Link="ArbiterMPWeaponMissile" IfRangeLTE="4" />
+  </CEffectLaunchMissile>
+  <CEffectDamage id="ScorchingSandDamagelu" parent="DU_WEAP">
+    <EditorCategories value="Race:Protoss" />
+    <ArmorReduction value="0" />
+    <Visibility value="Visible" />
+    <Kind value="Ranged" />
+    <Amount value="7" />
+  </CEffectDamage>
+  <CEffectSet id="ScorchingSandsSet">
+    <EditorCategories value="" />
+    <EffectArray value="ScorchingSandDamagelu" />
+    <EffectArray value="KineticFeedbackABLU" />
+    <EffectArray value="SearingSandsAB" />
+  </CEffectSet>
+  <CEffectDamage id="SwordDamageLU" parent="DU_WEAP">
+    <EditorCategories value="Race:Zerg" />
+    <Amount value="8" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="ShieldwallABLU">
+    <EditorCategories value="" />
+    <Behavior value="ArcaneSigilsLU" />
+  </CEffectApplyBehavior>
+  <CEffectEnumArea id="ShieldwallSearch">
+    <EditorCategories value="" />
+    <SearchFilters value="Ground;Ally,Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="2" Effect="ShieldwallABLU" />
+  </CEffectEnumArea>
+  <CEffectDamage id="SunstoneBastionDamage">
+    <EditorCategories value="Race:Protoss" />
+    <ResponseFlags index="Acquire" value="1" />
+    <ResponseFlags index="Flee" value="1" />
+    <AttributeBonus index="Armored" value="30" />
+    <ArmorReduction value="1" />
+    <Flags index="Notification" value="1" />
+    <Kind value="Ranged" />
+    <Amount value="20" />
+    <SearchFlags index="CallForHelp" value="1" />
+  </CEffectDamage>
+  <CEffectDamage id="SerpentCoreDamage" parent="DU_WEAP">
+    <EditorCategories value="Race:Terran" />
+    <Kind value="Ranged" />
+    <KindSplash value="Splash" />
+    <Amount value="40" />
+    <Death value="Fire" />
+    <AreaArray Radius="0.5" Fraction="1" />
+    <AreaArray Radius="0.8" Fraction="0.75" />
+    <AreaArray Radius="1.25" Fraction="0.375" />
+    <ExcludeArray Value="Outer" />
+    <ExcludeArray Value="Target" />
+    <SearchFilters value="Ground;Self,Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <SearchFlags index="OffsetByUnitRadius" value="0" />
+  </CEffectDamage>
+  <CEffectDamage id="Spines2" parent="DU_WEAP">
+    <EditorCategories value="Race:Zerg" />
+    <Amount value="5" />
+  </CEffectDamage>
+  <CEffectEnumArea id="BrazierGrantGlobePowerSearchLU">
+    <EditorCategories value="Race:Terran" />
+    <AreaArray Radius="6" Effect="BrazierPeriodicSet" />
+    <SearchFilters value="-;Neutral,Enemy,Missile,Stasis,Dead" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="MysticWellGrantGlobePowerSearchLU">
+    <EditorCategories value="Race:Terran" />
+    <AreaArray Radius="6" Effect="MysticWellPeriodicSet" />
+    <SearchFilters value="-;Neutral,Enemy,Missile,Stasis,Dead" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="LuxoriaSandstormAITargetSearchLU">
+    <EditorCategories value="Race:Luxoria,AbilityorEffectType:Units" />
+    <SearchFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="3.5" Effect="SandstormApplyStackLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="LuxoriaSandfallAITargetSearchLU">
+    <EditorCategories value="Race:Luxoria,AbilityorEffectType:Units" />
+    <SearchFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="1.5" Effect="SandfallDamageLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="LuxoriaPhoenixDuskAITargetSearchLU">
+    <EditorCategories value="Race:Luxoria,AbilityorEffectType:Units" />
+    <SearchFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="2" Effect="PhoenixDawnExplosionDamageLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectApplyBehavior id="DuneMawStickySnareReserveApplyLU">
+    <WhichUnit Value="Target" />
+    <Behavior value="DuneMawStickySnareReservedLU" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="DuneMawStickySnareReserveRemoveLU">
+    <WhichUnit Value="Target" />
+    <BehaviorLink value="DuneMawStickySnareReservedLU" />
+  </CEffectRemoveBehavior>
+  <CEffectDamage id="LuxoriaSolarDecreeDamage">
+    <Kind value="Spell" />
+    <Amount value="90" />
+    <ArmorReduction value="0" />
+    <Flags index="Notification" value="1" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="LuxoriaSolarDecreeBlessingAB">
+    <Behavior value="LuxoriaSolarDecreeBlessing" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaOasisManifestationBlessingAB">
+    <Behavior value="LuxoriaOasisManifestationBlessing" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaOasisManifestationSlowAB">
+    <Behavior value="LuxoriaOasisManifestationSlow" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaGrandConfluenceCombatAB">
+    <Behavior value="LuxoriaGrandConfluenceCombatBonus" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaGrandConfluenceGlobeAB">
+    <Behavior value="LuxoriaGrandConfluenceGlobeLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaGrandConfluenceTowerAB">
+    <Behavior value="LuxoriaGrandConfluenceTowerLU" />
+  </CEffectApplyBehavior>
+  <CEffectEnumArea id="LuxoriaSolarDecreeAlliedSearch">
+    <ImpactLocation Value="TargetPoint" />
+    <SearchFilters value="-;Neutral,Enemy,Structure,Missile,Dead,Invulnerable" />
+    <AreaArray Radius="6" Effect="SunsBlessingABLU" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="LuxoriaSolarDecreeEnemySearch">
+    <ImpactLocation Value="TargetPoint" />
+    <SearchFilters value="-;Player,Ally,Neutral,Missile,Dead,Invulnerable" />
+    <AreaArray Radius="6" Effect="LuxoriaSolarDecreeBurningPrestigeSwitch" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="LuxoriaOasisManifestationAlliedSearch">
+    <ImpactLocation Value="TargetPoint" />
+    <SearchFilters value="-;Neutral,Enemy,Missile,Dead,Invulnerable" />
+    <AreaArray Radius="6" Effect="OasisBlessingABLU" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="LuxoriaOasisManifestationEnemySearch">
+    <ImpactLocation Value="TargetPoint" />
+    <SearchFilters value="-;Player,Ally,Neutral,Structure,Missile,Dead,Invulnerable" />
+    <AreaArray Radius="6" Effect="TowerOasisSlowChargedApplyLU" />
+  </CEffectEnumArea>
+  <CEffectSet id="LuxoriaSolarDecreePulse">
+    <EffectArray value="LuxoriaSolarDecreeAlliedSearch" />
+    <EffectArray value="LuxoriaSolarDecreeEnemySearch" />
+    <TargetLocationType value="Point" />
+  </CEffectSet>
+  <CEffectSet id="LuxoriaOasisManifestationPulse">
+    <EffectArray value="LuxoriaOasisManifestationAlliedSearch" />
+    <EffectArray value="LuxoriaOasisManifestationEnemySearch" />
+    <TargetLocationType value="Point" />
+  </CEffectSet>
+  <CEffectCreatePersistent id="LuxoriaSolarDecreePersistent">
+    <WhichLocation Value="TargetPoint" />
+    <InitialEffect value="LuxoriaSolarDecreePulse" />
+    <PeriodCount value="19" />
+    <PeriodicPeriodArray value="1" />
+    <PeriodicEffectArray value="LuxoriaSolarDecreePulse" />
+  </CEffectCreatePersistent>
+  <CEffectCreatePersistent id="LuxoriaOasisManifestationPersistent">
+    <WhichLocation Value="TargetPoint" />
+    <InitialEffect value="LuxoriaOasisManifestationPulse" />
+    <PeriodCount value="19" />
+    <PeriodicPeriodArray value="1" />
+    <PeriodicEffectArray value="LuxoriaOasisManifestationPulse" />
+  </CEffectCreatePersistent>
+  <CEffectEnumArea id="LuxoriaGrandConfluenceCombatSearch">
+    <ImpactLocation Value="CasterUnit" />
+    <SearchFilters value="-;Ally,Neutral,Enemy,Structure,Worker,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="500" Effect="LuxoriaGrandConfluenceCombatAB" />
+  </CEffectEnumArea>
+  <CEffectSet id="LuxoriaGrandConfluenceGlobePulse">
+    <EffectArray value="FireAttunementSearchSet" />
+    <EffectArray value="WaterAttunementSearchSet" />
+    <EffectArray value="LuxoriaGrandConfluenceDualBlessingSearch" />
+    <EffectArray value="LuxoriaGrandConfluenceOasisStructureSearch" />
+  </CEffectSet>
+  <CEffectModifyUnit id="LuxoriaGrandConfluenceGlobeRefill">
+    <ImpactUnit Value="Target" />
+    <VitalArray index="Energy">
+      <ChangeFraction value="1" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectModifyUnit id="LuxoriaGrandConfluenceTowerRefill">
+    <ImpactUnit Value="Target" />
+    <VitalArray index="Energy">
+      <ChangeFraction value="1" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectSet id="LuxoriaGrandConfluenceGlobeSet">
+    <ValidatorArray value="LuxoriaTargetIsGlobeLU" />
+    <EffectArray value="LuxoriaGrandConfluenceGlobeAB" />
+    <EffectArray value="LuxoriaGrandConfluenceGlobeRefill" />
+  </CEffectSet>
+  <CEffectSet id="LuxoriaGrandConfluenceTowerSet">
+    <ValidatorArray value="LuxoriaTargetIsTowerLU" />
+    <EffectArray value="LuxoriaGrandConfluenceTowerAB" />
+    <EffectArray value="LuxoriaGrandConfluenceTowerRefill" />
+  </CEffectSet>
+  <CEffectEnumArea id="LuxoriaGrandConfluenceGlobeSearch">
+    <ImpactLocation Value="CasterUnit" />
+    <SearchFilters value="-;Ally,Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="500" Effect="LuxoriaGrandConfluenceGlobeSet" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="LuxoriaGrandConfluenceTowerSearch">
+    <ImpactLocation Value="CasterUnit" />
+    <SearchFilters value="-;Ally,Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="500" Effect="LuxoriaGrandConfluenceTowerSet" />
+  </CEffectEnumArea>
+  <CEffectSet id="LuxoriaGrandConfluenceInitialSet">
+    <EffectArray value="LuxoriaGrandConfluenceGlobeSearch" />
+    <EffectArray value="LuxoriaGrandConfluenceTowerSearch" />
+    <EffectArray value="LuxoriaGrandConfluenceKeepSearch" />
+    <EffectArray value="LuxoriaGrandConfluenceSupportSearch" />
+    <EffectArray value="LuxoriaGrandConfluenceCombatSearch" />
+  </CEffectSet>
+  <CEffectEnumArea id="LuxoriaDuneTempestSearch">
+    <ImpactLocation Value="TargetPoint" />
+    <SearchFilters value="-;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="12" Effect="LuxoriaDuneTempestDoubleStackSet" />
+    <SearchFlags index="ExtendByUnitRadius" value="0" />
+  </CEffectEnumArea>
+  <CEffectCreatePersistent id="LuxoriaDuneTempestPersistent">
+    <WhichLocation Value="TargetPoint" />
+    <InitialEffect value="LuxoriaDuneTempestSearch" />
+    <PeriodCount value="39" />
+    <PeriodicEffectArray value="LuxoriaDuneTempestSearch" />
+    <PeriodicPeriodArray value="0.5" />
+  </CEffectCreatePersistent>
+  <CEffectSet id="LuxoriaGrandConfluenceDualBlessingSet">
+    <EffectArray value="SunsBlessingABLU" />
+    <EffectArray value="OasisBlessingABLU" />
+  </CEffectSet>
+  <CEffectEnumArea id="LuxoriaGrandConfluenceDualBlessingSearch">
+    <ImpactLocation Value="CasterUnit" />
+    <SearchFilters value="-;Neutral,Enemy,Structure,Missile,Dead,Invulnerable" />
+    <AreaArray Radius="6" Effect="LuxoriaGrandConfluenceDualBlessingSet" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="LuxoriaGrandConfluenceOasisStructureSearch">
+    <ImpactLocation Value="CasterUnit" />
+    <SearchFilters value="Structure;Neutral,Enemy,Missile,Dead,Invulnerable" />
+    <AreaArray Radius="6" Effect="OasisBlessingABLU" />
+  </CEffectEnumArea>
+  <CEffectModifyUnit id="LuxoriaGrandConfluenceKeepRefill">
+    <ImpactUnit Value="Target" />
+    <VitalArray index="Energy">
+      <ChangeFraction value="1" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectApplyBehavior id="LuxoriaGrandConfluenceKeepAB">
+    <Behavior value="LuxoriaGrandConfluenceKeepLU" />
+  </CEffectApplyBehavior>
+  <CEffectSet id="LuxoriaGrandConfluenceKeepSet">
+    <ValidatorArray value="LuxoriaTargetIsKeepLU" />
+    <EffectArray value="LuxoriaGrandConfluenceKeepAB" />
+    <EffectArray value="LuxoriaGrandConfluenceKeepRefill" />
+  </CEffectSet>
+  <CEffectEnumArea id="LuxoriaGrandConfluenceKeepSearch">
+    <ImpactLocation Value="CasterUnit" />
+    <SearchFilters value="-;Ally,Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="500" Effect="LuxoriaGrandConfluenceKeepSet" />
+  </CEffectEnumArea>
+  <CEffectApplyBehavior id="LuxoriaGrandConfluenceSorcererAB">
+    <Behavior value="LuxoriaGrandConfluenceSorcererLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaGrandConfluenceAcolyteAB">
+    <ValidatorArray value="LuxoriaTargetIsAcolyteLU" />
+    <Behavior value="LuxoriaGrandConfluenceAcolyteLU" />
+  </CEffectApplyBehavior>
+  <CEffectEnumArea id="LuxoriaGrandConfluenceSupportSearch">
+    <ValidatorArray value="LuxoriaCommanderLevel11ActiveValidator" />
+    <ImpactLocation Value="CasterUnit" />
+    <SearchFilters value="-;Ally,Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="500" Effect="LuxoriaGrandConfluenceSorcererSet" />
+    <AreaArray Radius="500" Effect="LuxoriaGrandConfluenceAcolyteAB" />
+  </CEffectEnumArea>
+  <CEffectApplyBehavior id="LuxoriaApplySolarImprint1LU">
+    <Behavior value="LuxoriaSolarImprint1LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplySolarImprint2LU">
+    <Behavior value="LuxoriaSolarImprint2LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplySolarImprint3LU">
+    <Behavior value="LuxoriaSolarImprint3LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplySolarImprint4LU">
+    <Behavior value="LuxoriaSolarImprint4LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplySolarImprint5LU">
+    <Behavior value="LuxoriaSolarImprint5LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplyOasisImprint1LU">
+    <Behavior value="LuxoriaOasisImprint1LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplyOasisImprint2LU">
+    <Behavior value="LuxoriaOasisImprint2LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplyOasisImprint3LU">
+    <Behavior value="LuxoriaOasisImprint3LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplyOasisImprint4LU">
+    <Behavior value="LuxoriaOasisImprint4LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplyOasisImprint5LU">
+    <Behavior value="LuxoriaOasisImprint5LU" />
+  </CEffectApplyBehavior>
+  <CEffectSwitch id="LuxoriaMusterFireCountSwitch">
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE5" Effect="LuxoriaApplySolarImprint5LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE4" Effect="LuxoriaApplySolarImprint4LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE3" Effect="LuxoriaApplySolarImprint3LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE2" Effect="LuxoriaApplySolarImprint2LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE1" Effect="LuxoriaApplySolarImprint1LU" />
+  </CEffectSwitch>
+  <CEffectSwitch id="LuxoriaMusterWaterCountSwitch">
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE5" Effect="LuxoriaApplyOasisImprint5LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE4" Effect="LuxoriaApplyOasisImprint4LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE3" Effect="LuxoriaApplyOasisImprint3LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE2" Effect="LuxoriaApplyOasisImprint2LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE1" Effect="LuxoriaApplyOasisImprint1LU" />
+  </CEffectSwitch>
+  <CEffectSwitch id="LuxoriaAttunedMusterSwitch">
+    <CaseArray Validator="LuxoriaCasterKeepFireMode" Effect="LuxoriaMusterFirePrestigeSwitch" />
+    <CaseArray Validator="LuxoriaCasterKeepWaterMode" Effect="LuxoriaMusterWaterPrestigeSwitch" />
+  </CEffectSwitch>
+  <CEffectSet id="LuxoriaPerfectMusterSet">
+    <EffectArray value="LuxoriaMusterFirePrestigeSwitch" />
+    <EffectArray value="LuxoriaMusterWaterPrestigeSwitch" />
+  </CEffectSet>
+  <CEffectSwitch id="LuxoriaCommanderTrainingFinishSwitch">
+    <CaseArray Validator="LuxoriaPrestigeRitualActiveValidator" Effect="LuxoriaRitualConclaveNoMusterSet" />
+    <CaseArray Validator="LuxoriaCommanderLevel15ActiveValidator" Effect="LuxoriaPerfectMusterSet" />
+    <CaseArray Validator="LuxoriaCommanderLevel08ActiveValidator" Effect="LuxoriaAttunedMusterSwitch" />
+  </CEffectSwitch>
+  <CEffectSet id="LuxoriaSolarDecreeDoubleBurningSet">
+    <EffectArray value="BurningABLU" />
+    <EffectArray value="BurningABLU" />
+  </CEffectSet>
+  <CEffectSwitch id="LuxoriaSolarDecreeBurningPrestigeSwitch">
+    <CaseArray Validator="LuxoriaPrestigeSolarActiveValidator" Effect="LuxoriaSolarDecreeDoubleBurningSet" />
+    <CaseDefault value="BurningABLU" />
+  </CEffectSwitch>
+  <CEffectSet id="LuxoriaDuneTempestDoubleStackSet">
+    <EffectArray value="SandstormApplyStackLU" />
+    <EffectArray value="SandstormApplyStackLU" />
+    <EffectArray value="LuxoriaDuneTempestDamageLU" />
+  </CEffectSet>
+  <CEffectModifyUnit id="LuxoriaGrandConfluenceSorcererRefill">
+    <ImpactUnit Value="Target" />
+    <VitalArray index="Energy">
+      <ChangeFraction value="1" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectSet id="LuxoriaGrandConfluenceSorcererSet">
+    <ValidatorArray value="LuxoriaTargetIsAnySorcererLU" />
+    <EffectArray value="LuxoriaGrandConfluenceSorcererAB" />
+    <EffectArray value="LuxoriaGrandConfluenceSorcererRefill" />
+  </CEffectSet>
+  <CEffectDamage id="TowerSunspikeDamageAscendantLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Luxoria" />
+    <Visibility value="Visible" />
+    <Amount value="28" />
+    <Death value="Fire" />
+  </CEffectDamage>
+  <CEffectDamage id="TowerOasisDamageAscendantLU" parent="DU_WEAP_MISSILE">
+    <EditorCategories value="Race:Luxoria" />
+    <Visibility value="Visible" />
+    <Amount value="18" />
+  </CEffectDamage>
+  <CEffectSwitch id="LuxoriaCommanderTowerSunspikeTierSwitch">
+    <CaseArray Validator="LuxoriaAscendantTowerValidator" Effect="TowerSunspikeAscendantSetLU" />
+    <CaseDefault value="TowerSunspikeTierSwitchLU" />
+  </CEffectSwitch>
+  <CEffectSwitch id="LuxoriaCommanderTowerOasisTierSwitch">
+    <CaseArray Validator="LuxoriaAscendantTowerValidator" Effect="TowerOasisAscendantSetLU" />
+    <CaseDefault value="TowerOasisTierSwitchLU" />
+  </CEffectSwitch>
+  <CEffectApplyBehavior id="LuxoriaKeepSaturationApply">
+    <WhichUnit Value="Caster" />
+    <Behavior value="LuxoriaKeepSaturationLU" />
+    <ValidatorArray value="LuxoriaKeepSaturationValidator" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplySolarImprint6LU">
+    <Behavior value="LuxoriaSolarImprint6LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplyOasisImprint6LU">
+    <Behavior value="LuxoriaOasisImprint6LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplySolarImprint7LU">
+    <Behavior value="LuxoriaSolarImprint7LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplyOasisImprint7LU">
+    <Behavior value="LuxoriaOasisImprint7LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplySolarImprint8LU">
+    <Behavior value="LuxoriaSolarImprint8LU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="LuxoriaApplyOasisImprint8LU">
+    <Behavior value="LuxoriaOasisImprint8LU" />
+  </CEffectApplyBehavior>
+  <CEffectSwitch id="LuxoriaMusterFireCountSwitchP3">
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE8" Effect="LuxoriaApplySolarImprint8LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE7" Effect="LuxoriaApplySolarImprint7LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE6" Effect="LuxoriaApplySolarImprint6LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE5" Effect="LuxoriaApplySolarImprint5LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE4" Effect="LuxoriaApplySolarImprint4LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE3" Effect="LuxoriaApplySolarImprint3LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE2" Effect="LuxoriaApplySolarImprint2LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE1" Effect="LuxoriaApplySolarImprint1LU" />
+  </CEffectSwitch>
+  <CEffectSwitch id="LuxoriaMusterWaterCountSwitchP3">
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE8" Effect="LuxoriaApplyOasisImprint8LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE7" Effect="LuxoriaApplyOasisImprint7LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE6" Effect="LuxoriaApplyOasisImprint6LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE5" Effect="LuxoriaApplyOasisImprint5LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE4" Effect="LuxoriaApplyOasisImprint4LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE3" Effect="LuxoriaApplyOasisImprint3LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE2" Effect="LuxoriaApplyOasisImprint2LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE1" Effect="LuxoriaApplyOasisImprint1LU" />
+  </CEffectSwitch>
+  <CEffectSwitch id="LuxoriaSolarHegemonMusterFireCountSwitch">
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE3" Effect="LuxoriaApplySolarImprint5LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE2" Effect="LuxoriaApplySolarImprint4LU" />
+    <CaseArray Validator="LuxoriaCasterFireGlobesGE1" Effect="LuxoriaApplySolarImprint2LU" />
+  </CEffectSwitch>
+  <CEffectSwitch id="LuxoriaMusterFirePrestigeSwitch">
+    <CaseArray Validator="LuxoriaPrestigeLivingNetworkActiveValidator" Effect="LuxoriaMusterFireCountSwitchP3" />
+    <CaseArray Validator="LuxoriaPrestigeSolarActiveValidator" Effect="LuxoriaSolarHegemonMusterFireCountSwitch" />
+    <CaseDefault value="LuxoriaMusterFireCountSwitch" />
+  </CEffectSwitch>
+  <CEffectSwitch id="LuxoriaMusterWaterPrestigeSwitch">
+    <CaseArray Validator="LuxoriaPrestigeLivingNetworkActiveValidator" Effect="LuxoriaMusterWaterCountSwitchP3" />
+    <CaseArray Validator="LuxoriaPrestigeOasisActiveValidator" Effect="LuxoriaOasisHierophantMusterWaterCountSwitch" />
+    <CaseDefault value="LuxoriaMusterWaterCountSwitch" />
+  </CEffectSwitch>
+  <CEffectSet id="LuxoriaRitualConclaveNoMusterSet" />
+  <CEffectEnumArea id="LuxoriaRitualConclaveRitesBaseSearch">
+    <ImpactLocation Value="TargetUnit" />
+    <SearchFilters value="-;Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="3" Effect="PreservingRitesBaseABLU" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="LuxoriaRitualConclaveRitesImmortalSearch">
+    <ImpactLocation Value="TargetUnit" />
+    <SearchFilters value="-;Neutral,Enemy,Missile,Dead" />
+    <AreaArray Radius="3" Effect="PreservingRitesImmortalABLU" />
+  </CEffectEnumArea>
+  <CEffectSwitch id="LuxoriaRitualConclaveRitesUpgradeSwitch">
+    <CaseArray Validator="HasImmortalizationRitesLU" Effect="LuxoriaRitualConclaveRitesImmortalSearch" />
+    <CaseDefault value="LuxoriaRitualConclaveRitesBaseSearch" />
+  </CEffectSwitch>
+  <CEffectSwitch id="LuxoriaPreservingRitesPrestigeSwitch">
+    <CaseArray Validator="LuxoriaPrestigeRitualActiveValidator" Effect="LuxoriaRitualConclaveRitesUpgradeSwitch" />
+    <CaseDefault value="PreservingRitesABLU" />
+  </CEffectSwitch>
+  <CEffectEnumArea id="LuxoriaLivingNetworkFireBlessingSearch">
+    <ValidatorArray value="LuxoriaLivingNetworkFireAuraValidator" />
+    <ImpactLocation Value="CasterUnit" />
+    <SearchFilters value="-;Neutral,Enemy,Structure,Missile,Dead,Invulnerable" />
+    <AreaArray Radius="6" Effect="SunsBlessingABLU" />
+  </CEffectEnumArea>
+  <CEffectEnumArea id="LuxoriaLivingNetworkWaterBlessingSearch">
+    <ValidatorArray value="LuxoriaLivingNetworkWaterAuraValidator" />
+    <ImpactLocation Value="CasterUnit" />
+    <SearchFilters value="-;Neutral,Enemy,Missile,Dead,Invulnerable" />
+    <AreaArray Radius="6" Effect="OasisBlessingABLU" />
+  </CEffectEnumArea>
+  <CEffectSet id="LuxoriaLivingNetworkAuraSet">
+    <EffectArray value="LuxoriaLivingNetworkFireBlessingSearch" />
+    <EffectArray value="LuxoriaLivingNetworkWaterBlessingSearch" />
+  </CEffectSet>
+  <CEffectModifyUnit id="LuxoriaKeepSaturationDrain">
+    <ImpactUnit Value="Caster" />
+    <ValidatorArray value="LuxoriaKeepSaturationValidator" />
+    <VitalArray index="Energy">
+      <Change value="-10" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectSet id="LuxoriaKeepFireWeaponSaturationSet">
+    <EffectArray value="KeepFireLobberLMLU" />
+    <EffectArray value="LuxoriaKeepSaturationDrain" />
+  </CEffectSet>
+  <CEffectSet id="LuxoriaKeepWaterWeaponSaturationSet">
+    <EffectArray value="KeepWaterLobberLMLU" />
+    <EffectArray value="LuxoriaKeepSaturationDrain" />
+  </CEffectSet>
+  <CEffectSwitch id="LuxoriaOasisHierophantMusterWaterCountSwitch">
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE3" Effect="LuxoriaApplyOasisImprint5LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE2" Effect="LuxoriaApplyOasisImprint4LU" />
+    <CaseArray Validator="LuxoriaCasterWaterGlobesGE1" Effect="LuxoriaApplyOasisImprint2LU" />
+  </CEffectSwitch>
+  <CEffectApplyBehavior id="TombshellPowerballStunApplyLU">
+    <Behavior value="TombshellPowerballStunLU" />
+    <ValidatorArray value="NotStructure" />
+  </CEffectApplyBehavior>
+  <CEffectEnumArea id="LuxoriaSolarArrivalSearchLU">
+    <ImpactLocation Value="TargetPoint" />
+    <SearchFilters value="-;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="6" Effect="LuxoriaSolarDecreeDamage" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectSet id="LuxoriaSolarArrivalSetLU">
+    <EffectArray value="LuxoriaSolarArrivalSearchLU" />
+    <EffectArray value="LuxoriaSolarDecreePersistent" />
+    <TargetLocationType value="Point" />
+  </CEffectSet>
+  <CEffectModifyUnit id="LuxoriaOasisArrivalHealLU">
+    <ImpactUnit Value="Target" />
+    <VitalArray index="Life">
+      <Change value="60" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectEnumArea id="LuxoriaOasisArrivalSearchLU">
+    <ImpactLocation Value="TargetPoint" />
+    <SearchFilters value="-;Neutral,Enemy,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="6" Effect="LuxoriaOasisArrivalHealLU" />
+    <SearchFlags index="ExtendByUnitRadius" value="1" />
+  </CEffectEnumArea>
+  <CEffectSet id="LuxoriaOasisArrivalSetLU">
+    <EffectArray value="LuxoriaOasisArrivalSearchLU" />
+    <EffectArray value="LuxoriaOasisManifestationPersistent" />
+    <TargetLocationType value="Point" />
+  </CEffectSet>
+  <CEffectDamage id="LuxoriaDuneTempestDamageLU">
+    <Kind value="Spell" />
+    <Amount value="4" />
+    <ArmorReduction value="0" />
+    <Flags index="Notification" value="1" />
+  </CEffectDamage>
+  <CEffectApplyBehavior id="SunforgedStoneGuardApplyLU">
+    <Behavior value="SunforgedStoneGuardBuffLU" />
+    <WhichUnit Value="Caster" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="SolarBenedictionApplyLU">
+    <Behavior value="SolarBenedictionBuffLU" />
+  </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="SobekRiverChillApplyLU">
+    <Behavior value="SobekRiverChillBuffLU" />
+  </CEffectApplyBehavior>
+  <CEffectModifyUnit id="SobekHealingWatersHealLU">
+    <ImpactUnit Value="Target" />
+    <VitalArray index="Life">
+      <Change value="60" />
+    </VitalArray>
+  </CEffectModifyUnit>
+  <CEffectEnumArea id="SobekHealingWatersSearchLU">
+    <ImpactLocation Value="TargetPoint" />
+    <SearchFilters value="-;Neutral,Enemy,Structure,Worker,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AreaArray Radius="3" Effect="SobekHealingWatersHealLU" />
+  </CEffectEnumArea>
+  <CEffectDamage id="SunforgedUshabtiDamageLU" parent="DU_WEAP_MISSILE">
+    <Amount value="30" />
+  </CEffectDamage>
+  <CEffectDamage id="SolarHierophantDamageLU" parent="DU_WEAP_MISSILE">
+    <Amount value="24" />
+  </CEffectDamage>
+  <CEffectLaunchMissile id="SolarHierophantLaunchLU">
+    <AmmoUnit value="SolarHierophantMissileLU" />
+    <ImpactEffect value="SolarHierophantDamageLU" />
+  </CEffectLaunchMissile>
+  <CEffectDamage id="SobekTempleGuardDamageLU" parent="DU_WEAP_MISSILE">
+    <Amount value="36" />
+  </CEffectDamage>
+  <CEffectDamage id="SobekRiverOracleDamageLU" parent="DU_WEAP_MISSILE">
+    <Amount value="20" />
+  </CEffectDamage>
+  <CEffectLaunchMissile id="SobekRiverOracleLaunchLU">
+    <AmmoUnit value="SobekRiverOracleMissileLU" />
+    <ImpactEffect value="SobekRiverOracleImpactLU" />
+  </CEffectLaunchMissile>
+  <CEffectSet id="SobekRiverOracleImpactLU">
+    <EffectArray value="SobekRiverOracleDamageLU" />
+    <EffectArray value="SobekRiverChillApplyLU" />
+  </CEffectSet>
+  <CEffectDamage id="SobekNileCrocodileDamageLU" parent="DU_WEAP_MISSILE">
+    <Amount value="18" />
+  </CEffectDamage>
+  <CEffectDamage id="SobekPetsuchosDamageLU" parent="DU_WEAP_MISSILE">
+    <Amount value="45" />
+  </CEffectDamage>
+  <CEffectLaunchMissile id="SobekPetsuchosLaunchLU">
+    <AmmoUnit value="SobekPetsuchosMissileLU" />
+    <ImpactEffect value="SobekPetsuchosDamageLU" />
+  </CEffectLaunchMissile>
+  <CEffectDamage id="SobekPetsuchosAscendantDamageLU" parent="DU_WEAP_MISSILE">
+    <Amount value="60" />
+  </CEffectDamage>
+  <CEffectLaunchMissile id="SobekPetsuchosAscendantLaunchLU">
+    <AmmoUnit value="SobekPetsuchosAscendantMissileLU" />
+    <ImpactEffect value="SobekPetsuchosAscendantDamageLU" />
+  </CEffectLaunchMissile>
+  <CEffectDamage id="SobekMarshCrocodileDamageLU" parent="DU_WEAP_MISSILE">
+    <Amount value="28" />
+  </CEffectDamage>
+  <CEffectDamage id="SobekScaledSentinelDamageLU" parent="DU_WEAP_MISSILE">
+    <Amount value="24" />
+  </CEffectDamage>
+</Catalog>

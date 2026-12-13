@@ -12,10 +12,10 @@ export const cncExtraInputs = [
 // Asset archives of the CNC build. Each lists the source asset mods (folder names, case-insensitive);
 // `member` splits one source between archives. Files without a reference in the chain are left out.
 export const cncAssetGroups = [
-  { name: 'CNC-AllRaces-Assets', layers: ['Dragons-Assets', 'Hybrids-Assets', 'Scion-Assets', 'Synoid-Assets', 'UED-Assets', 'UPL-Assets'] },
-  { name: 'CNC-ThaBombs-Assets', layers: ['Luxoria-Assets', 'TalDarim-Assets', 'Umojan-Assets'] },
-  { name: 'CNC-BroodWar-TerranZerg-Assets', layers: ['scevo-assets-terran', 'scevo-assets-zerg'] },
-  { name: 'CNC-BroodWar-Protoss-Assets', layers: ['scevo-assets-protoss', 'scevo-assets', 'scevo-assets-localized'] },
+  { name: 'CNC-AllRaces-Assets', pvp: true, layers: ['Dragons-Assets', 'Hybrids-Assets', 'Scion-Assets', 'Synoid-Assets', 'UED-Assets', 'UPL-Assets'] },
+  { name: 'CNC-ThaBombs-Assets', pvp: true, layers: ['Luxoria-Assets', 'TalDarim-Assets', 'Umojan-Assets'] },
+  { name: 'CNC-BroodWar-TerranZerg-Assets', pvp: true, layers: ['scevo-assets-terran', 'scevo-assets-zerg'] },
+  { name: 'CNC-BroodWar-Protoss-Assets', pvp: true, layers: ['scevo-assets-protoss', 'scevo-assets', 'scevo-assets-localized'] },
   { name: 'CNC-Tiberium-Assets', layers: ['tib-assets', 'tib-sounds'] },
   { name: 'CNC-RedAlert-Assets', layers: ['red-assets'] },
   { name: 'CNC-Music', layers: ['cnc-music'] },

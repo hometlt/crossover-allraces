@@ -1,0 +1,906 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CBehaviorBuff id="ALLRACE2UEDCloakingDroneTimeTracker">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="30"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmAttackCitadelAbility">
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-shieldrecharge.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Neutral" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <Duration value="5"/>
+        <Modification AttackSpeedMultiplier="2" WeaponRange="3">
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <BehaviorCategoriesDisable index="Stun" value="1"/>
+            <BehaviorCategoriesDisable index="Passive" value="1"/>
+            <BehaviorLinkDisableArray value="TitanWeapon"/>
+        </Modification>
+        <BehaviorCategories index="User9" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmHonograundPrioritetAttackAbility">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zerg-yagdra-aoe.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="3"/>
+        <MaxStackCount value="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmStrikeFighterStartUnit">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-terran-nova-specialordance.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Modification>
+            <WeaponEnableArray value="BacklashRockets2"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDAlgoritmMorphAcelerationTrain">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zeratul-darkarchon-maelstrom.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Neutral" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <DisplayShield index="Self" value="1"/>
+        <DisplayShield index="Ally" value="1"/>
+        <DisplayShield index="Neutral" value="1"/>
+        <DisplayShield index="Enemy" value="1"/>
+        <BuffFlags index="Countdown" value="0"/>
+        <Duration value="21"/>
+        <ExpireEffect value="ApplyAlgoritmAcelerationTrain"/>
+        <Modification>
+            <AbilClassDisableArray index="CAbilTrain" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDAlgoritmConstAccelerationTrain">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zeratul-darkarchon-maelstrom.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Neutral" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <DisplayShield index="Self" value="1"/>
+        <DisplayShield index="Ally" value="1"/>
+        <DisplayShield index="Neutral" value="1"/>
+        <DisplayShield index="Enemy" value="1"/>
+        <BuffFlags index="Countdown" value="0"/>
+        <Modification>
+            <LifeArmorBonus value="1"/>
+            <VitalMaxArray index="Life" value="300"/>
+            <RateMultiplierArray index="Queueable" value="1.4"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmRedaktorStrikeTrooper">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Requirements value="LearnSpareRifleBatteries"/>
+        <Modification>
+            <WeaponDisableArray value="HighPoweredShot"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmPenemundeOutAttack">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="0.5"/>
+        <Modification>
+            <AbilClassDisableArray index="CAbilAttack" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmNapoleonDefense">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-stetmann-zerglinghardenedshield.dds"/>
+        <BehaviorCategories index="User11" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="20"/>
+        <Modification>
+            <VitalMaxArray index="Shields" value="75"/>
+            <VitalRegenArray index="Shields" value="6"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmOutAttackCitadelAbility">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-shieldrecharge.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="3"/>
+        <Modification>
+            <StateFlags index="Passive" value="1"/>
+            <StateFlags index="SuppressAttack" value="1"/>
+            <StateFlags index="SuppressCombat" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmChargeNapoleon">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\UED\UEDSpeedProjectile.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <MaxStackCount value="3"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmChargeSummatorNapoleon2">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\UED\UEDSpeedProjectile.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Period value="10"/>
+        <PeriodicEffect value="ApplyAlgoritmChargeNapoleon"/>
+        <Requirements value="UEDUseLearnSpeedProjectile"/>
+        <DamageResponse Handled="ApplyAlgoritmChargeStopNapoleon" Location="Attacker">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmChargeSummatorNapoleon22">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\UED\UEDSpeedProjectile.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="5"/>
+        <Modification>
+            <BehaviorLinkDisableArray value="AlgoritmChargeSummatorNapoleon2"/>
+        </Modification>
+        <InitialEffect value="MinusChargeNapoleon"/>
+        <RefreshEffect value="MinusChargeNapoleon"/>
+        <DamageResponse Handled="ApplyAlgoritmChargeStopNapoleon" Location="Attacker">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmCloakingDroneUEDBegin">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="1.8"/>
+        <Period value="1.7"/>
+        <PeriodCount value="1"/>
+        <PeriodicEffect value="ApplyAlgoritmInvisUED"/>
+        <Modification MoveSpeedBonus="0.6015" AccelerationBonus="0.5">
+            <StateFlags index="Cloak" value="1"/>
+            <AbilClassDisableArray index="CAbilAttack" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmMarkerForPenemunde">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="0.5"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmPenemundeSpalshMos">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmRadarCrimsonEye" parent="Detector">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-status-radar.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="CanSpendEnergy"/>
+        <RemoveValidatorArray value="hasEnergy"/>
+        <Modification Radar="21" RadarFilters="-;Neutral,RawResource,HarvestableResource,Missile,Buried,Cloaked,Dead,Hidden">
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <DamageTakenFraction index="Melee" value="2"/>
+            <DamageTakenFraction index="Ranged" value="2"/>
+            <DamageTakenFraction index="Splash" value="2"/>
+            <DamageTakenFraction index="NoProc" value="2"/>
+            <VitalRegenArray index="Energy" value="-0.8476"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmHightRegeneraishonHealf">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-kerrigan-vespeneefficiency.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="0.7"/>
+        <Modification>
+            <VitalRegenArray index="Life" value="5.1992"/>
+        </Modification>
+        <BehaviorCategories index="User13" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmHightRegeneraishonEnergy">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-kerrigan-vespeneefficiency.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="0.7"/>
+        <Modification>
+            <VitalRegenArray index="Energy" value="1.1484"/>
+        </Modification>
+        <BehaviorCategories index="User13" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmBonusNapoleon">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\UED\UEDSpeedProjectile.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <DisableValidatorArray value="ValidateHaveChargeNapoleon"/>
+        <Modification AttackSpeedMultiplier="1.5"/>
+        <Requirements value="UEDUseLearnSpeedProjectile"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmOtklTowerMining">
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-techupgrade-terran-cloakdistortionfield.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Modification>
+            <LifeArmorBonus value="5"/>
+            <BehaviorLinkDisableArray value="AlgoritmIrradiationFieldBeatan"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmDamageOnBuildeng">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-walloffire.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Requirements value="UsePhoshoricFire"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmStrikeFighterGroundAttack">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-terran-nova-specialordance.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Period value="1.7"/>
+        <PeriodCount value="1"/>
+        <PeriodicEffect value="UEDCancelStrikeFighterAirAttack"/>
+        <Modification>
+            <WeaponEnableArray value="BacklashRockets2"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmStrikeFighterAirAttack">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-terran-nova-specialordance.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Period value="1.7"/>
+        <PeriodCount value="1"/>
+        <PeriodicEffect value="SetUEDCancelAlgoritmStrickeFighter"/>
+        <Modification>
+            <WeaponEnableArray value="LanzerTorpedoes2"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmStrikeFighterSpeed" parent="Detector">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-terran-nova-specialordance.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Modification MoveSpeedBonus="1.75" AccelerationBonus="1.75"/>
+        <Duration value="6"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmStrikeGrenadeDouble">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-tychus-tychus-shreddergrenade.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <RemoveValidatorArray value="ValidateNotUltralisk"/>
+        <Duration value="8.4"/>
+        <BehaviorCategories index="Stun" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmVoskreshenie2Times">
+        <Alignment value="Positive"/>
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-dehaka-healing.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="ValidateNoDie"/>
+        <Duration value="14"/>
+        <Modification>
+            <VitalRegenArray index="Life" value="2.1796"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BeathaniumInfusionField2">
+        <InfoIcon value="Assets\Textures\btn-upgrade-swann-regenerativebiosteel.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <BuffFlags index="RefreshStack" value="1"/>
+        <Duration value="0.6"/>
+        <Period value="0.5"/>
+        <Modification>
+            <VitalRegenArray index="Life" value="0.1992"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BurrowChargeMPKnockback2">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="0.8"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BurrowChargingUED">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Modification MoveSpeedBonus="3.5">
+            <ModifyFlags index="OrdersUninterruptible" value="1"/>
+            <StateFlags index="Bury" value="1"/>
+            <StateFlags index="Cloak" value="1"/>
+            <WeaponDisableArray value="KaiserBlades"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BurrowChargingRevD2">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Modification MoveSpeedBonus="5.0468">
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="DisableWeapons" value="1"/>
+            <ModifyFlags index="OrdersUninterruptible" value="1"/>
+            <StateFlags index="Bury" value="1"/>
+            <StateFlags index="Cloak" value="1"/>
+            <StateFlags index="SuppressCollision" value="1"/>
+            <WeaponDisableArray value="KaiserBlades"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CarryHarvestableVespeneGeyserGasUED">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmCloakingDroneUED">
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <Duration value="170"/>
+        <InitialEffect value="ApplyAlgoritmInvisPassivityUED"/>
+        <Modification MoveSpeedBonus="0.6015" AccelerationBonus="0.5">
+            <StateFlags index="Cloak" value="1"/>
+        </Modification>
+        <DamageResponse Handled="CancelDronCloackedUED" Location="Attacker">
+            <Chance value="1"/>
+        </DamageResponse>
+        <BehaviorCategories index="Cloak" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmCloakingDroneUEDPassivity">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ValidateCloackDronAttackBan"/>
+        <RemoveValidatorArray value="ValidateHaveDronInvisTargetUED"/>
+        <Modification>
+            <StateFlags index="Passive" value="1"/>
+            <StateFlags index="SuppressAttack" value="1"/>
+            <StateFlags index="SuppressCombat" value="1"/>
+        </Modification>
+        <BehaviorCategories index="Passive" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CrimsonEyeRadar">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-status-radar.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Structures"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification Radar="16" RadarFilters="-;Neutral,RawResource,HarvestableResource,Missile,Destructible,Buried,Cloaked"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmDetectorCrimsonEye" parent="Detector">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-status-detector.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="17"/>
+        <Modification SightBonus="3" Detect="10" DetectBonus="3"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Detector1122" parent="Detector">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-status-detector.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Requirements value="TrebovanieDopBattary"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BeaconrAlgoritmBoost">
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-orbitaldrop.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="13"/>
+        <Modification MoveSpeedMultiplier="1.5" AccelerationMultiplier="4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmGarmrPeriodAttack">
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-kerrigan-wildmutation.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <MaxStackCount value="3"/>
+        <Duration value="7.1"/>
+        <Period value="0.35"/>
+        <PeriodCount value="20"/>
+        <PeriodicEffect value="ExplodingGarmrSlow"/>
+        <Modification MoveSpeedMultiplier="0.7"/>
+        <RemoveValidatorArray value="ValidateNotUltralisk"/>
+        <BehaviorCategories index="Stun" value="1"/>
+        <BehaviorCategories index="User15" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DrakkarAlgoritmForComrades">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-detectionconedebuff.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <DisableValidatorArray value="NotHiddenSelfDrakkar"/>
+        <RemoveValidatorArray value="ValidateUnitInDrakkar"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DrakkarAlgoritmUnit">
+        <InfoIcon value="Assets\Textures\btn-ability-terran-detectionconedebuff.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Modification>
+            <AbilLinkDisableArray value="LazarusDeviceAoE"/>
+            <WeaponEnableArray value="DrakkarLSC330GaussCarabine2"/>
+            <WeaponEnableArray value="DrakkarType769BattleRifle22"/>
+            <WeaponEnableArray value="DrakkarMCHL4GrenadeLauncher2"/>
+            <WeaponEnableArray value="DrakkarStrikeTrooperRifle"/>
+            <WeaponDisableArray value="LSC330GaussCarabine"/>
+            <WeaponDisableArray value="MCHL4GrenadeLauncher"/>
+            <WeaponDisableArray value="Type769BattleRifle2"/>
+            <WeaponDisableArray value="StrikeTrooperRifle"/>
+            <WeaponDisableArray value="HighPoweredShot"/>
+            <WeaponDisableArray value="CombustiveGob"/>
+        </Modification>
+        <FinalEffect value="KillUnitDrakkar"/>
+        <InitialEffect value="ApplyAlgoritmMarkerForComrade"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DrakkarAlgoritmSlowing">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-detectionconedebuff.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <MaxStackCount value="4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DrakkarAlgoritmOtklAttack">
+        <InfoIcon value="Assets\Textures\btn-ability-terran-detectionconedebuff.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <DisableValidatorArray value="ValidateOtklGunInDrakkar"/>
+        <RemoveValidatorArray value="ValidateUnitInDrakkar"/>
+        <Modification>
+            <ModifyFlags index="DisableWeapons" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PenemundeAlgoritmContinueAttack" parent="Detector">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds"/>
+        <BehaviorCategories index="User14" value="0"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="3"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PenemundeAlgoritmDownRange" parent="Detector">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds"/>
+        <BehaviorCategories index="Temporary" value="1"/>
+        <BehaviorCategories index="User14" value="0"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="ValidatePenemundeFireHave"/>
+        <RemoveValidatorArray value="ValidateNotUltralisk"/>
+        <MaxStackCount value="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDAlgoritmDelayHelpSupresionField">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-stetmann-garystetelliteovercharge-energy.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDAlgoritmHaveTrain">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-zeratul-darkarchon-maelstrom.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <DisableValidatorArray value="UEDValidatorForTrainAnyUnit"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDBehaviorMarkerOrderOutStandard">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\UED\btn-building-supplydepotbronze.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <MaxStackCount value="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDBehaviorMarkerOrderOutStructure">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\UED\btn-building-supplydepotbronze.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDResurrectionShields">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-stetmann-zerglinghardenedshield.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="ShieldGZero"/>
+        <Duration value="7"/>
+        <Modification>
+            <VitalMaxArray index="Shields" value="10"/>
+        </Modification>
+        <BehaviorCategories index="User11" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PenemundeAlgoritmDamage" parent="Detector">
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="0.4"/>
+        <Period value="0.28"/>
+        <PeriodicEffect value="UEDSetPenemundePeriodDamage"/>
+        <BehaviorCategories index="User14" value="0"/>
+        <BehaviorCategories index="User15" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmResurrected">
+        <InfoIcon value="Assets\Textures\btn-ability-kerrigan_revive.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="30"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmStrikeGrenadeAlone">
+        <Alignment value="Negative"/>
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-tychus-tychus-shreddergrenade.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <RemoveValidatorArray value="ValidateNotUltralisk"/>
+        <Duration value="8.4"/>
+        <RefreshEffect value="ApplyAlgoritmStrikeGrenateDouble"/>
+        <BehaviorCategories index="Stun" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmKolichestvoTowerMining">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\UED\btn-structure-UED-SensorTower.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <MaxStackCount value="2"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmDruseBeatanField">
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-richminerals.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmIrradiationFieldBeatan">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\UED\btn-structure-UED-SensorTower.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <DisableValidatorArray value="ValidateForBeginTowerSetInvis"/>
+        <Period value="0.2"/>
+        <PeriodicEffect value="UEDSetIrradiationStart"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmKolichestvoDruse">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Icons\UED\btn-structure-UED-SensorTower.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <MaxStackCount value="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AlgoritmIrradiationBMField">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-mengsk-blimp-propagandamode.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="14"/>
+        <Modification>
+            <ModifyFlags index="Reveal" value="1"/>
+            <StateFlags index="SuppressCloak" value="1"/>
+        </Modification>
+        <BehaviorCategories index="User14" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PenemundeAlgoritmStartSlow" parent="Detector">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="ValidatePenemundeFireHave"/>
+        <RemoveValidatorArray value="ValidateNotUltralisk"/>
+        <Modification MoveSpeedMultiplier="0.75"/>
+        <BehaviorCategories index="Stun" value="1"/>
+        <BehaviorCategories index="User14" value="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PenemundeAlgoritmMaxDPS" parent="Detector">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="ValidatePenemundeFireHave"/>
+        <MaxStackCount value="0"/>
+        <BehaviorCategories index="User14" value="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PenemundeAlgoritmTargetAbility" parent="Detector">
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-mengsk-ghostacademy-armsilowithtacticalmissile.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="InstantMorph2">
+        <InfoFlags index="Hidden" value="1"/>
+        <TimeScaleSource Value="Global"/>
+        <Duration value="0.2"/>
+        <Modification>
+            <StateFlags index="SuppressCloak" value="1"/>
+            <StateFlags index="TransientMorph" value="1"/>
+        </Modification>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PrecursorBurrowChargeImpact2">
+        <InfoFlags index="Hidden" value="1"/>
+        <Duration value="0.5"/>
+        <FinalEffect value="SuicideRemove3"/>
+        <Modification>
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <ModifyFlags index="SuppressTurning" value="1"/>
+            <StateFlags index="Invulnerable" value="1"/>
+            <StateFlags index="SuppressCollision" value="1"/>
+            <StateFlags index="NoDraw" value="1"/>
+            <StateFlags index="Uncommandable" value="1"/>
+            <StateFlags index="Unselectable" value="1"/>
+            <StateFlags index="Untargetable" value="1"/>
+        </Modification>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PrecursorYoink2">
+        <InfoFlags index="Hidden" value="1"/>
+        <Duration value="2.5"/>
+        <FinalEffect value="SuicideRemove4"/>
+        <Modification>
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <ModifyFlags index="SuppressTurning" value="1"/>
+            <StateFlags index="Invulnerable" value="1"/>
+            <StateFlags index="SuppressCollision" value="1"/>
+            <StateFlags index="NoDraw" value="1"/>
+            <StateFlags index="Uncommandable" value="1"/>
+            <StateFlags index="Unselectable" value="1"/>
+            <StateFlags index="Untargetable" value="1"/>
+        </Modification>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PsionicSuppressionField">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-stetmann-garystetelliteovercharge-energy.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="17"/>
+        <DamageResponse Location="Attacker" ModifyFraction="0.5">
+            <Kind index="Melee" value="0"/>
+            <Kind index="Ranged" value="0"/>
+            <Kind index="Splash" value="0"/>
+            <Kind index="NoProc" value="0"/>
+            <Chance value="1"/>
+        </DamageResponse>
+        <Period value="0.5"/>
+        <PeriodCount value="1"/>
+        <PeriodicEffect value="ApplyAlgoritmSupresionFieldDelay"/>
+        <ExpireEffect value="CancelAlgoritmSupresionFieldDelay"/>
+        <BehaviorCategories index="Restorable" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EnrichmentField">
+        <InfoIcon value="Assets\Textures\btn-tips-richminerals.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Modification>
+            <ResourceHarvestAmountBonus index="Minerals" value="2"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDHoldFire2">
+        <InfoIcon value="Assets\Textures\btn-ability-terran-holdfire.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="0.07"/>
+        <ExpireEffect value="UEDHoldFireB2"/>
+        <Modification>
+            <StateFlags index="Passive" value="1"/>
+            <AbilClassDisableArray index="CAbilAttack" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDHoldFireB2">
+        <InfoIcon value="Assets\Textures\btn-ability-terran-holdfire.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="CasterNotAttacking"/>
+        <Modification>
+            <StateFlags index="Passive" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GlazeTeleportationEffect">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BeaconInbound">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-unit-terran-nova-shredder.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="5"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OnwardComrades">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-mengsk-commandcenter-drafttroopers.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="25"/>
+        <Modification MoveSpeedMultiplier="1.4"/>
+        <BehaviorCategories index="Temporary" value="1"/>
+        <BehaviorCategories index="Fast" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SupplyDrop2TomSawyer">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\BTN-Building-Terran-SupplyDepot.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Structures"/>
+        <DisableValidatorArray value="NotBuildingStasis"/>
+        <Modification Food="8"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SupplyDropEnRoute2TomSawyer">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Structures"/>
+        <Duration value="4"/>
+        <ExpireEffect value="SupplyDropApplyBehavior2TomSawyer"/>
+        <Modification>
+            <AbilClassDisableArray index="CAbilMorph" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ProjectedGravityShield">
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-hardenedshields-color.dds"/>
+        <BehaviorCategories index="User11" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <BuffFlags index="RefreshStack" value="1"/>
+        <Duration value="60"/>
+        <Modification>
+            <StateFlags index="UnitAttrOffLight" value="1"/>
+            <StateFlags index="UnitAttrOffArmored" value="1"/>
+            <StateFlags index="UnitAttrOffMassive" value="1"/>
+            <VitalMaxArray index="Shields" value="125"/>
+        </Modification>
+        <RefreshEffect value="StrengtheningShield"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UnitDeathPrevention">
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-kerrigan_revive.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="ValidateLazarusNearUED"/>
+        <DisableValidatorArray value="ValidateResurrected"/>
+        <DamageResponse Fatal="1" Handled="ApplyIncapBehavior" ModifyFraction="0">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Incapacitated">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-command-cancel.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <BuffFlags index="RefreshStack" value="1"/>
+        <Duration value="7"/>
+        <ExpireEffect value="IncapDeath"/>
+        <Modification SightMinimum="3" DetectArc="0" RadarArc="0">
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <ModifyFlags index="SuppressTurning" value="1"/>
+            <StateFlags index="Invulnerable" value="1"/>
+            <StateFlags index="SuppressAttack" value="1"/>
+            <StateFlags index="SuppressCollision" value="1"/>
+            <StateFlags index="SuppressPassenger" value="1"/>
+            <StateFlags index="SuppressLifeRegen" value="1"/>
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+            <BehaviorLinkDisableArray value="HailOfLeadDummy"/>
+            <BehaviorLinkDisableArray value="RaynorRadarDummy"/>
+            <BehaviorLinkDisableArray value="OutOfCombatEnergyRegenDummy"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="StarWind">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-terran-jotunboosters.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <RemoveValidatorArray value="NotHaveScramblerMissileBehavior"/>
+        <Duration value="999"/>
+        <Period value="999"/>
+        <PeriodCount value="999999999"/>
+        <Modification MoveSpeedMultiplier="1.5" AccelerationBonus="500" DecelerationBonus="500"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ResourceDoublingField">
+        <InfoIcon value="Assets\Textures\btn-tips-richminerals.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <BuffFlags index="RefreshStack" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CarryHarvestableVespeneGeyserGas2">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <!--    <CBehaviorResource id="HarvestableVespeneGeyserGas2">-->
+    <!--        <InfoFlags index="Hidden" value="1"/>-->
+    <!--        <InfoIcon value="Assets\Textures\icon-gas.dds"/>-->
+    <!--        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>-->
+    <!--        <Capacity value="32000"/>-->
+    <!--        <HarvestTime value="1.981"/>-->
+    <!--        <HarvestAmount value="4"/>-->
+    <!--        <Flags index="HideHarvesters" value="1"/>-->
+    <!--        <RequiredAlliance value="Control"/>-->
+    <!--        <ExhaustedAlert value="ResourceExhausted_Vespene"/>-->
+    <!--        <IdealHarvesterCount value="3"/>-->
+    <!--    </CBehaviorResource>-->
+    <CBehaviorBuff id="MedivacSpeedBoost2">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-upgrade-terran-jotunboosters.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <RemoveValidatorArray value="NotHaveScramblerMissileBehavior"/>
+        <Duration value="7.5"/>
+        <Modification MoveSpeedMultiplier="1.75" AccelerationBonus="500" DecelerationBonus="500"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDheal">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="0.5"/>
+        <PeriodicEffect value="ArsenalSearch"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BeathaniumInfusionField">
+        <InfoIcon value="Assets\Icons\UED\btn-ued-infusiontowerheal.dds"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <BuffFlags index="RefreshStack" value="1"/>
+        <Duration value="0.6"/>
+        <Period value="0.5"/>
+        <Modification>
+            <VitalRegenArray index="Life" value="2.6015"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="TerranBuildingBurnDown2">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Structures"/>
+        <DisableValidatorArray value="BurnDownFire"/>
+        <Period value="0.3332"/>
+        <PeriodicEffect value="BurndownDamage2"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDResourses">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="0.5"/>
+        <PeriodicEffect value="UEDResoursesSearch"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GlazeLazarusDeviceEffect">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GarmrBurrowChargeStun">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\BTN-Upgrade-Zerg-BurrowCharge.dds"/>
+        <BehaviorCategories index="Stun" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="2"/>
+        <Modification>
+            <ModifyFlags index="SuppressTurning" value="1"/>
+            <StateFlags index="Stun" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="OpticalFlare">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-techupgrade-terran-ocularimplants.dds"/>
+        <BehaviorCategories index="Restorable" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <Duration value="0.75"/>
+        <Modification SightMaximum="0" DetectArc="0" DetectFilters="-;Self,Player,Ally,Neutral,Enemy,Air,Ground,Light,Armored,Biological,Robotic,Mechanical,Psionic,Massive,Structure,Hover,Heroic,Worker,RawResource,HarvestableResource,Missile,Destructible,Item,Uncommandable,CanHaveEnergy,CanHaveShields,PreventDefeat,PreventReveal,Buried,Cloaked,Visible,Stasis,UnderConstruction,Dead,Revivable,Hidden,Hallucination,Invulnerable,HasEnergy,HasShields,Benign,Passive,Detector,Radar">
+            <StateFlags index="SuppressCloak" value="1"/>
+            <StateFlags index="SuppressDetection" value="1"/>
+            <BehaviorLinkDisableArray value="Detector10"/>
+            <BehaviorLinkDisableArray value="Detector11"/>
+            <BehaviorLinkDisableArray value="Detector12"/>
+            <BehaviorLinkDisableArray value="Detector11ObserverUpgraded"/>
+            <BehaviorLinkDisableArray value="Detector11OverlordUpgraded"/>
+            <BehaviorLinkDisableArray value="Detector9"/>
+        </Modification>
+        <InfoFlags index="AlwaysUseGameText" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UEDConstructionVisionDebuff">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:UED"/>
+        <RemoveValidatorArray value="UEDIsUnderConstruction"/>
+        <Modification SightMaximum="1" DetectArc="0" RadarArc="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="Yoink2">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="2"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+            <StateFlags index="SuppressCloak" value="1"/>
+            <StateFlags index="SuppressCollision" value="1"/>
+            <StateFlags index="SuppressPassenger" value="1"/>
+            <AbilLinkDisableArray value="WidowMineAttack"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="YoinkMarker2">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="2"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="YoinkTentacle2">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+        <Duration value="2"/>
+        <Modification>
+            <AbilClassDisableArray index="CAbilAttack" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ExplodingBarrelLargeExplosion">
+        <InfoFlags index="Hidden" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="ExplodingBarrelLargeExplosionPersistent"/>
+        </Modification>
+        <EditorCategories value="Race:UED,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+</Catalog>

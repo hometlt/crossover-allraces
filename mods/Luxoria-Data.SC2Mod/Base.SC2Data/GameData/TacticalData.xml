@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+    <CTacticalOrder id="TombshellLU">
+        <Abil value="TombshellPowerballLU"/>
+        <Validator value="TacticalTombshellUsePowerballLU"/>
+    </CTacticalOrder>
+    <CTacticalSet id="DuneMawLU">
+        <Array value="DuneMawAISwitchToAirLU"/>
+        <Array value="DuneMawAISwitchToGroundLU"/>
+    </CTacticalSet>
+    <CTacticalOrder id="DuneMawAISwitchToAirLU">
+        <Abil value="DuneMawToggleModeLU"/>
+        <Validator value="TacticalDuneMawSwitchToAirLU"/>
+    </CTacticalOrder>
+    <CTacticalOrder id="DuneMawAISwitchToGroundLU">
+        <Abil value="DuneMawToggleModeLU"/>
+        <Validator value="TacticalDuneMawSwitchToGroundLU"/>
+    </CTacticalOrder>
+    <CTacticalOrder id="SandSharkLU">
+        <Abil value="SandSharkBurrowDownLU"/>
+        <Validator value="TacticalSandSharkGroundTargetNearbyLU"/>
+    </CTacticalOrder>
+    <CTacticalOrder id="SandSharkBurrowedLU">
+        <Abil value="SandSharkBurrowUpLU"/>
+        <Validator value="TacticalSandSharkNoGroundTargetNearbyLU"/>
+    </CTacticalOrder>
+<CTacticalSet id="LuxoriaSorcererLU"><Array value="LuxoriaSorcererSandstormLU"/><Array value="LuxoriaSorcererSandfallLU"/></CTacticalSet><CTacticalOrder id="LuxoriaSorcererSandstormLU"><Abil value="SandstormLU"/><TargetFind value="LuxoriaSandstormTargetLU"/></CTacticalOrder><CTacticalOrder id="LuxoriaSorcererSandfallLU"><Abil value="SandfallLU"/><TargetFind value="LuxoriaSandfallTargetLU"/></CTacticalOrder><CTacticalOrder id="LuxoriaPhoenixLU"><Abil value="PhoenixDuskLU"/><TargetFind value="LuxoriaPhoenixDuskTargetLU"/></CTacticalOrder></Catalog>

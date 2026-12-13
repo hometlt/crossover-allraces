@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUnit id="TankCannon">
+        <DeathRevealRadius value="3"/>
+        <Race value="Esch"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TurnBeforeMove" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Massive" value="1"/>
+        <Attributes index="Heroic" value="1"/>
+        <LifeStart value="500"/>
+        <LifeMax value="500"/>
+        <LifeArmor value="2"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranVehiclePlating"/>
+        <Mover value="Fly"/>
+        <Speed value="3"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="46.0625"/>
+        <StationaryTurningRate value="360"/>
+        <TurningRate value="360"/>
+        <Sight value="11"/>
+        <Height value="1"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+        </CardLayouts>
+        <Radius value="0.8125"/>
+        <SeparationRadius value="0.8"/>
+        <InnerRadius value="0.75"/>
+        <ScoreMake value="350"/>
+        <ScoreKill value="700"/>
+        <SubgroupPriority value="16"/>
+        <MinimapRadius value="1.4"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Campaign"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+            <ChanceArray index="Turn" value="33"/>
+        </Fidget>
+    </CUnit>
+    <CActorUnit id="FreightCar2" parent="GenericUnitStandardNoAutoSoundLinks" unitName="TankCannon">
+        <Aliases value="_UnitHuge"/>
+        <Model value="FreightCar2"/>
+        <BuildModel value="FreightCar2"/>
+        <DeathArray index="Normal" ModelLink="DominionTrainFreightCarDeath" SoundLink=""/>
+        <DeathActorModelLow value="UnitDeathModel"/>
+        <PlacementModel value="FreightCar2"/>
+        <StandAnimTurnTime value="3.33"/>
+        <WalkAnimMoveSpeed value="1"/>
+        <BarOffset value="160"/>
+        <BarWidth value="204"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\wireframe-terran-Train_Cannon_wire.dds"/>
+        </GroupIcon>
+        <HighlightTooltip value="Unit/Name/FreightCar2"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <NameOffset value="80"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-train_cannon.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\wireframe-terran-Train_Cannon_wire.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CModel id="FreightCar2" parent="Unit" Race="Terran">
+        <Model value="Assets\Units\Train_Cannon.m3"/>
+        <Flags index="AutoUnload" value="1"/>
+        <Occlusion value="Show"/>
+        <Radius value="1.750000"/>
+        <ScaleMax value="0.750000,0.750000,0.750000"/>
+        <ScaleMin value="0.750000,0.750000,0.750000"/>
+        <SelectionRadius value="2.333000"/>
+        <ShadowRadius value="2.333000"/>
+        <Tipability value="0.100000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+</Catalog>

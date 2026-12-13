@@ -1,0 +1,212 @@
+// LibraryName: Luxoria
+include "TriggerLibs/NativeLib"
+include "Lib1_h"
+void lib1_InitLibraries () {
+    libNtve_InitVariables();
+}
+
+bool lib1_InitVariables_completed = false;
+void lib1_InitVariables () {
+    if (lib1_InitVariables_completed) {
+        return;
+    }
+    lib1_InitVariables_completed = true;
+    lib1_gv_luxoriaRisingStructures = UnitGroupEmpty();
+    lib1_gv_luxoriaRiseStartHeight = -2.0;
+}
+
+bool lib1_gt_LuxoriaInit_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+    TriggerEnable(lib1_gt_AdvancedConstructionAutoUser, true);
+    TriggerEnable(lib1_gt_AdvancedConstructionAutoAutoCast, true);
+    return true;
+}
+
+void lib1_gt_LuxoriaInit_Init () {
+    lib1_gt_LuxoriaInit = TriggerCreate("lib1_gt_LuxoriaInit_Func");
+    TriggerAddEventGeneric(lib1_gt_LuxoriaInit, "GAME START Luxoria");
+    TriggerAddEventGeneric(lib1_gt_LuxoriaInit, "GAME START LuxoriaCoop");
+}
+
+bool lib1_gt_LuxoriaConstructionRise_Func (bool testConds, bool runActions) {
+    // Variable Declarations
+    fixed lv_baseUnitHeight;
+    fixed lv_negativeUnitHeight;
+    fixed lv_constructionTime;
+    // Automatic Variable Declarations
+    // Variable Initialization
+    // Conditions
+    if (testConds) {
+        if (!(((UnitGetType(EventUnitProgressUnit()) == "GlobeLU") || (UnitGetType(EventUnitProgressUnit()) == "MysticWellLU") || (UnitGetType(EventUnitProgressUnit()) == "SerpentBrazierLU")))) {
+            return false;
+        }
+    }
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+    lv_baseUnitHeight = UnitGetHeight(EventUnitProgressUnit());
+    lv_negativeUnitHeight = (-2 - UnitGetHeight(EventUnitProgressUnit()));
+    lv_constructionTime = libNtve_gf_CatalogFieldValueGetAsReal(c_gameCatalogAbil, "BuildAcolyteLU", "InfoArray[" + IntToString(2) + "].Time", UnitGetOwner(EventUnit()));
+    UnitSetHeight(EventUnitProgressUnit(), lv_negativeUnitHeight, 0.0);
+    UnitSetHeight(EventUnitProgressUnit(), lv_baseUnitHeight, 20.0);
+    return true;
+}
+
+void lib1_gt_LuxoriaConstructionRise_Init () {
+    lib1_gt_LuxoriaConstructionRise = TriggerCreate("lib1_gt_LuxoriaConstructionRise_Func");
+    TriggerAddEventUnitConstructProgress(lib1_gt_LuxoriaConstructionRise, null, c_unitProgressStageStart);
+}
+
+bool lib1_gt_AdvancedConstructionAutoUser_Func (bool testConds, bool runActions) {
+    // Variable Declarations
+    bool lv_issuedOrder;
+    order lv_orderDummy;
+    unit lv_sCV;
+    unit lv_target;
+    bool lv_isUserOrder;
+    bool lv_isSetAutoCastStateOrder;
+    bool lv_isQueuedOrder;
+    string lv_ut;
+    abilcmd lv_cmd;
+    order lv_order;
+    int lv_c;
+    int lv_i;
+    // Automatic Variable Declarations
+    int auto0B0B4760_ae;
+    const int auto0B0B4760_ai = 1;
+    // Variable Initialization
+    lv_orderDummy = EventUnitOrder();
+    lv_sCV = EventUnit();
+    lv_target = OrderGetTargetUnit(lv_orderDummy);
+    lv_isUserOrder = OrderGetFlag(lv_orderDummy, c_cmdUser);
+    lv_isSetAutoCastStateOrder = OrderGetFlag(lv_orderDummy, c_cmdSetAutoCast);
+    lv_isQueuedOrder = OrderGetFlag(lv_orderDummy, c_cmdQueued);
+    lv_ut = UnitGetType(lv_target);
+    lv_c = TechTreeUnitProducedAbilCmdCount(lv_ut);
+    // Conditions
+    if (testConds) {
+        if (!((lv_isUserOrder == true))) {
+            return false;
+        }
+        if (!((lv_isSetAutoCastStateOrder == false))) {
+            return false;
+        }
+    }
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+    UnitCreateEffectUnit(lv_sCV, "LUCancelOrderAdvancedConstructionAuto", lv_sCV);
+    auto0B0B4760_ae = (lv_c - 1);
+    lv_i = 0;
+    for ( ; ((auto0B0B4760_ai >= 0 && lv_i <= auto0B0B4760_ae) || (auto0B0B4760_ai < 0 && lv_i >= auto0B0B4760_ae)); lv_i += auto0B0B4760_ai ) {
+        lv_cmd = TechTreeUnitProducedAbilCmd(lv_ut, lv_i);
+        lv_order = Order(lv_cmd);
+        if ((UnitOrderIsValid(lv_sCV, lv_order) == false)) {
+            continue;
+        }
+        lv_order = OrderTargetingUnit(lv_cmd, lv_target);
+        OrderSetFlag(lv_order, c_cmdSmartClick, true);
+        OrderSetFlag(lv_order, c_cmdQueued, lv_isQueuedOrder);
+        if ((UnitOrderIsValid(lv_sCV, lv_order) == true)) {
+            UnitIssueOrder(lv_sCV, lv_order, c_orderQueueReplace);
+            lv_issuedOrder = true;
+            break;
+        }
+    }
+    if ((lv_issuedOrder == false)) {
+        libNtve_gf_UIErrorMessage(PlayerGroupSingle(EventPlayer()), StringExternal("Error/CannotAdvancedConstruction"), SoundLink("UI_GenericError", -1));
+    }
+    return true;
+}
+
+void lib1_gt_AdvancedConstructionAutoUser_Init () {
+    lib1_gt_AdvancedConstructionAutoUser = TriggerCreate("lib1_gt_AdvancedConstructionAutoUser_Func");
+    TriggerEnable(lib1_gt_AdvancedConstructionAutoUser, false);
+    TriggerAddEventUnitOrder(lib1_gt_AdvancedConstructionAutoUser, null, AbilityCommand("LUAdvancedConstructionAuto", 0));
+}
+
+bool lib1_gt_AdvancedConstructionAutoAutoCast_Func (bool testConds, bool runActions) {
+    // Variable Declarations
+    order lv_orderDummy;
+    unit lv_sCV;
+    unit lv_target;
+    bool lv_isUserOrder;
+    bool lv_isQueuedOrder;
+    string lv_ut;
+    abilcmd lv_cmd;
+    order lv_order;
+    int lv_c;
+    bool lv_issuedOrder;
+    int lv_i;
+    // Automatic Variable Declarations
+    int autoB32446E4_ae;
+    const int autoB32446E4_ai = 1;
+    // Variable Initialization
+    lv_orderDummy = UnitOrder(EventUnit(), 0);
+    lv_sCV = EventUnit();
+    lv_target = OrderGetTargetUnit(lv_orderDummy);
+    lv_isUserOrder = OrderGetFlag(lv_orderDummy, c_cmdUser);
+    lv_isQueuedOrder = OrderGetFlag(lv_orderDummy, c_cmdQueued);
+    lv_ut = UnitGetType(lv_target);
+    lv_c = TechTreeUnitProducedAbilCmdCount(lv_ut);
+    // Conditions
+    if (testConds) {
+        if (!((lv_isUserOrder == false))) {
+            return false;
+        }
+    }
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+    UnitCreateEffectUnit(lv_sCV, "LUCancelOrderAdvancedConstructionAuto", lv_sCV);
+    autoB32446E4_ae = (lv_c - 1);
+    lv_i = 0;
+    for ( ; ((autoB32446E4_ai >= 0 && lv_i <= autoB32446E4_ae) || (autoB32446E4_ai < 0 && lv_i >= autoB32446E4_ae)); lv_i += autoB32446E4_ai ) {
+        lv_cmd = TechTreeUnitProducedAbilCmd(lv_ut, lv_i);
+        lv_order = Order(lv_cmd);
+        if ((UnitOrderIsValid(lv_sCV, lv_order) == false)) {
+            continue;
+        }
+        lv_order = OrderTargetingUnit(lv_cmd, lv_target);
+        OrderSetFlag(lv_order, c_cmdSmartClick, true);
+        if ((UnitOrderIsValid(lv_sCV, lv_order) == true)) {
+            UnitIssueOrder(lv_sCV, lv_order, c_orderQueueAddToFront);
+            lv_issuedOrder = true;
+            break;
+        }
+    }
+    return true;
+}
+
+void lib1_gt_AdvancedConstructionAutoAutoCast_Init () {
+    lib1_gt_AdvancedConstructionAutoAutoCast = TriggerCreate("lib1_gt_AdvancedConstructionAutoAutoCast_Func");
+    TriggerEnable(lib1_gt_AdvancedConstructionAutoAutoCast, false);
+    TriggerAddEventUnitAbility(lib1_gt_AdvancedConstructionAutoAutoCast, null, AbilityCommand("LUAdvancedConstructionAuto", 0), c_unitAbilStageExecute, false);
+}
+
+void lib1_InitTriggers () {
+    lib1_gt_LuxoriaConstructionRise_Init();
+    lib1_gt_AdvancedConstructionAutoUser_Init();
+    lib1_gt_AdvancedConstructionAutoAutoCast_Init();
+    lib1_gt_LuxoriaInit_Init();
+}
+
+bool lib1_InitLib_completed = false;
+void lib1_InitLib () {
+    if (lib1_InitLib_completed) {
+        return;
+    }
+    lib1_InitLib_completed = true;
+    lib1_InitLibraries();
+    lib1_InitVariables();
+    lib1_InitTriggers();
+}
+
+

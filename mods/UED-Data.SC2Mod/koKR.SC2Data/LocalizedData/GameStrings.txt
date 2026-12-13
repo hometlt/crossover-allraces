@@ -1,0 +1,972 @@
+﻿Abil/Name/AbilityHightRegeneration=이온 재충전
+Abil/Name/ArmoryResearch2=연구 (무기고)
+Abil/Name/ArmoryResearch22=연구 (무기고)
+Abil/Name/BattlecruiserAttack2=전투순양함 — 공격
+Abil/Name/BattlecruiserMove2=전투순양함 — 이동
+Abil/Name/BattlecruiserStop2=전투순양함 — 정지
+Abil/Name/BeaconBuild=신호기 건설
+Abil/Name/BurrowChargeRevD2=잠복 돌진 — 가름
+Abil/Name/BurrowChargeRevD22=저주파 전자기장 조사
+Abil/Name/CalldownBeacon=신호기 투하
+Abil/Name/CalldownEnrichmentTower=농축탑 투하
+Abil/Name/CrimsonEyeMorphtoCrimsonEyeSiege=CrimsonEye — 변태: CrimsonEye — 공성
+Abil/Name/CrimsonEyeRepair=수리
+Abil/Name/DisguiseAsStrikeTrooper=위장: 강습병
+Abil/Name/DropArsenal=병기고 투하
+Abil/Name/DropHeavyTower=중장 포탑 투하
+Abil/Name/DropInfusionTower=주입탑 투하
+Abil/Name/DropMissleTower=미사일탑 투하
+Abil/Name/DropSuppressionTower=억제탑 투하
+Abil/Name/EngineSurchargeProtocols=추가 전지
+Abil/Name/EngineeringBayResearch2=연구 (공학 연구소)
+Abil/Name/FusionCoreResearch2=연구
+Abil/Name/LazarusDevice=라자루스 장치
+Abil/Name/LazarusDeviceAoE=라자루스 장치
+Abil/Name/LazarusRegenHealf=야전 회복
+Abil/Name/MedivacTransport2=들이기-내보내기 (왕복선)
+Abil/Name/MedivacTransport3=탑승-내보내기 (APC)
+Abil/Name/MilitaryResearchStationResearch=연구 (MilitaryResearchStation)
+Abil/Name/OnwardComrades=전진하라, 동지들!
+Abil/Name/OperationHeadquartersTrain=훈련 (작전 사령부)
+Abil/Name/OpticalFlare=광학 섬광
+Abil/Name/OtklTowerMining=농축탑 비활성화
+Abil/Name/PositronicMissileStrike=양전자 미사일 타격
+Abil/Name/ProjectedGravityShield=투사 중력 보호막
+Abil/Name/PsionicSuppressionField=사이오닉 억제장
+Abil/Name/RadarCrimsonEyeUED=레이더
+Abil/Name/RallyOperationHeadquarters=작전 사령부 - 집결 지점 설정
+Abil/Name/SalvagerHarvest=채취 (회수자)
+Abil/Name/SprayUED=UED 스프레이
+Abil/Name/TacticsAcademyResearch=연구 (전술 사관학교)
+Abil/Name/TeleportationNodeTrain=훈련
+Abil/Name/UEDCalldownStructure=UED 구조물 투하
+Abil/Name/UEDTossGrenade=UED 수류탄 투척
+Abil/Name/UEDTransportShuttleOrderOut=하차 명령
+Abil/Name/UEDTransportShuttleOrderOutStructure=건물 투하 명령
+Abil/Name/UpgradeToHeavyTower=변태 — 건물 (병기고 -> 중장 포탑)
+Abil/Name/UpgradeToInfusionTower=변태 — 건물 (병기고 -> 주입탑)
+Abil/Name/UpgradeToMissileTower=변태 — 건물 (병기고 -> 미사일탑)
+Abil/Name/UpgradeToSuppressionTower=변태 — 건물 (병기고 -> 억제탑)
+Abil/Name/WarpUEDBeacon=UED 신호기 차원 이동
+Abil/Name/Yamato3=망자의 노래
+Abil/Name/attackUED=공격 — UED
+Abil/Name/moveUED=이동 — UED
+Abil/Name/que12=대기열 (1)
+Abil/Name/que52=UED — 차원 이동 — 대기열
+Abil/Name/stop2=정지
+Abil/TargetMessage/attackUED=<IMG path="Assets\Textures\tutorialmouseleftbuttondown.dds" alignment="absolutemiddle"/>   지점 선택 후 자동 공격<n/><IMG path="Assets\Textures\tutorialmouserightbuttondown.dds" alignment="absolutemiddle"/>   취소
+Alert/Text/AmmoComplete_ued=장전 완료
+Alert/Text/BuildComplete_ued=건설 완료
+Alert/Text/MergeComplete_ued=합체 완료
+Alert/Text/MorphComplete_ued=변형 완료.
+Alert/Text/ResearchComplete_ued=연구 완료
+Alert/Text/ResourceExhausted_HighYieldMineral_ued=풍부한 광맥 고갈
+Alert/Text/SpecializeComplete_ued=전문화 완료
+Alert/Text/TrainComplete_ued=유닛 완성
+Alert/Text/TrainWorkerComplete_ued=유닛 완성
+Alert/Text/UpgradeComplete_ued=업그레이드 완료
+Alert/Text/WarpTrainComplete_ued=소환 완료
+Behavior/Name/AlgoritmAttackCitadelAbility=자기파 가속
+Behavior/Name/AlgoritmCloakingDroneUED=UED 은폐 무인기
+Behavior/Name/AlgoritmDruseBeatanField=베아타늄 장
+Behavior/Name/AlgoritmGarmrPeriodAttack=가름의 피
+Behavior/Name/AlgoritmIrradiationBMField=방사선에 노출됨
+Behavior/Name/AlgoritmOtklTowerMining=탑 비활성화됨
+Behavior/Name/AlgoritmStrikeGrenade=강타 수류탄
+Behavior/Name/AlgoritmStrikeGrenadeAlone=강타 수류탄
+Behavior/Name/AlgoritmVoskreshenie2Times=야전 회복
+Behavior/Name/BeaconInbound=신호기 도착 중
+Behavior/Name/BeaconrAlgoritmBoost=이온화 가스
+Behavior/Name/BeathaniumInfusionField=베아타늄 주입장
+Behavior/Name/BeathaniumInfusionField2=베아타늄 주입장
+Behavior/Name/CloakingDroneUED=UED 은폐 무인기
+Behavior/Name/EnrichmentField=농축장
+Behavior/Name/GarmrBurrowChargeStun=가름 기절
+Behavior/Name/Incapacitated=전투 불능
+Behavior/Name/MedivacSpeedBoost2=엔진 과충전
+Behavior/Name/OnwardComrades=전진하라, 동지들!
+Behavior/Name/OpticalFlare=실명
+Behavior/Name/OpticalFlare3=부활
+Behavior/Name/OpticalFlare32=강타 수류탄
+Behavior/Name/OpticalFlare332=베아타늄 장
+Behavior/Name/OpticalFlare34=방사선에 노출됨
+Behavior/Name/PenemundeAlgoritm=페네뮌데 피해
+Behavior/Name/PenemundeAlgoritmDamage=페네뮌데 화염
+Behavior/Name/PenemundeAlgoritmTargetAbility=순항 미사일
+Behavior/Name/ProjectedGravityShield=중력 방벽
+Behavior/Name/PsionicSuppressionField=사이오닉 억제장
+Behavior/Name/ResourceDoublingField=자원 배증장
+Behavior/Name/StarWind=항성풍
+Behavior/Name/SupplyDrop2TomSawyer=보급품 투하
+Behavior/Name/UEDAlgoritmMorphAcelerationTrain=절차 변경
+Behavior/Name/UEDHoldFire2=UED 사격 중지
+Behavior/Name/UEDHoldFireB2=UED 사격 중지
+Behavior/Name/UnitDeathPrevention=유닛 사망 방지
+Behavior/Tooltip/AlgoritmAttackCitadelAbility=공격 속도와 사거리가 증가하지만 이동할 수 없습니다.
+Behavior/Tooltip/AlgoritmCloakingDroneUED=이 유닛은 위장 중입니다. 사격하면 위장이 풀립니다.
+Behavior/Tooltip/AlgoritmDruseBeatanField=광물 결정이 베아타늄으로 포화되어 가공 시 광물을 1 더 얻을 수 있습니다.
+Behavior/Tooltip/AlgoritmGarmrPeriodAttack=독성 물질이 이동 속도를 늦추고 피해를 줍니다.
+Behavior/Tooltip/AlgoritmIrradiationBMField=이 유닛은 최근 저주파 전자기파에 노출되어 일시적으로 위장할 수 없습니다.
+Behavior/Tooltip/AlgoritmOtklTowerMining=베아타늄이 재분배되어 안정 합금의 결정 격자에 활발히 결합하면서 강도가 높아집니다.
+Behavior/Tooltip/AlgoritmStrikeGrenade=공격 속도가 감소합니다.
+Behavior/Tooltip/AlgoritmStrikeGrenadeAlone=정치 고문의 강타 수류탄에 맞았습니다. UED가 이 효과를 업그레이드했다면 이 유닛의 공격 속도가 9% 감소합니다.
+Behavior/Tooltip/AlgoritmVoskreshenie2Times=이 유닛의 체력이 빠르게 회복됩니다.
+Behavior/Tooltip/BeaconInbound=이 작전 사령부가 신호기 배치를 요청했으며, 현재 궤도에서 도착 중입니다.
+Behavior/Tooltip/BeaconrAlgoritmBoost=착륙 캡슐의 특수 가스가 신호기의 속도를 일시적으로 높입니다.
+Behavior/Tooltip/BeathaniumInfusionField=시간이 지남에 따라 체력을 회복합니다.
+Behavior/Tooltip/BeathaniumInfusionField2=시간이 지남에 따라 체력을 회복합니다.
+Behavior/Tooltip/CloakingDroneUED=이 전투 유닛은 위장 중입니다. 사격하면 위장이 풀립니다.
+Behavior/Tooltip/EnrichmentField=이 광물 지대는 베아타늄으로 농축되어 이곳에서 채취하는 일꾼이 한 번에 광물을 1 더 운반합니다.
+Behavior/Tooltip/MedivacSpeedBoost2=이동 속도가 증가합니다.
+Behavior/Tooltip/OnwardComrades=근처 정치 고문의 격려로 전의가 높아져 이동 속도가 증가합니다.
+Behavior/Tooltip/OpticalFlare=광학 섬광에 맞아 일시적으로 시야, 탐지, 은폐 기능을 사용할 수 없습니다.
+Behavior/Tooltip/OpticalFlare3=최근 부활하여 내부 예비력이 아직 회복되지 않았으므로 다시 부활할 수 없습니다.
+Behavior/Tooltip/OpticalFlare32=이동 속도가 감소했습니다.
+Behavior/Tooltip/OpticalFlare332=광물 결정에 베아타늄 방사선을 조사하고 있습니다. 광물을 1 더 추출할 수 있습니다.
+Behavior/Tooltip/PenemundeAlgoritm=대상이 지속적으로 피해를 받습니다.
+Behavior/Tooltip/PenemundeAlgoritmDamage=이 전투 유닛은 지속 피해를 받습니다.
+Behavior/Tooltip/PenemundeAlgoritmTargetAbility=이 전투 유닛이 페네뮌데 순항 미사일의 표적이 되었습니다.
+Behavior/Tooltip/ProjectedGravityShield=일시적으로 보호막을 부여하고 대상의 거대, 중장갑, 경장갑 속성을 숨깁니다.
+Behavior/Tooltip/PsionicSuppressionField=이 유닛은 지원 수송선의 능력에 적중하여 능력으로 주는 피해가 50% 감소했습니다.
+Behavior/Tooltip/ResourceDoublingField=회수자가 운반하는 자원의 양을 두 배로 늘립니다. <c val="FF0000">회수자에게만 적용됩니다.</c></c>
+Behavior/Tooltip/StarWind=이동 속도가 증가했습니다.
+Behavior/Tooltip/SupplyDrop2TomSawyer=이 보급고는 보급품을 추가로 8 제공합니다.
+Behavior/Tooltip/UEDAlgoritmMorphAcelerationTrain=징집을 사용할 수 없습니다.
+Behavior/Tooltip/UnitDeathPrevention=이 유닛은 즉시 죽지 않으며, 5초 안에 부활시킬 수 있습니다.
+Button/Name/ArmorpiercingMode2=레이더
+Button/Name/AssaultTank=시타델 AAT 요청
+Button/Name/AtmosphericOperationsLoadout=대기권 작전 장비 승인
+Button/Name/AttackBarrage2=지상 공격
+Button/Name/AttackBarragePeenemunde=지면 공격 (페네뮌데)
+Button/Name/AuthorizeCloakingDrones=베아타늄 반응로 승인 요청
+Button/Name/AuthorizeCommandoTraining=특공 훈련 승인
+Button/Name/AuthorizeEnrichedUraniumOrdinance=농축 우라늄 탄약 승인
+Button/Name/AuthorizeExtendedMissilePayloads=확장 미사일 탄두 승인
+Button/Name/AuthorizeFieldReloadingProtocols=야전 재장전 지침 승인
+Button/Name/AuthorizeIcarusCatalyst=이카루스 촉매 승인
+Button/Name/AuthorizeLazarusRegenHealf=야전 회복 승인 요청
+Button/Name/AuthorizeOpticalFlare=광학 섬광 승인
+Button/Name/AuthorizeProjectedGravityShield=사이오닉 에너지 억제장 승인 요청
+Button/Name/AuthorizePrototypePositronicWeaponry=시제 양전자 무기 승인
+Button/Name/AuthorizeSalvoFiringPatterns=일제 사격 방식 승인 요청
+Button/Name/AuthorizeStrikeGrenades=강타 수류탄 승인
+Button/Name/AuthorizeTandemReactiveArmor=이중 반응 장갑 승인
+Button/Name/AuthorizeTowerMining=강화 농축탑 승인 요청
+Button/Name/BeathaniumInfusionField=베아타늄 주입장
+Button/Name/BuildArsenal=병기고 투하
+Button/Name/BuildBeacon=신호기 요청
+Button/Name/BuildStrikeTrooper=강습병 요청
+Button/Name/BuildStrikefighter=강습 전투기 요청
+Button/Name/BuildValkyrie=발키리 요청
+Button/Name/BurrowChargeGarmr=잠복 돌진
+Button/Name/ButtonAuthorizeChargeNapoleon=고속 포탄 승인 요청
+Button/Name/ButtonChargeNapoleon=고속 포탄
+Button/Name/ButtonDetectorCrimsonYea=탐지 모드
+Button/Name/ButtonDrakkarFastMove=수송 모드
+Button/Name/ButtonDrakkarFireMode=사격 모드
+Button/Name/ButtonHurrakanUED=엔진 보정
+Button/Name/ButtonIonRecharging=이온 충전
+Button/Name/ButtonNapoleonDefense=보호막 생성기
+Button/Name/ButtonRadarCrimsonYea=레이더 모드
+Button/Name/ButtonStrikeFighterAirAttack=대공 모드
+Button/Name/ButtonStrikeFighterGroundAttack=대지상 모드
+Button/Name/ButtonStrikeFighterSpeed=플라스마 연료
+Button/Name/ButtonStrikeFighterSpeedUpgrade=플라스마 연료 승인 요청
+Button/Name/ButtonTowerMiningOtkl=탑 비활성화
+Button/Name/ButtonTowerMiningVkl=탑 활성화
+Button/Name/ButtonUEDResearchLightArmory=경량 장갑 1단계 연구
+Button/Name/ButtonUEDResearchLightArmory2=경량 장갑 2단계 연구
+Button/Name/ButtonUEDResearchLightArmory3=경량 장갑 3단계 연구
+Button/Name/ButtonUEDUpgadeStatDefense=내구력 증가 승인 요청
+Button/Name/ButtonUEDUpgadeStrikeFighter=공중 전투 승인 요청
+Button/Name/ButtonUEDUpgradePenemundeRange=보복 지침 승인 요청
+Button/Name/ButtonUpgadeStrikeFighterSpeed=플라스마 연료 승인 요청
+Button/Name/ButtonUpgradeDrakkar=사격 모드 승인 요청
+Button/Name/ButtonUpgradeNapoleonDefense=보호막 생성기 승인 요청
+Button/Name/ButtonUpgradePhosphoricFire=인 화염 승인 요청
+Button/Name/ButtonUpgraideDrakkar=베아타늄 경합금 승인 요청
+Button/Name/ButtonUpgraideDrakkarUnit=내부 운동 안정장치
+Button/Name/ButtonUpgraideHurrakan=엔진 보정 승인 요청
+Button/Name/CalldownEnrichmentTower=농축탑 투하
+Button/Name/CancelUEDMorph=취소
+Button/Name/CloakingDrone=은폐 무인기 활성화
+Button/Name/CorruptionAbility2=타락
+Button/Name/Cremator=화장자 요청
+Button/Name/CrimsonEye=진홍의 눈 요청
+Button/Name/CrimsonEyeRepair=수리
+Button/Name/DeployPsionicSuppressionField=사이오닉 에너지 억제 파동 생성
+Button/Name/DesolatorMissileTank=타이푼 LMT 요청
+Button/Name/DrakkaAPCrLoad=태우기
+Button/Name/DrakkarAPC=드라카르 장갑수송차 요청
+Button/Name/DrakkarUnloadAll=모두 내리기
+Button/Name/Drone=일벌레로 변태
+Button/Name/DroneRepairModule=무인기 수리 모듈 승인 요청
+Button/Name/DropArsenal=병기고 투하
+Button/Name/DropHeavyTower=중장 포탑 투하
+Button/Name/DropInfusionTower=주입탑 투하
+Button/Name/DropMissileTower=미사일탑 투하
+Button/Name/DropSuppressionTower=억제탑 투하
+Button/Name/EngineSurcharge=강화 엔진
+Button/Name/EngineSurchargeProtocols=지침 승인: 강화 엔진
+Button/Name/EnrichmentField=농축장
+Button/Name/FieldBureau=야전 사령부 투하
+Button/Name/Garmr=가름 요청
+Button/Name/HeavyTower=중장 포탑으로 업그레이드
+Button/Name/Honorguard=근위함 요청
+Button/Name/Huracan=우라칸 요청
+Button/Name/IcarusCatalyst=이카루스 촉매
+Button/Name/InfusionTower=주입탑으로 업그레이드
+Button/Name/LazarsRegenHealfButton=야전 회복
+Button/Name/Lazarus=라자루스 요청
+Button/Name/MainBattleTank=나폴레옹 주력 전차 요청
+Button/Name/MilitaryResearchStation=군사 연구소 투하
+Button/Name/MissileSuppressionTower=억제탑으로 업그레이드
+Button/Name/MissileTower=미사일탑으로 업그레이드
+Button/Name/MorphtoObserverSiege2=감시 모드
+Button/Name/MunitionsFactory=군수 공장 투하
+Button/Name/MutatorReanimate=라자루스 장치
+Button/Name/OnwardComrades=전진하라, 동지들!
+Button/Name/OperationHeadquarters=작전 사령부 투하
+Button/Name/OpticalFlare=광학 섬광
+Button/Name/PeenemundeMRLS=페네뮌데 다연장로켓 요청
+Button/Name/PermanentlyCloakedCrimsonEye=영구 은폐
+Button/Name/PhosphoricFire=인 화염
+Button/Name/PoliticalAdvisor=정치 고문 요청
+Button/Name/PositronicMissileStrike=양전자 미사일 타격 발사
+Button/Name/PrecisionStrike=정밀 타격
+Button/Name/PrecisionStrikeDescription=페네뮌데 무기
+Button/Name/ProjectedGravitySheild=중력 방벽 활성화
+Button/Name/RallyUED=집결 지점 설정
+Button/Name/RequestInfantry=보병 요청
+Button/Name/RequestStarships=우주선 요청
+Button/Name/RequestVehicles=차량 요청
+Button/Name/ResourceDoublingField=자원 배증장
+Button/Name/ResourceDoublingFieldBuild=자원 배증장
+Button/Name/Salvager=회수자 건설
+Button/Name/SatelliteTargeting=위성 조준
+Button/Name/SongoftheDead=망자의 노래
+Button/Name/SpareRifleBatteries=예비 소총 전지 승인
+Button/Name/StarWind=항성풍
+Button/Name/StarshipMaintenancePlant=우주선 정비 공장 투하
+Button/Name/StrikeGrenade=강타 수류탄 투척
+Button/Name/SupporttShuttle=지원 수송선 요청
+Button/Name/TachyonRelay=타키온 중계기 투하
+Button/Name/TacticsAcademy=전술 사관학교 투하
+Button/Name/Taranis=타라니스 요청
+Button/Name/TeleportationNode=순간이동 거점 투하
+Button/Name/TransportShuttle=수송 왕복선 요청
+Button/Name/TransportShuttleLoad=태우기
+Button/Name/TransportShuttleUnloadAll=모두 내리기
+Button/Name/UEDAuthorizeMagneticStablizer=자기 안정장치 승인 요청
+Button/Name/UEDBuildAdvanced=고급 구조물 투하
+Button/Name/UEDBuildEazy=기본 구조물 투하
+Button/Name/UEDButtonAcelerationMorphNode=고속 순간이동
+Button/Name/UEDButtonAmmunitionDepot=탄약고
+Button/Name/UEDButtonBallisticRange=탄도 사거리
+Button/Name/UEDButtonCitadelAbility=자기파 가속
+Button/Name/UEDButtonCitadelUpgrade=자기파 가속기 승인 요청
+Button/Name/UEDButtonCrimsonEyePenemunde=탄도 미사일 유도
+Button/Name/UEDButtonGoliath=골리앗 전투 로봇 요청
+Button/Name/UEDButtonGoliathPassive=장거리 미사일
+Button/Name/UEDButtonHonograundAbility=부메랑 미사일 발사기
+Button/Name/UEDButtonLazarusbattery=라자루스 전지
+Button/Name/UEDButtonPenemundeCanAttack=일반 공격
+Button/Name/UEDButtonSpartan=스파르탄 AAC 요청
+Button/Name/UEDButtonStopAttackPenemunde=분산 공격
+Button/Name/UEDButtonUpgraideGoliath=장거리 미사일 승인 요청
+Button/Name/UEDButtonUpgraideLazarusbattery=라자루스 전지 승인 요청
+Button/Name/UEDDropArsenal=병기고 투하 복사
+Button/Name/UEDNapoleonMBTPassiveMagneticStablizer=자기 안정장치
+Button/Name/UEDRadiationofBeatania=베아타늄 조사
+Button/Name/UEDSalvoFiringPatterns=일제 사격 방식
+Button/Name/UEDVehicalsLevel1=중화기 조준 보정 1단계 연구
+Button/Name/UEDVehicalsLevel2=중화기 조준 보정 2단계 연구
+Button/Name/UEDVehicalsLevel3=중화기 조준 보정 3단계 연구
+Button/Name/UEDWeaponsLevel1=경화기 조준 보정 1단계 연구
+Button/Name/UEDWeaponsLevel2=경화기 조준 보정 2단계 연구
+Button/Name/UEDWeaponsLevel3=경화기 조준 보정 3단계 연구
+Button/Name/UnknownButton=베아타늄 방어 프로그래밍 1단계 연구
+Button/Name/UnknownButton2=베아타늄 방어 프로그래밍 2단계 연구
+Button/Name/UnknownButton22=베아타늄 방어 프로그래밍 3단계 연구
+Button/Name/UnknownButton3=베아타늄 자기장 방출기
+Button/Name/UpgradeCrimsonEyeEnergy=베아타늄 발전기 승인 요청
+Button/Name/VespenePurificationPlant=베스핀 정제 시설 투하
+Button/Tooltip/ALLRACE2UEDValkyrie=한 번의 일제 사격으로 비행 편대 전체를 격멸할 수 있는 전용 대공 초계함입니다.<n/><n/><c val="#ColorAttackInfo">공중 유닛 공격 가능.</c>
+Button/Tooltip/ArmorpiercingMode2=루비의 눈이 시야 내 은폐 및 잠복 병력을 탐지하고 레이더를 활성화할 수 있습니다.
+Button/Tooltip/Arsenal=군수 지원 한도를 제공합니다.<n/>군수 지원을 통해 추가 유닛을 배치할 수 있습니다.<n/>다양한 방어탑으로 변환할 수 있습니다.
+Button/Tooltip/ArsenalHelpDrop=군수 지원 한도를 제공합니다.<n/>군수 지원을 통해 추가 유닛을 배치할 수 있습니다.<n/>다양한 방어탑으로 변환할 수 있습니다.
+Button/Tooltip/AtmosphericOperationsLoadout=외부 연료 탱크를 추가 에너지 발전기로 교체하여 <c val="FFFF80">강습 전투기</c>의 초기 및 최대 에너지를 50 증가시킵니다.
+Button/Tooltip/AttackBarrage2=지상 공격
+Button/Tooltip/AttackBarragePeenemunde=대상 지점에 주기적으로 분산 사격합니다.
+Button/Tooltip/AuthorizeCloakingDrones=<c val="FFFF80">지원 수송선</c>의 초기 에너지가 50 증가합니다.
+Button/Tooltip/AuthorizeCommandoTraining=<c val="FFFF80">정치 고문</c>의 에너지 재생 속도가 25% 증가합니다.
+Button/Tooltip/AuthorizeEnrichedUraniumOrdinance=근위함의 부메랑 미사일에 전술 핵탄두를 장착하여 주 대상 주변의 적에게 추가 피해를 줍니다.
+Button/Tooltip/AuthorizeExtendedMissilePayloads=<c val="FFFF80">발키리</c>의 HYDRA 미사일 방사 피해 반경이 0.75 증가합니다.
+Button/Tooltip/AuthorizeFieldReloadingProtocols=망자의 노래 미사일을 <c val="FFFF80">시타델 AAT</c>에서 발사할 수 있게 합니다.
+Button/Tooltip/AuthorizeIcarusCatalyst=<c val="ffff8a">가름</c>에게 이카루스 화합물을 주입하여 이동 속도를 45% 높이고 치명적 피해를 받으면 폭발하게 합니다. 주변의 좁은 범위에 최대 15의 피해를 주며, 이후 5초 동안 이동 속도를 30% 낮추고 추가로 15의 피해를 줍니다. 최대 3회 중첩됩니다.
+Button/Tooltip/AuthorizeLazarusRegenHealf=<c val="FFFF80">라자루스</c>가 보병을 다시 부활시키고 체력을 회복시킬 수 있습니다.
+Button/Tooltip/AuthorizeOpticalFlare=<c val="FFFF80">정치 고문</c>의 광학 섬광 반경이 0.5 증가합니다.
+Button/Tooltip/AuthorizeProjectedGravityShield=<c val="FFFF80">지원 수송선</c>이 영향을 받은 유닛의 능력 피해를 50% 감소시키는 사이오닉 억제장을 생성할 수 있습니다.
+Button/Tooltip/AuthorizePrototypePositronicWeaponry=근위함이 시제 양전자 탄두 미사일을 발사하여 대상 지역의 모든 지상 유닛에게 큰 피해를 줄 수 있습니다.
+Button/Tooltip/AuthorizeSalvoFiringPatterns=<c val="FFFF80">타이푼 LMT</c>의 새로운 사격 지침으로 적 유닛에 주는 범위 피해가 50%에서 62.5%로 증가합니다.
+Button/Tooltip/AuthorizeStrikeGrenades=<c val="FFFF80">정치 고문</c>의 강타 수류탄을 강화하여 피해를 받은 유닛의 공격 속도를 9% 감소시킵니다.
+Button/Tooltip/AuthorizeTandemReactiveArmor=두 번째 반응 장갑층이 <c val="FFFF80">나폴레옹 주력 전차</c>의 포탑을 안정화하여 이동 중 공격을 가능하게 합니다.
+Button/Tooltip/AuthorizeTowerMining=<c val="FFFF80">농축탑 투하</c>의 재사용 대기시간이 50% 감소하며 전장 어디에나 투하할 수 있습니다.
+Button/Tooltip/Beacon=UED 공병 차량입니다. 지정한 장소에 배치하여 궤도에서 작전 사령부를 호출할 수 있습니다.
+Button/Tooltip/BeaconUED=UED 공병 차량입니다. 지정한 장소에 배치하여 궤도에서 작전 사령부를 호출할 수 있습니다. 공기 쿠션을 이용해 물 위를 건널 수 있습니다.
+Button/Tooltip/BeathaniumInfusionField=주변 유닛의 안정 합금 장갑에 정제된 베아타늄을 주입하여 체력을 서서히 회복시킵니다.
+Button/Tooltip/BurrowChargeGarmr=잠복하여 대상 지점으로 돌진합니다. 잠복 해제 시 주변의 모든 유닛을 밀쳐내고 9의 피해를 줍니다.
+Button/Tooltip/ButtonAuthorizeChargeNapoleon=<c val="ffff8a">나폴레옹</c>이 공격하지 않는 동안 특수 포탄을 축적합니다. 발사할 때마다 포탄을 하나 소모하며 공격 속도가 50% 증가합니다. 최대 3발을 저장합니다.
+Button/Tooltip/ButtonChargeNapoleon=<c val="ffff8a">나폴레옹</c>이 공격하지 않는 동안 특수 포탄을 축적합니다. 발사할 때마다 포탄을 하나 소모하며 공격 속도가 50% 증가합니다. 최대 3발을 저장합니다.
+Button/Tooltip/ButtonDetectorCrimsonYea=시야 범위를 넓히고 범위 내의 은폐 및 잠복 유닛을 탐지할 수 있습니다.
+Button/Tooltip/ButtonDrakkarFastMove=드라카르 장갑수송차의 이동 속도가 증가하지만 내부에서 공격할 수 없습니다.
+Button/Tooltip/ButtonDrakkarFireMode=드라카르 장갑수송차가 이동 중 탑재 포와 내부 탑승 병력으로 모두 사격할 수 있습니다.
+Button/Tooltip/ButtonHurrakanUED=이동 속도가 33% 증가합니다.
+Button/Tooltip/ButtonIonRecharging=추가 체력 200%를 거리 7 내 아군 유닛에게 20초에 걸쳐 회복시킵니다.
+Button/Tooltip/ButtonNapoleonDefense=스스로 재생하는 보호막을 75만큼 생성합니다. 14초 동안 지속됩니다.
+Button/Tooltip/ButtonRadarCrimsonYea=반경 21 내 적의 움직임을 추적하지만 이동할 수 없습니다. 지형 시야는 밝히지 않습니다.<n/><n/><c val="f078ff">초당 에너지를 <d ref="-1 * (Behavior,AlgoritmRadarCrimsonEye,Modification.VitalRegenArray[2] + Unit,CrimsonEye,EnergyRegenRate)" precision="1"/> 소모합니다.</c>
+Button/Tooltip/ButtonStrikeFighterAirAttack=공중 대상만 공격할 수 있습니다.
+Button/Tooltip/ButtonStrikeFighterGroundAttack=지상 대상만 공격할 수 있습니다.
+Button/Tooltip/ButtonStrikeFighterSpeed=이동 속도가 4초 동안 크게 증가합니다.
+Button/Tooltip/ButtonStrikeFighterSpeedUpgrade=소량의 가공 플라스마를 주입하여 <c val="FFFF80">강습 전투기</c>의 속도를 4초 동안 크게 높입니다.
+Button/Tooltip/ButtonTowerMiningOtkl=광물 결정에 대한 베아타늄 조사를 중단합니다.
+Button/Tooltip/ButtonTowerMiningVkl=광물 결정에 대한 베아타늄 조사를 재개합니다.
+Button/Tooltip/ButtonUEDResearchLightArmory=모든 UED 생체 유닛의 <c val="ffff8a">방어력</c>을 높입니다.
+Button/Tooltip/ButtonUEDResearchLightArmory2=모든 UED 생체 유닛의 <c val="ffff8a">방어력</c>을 높입니다.
+Button/Tooltip/ButtonUEDResearchLightArmory3=모든 UED 생체 유닛의 <c val="ffff8a">방어력</c>을 높입니다.
+Button/Tooltip/ButtonUEDUpgadeStatDefense=UED 고정 방어 시설의 최대 생명력을 높입니다:<n/><c val="FFFF80">억제탑</c> 최대 생명력 +100.<n/><c val="FFFF80">중장 포탑</c> 최대 생명력 +125.<n/><c val="FFFF80"val="FFFF80">주입탑</c> 최대 생명력 +125.<n/><c val="FFFF80">미사일탑</c> 최대 생명력 +100.
+Button/Tooltip/ButtonUEDUpgadeStrikeFighter=<c val="FFFF80">강습 전투기</c>가 공중 및 지상 공격 모드를 전환할 수 있습니다.
+Button/Tooltip/ButtonUEDUpgradePenemundeRange=<c val="FFFF80">페네뮌데 다연장로켓</c> 미사일의 진홍의 눈 주변 유도 반경이 13로 증가합니다.
+Button/Tooltip/ButtonUpgadeStrikeFighterSpeed=소량의 가공 플라스마를 주입하여 <c val="FFFF80">강습 전투기</c>의 속도를 4초 동안 크게 높입니다.
+Button/Tooltip/ButtonUpgradeDrakkar=<c val="#ColorAttackInfo">드라카르 장갑수송차</c>의 내부 격실을 교체하여 하차하지 않고 전투할 수 있게 합니다.
+Button/Tooltip/ButtonUpgradeNapoleonDefense=<c val="FFFF80">나폴레옹 주력 전차</c>가 자신의 주변에 스스로 재생하는 보호막을 75만큼 생성합니다. 14초 동안 지속됩니다.
+Button/Tooltip/ButtonUpgradePhosphoricFire=<c val="FFFF80">우라칸</c>의 공격력이 +3 증가합니다.
+Button/Tooltip/ButtonUpgraideDrakkar=<c val="#ColorAttackInfo">드라카르 장갑수송차</c>의 내부 격실을 교체하여 이동 속도를 15% 높이고 하차하지 않고 전투할 수 있게 합니다.
+Button/Tooltip/ButtonUpgraideDrakkarUnit=드라카르 장갑수송차의 내부에서 이동 중 사격할 수 있습니다.
+Button/Tooltip/ButtonUpgraideHurrakan=<c val="FFFF80">우라칸</c>의 이동 속도가 33% 증가합니다.
+Button/Tooltip/CancelUEDMorph=변이 명령을 취소하여 이 구조물을 원상태로 되돌립니다.
+Button/Tooltip/CitadelAAT=중복합 장갑, 강력한 주포, 공격 속도를 높이는 자기파 가속기를 갖춘 고급 기갑 유닛입니다.<n/><n/><c val="FFFF8A">지상 유닛 공격 가능.</c>
+Button/Tooltip/CloakingDrone=지정한 전투 유닛을 위장시킵니다. 다른 전투 유닛에게 피해를 주거나 최대 121초가 지나면 해제됩니다. 이동 속도가 증가합니다.<n/><n/><c val="#ColorAttackInfo">공격 명령을 내리기 전까지 유닛이 스스로 공격하지 않습니다.
+Button/Tooltip/CorruptionAbility2=대상 적 유닛을 저그 점액으로 덮어 받는 피해를 20% 증가시킵니다. <d time="30"/> 동안 지속됩니다.
+Button/Tooltip/CrimsonEye=저고도 정찰 무인기입니다.<n/><n/><c val="FFE303">탐지 기능 보유</c>
+Button/Tooltip/CrimsonEyeRepair=아군 유닛을 회복시킵니다.<n/><n/><c val="f078ff">초당 체력을 <d ref="Effect,CrimsonEyeRepair,RechargeVitalRate"precision="1"/> 회복하며 에너지를 <d ref="Effect,CrimsonEyeRepair,RechargeVitalRate*Effect,CrimsonEyeRepair,DrainVitalCostFactor-Unit,CrimsonEye,EnergyRegenRate"precision="1"/> 소모합니다.</c><n/>
+Button/Tooltip/DeployPsionicSuppressionField=지정한 지역에서 사이오닉 활동 억제의 영향을 받는 모든 대상은 다음 12초 동안 능력으로 주는 피해가 50%로 감소합니다.
+Button/Tooltip/DrakkaAPCrLoad=장갑수송차에 유닛을 태웁니다.
+Button/Tooltip/DrakkarAPC=보병 장갑수송차입니다. 내부에서는 지상 대상만 최대 거리 5에서 공격할 수 있습니다. 드라카르가 파괴되어도 탑승 병력은 죽지 않고 안전하게 하차합니다.<n/><n/><c val="FFFF8A">지상 유닛 공격 가능.</c>
+Button/Tooltip/DrakkarUnloadAll=모든 유닛을 내립니다.
+Button/Tooltip/DroneRepairModule=<c val="FFFF80">진홍의 눈</c>이 기계 유닛을 40% 더 효율적으로 수리합니다. 같은 에너지로 더 많은 체력을 회복합니다.
+Button/Tooltip/DropHeavyTower=중장갑 대상에 효과적인 지상 방어 구조물입니다.<n/><n/><c val="#ColorAttackInfo">지상 유닛 공격 가능.</c><n/><c val="FFE303">탐지기</c>
+Button/Tooltip/DropInfusionTower=지원 구조물입니다. 주변의 모든 아군 유닛의 체력을 재생합니다.
+Button/Tooltip/DropMissileTower=대공 방어 구조물입니다.<n/><n/><c val="#ColorAttackInfo">공중 유닛 공격 가능</c><n/><c val="FFE303">탐지기</c>
+Button/Tooltip/EngineSurcharge=이동 속도를 높입니다.
+Button/Tooltip/EngineSurchargeProtocols=<c val="FFFF80">진홍의 눈</c>의 이동 속도가 20% 증가합니다.
+Button/Tooltip/EnrichmentField=주변 유닛의 안정 합금 장갑에 정제된 베아타늄을 주입하여 체력을 서서히 회복시킵니다.
+Button/Tooltip/EnrichmentTower=광물 결정 옆에 설치하면 더 많은 광물을 추출할 수 있습니다.
+Button/Tooltip/FieldBureau=정치 고문을 지원하는 업그레이드 구조물입니다.<n/><n/><c val="ffff8a">사용 가능:</c><n/>- 정치 고문
+Button/Tooltip/Garmr=유전공학으로 만들어진 괴물입니다. 경장갑 대상에 효과적이며 지하로 이동하여 먼 거리를 빠르게 건널 수 있습니다.<n/><n/><c val="ffff8a">지상 유닛 공격 가능.</c>
+Button/Tooltip/GarmrDownUED=유전공학으로 만들어진 괴물입니다. 경장갑 대상에 효과적이며 지하로 이동하여 먼 거리를 빠르게 건널 수 있습니다.<n/><n/><c val="ffff8a">지상 유닛 공격 가능.</c>
+Button/Tooltip/HeavyTower=중장갑 대상에 효과적인 지상 방어 구조물입니다.<n/><n/><c val="#ColorAttackInfo">지상 유닛 공격 가능.</c>
+Button/Tooltip/HonorguardCruiser=다목적 호위함입니다.<n/><n/><c val="#ColorAttackInfo">지상 및 공중 유닛 공격 가능.</c>
+Button/Tooltip/Huracan=자율 전투 무인기입니다. 요새화된 진지를 습격하는 데 매우 효과적입니다.<n/><n/><c val="ffff8a">지상 유닛 공격 가능.</c>
+Button/Tooltip/IcarusCatalyst=<c val="ffff8a">가름</c>에게 이카루스 화합물을 주입하여 이동 속도를 높이고 치명적 피해를 받으면 폭발하게 합니다. 주변의 좁은 범위에 최대 15의 피해를 주며, 이후 5초 동안 이동 속도를 30% 낮추고 추가로 15의 피해를 줍니다. 최대 3회 중첩됩니다.
+Button/Tooltip/InfusionTower=지원 구조물입니다. 주변의 모든 아군 유닛의 체력을 재생합니다.<n/><n/><c val="FFE303">탐지 능력이 있습니다.</c>
+Button/Tooltip/LazarsRegenHealfButton=나노로봇이 든 가스를 분사하여 다시 부활할 수 있게 하고, 체력을 30만큼 10초에 걸쳐 회복시킵니다.
+Button/Tooltip/Lazarus=전투 의무병입니다. 사망한 UED 보병을 되살릴 수 있습니다.<n/><n/><c val="ffff8a">지상 및 공중 유닛 공격 가능.</c>
+Button/Tooltip/Marine=다목적 보병입니다.<n/><n/><c val="#ColorAttackInfo">지상 및 공중 유닛 공격 가능</c>
+Button/Tooltip/Marine2=고도로 훈련된 UED 보병입니다.<n/><n/><c val="#ColorAttackInfo">지상 및 공중 유닛 공격 가능.</c>
+Button/Tooltip/MilitaryResearchStation=고급 업그레이드 구조물입니다. 우주선과 차량의 다양한 장비 승인을 받을 수 있습니다.<n/><n/><c val="ffff8a">사용 가능:</c><n/>- 페네뮌데 다연장로켓<n/>- 시타델 AAT
+Button/Tooltip/MissileTower=대공 방어 구조물입니다.<n/><n/><c val="FFE303">탐지기<n/><c val="#ColorAttackInfo">공중 유닛 공격 가능.</c>
+Button/Tooltip/MorphtoObserverSiege2=관측선을 감시 모드로 전환합니다. 시야가 <d ref="(Unit,ObserverSiegeMode,Sight/Unit,Observer,Sight-1)*100"/>% 넓어지지만 이동할 수 없습니다.
+Button/Tooltip/MunitionsFactory=차량 지원 구조물입니다. 기본 차량용 장비를 승인합니다.<n/><n/><c val="ffff8a">사용 가능:</c><n/>- 진홍의 눈<n/>- 나폴레옹 주력 전차<n/>- 타이푼 LMT
+Button/Tooltip/MutatorReanimate=대상 유닛의 신체에 나노 군집을 방출하여 생명력을 완전히 회복시키고 에너지를 잃은 상태로 부활시킵니다. 전투 불능 상태의 UED 보병에게만 사용할 수 있습니다. 각 유닛은 21초마다 최대 1회 부활할 수 있습니다. <n\> <c val="80FFFF">부활 비용: <n/> 강습병:  15 <n/> 타라니스: 25 <n/> 라자루스: 25 <n/> 정치 고문: 75</c><n/>
+Button/Tooltip/Napoleon=중장갑 대상에 효과적인 다목적 주력 전차입니다.<n/><n/><c val="FFFF8A">지상 유닛 공격 가능.</c>
+Button/Tooltip/OnwardComrades=주변 유닛의 전의를 북돋아 이동 속도를 일시적으로 40% 높입니다.
+Button/Tooltip/OperationHeadquarters=주요 구조물입니다. 채취한 자원을 수집합니다. 추가 작전 사령부를 제외한 모든 UED 구조물을 배치할 수 있습니다.<n/><n/><c val="ffff8a">사용 가능:</c><n/>- 회수자<n/>- 신호기
+Button/Tooltip/OpticalFlare=강력한 섬광 수류탄을 발사합니다. 범위 내 모든 적 대상은 8.5초 동안 은폐, 탐지, 시야 기능을 잃습니다. 해당 지형의 시야를 밝힙니다.
+Button/Tooltip/PeenemundeMRLS=장거리 포격 유닛입니다. 대상 지역에 막대한 피해를 주는 미사일을 발사합니다.<n/><n/><c val="#ColorAttackInfo">지상 유닛 공격 가능.</c>
+Button/Tooltip/PermanentlyCloakedCrimsonEye=관측선은 영구 은폐 상태입니다.
+Button/Tooltip/PhosphoricFire=우라칸의 무기 공격력이 3 증가합니다.
+Button/Tooltip/PoliticalAdvisor=사상전의 전문가입니다. 주변 병력의 전의를 북돋우고 강타 수류탄과 섬광 수류탄을 던질 수 있습니다.<n/><n/><c val="ffff8a">지상 및 공중 유닛 공격 가능.</c><n/><c val="FFE303">
+Button/Tooltip/PrecisionStrike=지정 지역에 순항 미사일을 발사하여 <d ref="Effect,PeenemundeMRLS_Damage,Amount"/>의 피해를 줍니다. 적의 이동 속도를 25% 늦추고 불길에서 벗어날 때까지 점점 증가하는 피해를 줍니다. 최대 초당 피해는 100이며, 미사일 하나로 최대 100의 피해를 받을 수 있습니다. 6초 동안 지속됩니다.<n/><n/>진홍의 눈을 사용하여 사거리를 늘리십시오.
+Button/Tooltip/PrecisionStrikeDescription=대상이 있던 지점으로 순항 미사일을 발사하여 지역을 불태웁니다. 적중 시 <d ref="Effect,PeenemundeMRLS_Damage,Amount"/>의 피해를 주며, 초당 <d ref="5*Effect,PenemundeDamageDiscreteMinimum,Amount"/>의 피해를 4초 동안 줍니다.
+Button/Tooltip/ProjectedGravitySheild=보호막을 150만큼 생성하고 유닛의 경장갑, 중장갑, 거대 속성을 14초 동안 숨깁니다.
+Button/Tooltip/RallyUED=생산된 유닛을 지정한 지점으로 보냅니다. 자원으로 보낸 일꾼은 자동으로 채취를 시작합니다.
+Button/Tooltip/RapidRegeneration2=주변 유닛의 안정 합금 장갑에 정제된 베아타늄을 주입하여 체력을 서서히 회복시킵니다.
+Button/Tooltip/RequestInfantry=
+Button/Tooltip/RequestStarships=
+Button/Tooltip/RequestVehicles=
+Button/Tooltip/ResourceDoublingField=주변 유닛의 안정 합금 장갑에 정제된 베아타늄을 주입하여 체력을 서서히 회복시킵니다.
+Button/Tooltip/ResourceDoublingFieldBuild=중복합 장갑, 강력한 주포, 장거리 대전차 유도미사일을 갖춘 고급 기갑 유닛입니다.<n/><n/><c val="FFFF8A">지상 유닛 공격 가능.</c>
+Button/Tooltip/Salvager=UED 군대의 기본 자원 채취 유닛입니다.<n/><n/><c val="ffff8a">지상 유닛 공격 가능.</c><n/>물 위를 건널 수 있습니다.
+Button/Tooltip/SatelliteTargeting=궤도 위성이 이 유닛의 조준을 담당하여 훨씬 먼 거리에서 사격할 수 있습니다. 다만 미사일은 특정 좌표로 유도되므로 적 유닛이 범위를 벗어나면 추적하지 않습니다.
+Button/Tooltip/SiegeTank=중전차입니다. 공성 모드로 전환하여 장거리 지원 포격을 할 수 있습니다.<n/><n/><c val="FFFF8A">지상 유닛 공격 가능</c>
+Button/Tooltip/SongoftheDead=대상에게 대전차 유도미사일을 발사하여 <d ref="Effect,YamatoU3,Amount"/>의 피해를 줍니다.
+Button/Tooltip/SpareRifleBatteries=<c val="ffff8a">강습병</c>에게 추가 공격 방식을 제공하여 교전 사거리를 늘립니다.
+Button/Tooltip/StarWind=UED 군대의 기본 자원 채취 유닛입니다.<n/><n/><c val="ffff8a">지상 유닛 공격 가능.</c>
+Button/Tooltip/StarshipMaintenancePlant=우주선 지원 구조물입니다. 기본 함선용 장비를 승인합니다.<n/><n/><c val="ffff8a">사용 가능:</c><n/>- 진홍의 눈<n/>- 강습 전투기<n/>- 발키리<n/>- 수송 왕복선<n/>- 지원 수송선
+Button/Tooltip/StrikeGrenade=접촉 시 폭발하는 수류탄을 던집니다. <d ref="Effect,BonesTossGrenadeDamage,Amount"/>의 피해를 주고 공격 속도를 <d ref="-Behavior,AlgoritmStrikeGrenadeAlone,Modification.AttackSpeedMultiplier+1*100"/>% 감소시킵니다. <d ref="(Behavior,AlgoritmStrikeGrenadeAlone,Duration)"/>초 동안 지속됩니다.
+Button/Tooltip/Strikefighter=다목적 장갑 전투기입니다.<n/><n/><c val="#ColorAttackInfo">지상 및 공중 유닛 공격 가능.</c>
+Button/Tooltip/SupplyDepot2=군수 지원을 제공합니다.<n/>군수 지원 한도를 늘리면 더 많은 유닛을 생산할 수 있습니다.<n/>추가로 병기고 주변의 모든 유닛과 구조물이 체력을 서서히 재생합니다.
+Button/Tooltip/SupportShuttle=전투 지원함입니다. 은폐 무인기로 대상 유닛을 일시적으로 은폐시키고, 사이오닉 억제장으로 영향을 받은 유닛이 능력으로 주는 피해를 50% 감소시킬 수 있습니다.<n/><n/><c val="FFE303">탐지기</c>
+Button/Tooltip/SuppressionTower=경장갑 대상에 효과적인 지상 방어 구조물입니다.<n/><n/><c val="#ColorAttackInfo">지상 유닛 공격 가능.</c>
+Button/Tooltip/TachyonRelay=장거리 통신 배열입니다. UED 함대 장비를 승인합니다.<n/><n/><c val="ffff8a">사용 가능:</c><n/>- 근위함
+Button/Tooltip/TacticsAcademy=보병 지원 구조물입니다. 장비를 승인하고 모든 보병 유닛을 강화하는 연구를 할 수 있습니다.<n/><n/><c val="ffff8a">사용 가능:</c><n/>- 타라니스<n/>- 라자루스<n/>- 드라카르 장갑수송차<n/>- 스파르탄 AAC<n/>- 방어탑
+Button/Tooltip/Taranis=밀집한 대상에 효과적인 중무장 보병입니다.<n/><n/><c val="ffff8a">지상 유닛 공격 가능.</c>
+Button/Tooltip/TeleportationNode=모든 전투 유닛을 배치할 수 있는 UED 군대의 범용 생산 구조물입니다.<n/><n/><c val="ffff8a">사용 가능:</c><n/>- 가름<n/>- 강습병<n/>
+Button/Tooltip/TransportShuttle=대규모 보병 분대와 기갑 차량을 수송할 수 있는 대형 수송선입니다.
+Button/Tooltip/TransportShuttleLoad=수송선에 유닛을 태웁니다.
+Button/Tooltip/TransportShuttleUnloadAll=모든 유닛을 내립니다.
+Button/Tooltip/Typhoon=파괴적인 미사일 일제 사격으로 공세를 지원하는 포격 차량입니다.<n/><n/><c val="#ColorAttackInfo">지상 유닛 공격 가능.</c>
+Button/Tooltip/UEDAuthorizeMagneticStablizer=블랙홀의 자력이 <c val="FFFF80">나폴레옹 주력 전차</c>의 이동 속도를 10% 높이고 포탑을 안정화하여 이동 중 공격할 수 있게 합니다.
+Button/Tooltip/UEDBuildAdvanced=궤도 함대에 고급 구조물을 요청합니다.
+Button/Tooltip/UEDBuildEazy=궤도 함대에 기본 구조물을 요청합니다.
+Button/Tooltip/UEDButtonAcelerationMorphNode=순간이동 거점을 개량하여 병력 호출 속도를 40% 높입니다. 구조물의 내구력도 100, 방어력은 +1 증가합니다.
+Button/Tooltip/UEDButtonAmmunitionDepot=강습 전투기용 탄약을 저장하고 필요할 때 공급할 수 있습니다.
+Button/Tooltip/UEDButtonBallisticRange=진홍의 눈의 도움으로 탄도 미사일을 거리 13~25에서 유도할 수 있습니다. 조준하는 데 2초 걸립니다.
+Button/Tooltip/UEDButtonCitadelAbility=장치가 일시적으로 강력한 자기장을 형성해 전차를 고정하지만, 발사 속도를 200% 높이고 사거리를 3 늘리며 대상 뒤에 산탄 효과를 발생시킵니다. 산탄은 방어력을 무시하는 방사 피해 6를 줍니다.
+Button/Tooltip/UEDButtonCitadelUpgrade=파동 가속기를 작동하여 짧은 충전을 시작하고 <c val="FFFF80">시타델 AAT</c>를 일시적으로 고정합니다. 충전되면 주포 발사 속도가 3.0배로 증가하고 사거리가 3 늘어나며, 포탄이 주 대상을 관통하여 뒤쪽의 적에게 추가 무기 피해 6를 줍니다. 추가 방사 피해는 방어력을 무시합니다.
+Button/Tooltip/UEDButtonCrimsonEyePenemunde=멀리 있는 <c val="#ColorAttackInfo">페네뮌데 다연장로켓</c>이 이 유닛 주변 반경 13 안의 목표에 미사일을 유도하도록 돕습니다.
+Button/Tooltip/UEDButtonGoliath=공중 대상에 효과적인 다목적 전투 로봇입니다.<n/><n/><c val="FFFF8A">지상 및 공중 유닛 공격 가능.</c>
+Button/Tooltip/UEDButtonGoliathPassive=공중 대상 공격 사거리가 3 증가합니다.
+Button/Tooltip/UEDButtonHonograundAbility=미사일 11발을 반경 4.5 내 주무기 "타키온 레이저포"가 표시한 유닛에게 발사합니다. 표시된 대상이 없으면 가장 가까운 적 유닛에게 11발을 발사합니다. 각 미사일은 대상 주변의 모든 적 유닛에게 주문 피해 1과 중장갑 상대 추가 피해 1를 줍니다. 주문 피해는 방어력을 무시합니다. <n/>
+Button/Tooltip/UEDButtonLazarusbattery=초기 에너지가 +75, 최대 에너지가 +50 증가합니다.
+Button/Tooltip/UEDButtonPenemundeCanAttack=일반 모드에서 사격할 수 있게 합니다.
+Button/Tooltip/UEDButtonSpartan=공중 대상에 효과적인 다목적 전투 로봇입니다.<n/><n/><c val="FFFF8A">지상 및 공중 유닛 공격 가능.</c>
+Button/Tooltip/UEDButtonStopAttackPenemunde=선택한 병력이 서로 다른 대상을 공격하도록 명령합니다.
+Button/Tooltip/UEDButtonUpgraideGoliath=<c val="FFFF80">스파르탄 AAC</c>의 헤일로 로켓 사거리가 3 증가합니다.
+Button/Tooltip/UEDButtonUpgraideLazarusbattery=<c val="FFFF80">라자루스</c>의 초기 에너지가 +25, 최대 에너지가 +50 증가합니다. 또한 <c val="FFFF80">라자루스 장치</c>의 재사용 대기시간이 6초에서 4초로 감소합니다.
+Button/Tooltip/UEDNapoleonMBTPassiveMagneticStablizer=나폴레옹 주력 전차의 이동 속도가 10% 증가하고 이동 중 사격할 수 있습니다.
+Button/Tooltip/UEDRadiationofBeatania=베아타늄이 광물 결정의 격자에 결합하여 채취량을 1 늘릴 수 있다는 사실이 확인되었습니다.
+Button/Tooltip/UEDSalvoFiringPatterns=적 유닛에 주는 범위 피해가 50%에서 62.5%로 증가합니다.
+Button/Tooltip/UEDUnitGoliath=공중 대상에 효과적인 다목적 전투 로봇입니다.<n/><n/><c val="FFFF8A">지상 및 공중 유닛 공격 가능.</c>
+Button/Tooltip/UEDUnitSpartan=공중 대상에 효과적인 다목적 전투 로봇입니다.<n/><n/><c val="FFFF8A">지상 및 공중 유닛 공격 가능.</c>
+Button/Tooltip/UEDVehicalsLevel1=UED의 모든 차량 및 우주선 무기의 <c val="ffff8a">공격력</c>을 높입니다.
+Button/Tooltip/UEDVehicalsLevel2=UED의 모든 차량 및 우주선 무기의 <c val="ffff8a">공격력</c>을 높입니다.
+Button/Tooltip/UEDVehicalsLevel3=UED의 모든 차량 및 우주선 무기의 <c val="ffff8a">공격력</c>을 높입니다.
+Button/Tooltip/UEDWeaponsLevel1=모든 UED 보병 유닛의 무기 <c val="ffff8a">공격력</c>을 높입니다.
+Button/Tooltip/UEDWeaponsLevel2=모든 UED 보병 유닛의 무기 <c val="ffff8a">공격력</c>을 높입니다.
+Button/Tooltip/UEDWeaponsLevel3=모든 UED 보병 유닛의 무기 <c val="ffff8a">공격력</c>을 높입니다.
+Button/Tooltip/UnknownButton=UED 기계 유닛의 <c val="ffff8a">방어력</c>을 높입니다.
+Button/Tooltip/UnknownButton2=UED 기계 유닛의 <c val="ffff8a">방어력</c>을 높입니다.
+Button/Tooltip/UnknownButton22=UED 기계 유닛의 <c val="ffff8a">방어력</c>을 높입니다.
+Button/Tooltip/UnknownButton3=지정 지역에 베아타늄 자기장을 조사하여 모든 대상을 드러냅니다.<n/>유닛이 <c val="FFFF00">은폐를 잃으며 10초 동안 지속됩니다.
+Button/Tooltip/UpgradeCrimsonEyeEnergy=<c val="FFFF80">진홍의 눈</c>의 에너지 재생 속도가 100% 증가합니다.
+Button/Tooltip/VespenePurificationPlant=베스핀 간헐천에 투하하여 베스핀 가스를 채취할 수 있게 합니다.
+Cloaking Drone Target Cooldown=은폐 무인기를 받은 지 30초가 지나지 않은 유닛은 대상으로 지정할 수 없습니다.
+Commander/Name/UED=UED
+ConsoleSkin/Description/ConsoleUED=UED 최고의 두뇌들이 만든 최고의 발명품입니다. 모든 것이 완벽합니다.
+ConsoleSkin/Name/ConsoleUED=UED 콘솔
+DocInfo/DescLong=All Races 모드에 UED 종족을 추가합니다. <n/>개발자: UEDCommander,Dagahan,Visceroid,TomSawyer,Romanesko,SpektoR,nazzzar502<n/>
+DocInfo/Name=[AR2] UED
+DocInfo/PatchNote001=드라카르 장갑수송차 속도 3.1992 -> 3.5
+DocInfo/PatchNote002=드라카르 장갑수송차 비용 100/50 -> 150/0
+DocInfo/PatchNote003=드라카르 장갑수송차 수송량 8 -> 4
+DocInfo/PatchNote004=드라카르 장갑수송차 최대 수송 대상 크기 2 -> 1
+DocInfo/PatchNote005=농축장 회당 추가 광물 2 -> 1
+DocInfo/PatchNote006=페네뮌데 다연장로켓 사거리 39 -> 22
+DocInfo/PatchNote007=페네뮌데 다연장로켓 준비 시간 0 -> 1.5초
+DocInfo/PatchNote008=페네뮌데 다연장로켓 속성 +거대
+DocInfo/PatchNote009=타이푼 방사 피해 비율 0.5 -> 0.33
+DocInfo/PatchNote010=지원 수송선 사이오닉 억제장 지속시간 10초 -> 15초
+DocInfo/PatchNote011=지원 수송선 은폐 무인기 25->50
+DocInfo/PatchNote012=수송 왕복선 체력 165 -> 175
+DocInfo/PatchNote013=지원 수송선 보호막 수정, 전쟁의 노래 재장전 수정
+DocInfo/Website=https://discord.gg/2RbcjRkddw
+Effect/Name/157mmGaussCannon=157mm 가우스 포 (피해)
+Effect/Name/90mmCannons22=아크라이트 포 (피해)
+Effect/Name/90mmCannons23=아크라이트 포 (피해)
+Effect/Name/90mmCannonsDummy2=90mm 포 — 보조 개체
+Effect/Name/90mmCannonsDummy22=90mm 포 — 보조 개체
+Effect/Name/ALLRACE2TomSawyerabEMPApplyDecloakBehavior=EMP
+Effect/Name/ATALaserBatteryLM2=공대공 레이저 포대
+Effect/Name/ATALaserBatteryU2=공대공 레이저 포대
+Effect/Name/ATSLaserBatteryLM2=공대지 레이저 포대
+Effect/Name/ATSLaserBatteryLM3=공대지 레이저 포대
+Effect/Name/ATSLaserBatteryU2=공대지 레이저 포대
+Effect/Name/ATSLaserBatteryU3=공대지 레이저 포대
+Effect/Name/AcidSalivaLM2=바늘 가시뼈 (미사일)
+Effect/Name/AcidSalivaU2=바늘 가시뼈
+Effect/Name/ApplyAlgoritmHonograundMarker=표식
+Effect/Name/ApplyIncapBehavior=적용 — 전투 불능 — 동작
+Effect/Name/ApplyIncapStandUpTimer=적용 — 전투 불능 — 일어나기 타이머
+Effect/Name/ArsenalHealAB=병기고 치료 AB
+Effect/Name/ArsenalSearch=병기고 검색
+Effect/Name/BacklashRockets2=반동 로켓포
+Effect/Name/BacklashRockets23=반동 로켓포
+Effect/Name/BacklashRocketsLM2=반동 로켓포
+Effect/Name/BacklashRocketsU2=반동 로켓포
+Effect/Name/BattlecruiserDamageSet2=전투순양함 피해 효과 모음
+Effect/Name/BattlecruiserDamageSwitch2=전투순양함 피해 분기
+Effect/Name/BattlecruiserTransientTrackerAB2=전투순양함 임시 추적기 AB
+Effect/Name/BonesTossGrenadeDamage=수류탄 투척 (피해)
+Effect/Name/BonesTossGrenadeDelay=수류탄 투척 (지연)
+Effect/Name/BonesTossGrenadeLaunchMissile=수류탄 투척 (발사체 발사)
+Effect/Name/BurndownDamage2=전소 피해
+Effect/Name/BurrowChargeCasterApplyBehaviorRevD2=잠복 돌진 — 시전자 — 적용 — 동작 — Rev — D
+Effect/Name/BurrowChargeCreatePHLM2=잠복 돌진 — 생성 
+Effect/Name/BurrowChargeCreatePHSet2=잠복 돌진 — 생성 — PH — 효과 모음
+Effect/Name/BurrowChargeCreatePersistentRevD2=잠복 돌진 — 생성 — 지속 효과 — Rev — D
+Effect/Name/BurrowChargeImpactAB2=잠복 돌진 — 충돌 
+Effect/Name/BurrowChargeImpactLandSet2=잠복 돌진 — 충돌 — 착륙 — 효과 모음
+Effect/Name/BurrowChargeImpactSetRevD2=잠복 돌진 — 충돌 — 효과 모음 — Rev — D
+Effect/Name/BurrowChargeInitialRevD2=잠복 돌진 — 초기 — Rev — D
+Effect/Name/BurrowChargeIssueOrderRevD2=잠복 돌진 — 내리기 — 명령 — Rev — D
+Effect/Name/BurrowChargeMPForcePersistent2=잠복 돌진 — MP — 힘 — 지속 효과
+Effect/Name/BurrowChargeMPKnockbackAB2=잠복 돌진 — MP — 밀쳐내기 
+Effect/Name/BurrowChargeMPKnockbackRB2=잠복 돌진 — MP — 밀쳐내기 
+Effect/Name/BurrowChargeMPTargetDamage2=잠복 돌진 — MP — 대상 — 피해
+Effect/Name/BurrowChargeMPTargetSet2=잠복 돌진 — MP — 대상 — 효과 모음
+Effect/Name/BurrowChargeRemoveCasterBehaviorRevD2=잠복 돌진 — 제거 — 시전자 — 동작 — Rev — D
+Effect/Name/BurrowChargeTargetSearchRevD2=잠복 돌진 — 대상 — 탐색 — Rev — D
+Effect/Name/C10CanisterRifle2=C-10 산탄 소총
+Effect/Name/C10CanisterRifle3=C-10 산탄 소총
+Effect/Name/CalldownBeaconBehaviourApplication=신호기 투하 동작 적용
+Effect/Name/Coaxial145mmMachineGun=동축 14.5mm 기관총
+Effect/Name/Corruption2=타락
+Effect/Name/CorruptionApplyBehavior2=타락
+Effect/Name/CorruptionLaunchMissile2=타락
+Effect/Name/CrimsonEyeRepair=수리
+Effect/Name/CrimsonEyeStarWind=진홍의 눈 — 항성풍
+Effect/Name/DesolatorMissileTankRockets2=DesolatorMissileTank — 로켓
+Effect/Name/DisguiseAsStrikeTrooper=위장: 강습병
+Effect/Name/DisguiseAsStrikeTrooperCU=강습병으로 위장 CU
+Effect/Name/DisguiseAsStrikeTrooperIssueOrder=위장: 강습병 — 내리기 — 명령
+Effect/Name/DisguiseAsZerglingWithWingsCUED=날개 달린 저글링으로 위장 ST
+Effect/Name/EMPApplyDecloakBehavior22=EMP
+Effect/Name/EMPLaunchMissile2=EMP
+Effect/Name/EMPLaunchMissile22=EMP
+Effect/Name/EMPSearch2=EMP
+Effect/Name/EMPSearch22=EMP
+Effect/Name/EMPSet2=EMP
+Effect/Name/EMPSet22=EMP
+Effect/Name/FlameThrowerApplyDoTBehavior=화염방사기 (적용 — DoT — 동작)
+Effect/Name/FlameThrowerApplyDoTBehavior2=화염방사기 (적용 — DoT — 동작)
+Effect/Name/FlameThrowerDamageSet=화염방사기 (피해 — 효과 모음)
+Effect/Name/FlameThrowerDamageSet2=화염방사기 (피해 — 효과 모음)
+Effect/Name/FlameThrowerViralPlasmaDoTDamage=화염방사기 (바이러스 플라스마 — DoT — 피해)
+Effect/Name/GravitonBeamUnburrow2=반중력
+Effect/Name/GravitonBeamUnburrowCancel2=반중력
+Effect/Name/GravitonBeamUnburrowTake22=중력자 광선 잠복 해제 적용 2
+Effect/Name/HighPoweredShot=고출력 사격
+Effect/Name/HighPoweredShotLM=고출력 사격 — LM
+Effect/Name/HonorguardLazer=근위함 — 레이저
+Effect/Name/HonorguardLazerLM=근위함 — 레이저 — LM
+Effect/Name/HurakanAttack2Set=우라칸 공격 2 효과 모음
+Effect/Name/HurakanAttackSet=우라칸 공격 효과 모음
+Effect/Name/HyperjumpCreatePrecursor2=초공간 도약 — 생성 — 선행 개체
+Effect/Name/HyperjumpInitialCP2=초공간 도약 — 초기 — CP
+Effect/Name/HyperjumpInitialDelaySuppressWeaponAB2=초공간 도약 초기 지연 무기 억제 AB
+Effect/Name/HyperjumpInitialDelaySuppressWeaponRB2=초공간 도약 초기 지연 무기 억제 RB
+Effect/Name/HyperjumpTeleport2=초공간 도약 — 순간이동
+Effect/Name/HyperjumpTeleportAB2=초공간 도약 — 순간이동 — AB
+Effect/Name/HyperjumpTeleportInAB2=초공간 도약 — 순간이동 — 들어가기 — AB
+Effect/Name/HyperjumpTeleportOutAB2=초공간 도약 — 순간이동 — 나가기 — AB
+Effect/Name/HyperjumpTeleportSet2=초공간 도약 — 순간이동 — 효과 모음
+Effect/Name/IncapDeath=전투 불능 — 죽음
+Effect/Name/InfernalFlameThrower2=지옥 화염방사기
+Effect/Name/InfernalFlameThrowerCP2=지옥 화염방사기
+Effect/Name/InfernalFlameThrowerE2=지옥 화염방사기
+Effect/Name/InstantMorphUnburrowAB2=즉시 변태 잠복 해제 
+Effect/Name/InstantMorphUnburrowABNoChecks2=즉시 변태 잠복 해제 AB 확인 안 함
+Effect/Name/InstantUnburrow2=즉시 잠복 해제
+Effect/Name/InterceptorBeamDamage2=파동포 (피해)
+Effect/Name/InterceptorBeamPersistent2=요격기 광선
+Effect/Name/KillRemove2=처치 — 제거
+Effect/Name/LanzerTorpedoes2=광륜 로켓 (지속 효과)
+Effect/Name/LanzerTorpedoesDamage2=광륜 로켓 (피해)
+Effect/Name/LanzerTorpedoesLM2=광륜 로켓 (미사일 발사)
+Effect/Name/LazarusReanimate=라자루스 소생
+Effect/Name/LiberatorDamageMissileLM3=해방선 — 피해 — 발사체 — LM
+Effect/Name/LiberatorMissileBurstPersistent3=해방선 — 발사체 — 점사 — 지속 효과
+Effect/Name/LiberatorMissileDamage3=해방선 — 발사체 — 피해
+Effect/Name/LongboltMissile2=장거리 미사일
+Effect/Name/LongboltMissileLM2=장거리 미사일
+Effect/Name/LongboltMissileU2=장거리 미사일
+Effect/Name/MakePrecursorYoink2=생성 — 선행 개체 — 납치
+Effect/Name/MedivacSpeedBoost2=의료선 — 속도 — 증폭
+Effect/Name/OnwardComradesSearch=전진하라, 동지들이여! — 탐색
+Effect/Name/Onwards=전진 (적용 — 강화 효과)
+Effect/Name/OracleWeaponCreatePersistent2=예언자 — 무기 — 생성 — 지속 효과
+Effect/Name/PeenemundeMRLS=페네뮌데 다연장로켓
+Effect/Name/PeenemundeMRLSLM=페네뮌데 다연장로켓 — LM
+Effect/Name/PeenemundeMRLS_Damage=주 피해
+Effect/Name/PhaserArray=위상 배열
+Effect/Name/PsiDecimatorDamage=병기고 피해
+Effect/Name/RemoveCoreRecallingBehaviorVikingAir2=제거 — 핵 — 귀환 — 동작 — 바이킹 — 공중
+Effect/Name/RemoveCoreRecallingBehaviorVikingGround2=제거 — 핵 — 귀환 — 동작 — 바이킹 — 지상
+Effect/Name/RemoveRecallingBehaviorVikingAir2=제거 — 귀환 — 동작 — 바이킹 — 공중
+Effect/Name/RemoveRecallingBehaviorVikingGround2=제거 — 귀환 — 동작 — 바이킹 — 지상
+Effect/Name/SprayUED=UED 스프레이
+Effect/Name/Stimpack2=전투 자극제 (강화 효과 적용)
+Effect/Name/StrengtheningShield=보호막 강화
+Effect/Name/StrengtheningShieldAB=보호막 강화 — AB
+Effect/Name/StrikeTrooperRifle=C-141 AC 돌격 소총 — 소총
+Effect/Name/SuicideRemove2=자폭 제거
+Effect/Name/SuicideRemove3=자폭 제거
+Effect/Name/SuicideRemove4=자폭 제거
+Effect/Name/SupplyDropApplyBehavior2TomSawyer=보급품 투하 (동작 적용)
+Effect/Name/SupplyDropApplyTempBehavior2TomSawyer=보급품 투하 (임시 동작 적용)
+Effect/Name/SwarmHostMPUnburrow2=군단 숙주 — MP — 잠복 해제
+Effect/Name/TaranisCP=타라니스 CP
+Effect/Name/TaranisDamage=타라니스 피해
+Effect/Name/TaranisLM=타라니스 LM
+Effect/Name/TaranisScreecherMissilesCarpetBombDamage=타라니스 비명탄 미사일 융단 폭격 피해
+Effect/Name/TaranisScreecherMissilesCarpetBombSearchArea=타라니스 비명탄 미사일 융단 폭격 범위 검색
+Effect/Name/TaranisScreecherMissilesCreateCarpetBombPersistent=타라니스 비명탄 미사일 융단 폭격 지속 효과 생성
+Effect/Name/TaranisScreecherMissilesSet=타라니스 비명탄 미사일 효과 모음
+Effect/Name/TransfusionImpactSet2=수혈 — 충돌 — 효과 모음
+Effect/Name/TwinGatlingCannons2=쌍열 개틀링 포 (피해)
+Effect/Name/Type769BattleRifleMultishot=769형 전투 소총 — 다중 사격
+Effect/Name/TyphoonDamage=타이푼 — 피해
+Effect/Name/TyphoonDamageSet=타이푼 — 피해 — 효과 모음
+Effect/Name/TyphoonLM=타이푼 — LM
+Effect/Name/TyphoonRockets=타이푼 — 로켓
+Effect/Name/UEDApplyAlgoritmMarkerStructure=구조물 표식
+Effect/Name/UEDCloakingDroneTimeCheckerSet=UED — 은폐 무인기 — 시간 확인 — 효과 모음
+Effect/Name/UEDCloakingDroneTimerTrackerAB=UED — 은폐 무인기 — 타이머 — 추적기 — AB
+Effect/Name/UEDEffectTransportShuttleOrderOut=왕복선 내리기 명령
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOut=왕복선에서 내리기
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOutFirst=왕복선 내리기 중간 단계
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOutStructure=왕복선에서 구조물 내리기
+Effect/Name/UEDFire=화염방사기 (지속 효과)
+Effect/Name/UEDFireE=화염방사기 (열거 — 영역)
+Effect/Name/UEDFireUFull=화염방사기 (피해)
+Effect/Name/UEDFireUFull2=화염방사기 (피해)
+Effect/Name/UEDHoldFire=UED 사격 중지
+Effect/Name/UEDHoldFireB2=UED 사격 중지 — B
+Effect/Name/UEDLazarusResurrectLazarusEnergyCost=UED - 라자루스 - 부활 - 라자루스 - 에너지 - 비용
+Effect/Name/UEDLazarusResurrectLazarusSet=라자루스 — 부활 — 라자루스 — 효과 모음
+Effect/Name/UEDLazarusResurrectPoliticalAdvisorEnergyCost=UED - 라자루스 - 부활 - PoliticalAdvisor - 에너지 - 비용
+Effect/Name/UEDLazarusResurrectPoliticalAdvisorSet=라자루스 — 부활 — 정치 고문 — 효과 모음
+Effect/Name/UEDLazarusResurrectStrikeTrooperEnergyCost=UED - 라자루스 - 부활 - StrikeTrooper - 에너지 - 비용
+Effect/Name/UEDLazarusResurrectStrikeTrooperSet=라자루스 — 부활 — 타격 — 강습병 — 효과 모음
+Effect/Name/UEDLazarusResurrectTaranisEnergyCost=UED - 라자루스 - 부활 - 타라니스 - 에너지 - 비용
+Effect/Name/UEDLazarusResurrectTaranisSet=라자루스 — 부활 — 타라니스 — 효과 모음
+Effect/Name/UEDLazarusResurrectionEnergyCostSwitch=라자루스 — 부활 — 에너지 — 비용 — 전환
+Effect/Name/UEDNukeCP=UED 핵 CP
+Effect/Name/UEDNukeCalldown=UED 핵 투하
+Effect/Name/UEDNukeDamage=UED 핵 피해
+Effect/Name/UEDNukeDetonateCP=UED 핵 폭발 CP
+Effect/Name/UEDNukeGuidedCP=UED 핵 유도 CP
+Effect/Name/UEDNukeSuicide=UED 핵 자폭
+Effect/Name/UEDNukeSwitch=UED 핵 분기
+Effect/Name/UEDProjectedGravityShieldCreatePersistent=투사 중력 보호막 — 생성 — 지속 효과
+Effect/Name/UEDProjectedGravityShieldRemoveBehavior=투사 중력 보호막 — 제거 — 동작
+Effect/Name/UEDRemoveMarkerTransportShuttleStructure=구조물 표식 제거
+Effect/Name/UEDResoursesAB=UED 자원 AB
+Effect/Name/UEDResoursesSearch=UED 자원 검색
+Effect/Name/UEDSetTransportShuttlMarker=표식
+Effect/Name/UEDWH=UEDWH
+Effect/Name/UEDWH1=UEDWH
+Effect/Name/UEDWHLM=UEDWHLM
+Effect/Name/UEDWHLM2=UEDWHLM2
+Effect/Name/UEDWeaponsFree=UED 자유 사격
+Effect/Name/UltraliskWeaponCooldownIssueOrder2=울트라리스크 — 무기 — 재사용 대기시간 — 내리기 — 명령
+Effect/Name/ValkyrieDamageMissileLM=발키리 피해 미사일 — LM
+Effect/Name/ValkyrieMissileBurstPersistent=발키리 — 발사체 — 점사 — 지속 효과
+Effect/Name/ValkyrieMissileDamage=발키리 — 발사체 — 피해
+Effect/Name/VisionBuffTrooperDownApplyBehavior=시야 — 강화 효과 — 강습병 — 아래 — 적용 — 동작
+Effect/Name/Yamato2=야마토 포 (미사일)
+Effect/Name/Yamato3=야마토 포 (미사일)
+Effect/Name/YamatoU2=야마토 포 (피해)
+Effect/Name/YamatoU3=야마토 포 (피해)
+Effect/Name/YoinkApplyBehavior2=납치 (동작 적용)
+Effect/Name/YoinkApplyBehaviorVikingAir2=납치 — 적용 — 동작 — 바이킹 — 공중
+Effect/Name/YoinkApplyBehaviorVikingGround2=납치 — 적용 — 동작 — 바이킹 — 지상
+Effect/Name/YoinkApplyTentacleBehavior2=납치
+Effect/Name/YoinkApplyTentacleBehaviorVikingAir2=납치 — 적용 — 촉수 — 동작 — 바이킹 — 공중
+Effect/Name/YoinkApplyTentacleBehaviorVikingGround2=납치 — 적용 — 촉수 — 동작 — 바이킹 — 지상
+Effect/Name/YoinkCancelOrders2=납치 — 취소 — 명령
+Effect/Name/YoinkCancelOrdersVikingAir2=납치 — 취소 — 명령 — 바이킹 — 공중
+Effect/Name/YoinkCancelOrdersVikingGround2=납치 — 취소 — 명령 — 바이킹 — 지상
+Effect/Name/YoinkDelayPersistent2=납치
+Effect/Name/YoinkDelayPersistentVikingAir2=납치 — 지연 — 지속 효과 — 바이킹 — 공중
+Effect/Name/YoinkDelayPersistentVikingGround2=납치 — 지연 — 지속 효과 — 바이킹 — 지상
+Effect/Name/YoinkFinishDummy2=납치 — 완료 — 보조 개체
+Effect/Name/YoinkImpactDummy2=납치 — 충돌 — 보조 개체
+Effect/Name/YoinkImpactDummyVikingAir2=납치 — 충돌 — 보조 개체 — 바이킹 — 공중
+Effect/Name/YoinkImpactDummyVikingGround2=납치 — 충돌 — 보조 개체 — 바이킹 — 지상
+Effect/Name/YoinkImpactSet2=납치
+Effect/Name/YoinkImpactSetVikingAir2=납치 — 충돌 — 효과 모음 — 바이킹 — 공중
+Effect/Name/YoinkImpactSetVikingGround2=납치 — 충돌 — 효과 모음 — 바이킹 — 지상
+Effect/Name/YoinkIssueAssaultModeOrder2=납치 — 내리기 — 돌격 모드 — 명령
+Effect/Name/YoinkIssueFighterModeOrder2=납치 — 내리기 — 전투기 모드 — 명령
+Effect/Name/YoinkLaunchMissile2=납치
+Effect/Name/YoinkLaunchMissileVikingAir2=납치 — 발사 — 발사체 — 바이킹 — 공중
+Effect/Name/YoinkLaunchMissileVikingGround2=납치 — 발사 — 발사체 — 바이킹 — 지상
+Effect/Name/YoinkLaunchTarget2=납치
+Effect/Name/YoinkLaunchTargetVikingAir2=납치 — 발사 — 대상 — 바이킹 — 공중
+Effect/Name/YoinkLaunchTargetVikingGround2=납치 — 발사 — 대상 — 바이킹 — 지상
+Effect/Name/YoinkMarkerBehavior2=납치 — 표식 — 동작
+Effect/Name/YoinkMarkerBehaviorVikingAir2=납치 — 표식 — 동작 — 바이킹 — 공중
+Effect/Name/YoinkMarkerBehaviorVikingGround2=납치 — 표식 — 동작 — 바이킹 — 지상
+Effect/Name/YoinkRemoveBehavior2=납치 — 제거 — 동작
+Effect/Name/YoinkRemoveBehaviorVikingAir2=납치 — 제거 — 동작 — 바이킹 — 공중
+Effect/Name/YoinkRemoveBehaviorVikingGround2=납치 — 제거 — 동작 — 바이킹 — 지상
+Effect/Name/YoinkRemoveTentacleBehavior2=납치
+Effect/Name/YoinkRemoveTentacleBehaviorVikingAir2=납치 — 제거 — 촉수 — 동작 — 바이킹 — 공중
+Effect/Name/YoinkRemoveTentacleBehaviorVikingGround2=납치 — 제거 — 촉수 — 동작 — 바이킹 — 지상
+Effect/Name/YoinkSet2=납치
+Effect/Name/YoinkSetVikingAir2=납치 — 효과 모음 — 바이킹 — 공중
+Effect/Name/YoinkSetVikingGround2=납치 — 효과 모음 — 바이킹 — 지상
+Effect/Name/YoinkStartCreatePlaceholder2=납치 — 시작 — 생성 — 자리 표시자
+Effect/Name/YoinkStartCreatePlaceholderVikingAir2=납치 — 시작 — 생성 — 자리 표시자 — 바이킹 — 공중
+Effect/Name/YoinkStartCreatePlaceholderVikingGround2=납치 — 시작 — 생성 — 자리 표시자 — 바이킹 — 지상
+Effect/Name/YoinkStartSet2=납치 — 시작 — 효과 모음
+Effect/Name/YoinkStartSetVikingAir2=납치 — 시작 — 효과 모음 — 바이킹 — 공중
+Effect/Name/YoinkStartSetVikingGround2=납치 — 시작 — 효과 모음 — 바이킹 — 지상
+Effect/Name/YoinkStartSwitch2=납치 — 시작 — 전환
+Error/CloakingDroneAndGravityShieldNotCompatible=은폐 무인기와 중력 보호막은 함께 사용할 수 없습니다.
+Error/MustTargetDeadUED=전투 불능 상태의 UED 보병 유닛을 대상으로 지정해야 합니다.
+Error/NoOperationsHeadquarters=작전 사령부가 너무 멀리 있습니다.
+Error/RecentlyResurrected=대상이 최근 부활했습니다.
+Error/TargetIsAlive=대상이 아직 살아 있습니다!
+Error/TowerAlreadyDeployed=이 광물 지대는 이미 농축되었습니다.
+Napoleon=<d ref="$BehaviorStackCount:AlgoritmChargeNapoleon$"/>
+Param/Value/lib_A98E5278_786603CC=Emenasaur
+Param/Value/lib_UEDC_093B85AF=회수자: 채취 중지 - 모델 제거됨
+Param/Value/lib_UEDC_09710622=순간이동 거점: 모델 제거됨
+Param/Value/lib_UEDC_3AC80B99=수송선에 탑승: 억제탑
+Param/Value/lib_UEDC_3EFA3BF1=신호기: 캡슐 비행 중
+Param/Value/lib_UEDC_47D89A92=보호막 강화: 효과 및 보호막 제거
+Param/Value/lib_UEDC_71F49E44=신호기
+Param/Value/lib_UEDC_71F51577=유닛 치료 중 - 모델 생성됨
+Param/Value/lib_UEDC_7705E4DD=보호막 강화: 보호막 적용됨
+Param/Value/lib_UEDC_9DF12FBA=라자루스: 유닛 치료 완료
+Param/Value/lib_UEDC_A4936F58=수송선에 탑승: 주입탑
+Param/Value/lib_UEDC_AA438F07=기본 디버그 메시지
+Param/Value/lib_UEDC_B91749C2=치료한 유닛의 보호막 비활성화
+Param/Value/lib_UEDC_BBE0195E=유닛 치료 종료 - 모델 제거됨
+Param/Value/lib_UEDC_D1EFFAE7=수송선에 탑승: 병기고
+Param/Value/lib_UEDC_D33C255E=보호막 강화: 능력 사용됨
+Param/Value/lib_UEDC_D9A31477=회수자: 자원 채취 중 - 채취 모델 생성됨
+Param/Value/lib_UEDC_DE419BC4=수송선에 탑승: 중장 포탑
+Param/Value/lib_UEDC_E67CD027=회수자: 자원 채취 중
+Param/Value/lib_UEDC_EB857FBC=수송선에 탑승: 미사일탑
+Param/Value/lib_UEDC_ED4FD10E=신호기: 요청됨
+Param/Value/lib_UEDC_F5EA6F4F=순간이동 거점: 건설 중
+Param/Value/lib_UEDC_FA42AC5C=유닛 쓰러짐 (구조: 라자루스)
+Param/Value/lib_UEDC_FC5746E0=회수자 광물 반납, 강화 효과로 +2
+Param/Value/lib_UEDC_FE782E8A=신호기: 준비 완료
+Race/Name/UED=UED
+RaceBannerPack/Name/ued=UED
+RequirementNode/Tooltip/CountBehaviorAlgoritmDetectorCrimsonEyeQueuedOrBetterAtUnit4247236544=지형 스캔을 활성화해야 합니다.
+RequirementNode/Tooltip/CountBehaviorAlgoritmRadarCrimsonEyeCompleteOnlyAtUnit641276906=레이더 모드여야 합니다.
+RequirementNode/Tooltip/CountBehaviorDrakkarAlgoritmFireModeCompleteOnlyAtUnit2223558209=사격 모드로 전환해야 합니다.
+RequirementNode/Tooltip/CountUnitArsenalCompleteOnly774868845TechTreeCheat=병기고가 필요합니다.
+RequirementNode/Tooltip/CountUnitFieldBureauCompleteOnly4230245010TechTreeCheat=야전 사령부가 필요합니다.
+RequirementNode/Tooltip/CountUnitMilitaryResearchStationCompleteOnly1297919308TechTreeCheat=군사 연구소가 필요합니다.
+RequirementNode/Tooltip/CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheat=군수 공장이 필요합니다.
+RequirementNode/Tooltip/CountUnitOperationHeadquartersCompleteOnly4096103108TechTreeCheat=작전 사령부가 필요합니다.
+RequirementNode/Tooltip/CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat=우주선 정비 공장이 필요합니다.
+RequirementNode/Tooltip/CountUnitTachyonRelayCompleteOnly1624553677TechTreeCheat=타키온 중계기가 필요합니다.
+RequirementNode/Tooltip/CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat=전술 사관학교가 필요합니다.
+RequirementNode/Tooltip/CountUnitTeleportationNodeCompleteOnly1050033704TechTreeCheat=순간이동 거점이 필요합니다.
+RequirementNode/Tooltip/CountUpgradeCloakingDroneCompleteOnly3677374083TechTreeCheat=군사 연구소에서 은폐 무인기를 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradeDroneRepairModuleCompleteOnly1486123922TechTreeCheat=군사 연구소에서 무인기 수리 모듈을 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradeEnrichedUraniumOrdinanceCompleteOnly768012575TechTreeCheat=타키온 중계기에서 농축 우라늄 탄약을 연구해야 합니다.
+RequirementNode/Tooltip/CountUpgradeFieldReloadingProtocolsCompleteOnly4168119920TechTreeCheat=군사 연구소에서 야전 재충전 지침 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeIcarusCatalystCompleteOnly1346811636TechTreeCheat=전술 사관학교에서 이카루스 촉매를 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly1472416998TechTreeCheat=전술 사관학교에서 광학 섬광을 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly2492091267TechTreeCheat=전술 사관학교에서 광학 섬광을 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly3878674128TechTreeCheat=야전 사령부에서 광학 섬광을 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradeProjectedGravityShieldCompleteOnly2631128835TechTreeCheat=군사 연구소에서 투사 중력 보호막을 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradePrototypePositronicWeaponryCompleteOnly3746198949TechTreeCheat=군사 연구소에서 시제 양전자 무기를 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradeSalvoFiringPatternCompleteOnly1107140307TechTreeCheat=군수 공장에서 일제 사격 방식 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeStimpackCompleteOnly80611996TechTreeCheat=병영 기술실에서 전투 자극제를 연구해야 합니다.
+RequirementNode/Tooltip/CountUpgradeStrikeGrenadeCompleteOnly3906007869TechTreeCheat=야전 사령부에서 강타 수류탄을 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUEDLazarusbatteryCompleteOnly1851522583TechTreeCheat=야전 사령부에서 라자루스 전지 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUEDMagneticStablizerCompleteOnly3995574838TechTreeCheat=군수 공장에서 자기 안정장치 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUEDSpeedProjectileCompleteOnly248930777TechTreeCheat=군수 공장에서 고속 포탄을 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUEDUpgradeGoliathCompleteOnly3730296824TechTreeCheat=군수 공장에서 장거리 미사일을 요청하십시오.
+RequirementNode/Tooltip/CountUpgradeUEDUpgradeStrikeFighterCompleteOnly2376924074=우주선 정비 공장에서 공중 전투 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgradeAbilityCitadelUEDCompleteOnly4231854201TechTreeCheat=군사 연구소에서 자기파 가속기 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgradeAbilityNapoleonCompleteOnly112302149TechTreeCheat=군수 공장에서 보호막 생성기 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgradeEnergeCrimsonEyeCompleteOnly1822776953TechTreeCheat=군사 연구소에서 추가 전지 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgradeLazarusRegenHealfCompleteOnly75911983TechTreeCheat=야전 사령부에서 야전 회복 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgradeOpticalFlareCompleteOnly375218549TechTreeCheat=야전 사령부에서 광학 섬광 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgradePenemundeRangeCompleteOnly1902206435TechTreeCheat=군사 연구소에서 "보복" 지침 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgradePhosphoricFireCompleteOnly31503868TechTreeCheat=군사 연구소에서 인 네이팜탄을 승인해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgradeSpeedHurakanCompleteOnly2128754568TechTreeCheat=전술 사관학교에서 엔진 보정 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgradeSpeedStrikeFighterCompleteOnly1813016030TechTreeCheat=우주선 정비 공장에서 플라스마 연료 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgradeTowerMiningCompleteOnly2951428645TechTreeCheat=전술 사관학교에서 농축탑 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgraideDrakkarCompleteOnly3974058837TechTreeCheat=전술 사관학교에서 내부 운동 안정장치 승인을 요청해야 합니다.
+RequirementNode/Tooltip/CountUpgradeUpgraideDrakkarCompleteOnly753916929TechTreeCheat=전술 사관학교에서 사격 모드 승인을 요청해야 합니다.
+RequirementNode/Tooltip/Not3932054009CountBehaviorUEDAlgoritmHaveTrainQueuedOrBetterAtUnit=생산 중인 유닛이 없어야 합니다.
+RequirementNode/Tooltip/Or3028896835CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheatCountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat=군수 공장 또는 우주선 정비 공장
+RequirementNode/Tooltip/Or3319937022CountUnitArsenalCompleteOnly774868845TechTreeCheatCountUnitMissileTowerCompleteOnlyTechTreeCheatCountUnitHeavyTowerCompleteOnlyTechTreeCheatCountUnitSuppressionTowerCompleteOnlyTechTreeCheatCountUnitInfusionTowerCompleteOnlyTechTreeCheat=병기고 또는 아무 방어탑
+Reward/Name/ued=UED
+UEDErrorChangeGunFly=근처에 우주선 정비 공장 또는 작전 사령부가 필요합니다.
+UEDErrorGraviShields=
+UI/Building=건설 중
+UI/HelpMenuDialogTechGlossary_Control_Unit/Category/UEDUnits=UED — 유닛
+UI/Mutating=변태
+UI/ResourceSupplyToolTip_UED=유닛을 생산하려면 보급품이 필요합니다. 병기고를 건설하면 보급품 한도가 증가합니다.
+Unit/Category/TerranUnits=테란
+Unit/Category/UED=UED
+Unit/Category/UEDUnits=UED
+Unit/Category/ZergUnits=저그
+Unit/LifeArmorName/UEDArmor=UED 적응형 안정 합금 장갑
+Unit/LifeArmorName/UEDArmorBio=UED 베아타늄 주입 갑각
+Unit/LifeArmorName/UEDArmorCMC400A=CMC-400A 동력 전투복
+Unit/LifeArmorName/ZergGroundArmor=저그 지상 갑피
+Unit/Name/ALLRACE2UEDValkyrie=발키리
+Unit/Name/ATALaserBatteryLMWeapon2=공대공 레이저 포대
+Unit/Name/ATSLaserBatteryLMWeapon2=공대지 레이저 포대
+Unit/Name/ATSLaserBatteryLMWeapon3=공대지 레이저 포대
+Unit/Name/AcidSalivaWeapon2=산성 타액
+Unit/Name/Arsenal=병기고
+Unit/Name/Arsenal3=병기고
+Unit/Name/Arsenal4=병기고
+Unit/Name/ArsenalHelpDrop=병기고 지원 투하
+Unit/Name/BacklashRocketsLMWeapon2=반동 로켓포
+Unit/Name/BeaconUED=UED 신호기
+Unit/Name/BoomerangMissileLaunchers=부메랑 미사일 발사기
+Unit/Name/Changeling=변신수
+Unit/Name/CitadelAAT=시타델 AAT
+Unit/Name/CorruptionWeapon2=타락
+Unit/Name/CrimsonEye=진홍의 눈
+Unit/Name/CrimsonEye2=진홍의 눈
+Unit/Name/DrakkarAPC=드라카르 장갑수송차
+Unit/Name/EnrichmentTower=농축탑
+Unit/Name/FieldBureau=야전 사령부
+Unit/Name/Garmr=가름
+Unit/Name/GarmrDownUED=가름
+Unit/Name/HeavyTower=중장 포탑
+Unit/Name/HonorguardCruiser=근위함
+Unit/Name/Huracan=우라칸
+Unit/Name/InfusionTower=주입탑
+Unit/Name/Lazarus=라자루스
+Unit/Name/LongboltMissileWeapon2=장거리 미사일
+Unit/Name/MCHL4GrenadeLauncher=MCHL-4 유탄 발사기
+Unit/Name/MilitaryResearchStation=군사 연구소
+Unit/Name/MissileTower=미사일탑
+Unit/Name/MunitionsFactory=군수 공장
+Unit/Name/Napoleon=나폴레옹 주력 전차
+Unit/Name/Observer2=관측선
+Unit/Name/OperationHeadquarters=작전 사령부
+Unit/Name/OpticalFlareLMWeapon=광학 섬광 LM 무기
+Unit/Name/PeenemundeMRLS=페네뮌데 다연장로켓
+Unit/Name/PeenemundeMRLSWeapon=페네뮌데 다연장로켓
+Unit/Name/PoliticalAdvisor=정치 고문
+Unit/Name/PsionicSuppressionField=사이오닉 억제장
+Unit/Name/PsionicSuppressionField2=사이오닉 억제장
+Unit/Name/Salvager=회수자
+Unit/Name/SongoftheDead=망자의 노래
+Unit/Name/StarshipMaintenancePlant=우주선 정비 공장
+Unit/Name/StrikeTrooper=강습병
+Unit/Name/StrikeTrooperChangeling=강습병
+Unit/Name/Strikefighter=강습 전투기
+Unit/Name/SupportShuttle=지원 수송선
+Unit/Name/SuppressionTower=억제탑
+Unit/Name/TachyonLaserCannons=타키온 레이저포
+Unit/Name/TachyonRelay=타키온 중계기
+Unit/Name/TacticsAcademy=전술 사관학교
+Unit/Name/Taranis=타라니스
+Unit/Name/TeleportationNode=순간이동 거점
+Unit/Name/TransportShuttle=수송 왕복선
+Unit/Name/Typhoon=타이푼 LMT
+Unit/Name/TyphoonWeapon=타이푼
+Unit/Name/UEDDropPod=UED 강하낭
+Unit/Name/UEDSpartanWeaponAir=스파르탄 대공
+Unit/Name/UEDTossGrenadeWeapon=UED 수류탄 투척 무기
+Unit/Name/UEDUnitGoliath=골리앗 전투 로봇
+Unit/Name/UEDUnitSpartan=스파르탄 AAC
+Unit/Name/ValkyrieDamageMissile=발키리 피해 미사일
+Unit/Name/VespenePurificationPlant=베스핀 정제 시설
+Unit/Name/VespenePurificationPlantRich=풍부한 베스핀 정제 시설
+Unit/Name/VikingFighterWeapon2=바이킹 전투기
+Upgrade/Name/AtmosphericOperationsLoadout=대기권 작전 장비
+Upgrade/Name/CloakingDrone=은폐 무인기
+Upgrade/Name/CommandoTraining=특공 훈련
+Upgrade/Name/DroneRepairModule=무인기 수리 모듈
+Upgrade/Name/EnginSurchargeProtocols=엔진 과충전 지침
+Upgrade/Name/EnrichedUraniumOrdinance=농축 우라늄 탄약
+Upgrade/Name/ExtendedMissilePayloads=확장 미사일 탄두
+Upgrade/Name/FieldReloadingProtocols=야전 재장전 지침
+Upgrade/Name/IcarusCatalyst=이카루스 촉매
+Upgrade/Name/OpticalFlare=광학 섬광
+Upgrade/Name/ProjectedGravityShield=투사 중력 보호막
+Upgrade/Name/PrototypePositronicWeaponry=시제 양전자 무기
+Upgrade/Name/SalvoFiringPattern=일제 사격 방식
+Upgrade/Name/SpareRifleBatteries=예비 소총 전지
+Upgrade/Name/SprayUED=UED 스프레이
+Upgrade/Name/StrikeGrenade=강타 수류탄
+Upgrade/Name/TandemReactiveArmor=이중 반응 장갑
+Upgrade/Name/UEDAdvisorUpgradeBecauseEditorIsFunctionalHelp=UED 고문 업그레이드 (자동 업그레이드됨)
+Upgrade/Name/UEDArmorLevel1=베아타늄 방어 프로그래밍 1단계
+Upgrade/Name/UEDArmorLevel2=베아타늄 방어 프로그래밍 2단계
+Upgrade/Name/UEDArmorLevel3=베아타늄 방어 프로그래밍 3단계
+Upgrade/Name/UEDArmorLightLevel1=경량 장갑 1단계
+Upgrade/Name/UEDArmorLightLevel2=경량 장갑 2단계
+Upgrade/Name/UEDArmorLightLevel3=경량 장갑 3단계
+Upgrade/Name/UEDBannerUpgrade=UED 깃발 업그레이드
+Upgrade/Name/UEDCommander=UED 사령관
+Upgrade/Name/UEDLazarusbattery=라자루스 전지
+Upgrade/Name/UEDMagneticStablizer=자기 안정장치
+Upgrade/Name/UEDOrbitalConstruction=UED 궤도 건설
+Upgrade/Name/UEDPackageOfMedicines=의약품 꾸러미
+Upgrade/Name/UEDSpeedProjectile=고속 포탄
+Upgrade/Name/UEDUpgradeGoliath=장거리 미사일
+Upgrade/Name/UEDUpgradeStrikeFighterSpeed=플라스마 연료
+Upgrade/Name/UEDVehicalsLevel1=중화기 조준 보정 1단계
+Upgrade/Name/UEDVehicalsLevel2=중화기 조준 보정 2단계
+Upgrade/Name/UEDVehicalsLevel3=중화기 조준 보정 3단계
+Upgrade/Name/UEDWeaponsLevel1=경화기 조준 보정 1단계
+Upgrade/Name/UEDWeaponsLevel2=경화기 조준 보정 2단계
+Upgrade/Name/UEDWeaponsLevel3=경화기 조준 보정 3단계
+Upgrade/Name/UpgradeAbilityCitadelUED=자기파 가속
+Upgrade/Name/UpgradeAbilityNapoleon=보호막 생성기
+Upgrade/Name/UpgradeBeataniumGenerator=베아타늄 반응로
+Upgrade/Name/UpgradeEnergeCrimsonEye=추가 전지
+Upgrade/Name/UpgradeEnergeSupportShutl=베아타늄 반응로
+Upgrade/Name/UpgradePenemundeRange="보복" 지침
+Upgrade/Name/UpgradePhosphoricFire=인 화염
+Upgrade/Name/UpgradeSpeedCrimsonEye=강화 엔진
+Upgrade/Name/UpgradeSpeedHurakan=엔진 보정
+Upgrade/Name/UpgradeSpeedStrikeFighter=플라스마 연료
+Upgrade/Name/UpgradeTowerMining=농축탑
+Upgrade/Name/UpgraideDrakkar=사격 모드
+Weapon/Name/145mmMachineGun=동축 14.5mm 기관총
+Weapon/Name/157mmGaussCannon=157mm 가우스 포
+Weapon/Name/90mmCannons22=157mm 가우스 포
+Weapon/Name/90mmCannons23=125mm 가우스 포
+Weapon/Name/BacklashRockets2=128T형 플라스마 포
+Weapon/Name/BattlecruiserWeaponSwitch2=전투순양함 무기 전환
+Weapon/Name/BoomerangMissileLaunchers=부메랑 미사일 발사기
+Weapon/Name/CitadelCannon=M25 철갑포
+Weapon/Name/CombustiveGob=가연성 점액
+Weapon/Name/Cremator=«LPO-80» 화염방사기
+Weapon/Name/DrakkarMachineGun=탑재형 P15 기관총
+Weapon/Name/HALOMissiles=헤일로 미사일
+Weapon/Name/HALOMissiles2=헤일로 미사일
+Weapon/Name/HighPoweredShot=고출력 사격
+Weapon/Name/Huracan=LCF-80 돌격 화염방사기
+Weapon/Name/Huracan2=LCF-80 돌격 화염방사기
+Weapon/Name/LSC330GaussCarabine=LSC-330 가우스 카빈
+Weapon/Name/LanzerTorpedoes2=추적 미사일
+Weapon/Name/LaserDefenseCannon=레이저 방어포
+Weapon/Name/MCHL4GrenadeLauncher=MCHL-4 유탄 발사기
+Weapon/Name/NapoleonCannon=나폴레옹 주포
+Weapon/Name/PeneemundeWeapon=T-20 유도 미사일
+Weapon/Name/PhaserArray=위상 배열
+Weapon/Name/StrikeTrooperRifle=C-141 AC 돌격 소총
+Weapon/Name/TachyonLaserCannons=타키온 레이저포
+Weapon/Name/Twin25mmMachineGun=쌍열 25mm 기관포
+Weapon/Name/Type769BattleRifle=769형 전투 소총 (이전)
+Weapon/Name/Type769BattleRifle2=769형 전투 소총
+Weapon/Name/TyphoonWeapon=T-15 유도 미사일
+Weapon/Name/TyphoonWeaponAIR=T-21 유도 미사일
+Weapon/Name/TyphoonWeaponGrond=T-15 유도 미사일
+Weapon/Name/UEDGoliathGunAir=헤일로 로켓
+Weapon/Name/UEDGoliathGunGround=H11 다목적 기관총
+Weapon/Name/UEDPenemundeGunClose=정밀 타격
+Weapon/Name/UEDPenemundeGunRange=탄도 미사일 "보복"
+Weapon/Tip/BoomerangMissileLaunchers=
+Weapon/Tip/Cremator=
+Weapon/Tip/HALOMissiles=<c val="#ColorAttackInfo">범위 피해를 줍니다.<n/>최대 반경 2 안에
+Weapon/Tip/HALOMissiles2=<c val="#ColorAttackInfo">반경 0.8의 범위에 피해를 줍니다.
+Weapon/Tip/HighPoweredShot=<c val="#ColorAttackInfo">최소 사거리: 5
+Weapon/Tip/TachyonLaserCannons=
+Weapon/Tip/TyphoonWeaponGrond=<c val="#ColorAttackInfo">범위에 피해를 줍니다.<n/>반경 0.8 안에.
+Weapon/Tip/UEDPenemundeGunRange=<c val="#ColorAttackInfo">다음 범위 안에 피해를 줍니다:<n/>반경 1.25.

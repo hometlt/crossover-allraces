@@ -1,0 +1,491 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <CWeaponLegacy id="TowerSunspikeLU">
+    <EditorCategories value="Race:Protoss" />
+    <Options index="Disabled" value="1" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="TowerSunspikeDamageFaintLU" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="7" />
+    <Period value="1.2" />
+    <DamagePoint value="0.2" />
+    <Backswing value="1" />
+    <Effect value="TowerSunspikeWeaponSetLU" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="TowerUnattunedBoltLU">
+    <EditorCategories value="Race:Luxoria" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="TowerUnattunedDamageLU" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="7" />
+    <Period value="1.5" />
+    <DamagePoint value="0.25" />
+    <Backswing value="1.25" />
+    <Effect value="TowerUnattunedLMLU" />
+    <Name value="Weapon/Name/TowerUnattunedBoltLU" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="TowerOasisLanceLU">
+    <EditorCategories value="Race:Protoss" />
+    <Options index="Disabled" value="1" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="TowerOasisDamageFaintLU" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="8.5" />
+    <Period value="1.5" />
+    <DamagePoint value="0.25" />
+    <Backswing value="1.25" />
+    <Effect value="TowerOasisWeaponSetLU" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="DuneMawGroundWeaponLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <DisplayEffect value="DuneMawGroundDamageLU" />
+    <TargetFilters value="Ground,Visible;Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="6" />
+    <Period value="1.5" />
+    <DamagePoint value="0.850000" />
+    <Backswing value="0.650000" />
+    <Effect value="DuneMawGroundLMLU" />
+    <AllowedMovement value="Slowing" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="DuneMawAirWeaponLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <DisplayEffect value="DuneMawAirDamageLU" />
+    <TargetFilters value="Air,Visible;Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="11.5" />
+    <Period value="1.5" />
+    <DamagePoint value="0.600000" />
+    <Backswing value="0.900000" />
+    <Effect value="DuneMawAirLMLU" />
+    <AllowedMovement value="Slowing" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="PhotonCannon2">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Assets\Textures\btn-building-protoss-photoncannon.dds" />
+    <DisplayEffect value="PhotonCannonU2" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="7" />
+    <RangeSlop value="0" />
+    <Period value="1.25" />
+    <Effect value="PhotonCannonLM2" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="TombshellClawsLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <DisplayEffect value="TombshellClawDamageLU" />
+    <TargetFilters value="Ground,Visible;Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="0.250000" />
+    <RangeSlop value="0.250000" />
+    <Period value="1.4" />
+    <DamagePoint value="0.200000" />
+    <Backswing value="1.200000" />
+    <Effect value="TombshellClawDamageLU" />
+    <AllowedMovement value="Slowing" />
+    <Options index="Melee" value="1" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="DuneSovereignBombardmentLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="DuneSovereignBombDamageLU" />
+    <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="8" />
+    <Period value="2.75" />
+    <DamagePoint value="0.600000" />
+    <Backswing value="2.150000" />
+    <Effect value="DuneSovereignBombardmentCPLU" />
+    <AllowedMovement value="Slowing" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="DuneSovereignTalonsLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <DisplayEffect value="DuneSovereignTalonsDamageLU" />
+    <TargetFilters value="Air,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="1.75" />
+    <Period value="1.6" />
+    <DamagePoint value="0.850000" />
+    <Backswing value="0.750000" />
+    <Effect value="DuneSovereignTalonsImpactLU" />
+    <AllowedMovement value="Slowing" />
+    <Options index="Melee" value="1" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SandSharkBiteLU">
+    <EditorCategories value="Race:Terran" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <DisplayEffect value="SandSharkBiteDamageLU" />
+    <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="1.25" />
+    <Period value="1.25" />
+    <DamagePoint value="0.4" />
+    <Backswing value="0.85" />
+    <Effect value="SandSharkBiteDamageLU" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SandSharkBurrowStrikeLU">
+    <Period value="2.2" />
+    <DamagePoint value="0.25" />
+    <Backswing value="1.75" />
+    <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Effect value="SandSharkBiteDamageLU" />
+    <Range value="1.25" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SandstoneGiantFistsLU">
+    <EditorCategories value="Race:Terran" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <DisplayEffect value="SandstoneGiantFistDamageLU" />
+    <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="2.5" />
+    <Period value="1.25" />
+    <DamagePoint value="0.35" />
+    <Backswing value="0.9" />
+    <Effect value="SandstoneGiantFistDamageLU" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SandstoneGiantBoulderLU">
+    <EditorCategories value="Race:Terran" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <DisplayEffect value="SandstoneGiantBoulderDamageLU" />
+    <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="11" />
+    <MinimumRange value="2.5" />
+    <Period value="3" />
+    <DamagePoint value="0.45" />
+    <Backswing value="2.55" />
+    <Effect value="SandstoneGiantBoulderLaunchLU" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="ZapLU">
+    <EditorCategories value="Race:Terran" />
+    <DisplayEffect value="SorcererAttackDamageLU" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="7" />
+    <Period value="1.6" />
+    <DamagePoint value="0.3" />
+    <Backswing value="1.3" />
+    <Effect value="SorcererAttackLaunchLU" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="FireBlastPhoenixLU">
+    <EditorCategories value="Race:Zerg" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="FireBlastPhoenixDamage" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="3" />
+    <RangeSlop value="2" />
+    <ArcSlop value="45" />
+    <Marker>
+      <MatchFlags index="Id" value="1" />
+    </Marker>
+    <Period value="1.5246" />
+    <DamagePoint value="0" />
+    <Effect value="FireBlastPhoenixLM" />
+    <LegacyOptions index="NoDeceleration" value="1" />
+    <AllowedMovement value="Slowing" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="MonkeyDummyWeapon">
+    <EditorCategories value="Race:Terran" />
+    <Options index="Hidden" value="1" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <MinScanRange value="7.5" />
+    <Range value="8" />
+    <Arc value="360" />
+    <Period value="1" />
+    <Effect value="CycloneFakeWeaponDummyDamage" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="KeepFireLobberLU">
+    <EditorCategories value="Race:Protoss" />
+    <Options index="Disabled" value="1" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="KeepFireLobberDamageLU" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="13" />
+    <Cost>
+      <Vital index="Energy" value="30" />
+    </Cost>
+    <Period value="2" />
+    <DamagePoint value="0.2" />
+    <Backswing value="1.8" />
+    <Effect value="LuxoriaKeepFireWeaponSaturationSet" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="KeepWaterLobberLU">
+    <EditorCategories value="Race:Protoss" />
+    <Options index="Disabled" value="1" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="KeepWaterLobberDamageLU" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="13" />
+    <Cost>
+      <Vital index="Energy" value="30" />
+    </Cost>
+    <Period value="2" />
+    <DamagePoint value="0.2" />
+    <Backswing value="1.8" />
+    <Effect value="LuxoriaKeepWaterWeaponSaturationSet" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="GuardianBladeLU">
+    <EditorCategories value="Race:Zerg" />
+    <Options index="Melee" value="1" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <DisplayEffect value="GuardianBladeDamageLU" />
+    <Effect value="GuardianBladeDamageLU" />
+    <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="1.25" />
+    <Period value="1.25" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="ThunderstaffLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="ThunderstaffMainDamageLU" />
+    <TargetFilters value="Visible;Missile,Item,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="7" />
+    <Period value="1.8" />
+    <DamagePoint value="0.3" />
+    <Backswing value="1.5" />
+    <Effect value="ThunderstaffInitialSetLU" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SolarLensLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="SolarLensSwarmDamage" />
+    <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="6" />
+    <RangeSlop value="2" />
+    <TeleportResetRange value="0" />
+    <ArcSlop value="39.9902" />
+    <Period value="0.5" />
+    <Backswing value="0.75" />
+    <Effect value="SolarLensSwarm" />
+    <LegacyOptions index="CanRetargetWhileChanneling" value="1" />
+    <AllowedMovement value="Moving" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="WaterCannonLU">
+    <EditorCategories value="Race:Terran" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="WaterCannonDamagelu" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="6.5" />
+    <Period value="1.75" />
+    <DamagePoint value="0.2" />
+    <Backswing value="1.55" />
+    <Effect value="WaterCannonSwitchLU" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SaberLU">
+    <EditorCategories value="Race:Zerg" />
+    <Options index="Melee" value="1" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <DisplayEffect value="SaberDamageLU" />
+    <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="1" />
+    <Period value="1" />
+    <Effect value="SaberDamageLU" />
+    <AcquireCallForHelpFilters value="Ground;-" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="EnergyLashLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="EnergyLashDamageLU" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="7" />
+    <Period value="1.5" />
+    <DamagePoint value="0.4" />
+    <Backswing value="1" />
+    <Effect value="EnergyLashLMLU" />
+    <AllowedMovement value="Slowing" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="WaterLobberLU">
+    <EditorCategories value="Race:Protoss" />
+    <Options index="Disabled" value="1" />
+    <Icon value="Icons\LU_LuxoriaRangeWeapon.dds" />
+    <DisplayEffect value="WaterLobberDamageLU2" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="10" />
+    <Cost>
+      <Vital index="Energy" value="10" />
+    </Cost>
+    <Period value="2.75" />
+    <DamagePoint value="0.2" />
+    <Backswing value="2.55" />
+    <Effect value="WaterLobberLMLU2" />
+    <AllowedMovement value="Slowing" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="ScorchingSandLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_LuxoriaRangeWeapon.dds" />
+    <DisplayEffect value="ScorchingSandDamagelu" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="6" />
+    <Period value="0.75" />
+    <DamagePoint value="0.9" />
+    <Backswing value="0.6" />
+    <Effect value="ScorchingSandLaunchLU" />
+    <AllowedMovement value="Slowing" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="FlameLobberLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_LuxoriaRangeWeapon.dds" />
+    <DisplayEffect value="FlameLobberDamageLU" />
+    <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="10" />
+    <Period value="2.75" />
+    <DamagePoint value="0.2" />
+    <Backswing value="2.55" />
+    <Effect value="FlameLobberLMLU" />
+    <AllowedMovement value="Slowing" />
+    <Options index="Disabled" value="1" />
+    <Cost>
+      <Vital index="Energy" value="10" />
+    </Cost>
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SwordShieldbearerLU">
+    <EditorCategories value="Race:Zerg" />
+    <Options index="Melee" value="1" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <DisplayEffect value="SwordDamageLU" />
+    <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="0.1" />
+    <Period value="1" />
+    <Effect value="SwordDamageLU" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SunstoneBastionWeapon">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Assets\Textures\btn-upgrade-protoss-groundweaponslevel0.dds" />
+    <DisplayEffect value="SunstoneBastionDamage" />
+    <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="6" />
+    <Period value="1.45" />
+    <Effect value="SunstoneBastionDamage" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SerpentCoreWeapon">
+    <EditorCategories value="Race:Terran" />
+    <Options index="OnlyFireAtAttackOrderTarget" value="0" />
+    <Icon value="Assets\Textures\btn-upgrade-terran-hisecautotracking.dds" />
+    <DisplayEffect value="SerpentCoreDamage" />
+    <TargetFilters value="Ground,Visible;Self,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="6" />
+    <Arc value="90" />
+    <Period value="2" />
+    <Effect value="SerpentCoreDamage" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SolarLensAirLU">
+    <EditorCategories value="Race:Protoss" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <DisplayEffect value="SolarLensSwarmDamage" />
+    <TargetFilters value="Air,Visible;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="6" />
+    <RangeSlop value="2" />
+    <TeleportResetRange value="0" />
+    <ArcSlop value="39.9902" />
+    <Period value="0.5" />
+    <Backswing value="0.75" />
+    <Effect value="SolarLensSwarm" />
+    <LegacyOptions index="CanRetargetWhileChanneling" value="1" />
+    <AllowedMovement value="Moving" />
+    <Name value="Weapon/Name/SolarLensAirLU" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SunforgedUshabtiWeaponLU">
+    <Effect value="SunforgedUshabtiDamageLU" />
+    <DisplayEffect value="SunforgedUshabtiDamageLU" />
+    <Range value="0.15" />
+    <RangeSlop value="0.25" />
+    <Period value="1.5" />
+    <DamagePoint value="0.5333333333333333" />
+    <Backswing value="0.9666666666666667" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AllowedMovement value="None" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SolarHierophantWeaponLU">
+    <Effect value="SolarHierophantLaunchLU" />
+    <DisplayEffect value="SolarHierophantDamageLU" />
+    <Range value="6" />
+    <RangeSlop value="0.25" />
+    <Period value="1.8" />
+    <DamagePoint value="0.5666666666666667" />
+    <Backswing value="1.2333333333333334" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AllowedMovement value="None" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SobekTempleGuardWeaponLU">
+    <Effect value="SobekTempleGuardDamageLU" />
+    <DisplayEffect value="SobekTempleGuardDamageLU" />
+    <Range value="0.15" />
+    <RangeSlop value="0.25" />
+    <Period value="1.5" />
+    <DamagePoint value="0.5333333333333333" />
+    <Backswing value="0.9666666666666667" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AllowedMovement value="None" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SobekRiverOracleWeaponLU">
+    <Effect value="SobekRiverOracleLaunchLU" />
+    <DisplayEffect value="SobekRiverOracleDamageLU" />
+    <Range value="6" />
+    <RangeSlop value="0.25" />
+    <Period value="1.8" />
+    <DamagePoint value="0.5666666666666667" />
+    <Backswing value="1.2333333333333334" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AllowedMovement value="None" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SobekNileCrocodileWeaponLU">
+    <Effect value="SobekNileCrocodileDamageLU" />
+    <DisplayEffect value="SobekNileCrocodileDamageLU" />
+    <Range value="0.2" />
+    <RangeSlop value="0.25" />
+    <Period value="1.35" />
+    <DamagePoint value="0.5" />
+    <Backswing value="0.8500000000000001" />
+    <AllowedMovement value="None" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SobekPetsuchosWeaponLU">
+    <Effect value="SobekPetsuchosLaunchLU" />
+    <DisplayEffect value="SobekPetsuchosDamageLU" />
+    <Range value="8" />
+    <RangeSlop value="0.25" />
+    <Period value="2.5" />
+    <DamagePoint value="0.65" />
+    <Backswing value="1.85" />
+    <AllowedMovement value="None" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SobekPetsuchosAscendantWeaponLU">
+    <Effect value="SobekPetsuchosAscendantLaunchLU" />
+    <DisplayEffect value="SobekPetsuchosAscendantDamageLU" />
+    <Range value="9" />
+    <RangeSlop value="0.25" />
+    <Period value="2.5" />
+    <DamagePoint value="0.65" />
+    <Backswing value="1.85" />
+    <AllowedMovement value="None" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SobekMarshCrocodileWeaponLU">
+    <Effect value="SobekMarshCrocodileDamageLU" />
+    <DisplayEffect value="SobekMarshCrocodileDamageLU" />
+    <Range value="0.25" />
+    <RangeSlop value="0.25" />
+    <Period value="1.4" />
+    <DamagePoint value="0.5" />
+    <Backswing value="0.8999999999999999" />
+    <AllowedMovement value="None" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+  </CWeaponLegacy>
+  <CWeaponLegacy id="SobekScaledSentinelWeaponLU">
+    <Effect value="SobekScaledSentinelDamageLU" />
+    <DisplayEffect value="SobekScaledSentinelDamageLU" />
+    <Range value="0.8" />
+    <RangeSlop value="0.25" />
+    <Period value="1.5" />
+    <DamagePoint value="0.5333333333333333" />
+    <Backswing value="0.9666666666666667" />
+    <AllowedMovement value="None" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+  </CWeaponLegacy>
+</Catalog>

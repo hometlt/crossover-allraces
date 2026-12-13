@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-command-attack.dds" id="AttackBarragePeenemunde">
+        <AlertName value="Button/Name/AttackBarrage2"/>
+        <AlertTooltip value="Button/Tooltip/AttackBarrage2"/>
+        <Hotkey value="Button/Hotkey/AttackBarrage2"/>
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="MagneticStablizer2" id="UEDNapoleonMBTPassiveMagneticStablizer">
+        <AlertIcon value="Assets\Icons\UED\UEDSpeedProjectile.dds"/>
+        <EditorCategories value="Race:UED"/>
+        <ChargeText value="Napoleon"/>
+        <TooltipFlags index="ShowHotkey" value="0"/>
+        <TooltipFlags index="ShowLevel" value="0"/>
+        <TooltipFlags index="ShowResources" value="0"/>
+        <TooltipFlags index="ShowSupply" value="0"/>
+        <TooltipFlags index="ShowUsage" value="0"/>
+        <TooltipFlags index="ShowTime" value="0"/>
+        <TooltipFlags index="ShowCooldown" value="0"/>
+        <TooltipFlags index="ShowAutocast" value="0"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="MagneticStablizer2" id="UEDAuthorizeMagneticStablizer">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-terran-nova-specialordance.dds" id="ButtonStrikeFighterSpeedUpgrade">
+        <Hotkey value="Button/Hotkey/ButtonStrikeFighterSeedButtonStrikeFighterSpeedUpgrade"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-stetmann-corruptormissilebarrage.dds" id="ButtonUEDUpgadeStrikeFighter">
+        <Hotkey value="Button/Hotkey/ButtonStrikeFighterSeedButtonUEDUpgadeStrikeFighter"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDIncreasedDurability" id="ButtonUEDUpgadeStatDefense">
+        <Hotkey value="Button/Hotkey/ButtonStrikeFighterSeedButtonUEDUpgadeStatDefense"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-zerglinghardenedshield.dds" id="ButtonUpgradeNapoleonDefense">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-stetmann-corruptormissilebarrage.dds" id="ButtonStrikeFighterAirAttack">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-terran-nova-specialordance.dds" id="ButtonStrikeFighterSpeed">
+        <Hotkey value="Button/Hotkey/ButtonStrikeFighterSeedButtonStrikeFighterSpeed"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-protoss-voidrayprismaticalignment.dds" id="ButtonStrikeFighterGroundAttack">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds" id="CloakingDrone">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-battlecruiser-decksights.dds" id="ButtonUEDUpgradePenemundeRange">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-zerg-yagdra-aoe.dds" id="UEDButtonHonograundAbility">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-battlecruiser-decksights.dds" id="UEDButtonBallisticRange">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-siegetank-flyingtankarmament.dds" id="UEDButtonAmmunitionDepot">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-zeratul-darkarchon-maelstrom.dds" id="UEDButtonAcelerationMorphNode">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-zeratul-stalker-predectiveblink.dds" id="UEDButtonStopAttackPenemunde">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDSpartanAAC" id="UEDButtonSpartan">
+        <AlertIcon value="Assets\Icons\UED\btnUEDSpartanAAC.dds"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds" id="PrecisionStrikeDescription">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-zerglinghardenedshield.dds" id="ButtonNapoleonDefense">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDMagneticWaveAccelerator" id="UEDButtonCitadelAbility">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDMagneticWaveAccelerator" id="UEDButtonCitadelUpgrade">
+        <AlertIcon value="Assets\Icons\UED\UEDAuthorizationRequestCitadelMagneticWaveAccelerator.dds"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-battlecruiser-decksights.dds" id="UEDButtonCrimsonEyePenemunde">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDSpartanAACLongRangeLauncher" id="UEDButtonGoliathPassive">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDLazarusBattery" id="UEDButtonUpgraideLazarusbattery">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-status-radar.dds" id="ButtonRadarCrimsonYea">
+        <Hotkey value="ButtonRadarCrimsonYea"/>
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDLazarusBattery" id="UEDButtonLazarusbattery">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDSpartanAACLongRangeLauncher" id="UEDButtonUpgraideGoliath">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-building-supplydepotbronze" id="UEDDropArsenal">
+        <Tooltip value="Button/Tooltip/Arsenal"/>
+        <AlertTooltip value="Button/Tooltip/Arsenal"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-hornerhan-viking-missileupgrade.dds" id="UEDSalvoFiringPatterns">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDEnrichmentTower" id="AuthorizeTowerMining">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDSpeedProjectile" id="ButtonAuthorizeChargeNapoleon">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-protoss-fenix-arbiterchampiondetectionresearch.dds" id="ButtonDetectorCrimsonYea">
+        <Hotkey value="ButtonDetectorCrimsonYea"/>
+        <EditorCategories value="Race:UED"/>
+        <HotkeySet value="ButtonDetectorCrimsonYea"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-ghost-staticempblast.dds" id="AuthorizeCloakingDrones">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-nova-holographicdecoy.dds" id="AuthorizeCommandoTraining">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-command-stop.dds" id="ButtonTowerMiningOtkl">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-techupgrade-terran-ripwavemissiles.dds" id="ButtonTowerMiningVkl">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-techupgrade-terran-stabilizermedpacks.dds" id="ButtonIonRecharging">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-upgrade-armor-level2" id="ButtonUEDResearchLightArmory2">
+        <EditorCategories value="Race:UED"/>
+        <HotkeyAlias value="ButtonUEDResearchLightArmory"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-upgrade-armor-level3" id="ButtonUEDResearchLightArmory3">
+        <EditorCategories value="Race:UED"/>
+        <HotkeyAlias value="ButtonUEDResearchLightArmory"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDMotionStablizer" id="ButtonUpgradeDrakkar">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDMotionStablizer" id="ButtonDrakkarFireMode">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-medivac-igniteafterburners.dds" id="ButtonUpgraideHurrakan">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-medivac-igniteafterburners.dds" id="ButtonHurrakanUED">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDSpeedProjectile" id="ButtonChargeNapoleon">
+        <EditorCategories value="Race:UED"/>
+        <ChargeText value="Napoleon"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-ghost-pyrokineticimmolation_orange.dds" id="IcarusCatalyst">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-nova-btn-upgrade-nova-flashgrenade.dds" id="AuthorizeOpticalFlare">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-stetmann-stetzonegenerator-energy.dds" id="AuthorizeProjectedGravityShield">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-topbar-nuclearannihilation.dds" id="AuthorizeEnrichedUraniumOrdinance">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-ghost-tacticalmissilestrike.dds" id="AuthorizePrototypePositronicWeaponry">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-trooper-missilelauncher.dds" id="AuthorizeExtendedMissilePayloads">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-tychus-warhound-thunderboltmissiles.dds" id="AuthorizeFieldReloadingProtocols">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-hornerhan-viking-missileupgrade.dds" id="AuthorizeSalvoFiringPatterns">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-tychus-tychus-shreddergrenade.dds" id="AuthorizeStrikeGrenades">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-ghost-pyrokineticimmolation_orange.dds" id="AuthorizeIcarusCatalyst">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-building-supplydepotbronze" id="DropArsenal">
+        <Tooltip value="Button/Tooltip/Arsenal"/>
+        <AlertTooltip value="Button/Tooltip/Arsenal"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-zerg-burrowcharge.dds" id="BurrowChargeGarmr">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-building-guardianturretbronze" id="DropHeavyTower">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-structure-UED-HiveMindEmulator" id="DropInfusionTower">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-building-missileturretbronze" id="DropMissileTower">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-building-laserturretbronze" id="DropSuppressionTower">
+        <Tooltip value="Button/Tooltip/SuppressionTower"/>
+        <AlertTooltip value="Button/Tooltip/SuppressionTower"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataneutralButton" icon="btn-neutral-unit-flametank" id="Huracan">
+        <AlertIcon value="Assets\Icons\Neutral\btn-neutral-unit-flametank.dds"/>
+        <EditorCategories value="Race:UED"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-terran-load.dds" id="MedivacLoad2">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="MedivacUnloadAll2">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDPhosphateFire" id="PhosphoricFire">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDPhosphateFire" id="ButtonUpgradePhosphoricFire">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-hornerhan-raven-analyzetarget.dds" id="PrecisionStrike">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-ghost-tacticalmissilestrike.dds" id="PositronicMissileStrike">
+        <EditorCategories value="Race:UED"/>
+        <HidesForSimpleText value="0"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-hornerhan-raven-analyzetargetmultilock.dds" id="SatelliteTargeting">
+        <Hotkey value="Button/Hotkey/SatteliteTargeting"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDEnrichmentField" id="EnrichmentField">
+        <AlertTooltip value="Button/Tooltip/RapidRegeneration2"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-commandcenter-drafttroopers.dds" id="OnwardComrades">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-tychus-tychus-shreddergrenade.dds" id="StrikeGrenade">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDMagneticStablizer" id="AuthorizeTandemReactiveArmor">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="CancelUEDMorph">
+        <Hotkey value="Button/Hotkey/Cancel"/>
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-zerg-corruption-color.dds" id="CorruptionAbility2">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\ui_tipicon_campaign_space01-repair.dds" id="DroneRepairModule">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-terran-nova-hellfiremissiles.dds" id="AtmosphericOperationsLoadout">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-terran-jotunboosters.dds" id="EngineSurcharge">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\ui_tipicon_campaign_space01-repair.dds" id="CrimsonEyeRepair">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-building-missileturretbronze" id="MissileTower">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-building-laserturretbronze" id="MissileSuppressionTower">
+        <EditorCategories value="Race:UED"/>
+        <Tooltip value="Button/Tooltip/SuppressionTower"/>
+        <AlertTooltip value="Button/Tooltip/SuppressionTower"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-building-guardianturretbronze" id="HeavyTower">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-structure-UED-SensorTower" id="CalldownEnrichmentTower">
+        <Tooltip value="Button/Tooltip/EnrichmentTower"/>
+        <AlertTooltip value="Button/Tooltip/EnrichmentTower"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-stetmann-stetzonegenerator-energy.dds" id="DeployPsionicSuppressionField">
+        <Hotkey value="Button/Hotkey/StrikeGrenade2"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-unit-terran-troopermengskrocket.dds" id="Taranis">
+        <EditorCategories value="Race:UED"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-peenemudre" id="PeenemundeMRLS">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-unit-spectre" id="Lazarus">
+        <EditorCategories value="Race:UED"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-unit-terran-dom-femaleghost.dds" id="PoliticalAdvisor">
+        <EditorCategories value="Race:UED"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-protoss-hardenedshields-color.dds" id="ProjectedGravitySheild">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-dog" id="Garmr">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-dropship" id="TransportShuttle">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-structure-UED-HiveMindEmulator" id="InfusionTower">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-terran-load.dds" id="TransportShuttleLoad">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-terran-load.dds" id="DrakkaAPCrLoad">
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="TransportShuttleUnloadAll">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="DrakkarUnloadAll">
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-building-terran-sensordome.dds" id="ResourceDoublingFieldBuild">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-tips-richminerals.dds" id="ResourceDoublingField">
+        <AlertTooltip value="Button/Tooltip/RapidRegeneration2"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-building-supplydepotbronze" id="BuildArsenal">
+        <EditorCategories value="Race:UED"/>
+        <Tooltip value="Button/Tooltip/Arsenal"/>
+        <AlertTooltip value="Button/Tooltip/Arsenal"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued_striketrooper" id="BuildStrikeTrooper">
+        <EditorCategories value="Race:UED"/>
+        <Tooltip value="Button/Tooltip/Marine2"/>
+        <AlertTooltip value="Button/Tooltip/Marine2"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-shieldwall" id="Honorguard">
+        <Tooltip value="Button/Tooltip/HonorguardCruiser"/>
+        <AlertTooltip value="Button/Tooltip/HonorguardCruiser"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-unit-object188bronze" id="MainBattleTank">
+        <EditorCategories value="Race:UED"/>
+        <AlertTooltip value="Button/Tooltip/Napoleon"/>
+        <Tooltip value="Button/Tooltip/Napoleon"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-unit-predatortankbronze" id="AssaultTank">
+        <EditorCategories value="Race:UED"/>
+        <AlertTooltip value="Button/Tooltip/CitadelAAT"/>
+        <Tooltip value="Button/Tooltip/CitadelAAT"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-unit-protoss-observer-Surveillance.dds" id="MorphtoObserverSiege2">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="RequestVehicle" id="RequestVehicles">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="RequestStarship" id="RequestStarships">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="RequestInfantry" id="RequestInfantry">
+        <AlertIcon value="Assets\Icons\UED\btn-ued_striketrooper.dds"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-pacifier" id="BuildStrikefighter">
+        <EditorCategories value="Race:UED"/>
+        <Tooltip value="Button/Tooltip/Strikefighter"/>
+        <AlertTooltip value="Button/Tooltip/Strikefighter"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-unit-valkyrie" id="BuildValkyrie">
+        <EditorCategories value="Race:UED"/>
+        <Tooltip value="Button/Tooltip/Valkyrie"/>
+        <AlertTooltip value="Button/Tooltip/Valkyrie"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-supportshuttle" id="SupporttShuttle">
+        <EditorCategories value="Race:UED"/>
+        <AlertTooltip value="Button/Tooltip/SupportShuttle"/>
+        <Tooltip value="Button/Tooltip/SupportShuttle"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-terran-nova-shotgunaoe.dds" id="SpareRifleBatteries">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="weapon-tank-icon-upgrade-2" id="UEDVehicalsLevel2">
+        <EditorCategories value="Race:UED"/>
+        <HotkeyAlias value="UEDVehicalsLevel1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="weapon-tank-icon-upgrade-3" id="UEDVehicalsLevel3">
+        <EditorCategories value="Race:UED"/>
+        <HotkeyAlias value="UEDVehicalsLevel1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="weapon-trooper-icon-upgrade-1" id="UEDWeaponsLevel1">
+        <Hotkey value="Button/Hotkey/UEDWeaponsLevel3"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="weapon-trooper-icon-upgrade-2" id="UEDWeaponsLevel2">
+        <Hotkey value="Button/Hotkey/UEDWeaponsLevel3"/>
+        <EditorCategories value="Race:UED"/>
+        <HotkeyAlias value="UEDWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="weapon-trooper-icon-upgrade-3" id="UEDWeaponsLevel3">
+        <EditorCategories value="Race:UED"/>
+        <HotkeyAlias value="UEDWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-structure-UED-MercCompound" id="FieldBureau">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-structure-UED-Biodome" id="OperationHeadquarters">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-infusiontowerheal" id="BeathaniumInfusionField">
+        <AlertTooltip value="Button/Tooltip/RapidRegeneration2"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-unit-terran-nova-shredder.dds" id="BuildBeacon">
+        <Tooltip value="Button/Tooltip/Beacon"/>
+        <AlertTooltip value="Button/Tooltip/BeaconUED"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-terran-setrallypoint.dds" id="RallyUED">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-munitions-factory" id="MunitionsFactory">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-engineering" id="MilitaryResearchStation">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-crimsoneye" id="CrimsonEye">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="UEDCrimsonEyeBeataniumGenerator" id="UpgradeCrimsonEyeEnergy">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-tychon_relay" id="TachyonRelay">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-structure-UED-ScienceFacility" id="TacticsAcademy">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-starship-plant" id="StarshipMaintenancePlant">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-unit-militarizedtransport" id="DrakkarAPC">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-desolator" id="DesolatorMissileTank">
+        <EditorCategories value="Race:UED"/>
+        <AlertTooltip value="Button/Tooltip/Typhoon"/>
+        <Tooltip value="Button/Tooltip/Typhoon"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-upgrade-armor-level1" id="UnknownButton">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-upgrade-armor-level2" id="UnknownButton2">
+        <EditorCategories value="Race:UED"/>
+        <HotkeyAlias value="UnknownButton"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-upgrade-armor-level3" id="UnknownButton22">
+        <EditorCategories value="Race:UED"/>
+        <HotkeyAlias value="UnknownButton"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="weapon-tank-icon-upgrade-1" id="UEDVehicalsLevel1">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-blimp-propagandamode.dds" id="UnknownButton3">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-mengsk-topbar-contaminatedstrike.dds" id="UnknownButton32">
+        <EditorCategories value="Race:UED"/>
+        <HotkeyAlias value="UnknownButton3"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-tips-richminerals.dds" id="UEDRadiationofBeatania">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-upgrade-armor-level1" id="ButtonUEDResearchLightArmory">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-structure-UED-RefineryAutomated" id="VespenePurificationPlant">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-teleportation-node" id="TeleportationNode">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="btn-ued-unit-watcher" id="Salvager">
+        <AlertIcon value="Assets\Icons\UED\btn-ued-unit-watcher.dds"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="ued_construction_basic" id="UEDBuildEazy">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDButton" icon="ued_construction_adv" id="UEDBuildAdvanced">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-raynor-ripwavemissiles.dds" id="SongoftheDead">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-kerrigan_revive.dds" id="MutatorReanimate">
+        <Hotkey value="Button/Hotkey/Lazarus"/>
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-upgrade-nova-btn-upgrade-nova-flashgrenade.dds" id="OpticalFlare">
+        <EditorCategories value="Race:UED"/>
+    </CButton>
+    <CButton parent="ARUEDDataUEDCommandButton" icon="Assets\Textures\btn-ability-zeratul-stalker-phasebattery.dds" id="UEDButtonPenemundeCanAttack">
+        <EditorCategories value="Race:UED"/>
+        <TintRacially value="1"/>
+    </CButton>
+</Catalog>

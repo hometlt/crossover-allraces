@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="ARUEDDataUEDButtonBase"/>
+    <CButton default="1" id="ARUEDDataUEDCommandButton" parent="ARUEDDataUEDButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARUEDDataUEDButton" parent="ARUEDDataUEDButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\UED\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\UED\##icon##.dds"/>
+    </CButton>
+    <CButton default="1" id="ARUEDDataneutralButtonBase"/>
+    <CButton default="1" id="ARUEDDataneutralButton" parent="ARUEDDataneutralButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\neutral\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\neutral\##icon##.dds"/>
+    </CButton>
+</Catalog>

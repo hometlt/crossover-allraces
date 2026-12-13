@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="AugmentationPit">
+        <Name value="Button/Name/AugmentationPit"/>
+        <Icon value="Assets\Textures\wireframe-zerg-primalproductiona.dds"/>
+        <AlertName value="Button/Name/AugmentationPit"/>
+        <AlertIcon value="Assets\Textures\wireframe-zerg-primalproductiona.dds"/>
+        <Hotkey value="Button/Hotkey/AugmentationPit"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton default="1" id="AscendedDragon">
+        <Icon value="Assets\Textures\btn-ability-zerg-dehakaspawn.dds"/>
+        <AlertIcon value="Assets\Textures\btn-ability-zerg-dehakaspawn.dds"/>
+        <Hotkey value="Button/Hotkey/AscendedVolcanicHarbinger"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton default="1" id="GenesisPit">
+        <Name value="Button/Name/GenesisPit"/>
+        <Icon value="Assets\Textures\wireframe-zerg-broodlingnest.dds"/>
+        <AlertName value="Button/Name/GenesisPit"/>
+        <AlertIcon value="Assets\Textures\wireframe-zerg-broodlingnest.dds"/>
+        <Hotkey value="Button/Hotkey/GenesisPit"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zeratul-topbar-directlegions.dds" id="ArkwyrmTerritorialDive">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="AscendedArkwyrm" parent="AscendedDragon"/>
+    <CButton id="AscendedAuroraConduit" parent="AscendedDragon"/>
+    <CButton id="AscendedBrimstoneDemolisher" parent="AscendedDragon"/>
+    <CButton id="AscendedRazorback" parent="AscendedDragon"/>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-primalultralisk.dds" id="Berserker">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-superroar.dds" id="BerserkerBerserk">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-tips-sellzergbiosamples.dds" id="BrimstoneDemolisherAdaptiveArmor">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="AscendedFlamespitter" parent="AscendedDragon"/>
+    <CButton id="AscendedFleshrender" parent="AscendedDragon"/>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-disguise.dds" id="DragonFission">
+        <TintRacially value="1"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-tyrannozor-tyrantprotection.dds" id="DragonHunterActivateRegenesis">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="DragonHunterDeactivateRegenesis">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-protoss-confusion.dds" id="DragonIndomitableStrength">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\talent-zagara-level04-scourgeresearchbundle.dds" id="FleshrenderInfernalEffigy">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-finalboss.dds" id="FrontierDeepOneDragonLineage">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-kraith-chargingcrash.dds" id="FrontierDeepOneMigratoryEndurance">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton id="AugmentationPitFrontier" parent="AugmentationPit"/>
+    <CButton id="AugmentationPitGreater" parent="AugmentationPit"/>
+    <CButton id="AugmentationPitLesser" parent="AugmentationPit"/>
+    <CButton id="AugmentationPitTowering" parent="AugmentationPit"/>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\ui_tipicon_campaign_zerus03-zurvanlightning.dds" id="AuroraConduitNetherShock">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-upgrade-zerg-anabolicsynthesis.dds" id="BrimstoneDemolisherBrutalThrash">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-godzillabreath.dds" id="BrimstoneDemolisherInfernalBreath">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-kerrigan-wildmutation.dds" id="FlamespitterFervor">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-techupgrade-terran-burstcapacitors.dds" id="FlamespitterOverheat">
+        <TintRacially value="1"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\ui_tipicon_campaign_attack.dds" id="FleshrenderKite">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="GenesisPitGreater" parent="GenesisPit"/>
+    <CButton id="GenesisPitLesser" parent="GenesisPit"/>
+    <CButton id="GenesisPitTowering" parent="GenesisPit"/>
+    <CButton parent="ARDragonsDataDragonsButton" icon="btn-dragons-upgrade-fireattacks-level1" id="AugmentDragonFireAttacksLevel1">
+        <AlertIcon value="Assets\Icons\Dragons\btn-dragons-upgrade-fireattacks-level1.dds"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton id="AugmentDragonFireAttacksLevel2" parent="AugmentDragonFireAttacksLevel1">
+        <Name value="Button/Name/AugmentDragonFireAttacksLevel2"/>
+        <Tooltip value="Button/Tooltip/AugmentDragonFireAttacksLevel2"/>
+        <Icon value="Assets\Icons\Dragons\btn-dragons-upgrade-fireattacks-level2.dds"/>
+        <AlertName value="Button/Name/AugmentDragonFireAttacksLevel2"/>
+        <AlertTooltip value="Button/Tooltip/AugmentDragonFireAttacksLevel2"/>
+        <AlertIcon value="Assets\Icons\Dragons\btn-dragons-upgrade-fireattacks-level2.dds"/>
+    </CButton>
+    <CButton id="AugmentDragonFireAttacksLevel3" parent="AugmentDragonFireAttacksLevel1">
+        <Name value="Button/Name/AugmentDragonFireAttacksLevel3"/>
+        <Tooltip value="Button/Tooltip/AugmentDragonFireAttacksLevel3"/>
+        <Icon value="Assets\Icons\Dragons\btn-dragons-upgrade-fireattacks-level3.dds"/>
+        <AlertName value="Button/Name/AugmentDragonFireAttacksLevel3"/>
+        <AlertTooltip value="Button/Tooltip/AugmentDragonFireAttacksLevel3"/>
+        <AlertIcon value="Assets\Icons\Dragons\btn-dragons-upgrade-fireattacks-level3.dds"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-meleeattacks-level1.dds" id="AugmentDragonMeleeAttacksLevel1">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton id="AugmentDragonMeleeAttacksLevel2" parent="AugmentDragonMeleeAttacksLevel1">
+        <Icon value="Assets\Textures\btn-upgrade-dehaka-meleeattacks-level2.dds"/>
+        <AlertIcon value="Assets\Textures\btn-upgrade-dehaka-meleeattacks-level2.dds"/>
+        <Name value="Button/Name/AugmentDragonMeleeAttacksLevel2"/>
+        <Tooltip value="Button/Tooltip/AugmentDragonMeleeAttacksLevel2"/>
+        <AlertName value="Button/Name/AugmentDragonMeleeAttacksLevel2"/>
+        <AlertTooltip value="Button/Tooltip/AugmentDragonMeleeAttacksLevel2"/>
+    </CButton>
+    <CButton id="AugmentDragonMeleeAttacksLevel3" parent="AugmentDragonMeleeAttacksLevel1">
+        <Icon value="Assets\Textures\btn-upgrade-dehaka-meleeattacks-level3.dds"/>
+        <AlertIcon value="Assets\Textures\btn-upgrade-dehaka-meleeattacks-level3.dds"/>
+        <Name value="Button/Name/AugmentDragonMeleeAttacksLevel3"/>
+        <Tooltip value="Button/Tooltip/AugmentDragonMeleeAttacksLevel3"/>
+        <AlertName value="Button/Name/AugmentDragonMeleeAttacksLevel3"/>
+        <AlertTooltip value="Button/Tooltip/AugmentDragonMeleeAttacksLevel3"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-groundcarapace-level1.dds" id="AugmentDragonPlateArmorLevel1">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton id="AugmentDragonPlateArmorLevel2" parent="AugmentDragonPlateArmorLevel1">
+        <Name value="Button/Name/AugmentDragonPlateArmorLevel2"/>
+        <Tooltip value="Assets\Textures\btn-upgrade-dehaka-groundcarapace-level2.dds"/>
+        <Icon value="Assets\Textures\btn-upgrade-zerg-groundcarapace-level2.dds"/>
+        <AlertName value="Button/Name/AugmentDragonPlateArmorLevel2"/>
+        <AlertTooltip value="Button/Tooltip/AugmentDragonPlateArmorLevel2"/>
+        <AlertIcon value="Assets\Textures\btn-upgrade-dehaka-groundcarapace-level2.dds"/>
+    </CButton>
+    <CButton id="AugmentDragonPlateArmorLevel3" parent="AugmentDragonPlateArmorLevel1">
+        <Name value="Button/Name/AugmentDragonPlateArmorLevel3"/>
+        <Tooltip value="Button/Tooltip/AugmentDragonPlateArmorLevel3"/>
+        <Icon value="Assets\Textures\btn-upgrade-dehaka-groundcarapace-level3.dds"/>
+        <AlertName value="Button/Name/AugmentDragonPlateArmorLevel3"/>
+        <AlertTooltip value="Button/Tooltip/AugmentDragonPlateArmorLevel3"/>
+        <AlertIcon value="Assets\Textures\btn-upgrade-dehaka-groundcarapace-level3.dds"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonsButton" icon="btn-dragons-upgrade-scalearmor-level1" id="AugmentDragonScaleArmorLevel1">
+        <AlertIcon value="Assets\Icons\Dragons\btn-dragons-upgrade-scalearmor-level1.dds"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton id="AugmentDragonScaleArmorLevel2" parent="AugmentDragonScaleArmorLevel1">
+        <Name value="Button/Name/AugmentDragonScaleArmorLevel2"/>
+        <Tooltip value="Button/Tooltip/AugmentDragonScaleArmorLevel2"/>
+        <Icon value="Assets\Icons\Dragons\btn-dragons-upgrade-scalearmor-level2.dds"/>
+        <AlertName value="Button/Name/AugmentDragonScaleArmorLevel2"/>
+        <AlertTooltip value="Button/Tooltip/AugmentDragonScaleArmorLevel2"/>
+        <AlertIcon value="Assets\Icons\Dragons\btn-dragons-upgrade-scalearmor-level2.dds"/>
+    </CButton>
+    <CButton id="AscendedGrimGlider" parent="AscendedDragon"/>
+    <CButton id="AugmentDragonScaleArmorLevel3" parent="AugmentDragonScaleArmorLevel1">
+        <Name value="Button/Name/AugmentDragonScaleArmorLevel3"/>
+        <Tooltip value="Button/Tooltip/AugmentDragonScaleArmorLevel3"/>
+        <Icon value="Assets\Icons\Dragons\btn-dragons-upgrade-scalearmor-level3.dds"/>
+        <AlertName value="Button/Name/AugmentDragonScaleArmorLevel3"/>
+        <AlertTooltip value="Button/Tooltip/AugmentDragonScaleArmorLevel3"/>
+        <AlertIcon value="Assets\Icons\Dragons\btn-dragons-upgrade-scalearmor-level3.dds"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-superroar.dds" id="GreaterDeepOneFrenzy">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-godzillabreath.dds" id="GreaterDeepOneInfernalBreath">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-protoss-blackhole-color.dds" id="GreaterDeepOnePortal">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton id="AscendedHandofPower" parent="AscendedDragon"/>
+    <CButton id="AscendedHornedMagus" parent="AscendedDragon"/>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\ui_tipicon_evolution_baneling-lava.dds" id="GreaterDeepOneEmberCore">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton id="AscendedHunter" parent="AscendedDragon"/>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-intimidatingroar.dds" id="GreaterDeepOneMadness">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\ui_tipicon_campaign_hyb02-lifedrain.dds" id="GrimGliderEmaciate">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-protoss-amoncloud.dds" id="GrimGliderMortalitysEclipse">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-protoss-beambounce.dds" id="GrimGliderNullify">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\wireframe-critter-zerusalientreehover.dds" id="GrimGliderPermanentlyCloaked">
+        <TintRacially value="1"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-upgrade-zerg-enduringcorruption.dds" id="GrimGliderWraithNight">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="HornedMagusDeactivateInvigorate">
+        <TintRacially value="1"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-dehakacliffjump.dds" id="DragonHunterCliffJumper">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-upgrade-zerg-adrenaloverload.dds" id="HunterFeast">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-drag.dds" id="HunterTongueLash">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-upgrade-zerg-frenzy.dds" id="LesserDeepOneWickedBarbs">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-kerrigan-wildmutation.dds" id="LesserDeepOneFervidReconstitution">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-mutalisk-broodlord.dds" id="AuroraConduit">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-scourge.dds" id="Fleshrender">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-nyduscreeptower.dds" id="FrontierDeepOne">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-kerrigan-vespeneefficiency.dds" id="HornedMagusActivateInvigorate">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-kerrigan-vespeneefficiency.dds" id="FrontierDeepOneActivateInvigorate">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-terran-load.dds" id="ArkwyrmLoad">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="BunkerLoad"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-building-zerg-lurkerden.dds" id="Coagulator">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="ArkwyrmUnloadAll">
+        <TintRacially value="1"/>
+        <HotkeyAlias value="BunkerUnloadAll"/>
+        <Universal value="1"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-building-zerg-primalhive.dds" id="DenizenoftheDeep">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-primalzergling.dds" id="Flamespitter">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton id="AscendedPlodder" parent="AscendedDragon"/>
+    <CButton id="AscendedBerserker" parent="AscendedDragon"/>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-nydusdragon.dds" id="GreaterDeepOne">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-critter-sporeray.dds" id="GrimGlider">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton id="AscendedSkyrazer" parent="AscendedDragon"/>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-impaler.dds" id="HandofPower">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-swarm-kerrigan-crushinggrip.dds" id="HandofPowerCrushingGravity">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-protoss-blackhole-color.dds" id="HandofPowerPortalEntrance">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-neutral-ursadonleap.dds" id="HandofPowerPortalExit">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-critter-tastelope.dds" id="HornedMagus">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-stetmann-garytravelingdamageorb.dds" id="HornedMagusFireShield">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-superroar.dds" id="HornedMagusFrenzy">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-protoss-energize.dds" id="HandofPowerShroud">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-ravasaur.dds" id="DragonHunter">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-building-zerg-nydusworm.dds" id="LesserDeepOne">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\ui_tipicon_campaign_exp02-focusfire.dds" id="DragonRetarget">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-intimidatingroar.dds" id="BerserkerMadness">
+        <TintRacially value="1"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-upgrade-zerg-chitinousplating.dds" id="RazorbackSpikedCarapace">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton id="AscendedUnseenBeast" parent="AscendedDragon"/>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-upgrade-zerg-chitinousplating.dds" id="ImprovedSpikedCarapace">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\ui_tipicon_evolution_baneling-lava.dds" id="SkyrazerEmberCore">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\wireframe-critter-snowbeast.dds" id="LesserDeepOneProwl">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\wireframe-critter-snowbeast.dds" id="UnseenBeast">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-building-zerg-impalercolony.dds" id="SunkenGuardian">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton id="AscendedVolcanicHarbinger" parent="AscendedDragon"/>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\talent-zagara-level13-bilelauncherresearchbundle.dds" id="PhlogistonGuardian">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-quillgore.dds" id="Razorback">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-critter-crabeetle.dds" id="Plodder">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-gather.dds" id="PlodderGather">
+        <Hotkey value="Button/Hotkey/GatherZerg"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+        <SimpleDisplayText value="SimpleDisplay/Gather"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-brakk.dds" id="BrimstoneDemolisher">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-tyrannozor.dds" id="Skyrazer">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-leviathan.dds" id="Arkwyrm">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-unit-zerg-nydusdestroyer.dds" id="ToweringDeepOne">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-kerrigan-broodlingnest.dds" id="ToweringDeepOneProliferation">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-swarm-kerrigan-chainreaction.dds" id="ToweringDeepOneConduction">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-spearofadun-shieldovercharge.dds" id="ToweringDeepOnePlasmaCatalyst">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-protoss-amoncloud.dds" id="ToweringDeepOneMortalitysEclipse">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-deeptunnel.dds" id="UnearthDeepOne">
+        <TintRacially value="1"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-zerg-creepmove.dds" id="UnseenBeastActivateExploration">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="UnseenBeastDeactivateExploration">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-dehaka-detector.dds" id="UnseenBeastKeenSenses">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\wireframe-critter-snowbeast.dds" id="UnseenBeastProwl">
+        <EditorCategories value="Race:Dragon"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-protoss-blink-zeratul.dds" id="UnseenBeastTeleportAssault">
+        <AlertIcon value="Assets\Textures\btn-ability-protoss-blink-color.dds"/>
+        <TintRacially value="1"/>
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-lostvinking-swarmguardian.dds" id="VolcanicHarbinger">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+    <CButton parent="ARDragonsDataDragonCommandButton" icon="Assets\Textures\btn-ability-kerrigan-crushinggrip.dds" id="VolcanicHarbingerOverload">
+        <EditorCategories value="Race:Dragon"/>
+    </CButton>
+</Catalog>

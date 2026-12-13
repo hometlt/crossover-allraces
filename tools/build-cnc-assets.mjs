@@ -7,13 +7,15 @@
 // above 300 MB is split in two by path order.
 //   node --max-old-space-size=12288 tools/build-cnc-assets.mjs
 // Output: dist/CNC-*.SC2Mod and dist/CNC-Assets.build.json, which build-dist.mjs --cnc reads.
+// --pvp2 uses the same packing and texture processing with the complete authored assets
+// of its four groups. Output: dist/PvP2-*.SC2Mod and dist/PvP2-Assets.build.json.
 import { cncExtraInputs, cncAssetGroups, cncDroppedAssetLayers, cncSharedAssetLayers } from './cnc-inputs.mjs'
 import { limitUnitTextures } from './limit-unit-textures.mjs'
 import { packCompressedMpq } from './pack-mpq.mjs'
 import { execFileSync } from 'node:child_process'
 import assert from 'node:assert/strict'
 import { createRequire } from 'node:module'
-import { mkdir, mkdtemp, readdir, readFile, rename, rm, writeFile } from 'node:fs/promises'
+import { mkdir, mkdtemp, readdir, readFile, rename, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
@@ -24,8 +26,9 @@ const workRoot = process.env.CROSSOVER_ALLRACES_WORK ?? root
 const work = await mkdtemp(path.join(workRoot, '.cnc-assets-'))
 const dist = path.resolve(process.env.CROSSOVER_ALLRACES_ASSETS_DIST ?? path.join(root, 'dist'))
 const MAX_ARCHIVE = 300_000_000
-const LOCALES = ['enUS', 'ruRU']
-const keptLocales = new Set(LOCALES.map(locale => locale.toLowerCase()))
+const integratedPvp2 = process.argv.includes('--pvp2-integrated')
+const pvp2 = integratedPvp2 || process.argv.includes('--pvp2')
+const pvp2Prefix = integratedPvp2 ? 'PvP2-Integrated-' : 'PvP2-'
 const bundle = path.join(work, 'modkit.mjs')
 await createRequire(path.join(repo, 'package.json'))('esbuild').build({
   stdin: { contents: [
@@ -35,6 +38,7 @@ await createRequire(path.join(repo, 'package.json'))('esbuild').build({
     "export {openMpqArchiveLayer} from './mpq/src/mpq/layer-node.ts'",
     "export {parseDocumentInfo, writeDocumentInfo, documentInfoDependencies} from './starcraft2/modules/mod/codecs/document-metadata/core/document-info.ts'",
     "export {parseDocumentHeader, replaceDocumentHeaderDependencies} from './starcraft2/modules/mod/codecs/document-metadata/core/document-header.ts'",
+    "export {SC2_LOCALES} from './starcraft2/modules/strings/shared/core/constants.ts'",
   ].join('\n'), resolveDir: repo },
   alias: { '@modkit/blizzard-mpq/layer-node': path.join(repo, 'mpq/src/mpq/layer-node.ts') },
   external: ['@modkit/blizzard-starcraft2/mod/localization-documents'],
@@ -42,15 +46,17 @@ await createRequire(path.join(repo, 'package.json'))('esbuild').build({
   banner: { js: "import {createRequire as __c} from 'node:module';const require=__c(import.meta.url);" },
 })
 const { Sc2DesktopContentSources, createM3SectionReader, readM3TexturePaths, openMpqArchiveLayer,
-  parseDocumentInfo, writeDocumentInfo, documentInfoDependencies, parseDocumentHeader, replaceDocumentHeaderDependencies } = await import(pathToFileURL(bundle).href)
+  parseDocumentInfo, writeDocumentInfo, documentInfoDependencies, parseDocumentHeader, replaceDocumentHeaderDependencies, SC2_LOCALES } = await import(pathToFileURL(bundle).href)
+const LOCALES = pvp2 ? SC2_LOCALES.map(({id})=>id) : ['enUS', 'ruRU']
+const keptLocales = new Set(LOCALES.map(locale => locale.toLowerCase()))
 
-// The same chain as build-dist.mjs --cnc.
+// Match the data inputs of the selected build-dist.mjs profile.
 const prepared = process.env.CROSSOVER_ALLRACES_PREPARED_SCEVO ?? path.join(install, 'Mods', 'SCEvo-allraces-' + path.basename(work))
 if (!process.env.CROSSOVER_ALLRACES_PREPARED_SCEVO)
   execFileSync(process.execPath, [path.join(install, 'Mods', 'crossover-broodwar', 'tools', 'prepare-scevo-vanilla-overrides.mjs'), prepared], { stdio: 'inherit' })
-const extra = [['Hyperwar-Versus-Vise-Data.SC2Mod', 'crossover-warcraft'], ['tib-data.SC2Mod', 'crossover-tiberium'], ...cncExtraInputs]
+const extra = pvp2 ? [] : [['Hyperwar-Versus-Vise-Data.SC2Mod', 'crossover-warcraft'], ['tib-data.SC2Mod', 'crossover-tiberium'], ...cncExtraInputs]
 const mods = path.join(root, 'mods')
-const own = (await readdir(mods, { withFileTypes: true })).filter(e => e.isDirectory() && /\.SC2Mod$/i.test(e.name)).map(e => e.name).sort()
+const own = (await readdir(mods, { withFileTypes: true })).filter(e => e.isDirectory() && /\.SC2Mod$/i.test(e.name) && (!pvp2 || e.name !== 'AllRaces-Data.SC2Mod')).map(e => e.name).sort()
 const inputs = ['scevo-core.SC2Mod', 'scevo-multi.SC2Mod', ...own, ...extra.map(([name]) => name)]
 const folders = [prepared, ...new Set(extra.map(([, project]) => path.join(install, 'Mods', project, 'mods'))), mods, path.join(root, 'assets')]
 const sources = new Sc2DesktopContentSources({ installationDirectory: install, sources: folders.map(p => ({ type: 'mods', path: p })),
@@ -72,7 +78,7 @@ const unknown = assetLayers.filter(layer => !known.has(stem(layer)))
 assert.deepEqual(unknown.map(layer => layer.sourcePath), [], 'Asset mods without a CNC archive group')
 
 // Referenced assets: Data file fields, then the textures of each referenced model.
-console.log('Collecting asset references')
+if (!pvp2) console.log('Collecting asset references')
 // CNC_ASSET_REFS_CACHE reuses a saved answer between runs over unchanged data mods.
 const refsCache = process.env.CNC_ASSET_REFS_CACHE
 const cachedRefs = refsCache ? await readFile(refsCache, 'utf8').then(JSON.parse).catch(() => undefined) : undefined
@@ -83,7 +89,9 @@ const ourLayers = new Set(assetLayers.map(layer => lower(layer.sourcePath)))
 const budget = { maxDepth: 64, maxNodes: 4_000_000, maxScalarBytes: 256 * 1024 ** 2 }
 const unreadableModels = []
 const modelTextures = new Map()
-for (const locale of LOCALES) {
+// PvP2 ships the complete authored assets and every available voice locale.
+// Reference pruning is specific to the CNC profile's curated asset set.
+for (const locale of pvp2 ? [] : LOCALES) {
   const context = locale === LOCALES[0] ? ctx : await openLocale(locale)
   try {
     const answer = (cachedRefs?.includeSoundTemplateCandidates === true ? cachedRefs.locales?.[locale] : undefined)
@@ -127,7 +135,7 @@ for (const locale of LOCALES) {
     if (context !== ctx) await context.dispose()
   }
 }
-if (refsCache) await writeFile(refsCache, JSON.stringify({ includeSoundTemplateCandidates: true, locales: localeRefs }))
+if (refsCache && !pvp2) await writeFile(refsCache, JSON.stringify({ includeSoundTemplateCandidates: true, locales: localeRefs }))
 
 const listing = async layer => {
   const members = []
@@ -146,7 +154,7 @@ const removed = new Map()
 const note = layer => removed.set(layer, (removed.get(layer) ?? 0) + 1)
 
 // common-assets is shared as a whole by RTSShared (only its own metadata is absent there): never filtered here.
-const groups = cncAssetGroups
+const groups = pvp2 ? cncAssetGroups.filter(group=>group.pvp).map(group=>({...group,name:group.name.replace(/^CNC-/,pvp2Prefix)})) : cncAssetGroups
 
 async function groupFiles(group) {
   const layers = assetLayers.filter(layer => group.layers.some(name => name.toLowerCase() === stem(layer)))
@@ -158,7 +166,7 @@ async function groupFiles(group) {
       const locale = /^([a-z]{4})\.sc2(assets|data)\//i.exec(member)
       if (locale && locale[1].toLowerCase() !== 'base' && !keptLocales.has(locale[1].toLowerCase())) continue
       if (group.member && !group.member(slash(member))) continue
-      if (checked.test(member) && !used.has(usedKey(layer, member))) { note(slash(layer.sourcePath)); continue }
+      if (!pvp2 && checked.test(member) && !used.has(usedKey(layer, member))) { note(slash(layer.sourcePath)); continue }
       files.set(key, { path: slash(member), layer, member })
     }
   }
@@ -195,6 +203,7 @@ async function fullDependency(value) {
 
 async function documentFiles(layers) {
   const deps = new Set()
+  if (pvp2 && !integratedPvp2) deps.add('file:Mods/crossover-library/dist/RTSShared.SC2Mod')
   let first
   for (const layer of layers) {
     let info
@@ -219,14 +228,11 @@ async function documentFiles(layers) {
 }
 
 async function pack(name, documents, files) {
-  const stage = path.join(dist, name + '.SC2Mod.' + path.basename(work) + '.tmp')
-  // Each pack copies its files to a staging folder; remove it once the archive is verified.
+  const stage = path.join(pvp2 ? work : dist, name + '.SC2Mod.' + path.basename(work) + '.tmp')
   const staging = await mkdtemp(path.join(work, 'pack-'))
   const bytes = await packCompressedMpq({ work: staging, stage, files: [...documents, ...files], openMpqArchiveLayer })
-  await rm(staging, { recursive: true, force: true })
-  if (bytes <= MAX_ARCHIVE) return [{ name: name + '.SC2Mod', stage, bytes, files: files.length }]
+  if (bytes < MAX_ARCHIVE) return [{ name: name + '.SC2Mod', stage, bytes, files: files.length }]
   assert(files.length >= 2, `${name} exceeds the MPQ size limit and cannot be split`)
-  await rm(stage, { force: true })
   // Split in path order at half of the bytes and pack each half again.
   const sorted = [...files].sort((a, b) => a.path.localeCompare(b.path))
   const total = sorted.reduce((sum, file) => sum + file.bytes.length, 0)
@@ -252,11 +258,11 @@ for (const group of groups) {
   console.log(group.name, parts.map(part => part.name + ' ' + (part.bytes / 1_000_000).toFixed(1) + ' MB').join(', '))
 }
 for (const { name, stage } of packages) await rename(stage, path.join(dist, name))
-await writeFile(path.join(dist, 'CNC-Assets.build.json'), JSON.stringify({
+await writeFile(path.join(dist, pvp2 ? pvp2Prefix+'Assets.build.json' : 'CNC-Assets.build.json'), JSON.stringify({
   packages: packages.map(({ stage, ...entry }) => entry),
   bundledSources: assetLayers.map(layer => slash(layer.sourcePath)),
   droppedSources: cncDroppedAssetLayers,
-  sharedDependency: 'file:Mods/crossover-library/dist/RTSShared.SC2Mod',
+  ...(!integratedPvp2 ? {sharedDependency:'file:Mods/crossover-library/dist/RTSShared.SC2Mod'} : {}),
   removedUnreferencedFiles: Object.fromEntries(removed),
   locales: LOCALES, unitTextures, unreadableModels,
 }, null, 2) + '\n')

@@ -1,0 +1,705 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <CModel id="DuneMawLU">
+    <Model value="Assets\Models\LU_DuneMaw_DesertSpitter.m3" />
+    <ScaleMax value="0.700000,0.700000,0.700000" />
+    <ScaleMin value="0.700000,0.700000,0.700000" />
+    <SelectionOffset value="0.000000,0.000000,0.000000" />
+    <SelectionRadius value="0.800000" />
+  </CModel>
+  <CModel id="Catacombslu">
+    <Model value="Units\storm_doodad_luxoria_temple.m3" />
+    <Radius value="2.000000" />
+    <ScaleMax value="0.300000,0.300000,0.300000" />
+    <ScaleMin value="0.300000,0.300000,0.300000" />
+    <SelectionLayer value="2" />
+    <SelectionRadius value="7.750000" />
+    <ShadowRadius value="2.000000" />
+  </CModel>
+  <CModel id="Towerlu" parent="PhotonCannonBase">
+    <Model value="Units\storm_building_luxbazaar_tower_01.m3" />
+  </CModel>
+  <CModel id="TowerBirthlu" parent="PhotonCannonWarpInBase">
+    <Model value="Units\storm_building_luxbazaar_tower_birth_01.m3" />
+  </CModel>
+  <CModel id="TombshellLU">
+    <Model value="Assets\Models\LU_Tombshell_New.m3" />
+    <ScaleMax value="0.800000,0.800000,0.800000" />
+    <ScaleMin value="0.800000,0.800000,0.800000" />
+    <SelectionOffset value="0.000000,0.000000,0.000000" />
+    <SelectionRadius value="1.000000" />
+  </CModel>
+  <CModel id="SandSharkBurrowMoveEffectModelLU" parent="RacePersistentSpellFX" Race="Zerg">
+    <Model value="Assets\Effects\Zerg\BurrowMoveEffect_Ex3\BurrowMoveEffect_Ex3.m3" />
+    <ScaleMax value="2.000000,2.000000,2.000000" />
+    <ScaleMin value="1.500000,1.500000,1.500000" />
+  </CModel>
+  <CModel id="SandstoneGiantBoulderImpactModelLU">
+    <Model value="Units\storm_fx_merc_luxbazaar_siegegiant_impact.m3" />
+    <Radius value="2.250000" />
+  </CModel>
+  <CModel id="SandstoneGiantBoulderModelLU">
+    <Model value="Units\storm_fx_merc_luxbazaar_siegegiant_missile.m3" />
+    <Radius value="0.600000" />
+  </CModel>
+  <CModel id="SandstoneGiantModelLU">
+    <Model value="Units\storm_luxoria_siegegiant_base.m3" />
+    <RequiredAnims value="Animation\storm_luxoria_siegegiant_requiredanims.m3a" />
+    <Radius value="1.500000" />
+    <SelectionRadius value="1.250000" />
+    <ShadowRadius value="1.500000" />
+  </CModel>
+  <CModel id="LuxoriaSandfallCursorModelLU" parent="PsiStormCursorSplat">
+    <Model value="Units\storm_building_luxoria_watchtower_splat.m3" />
+    <ScaleMax value="0.500000,0.500000,0.500000" />
+    <ScaleMin value="0.500000,0.500000,0.500000" />
+  </CModel>
+  <CModel id="LuxoriaSandstormCursorModelLU" parent="PsiStormCursorSplat">
+    <Model value="Units\storm_building_luxoria_watchtower_splat.m3" />
+    <ScaleMax value="0.700000,0.700000,0.700000" />
+    <ScaleMin value="0.700000,0.700000,0.700000" />
+    <SelectionRadius value="3.500000" />
+    <ShadowRadius value="3.500000" />
+  </CModel>
+  <CModel id="LuxoriaTestSplatModel" parent="UI">
+    <Model value="Units\storm_building_luxoria_watchtower_splat.m3" />
+    <EditorCategories value="Race:Protoss" />
+    <ScaleMax value="0.250000,0.250000,0.250000" />
+    <ScaleMin value="0.250000,0.250000,0.250000" />
+    <SelectionRadius value="2.500000" />
+    <ShadowRadius value="2.500000" />
+  </CModel>
+  <CModel id="SandfallModelLU">
+    <Model value="Units\storm_fx_chromie_base_sandstrike_ground.m3" />
+    <RadiusLoose value="2.500000" />
+  </CModel>
+  <CModel id="SandstormModelLU">
+    <Model value="Units\storm_fx_chromie_base_timewarp_ground.m3" />
+    <RadiusLoose value="14" />
+  </CModel>
+  <CModel id="ThunderstaffAttackBeamLU" parent="PersistentSpellFX">
+    <Model value="Assets\Effects\Protoss\ArchonBeam\ArchonBeam.m3" />
+    <LowQualityModel value="ArchonAttackBeamLow" />
+    <EditorCategories value="Race:Protoss" />
+    <RadiusLoose value="1.000000" />
+  </CModel>
+  <CModel id="FireBlastPhoenixWeapon" parent="MissileFX">
+    <Model value="Units\storm_fx_kaelthas_base_phoenix_unitmissile.m3" />
+    <EditorCategories value="Race:Zerg" />
+  </CModel>
+  <CModel id="JackalGuardianBirth" parent="MarineBase">
+    <Model value="Units\storm_doodad_luxbazaar_defmelee_jackal.m3" />
+    <RequiredAnims index="0" value="Animation\storm_merc_luxoria_defmelee_requiredanims.m3a" />
+    <Lighting value="JackalGuardianlu" />
+    <Radius value="0.700000" />
+    <SelectionRadius value="0.700000" />
+    <ShadowRadius value="0.700000" />
+  </CModel>
+  <CModel id="KeepFirelu">
+    <Model value="Units\storm_building_luxbazaar_keep_fire.m3" />
+    <Radius value="1.000000" />
+    <SelectionRadius value="1.000000" />
+    <ShadowRadius value="1.000000" />
+  </CModel>
+  <CModel id="KeepWaterLU">
+    <Model value="Units\storm_building_luxbazaar_keep_water.m3" />
+    <Lighting value="KeepFirelu" />
+    <Radius value="1.000000" />
+    <SelectionRadius value="1.000000" />
+    <ShadowRadius value="1.000000" />
+  </CModel>
+  <CModel id="ChannelAttunementHealBeam" parent="PersistentSpellFX">
+    <Model value="Assets\Effects\Terran\MedivacBeam\MedivacBeam.m3" />
+    <EditorCategories value="Race:Terran" />
+    <RadiusLoose value="1.000000" />
+  </CModel>
+  <CModel id="DuneSovereignLU">
+    <Model value="Assets\Models\LU_DuneSovereign_BronzeDrake.m3" />
+    <ScaleMin value="1.000000,1.000000,1.000000" />
+    <ScaleMax value="1.000000,1.000000,1.000000" />
+    <SelectionRadius value="1.300000" />
+    <SelectionOffset value="0.000000,0.000000,0.000000" />
+  </CModel>
+  <CModel id="LuxoriaCursorSplatLU" parent="UI">
+    <Model value="Units\storm_building_luxoria_watchtower_splat.m3" />
+    <EditorCategories value="Race:Protoss" />
+    <ScaleMax value="0.250000,0.250000,0.250000" />
+    <ScaleMin value="0.250000,0.250000,0.250000" />
+    <SelectionRadius value="2.500000" />
+    <ShadowRadius value="2.500000" />
+  </CModel>
+  <CModel id="FireBlastPhoenixImpact" parent="ImpactFX">
+    <Model value="Assets\Effects\Zerg\MutaliskMissileImpact\MutaliskMissileImpact.m3" />
+    <EditorCategories value="Race:Zerg" />
+  </CModel>
+  <CModel id="JackalGuardianLU" parent="MarineBase">
+    <Model value="Units\storm_merc_luxbazaar_defmelee_jackal.m3" />
+    <RequiredAnims index="0" value="Animation\storm_merc_luxoria_defmelee_requiredanims.m3a" />
+    <Radius value="0.850000" />
+    <SelectionRadius value="0.850000" />
+    <ShadowRadius value="0.850000" />
+  </CModel>
+  <CModel id="JackalGuardianDeath" parent="MarineDeathBase">
+    <Model value="Units\storm_merc_luxbazaar_defmelee_jackal_death.m3" />
+  </CModel>
+  <CModel id="SerpentCoreBuildLU" parent="CommandCenterBuildBase">
+    <Model value="Units\storm_building_luxbazaar_core_birth.m3" />
+    <ScaleMax value="0.800000,0.800000,0.800000" />
+    <ScaleMin value="0.800000,0.800000,0.800000" />
+  </CModel>
+  <CModel id="KeepLU" parent="BarracksBase">
+    <Model value="Units\storm_building_luxbazaar_keep.m3" />
+    <Radius value="2.500000" />
+    <SelectionRadius value="4.000000" />
+  </CModel>
+  <CModel id="KeepDeathLU" parent="KeepLU">
+    <Model value="Units\storm_building_luxbazaar_keep_death.m3" />
+    <ScaleMin value="1.000000,1.000000,1.000000" />
+    <ScaleMax value="1.000000,1.000000,1.000000" />
+  </CModel>
+  <CModel id="CatapultDeathLU" parent="MarineDeathBase">
+    <Model value="Units\storm_luxoria_minionmega_death.m3" />
+  </CModel>
+  <CModel id="CatapultLU" parent="MarineBase">
+    <Model value="Units\storm_luxoria_minionmega_base.m3" />
+    <RequiredAnims index="0" value="Animation\storm_luxoria_minionmega_requiredanims.m3a" />
+  </CModel>
+  <CModel id="FireAttunementExplosion" parent="Doodad">
+    <Model value="Assets\Doodads\DOM_Explosion_Med\DOM_Explosion_Med.m3" />
+  </CModel>
+  <CModel id="BurningModelLU" parent="Doodad">
+    <Model value="Assets\Doodads\GenericFire_Medium\GenericFire_Medium.m3" />
+  </CModel>
+  <CModel id="AcolyteConstructionSandSwirl" parent="PersistentSpellFX">
+    <Model value="Units\storm_fx_chromie_base_looper_ground_ta.m3" />
+    <EditorCategories value="Race:Protoss" />
+    <RadiusLoose value="1.000000" />
+  </CModel>
+  <CModel id="EnergyLashImpactLU" parent="ImpactFX">
+    <Model value="Units\storm_fx_luxoria_bannermin_water_impact.m3" />
+    <EditorCategories value="Race:Protoss" />
+  </CModel>
+  <CModel id="EnergyLashLUMissile" parent="MissileFX">
+    <Model value="Units\storm_fx_luxoria_bannermin_water_missile.m3" />
+    <EditorCategories value="Race:Protoss" />
+    <ScaleMax value="1.500000,1.500000,1.500000" />
+    <ScaleMin value="1.500000,1.500000,1.500000" />
+  </CModel>
+  <CModel id="FrozenSolidLU" parent="PersistentSpellFX">
+    <Model value="Assets\Effects\Zerg\FrozenZergGeneric\FrozenZergGeneric.m3" />
+    <EditorCategories value="Race:Zerg" />
+    <Events>
+      <Anim value="Birth,00" />
+      <Name value="FrozenZergGeneric_Birth" />
+      <Type value="Sound" />
+      <Time value="0.010000" />
+      <Payload value="FrozenZergGeneric_Birth" />
+    </Events>
+    <Events>
+      <Anim value="Death,00" />
+      <Name value="Uni_IceExplosions_Small" />
+      <Type value="Sound" />
+      <Time value="0.010000" />
+      <Payload value="Uni_IceExplosions_Small" />
+    </Events>
+    <Events>
+      <Anim value="Death,00" />
+      <Name value="Uni_IceExplosions_Medium" />
+      <Type value="Sound" />
+      <Time value="1.500000" />
+      <Payload value="Uni_IceExplosions_Medium" />
+    </Events>
+  </CModel>
+  <CModel id="Magnifier" parent="OracleBase">
+    <Model value="Units\EyeOfKhas.m3" />
+  </CModel>
+  <CModel id="MagnifierDeathLU" parent="OracleDeathBase">
+    <Model value="Assets\Models\Sunorb_Ihanrii_Death.m3" />
+  </CModel>
+  <CModel id="PyramidLU" parent="RefineryBase">
+    <Model value="Units\storm_doodad_luxoria_pyramid.m3" />
+    <ScaleMax value="0.400000,0.400000,0.400000" />
+    <ScaleMin value="0.400000,0.400000,0.400000" />
+    <SelectionRadius value="6.5" />
+    <SelectionOffset value="0.0,0.0,0.125" />
+    <SelectionLayer value="2" />
+  </CModel>
+  <CModel id="FocusLensattackbeam" parent="MissileFX">
+    <Model value="Assets\Effects\Protoss\WarpRayMissile\WarpRayMissile.m3" />
+    <LowQualityModel value="ThermalBeam" />
+    <EditorCategories value="Race:Protoss" />
+    <RadiusLoose value="1.000000" />
+  </CModel>
+  <CModel id="KeepBuildLU" parent="CommandCenterBuildBase">
+    <Model value="Units\storm_building_luxbazaar_keep_birth.m3" />
+    <ScaleMax value="0.800000,0.800000,0.800000" />
+    <ScaleMin value="0.800000,0.800000,0.800000" />
+  </CModel>
+  <CModel id="TempleGuardLU" parent="MarineBase">
+    <Model value="Units\storm_merc_luxbazaar_defranged_jackal.m3" />
+    <RequiredAnims index="0" value="Animation\storm_merc_luxoria_defranged_requiredanims.m3a" />
+    <Radius value="0.500000" />
+    <SelectionRadius value="0.500000" />
+    <ShadowRadius value="0.500000" />
+  </CModel>
+  <CModel id="TempleGuardDeathLU" parent="MarineDeathBase">
+    <Model value="Units\storm_merc_luxbazaar_defranged_jackal_death.m3" />
+  </CModel>
+  <CModel id="SolarLensbeamLU" parent="MissileFX">
+    <Model value="Assets\Effects\Protoss\Colossus_FireBeam\Colossus_FireBeam.m3" />
+    <LowQualityModel value="VoidRayAttackBeamLow" />
+    <EditorCategories value="Race:Protoss" />
+    <RadiusLoose value="1.000000" />
+  </CModel>
+  <CModel id="SandSharkModelLU">
+    <Model value="Units\LU_SandShark.m3" />
+    <Radius value="1.000000" />
+    <SelectionRadius value="0.900000" />
+    <ShadowRadius value="1.000000" />
+  </CModel>
+  <CModel id="ScorpionManlu" parent="UltraliskBase">
+    <Model value="Units\ArachnathidWarrior.m3" />
+    <RequiredAnims index="0" removed="1" />
+  </CModel>
+  <CModel id="WaterCannonAttackLaunchlu" parent="LaunchFX">
+    <Model value="Assets\Effects\Terran\MarauderMissileLaunch\MarauderMissileLaunch.m3" />
+    <EditorCategories value="Race:Terran" />
+  </CModel>
+  <CModel id="WaterCannonbaseattackimpactlu" parent="ImpactFX">
+    <Model value="Assets\Effects\Neutral\WaterElementalImpact.m3" />
+    <EditorCategories value="Race:Terran" />
+  </CModel>
+  <CModel id="WaterCannonupgradedattackimpactlu" parent="ImpactFX">
+    <Model value="Assets\Effects\Terran\MarauderMissileImpact\MarauderMissileImpact.m3" />
+    <EditorCategories value="Race:Terran" />
+  </CModel>
+  <CModel id="TempleJackalTrainingModelLU">
+    <Model value="Units\storm_doodad_luxbazaar_defmelee_jackal.m3" />
+    <Radius value="0.850000" />
+    <SelectionRadius value="0.000000" />
+    <ShadowRadius value="0.850000" />
+    <ScaleMax value="0.800000,0.800000,0.800000" />
+    <ScaleMin value="0.800000,0.800000,0.800000" />
+  </CModel>
+  <CModel id="TempleGuardTrainingModelLU">
+    <Model value="Units\storm_doodad_luxbazaar_defranged_jackal.m3" />
+    <SelectionRadius value="0.000000" />
+    <ScaleMax value="0.800000,0.800000,0.800000" />
+    <ScaleMin value="0.800000,0.800000,0.800000" />
+  </CModel>
+  <CModel id="TempleUpperModelLU">
+    <Model value="Assets\Models\LU_Shrine_GroundedOrigin.m3" />
+    <Radius value="2.000000" />
+    <SelectionRadius value="3.8" />
+    <SelectionOffset value="0.0,0.0,0.05" />
+    <SelectionLayer value="2" />
+    <ShadowRadius value="2.000000" />
+  </CModel>
+  <CModel id="PreservingRiteImpactlu" parent="OneShotSpellFX">
+    <Model value="Units\storm_fx_chromie_base_looper_counter.m3" />
+    <EditorCategories value="Race:Terran" />
+  </CModel>
+  <CModel id="WaterCannonLMWeaponlu" parent="MissileFX">
+    <Model value="Units\storm_fx_jaina_base_waterelemental_missile.m3" />
+    <EditorCategories value="Race:Terran" />
+  </CModel>
+  <CModel id="WaterLobberImpactLU2" parent="ImpactFX">
+    <Model value="Units\storm_fx_luxoria_minionmega_water_impact.m3" />
+    <EditorCategories value="Race:Protoss" />
+  </CModel>
+  <CModel id="WaterLobberMissileUnitLU2" parent="MissileFX">
+    <Model value="Units\storm_fx_luxoria_minionmega_water.m3" />
+    <EditorCategories value="Race:Protoss" />
+    <ScaleMax value="1.500000,1.500000,1.500000" />
+    <ScaleMin value="1.500000,1.500000,1.500000" />
+  </CModel>
+  <CModel id="LuxoriaPortrait" parent="MarinePortraitBase">
+    <Model value="Portrait\NodPortrait_Luxoria.m3" />
+    <Image value="Assets\Icons\Luxoria\Lux_Icon.dds" />
+    <Lighting value="MarinePortrait" />
+  </CModel>
+  <CModel id="GlobeBaseModelLU">
+    <Model value="Units\storm_doodad_luxoria_globe_00.m3" />
+    <Radius value="1.000000" />
+    <SelectionRadius value="1.000000" />
+    <ShadowRadius value="1.000000" />
+    <SelectionLayer value="2" />
+  </CModel>
+  <CModel id="GlobeWaterModelLU">
+    <Model value="Units\storm_doodad_luxoria_globe_00.m3" />
+    <Radius value="1.000000" />
+    <SelectionRadius value="1.000000" />
+    <ShadowRadius value="1.000000" />
+    <SelectionLayer value="2" />
+  </CModel>
+  <CModel id="GlobeFireModelLU">
+    <Model value="Units\storm_doodad_luxoria_globe_01.m3" />
+    <Radius value="1.000000" />
+    <SelectionRadius value="1.000000" />
+    <ShadowRadius value="1.000000" />
+    <SelectionLayer value="2" />
+  </CModel>
+  <CModel id="GlobeDeathLU" parent="SupplyDepotDeathBase">
+    <Model value="Assets\Buildings\Terran\SupplyDepotDeathEx1\SupplyDepotDeathEx1.m3" />
+  </CModel>
+  <CModel id="FlameGeyserLU" parent="Doodad">
+    <Events>
+      <Anim value="Stand,01" />
+      <Name value="DoodadRedstoneFlameGeyserStand01Start" />
+      <Type value="Sound" />
+      <Time value="0.010000" />
+      <Payload value="Doodad_RedstoneFlameGeyserStand01Start" />
+    </Events>
+    <Flags index="AOData" value="1" />
+    <VariationCount value="4" />
+    <Model value="Assets\Doodads\TTosh01FlameGeyser\TTosh01FlameGeyser_02.m3" />
+  </CModel>
+  <CModel id="ScorchingSandImpactLU2" parent="ImpactFX">
+    <Model value="Units\storm_fx_chromie_base_basic_ta_missile.m3" />
+    <EditorCategories value="Race:Protoss" />
+  </CModel>
+  <CModel id="FlameLobberImpactLU" parent="ImpactFX">
+    <Model value="Units\storm_fx_luxoria_minionmega_fire_impact.m3" />
+    <EditorCategories value="Race:Protoss" />
+  </CModel>
+  <CModel id="FlameLobberMissileUnitLU" parent="MissileFX">
+    <Model value="Units\storm_fx_luxoria_minionmega_fire.m3" />
+    <EditorCategories value="Race:Protoss" />
+    <ScaleMax value="1.500000,1.500000,1.500000" />
+    <ScaleMin value="1.500000,1.500000,1.500000" />
+  </CModel>
+  <CModel id="SerpentBrazierDeathLU" parent="TerranBuildingDeath">
+    </CModel>
+  <CModel id="MysticWellLU" parent="SupplyDepotBase">
+    <Model value="Units\storm_building_luxbazaar_moonwell.m3" />
+    <ScaleMax value="1.000000,1.000000,1.000000" />
+    <ScaleMin value="1.000000,1.000000,1.000000" />
+  </CModel>
+  <CModel id="MysticWellPlacementLU" parent="SupplyDepotBase">
+    <Model value="Units\storm_building_luxbazaar_moonwell.m3" />
+    <ScaleMax value="0.800000,0.800000,0.800000" />
+    <ScaleMin value="0.800000,0.800000,0.800000" />
+    <SelectionRadius value="1.250000" />
+    <Radius value="1.250000" />
+    <ShadowRadius value="1.250000" />
+  </CModel>
+  <CModel id="SerpentBrazierLU" parent="SupplyDepotBase">
+    <Model value="Units\storm_doodad_luxoria_firepit_00.m3" />
+    <ScaleMax value="1.000000,1.000000,1.000000" />
+    <ScaleMin value="1.000000,1.000000,1.000000" />
+    <SelectionRadius value="1.000000" />
+    <Radius value="1.000000" />
+    <ShadowRadius value="1.000000" />
+  </CModel>
+  <CModel id="ScorchingSandImpactLU" parent="ImpactFX">
+    <Model value="Units\storm_fx_chromie_base_basic_ta_missile.m3" />
+    <EditorCategories value="Race:Protoss" />
+  </CModel>
+  <CModel id="ScorchingSandLUMissileLU" parent="MissileFX">
+    <Model value="Units\storm_fx_chromie_base_basic_missile.m3" />
+    <EditorCategories value="Race:Protoss" />
+    <ScaleMax value="1.500000,1.500000,1.500000" />
+    <ScaleMin value="1.500000,1.500000,1.500000" />
+  </CModel>
+  <CModel id="DesertMonkey" parent="DroneBase">
+    <Model value="Units\LUmonkey_02.m3" />
+    <RequiredAnims index="0" removed="1" />
+  </CModel>
+  <CModel id="DesertMonkeyDeath" parent="DroneDeathBase">
+    <Model value="Assets\Units\Zerg\DroneDeathEx1\DroneDeathEx1.m3" />
+  </CModel>
+  <CModel id="AcolyteDeathLU" parent="MarineDeathBase">
+    <Model value="Units\storm_minion_luxoria_banner_death.m3" />
+  </CModel>
+  <CModel id="BraceShieldLU" parent="PersistentSpellFX">
+    <Model value="Assets\Effects\Protoss\SentryShieldBubble_Ex2\SentryShieldBubble_Ex2.m3" />
+    <EditorCategories value="Race:Protoss" />
+    <Events>
+      <Anim value="Birth,00" />
+      <Name value="SoundStart" />
+      <Type value="Custom" />
+      <Time value="0.010000" />
+    </Events>
+    <Events>
+      <Anim value="Stand,01" />
+      <Name value="SoundLoopStart" />
+      <Type value="Custom" />
+      <Time value="0.010000" />
+    </Events>
+    <Events>
+      <Anim value="Death,00" />
+      <Name value="SoundLoopEnd" />
+      <Type value="Custom" />
+      <Time value="0.010000" />
+    </Events>
+    <ScaleMax value="0.850000,0.850000,0.850000" />
+    <ScaleMin value="0.850000,0.850000,0.850000" />
+  </CModel>
+  <CModel id="PhoenixLU" parent="MutaliskBase">
+    <Model value="Units\storm_fx_kaelthas_base_phoenix_unit.m3" />
+  </CModel>
+  <CModel id="PhoenixDeathLU" parent="MutaliskDeathBase">
+    <Model value="Units\storm_fx_kaelthas_base_phoenix_unit.m3" />
+  </CModel>
+  <CModel id="SerpentCoreFireOrb" parent="Unit">
+    <Model value="Units\storm_building_luxbazaar_core_fire.m3" />
+    <EditorCategories value="Race:Terran" />
+    <ScaleMax value="0.800000,0.800000,0.800000" />
+    <ScaleMin value="0.800000,0.800000,0.800000" />
+  </CModel>
+  <CModel id="SorcererDeathLU" parent="MarineDeathBase">
+    <Model value="Units\storm_merc_luxbazaar_caster_death.m3" />
+  </CModel>
+  <CModel id="SaberLU" parent="MarineBase">
+    <Model value="Units\storm_merc_luxbazaar_melee.m3" />
+    <RequiredAnims index="0" value="Animation\storm_merc_luxoria_melee_requiredanims.m3a" />
+    <Radius value="0.700000" />
+    <SelectionRadius value="0.700000" />
+    <ShadowRadius value="0.700000" />
+  </CModel>
+  <CModel id="SaberDeathLU" parent="MarineDeathBase">
+    <Model value="Units\storm_merc_luxbazaar_melee_death.m3" />
+  </CModel>
+  <CModel id="SupplyDepotSplat2" parent="Splat">
+    <Model value="Assets\Splats\Splat_SupplyDepot\Splat_SupplyDepot.m3" />
+    <EditorCategories value="Race:Terran" />
+    <ScaleMax value="0.600000,0.600000,0.600000" />
+    <ScaleMin value="0.600000,0.600000,0.600000" />
+  </CModel>
+  <CModel id="WaterElementalDeathLU" parent="MarineDeathBase">
+    <Model value="Units\storm_pet_jainawaterelemental_base_death.m3" />
+  </CModel>
+  <CModel id="SorcererLU" parent="MarineBase">
+    <Model value="Units\storm_merc_luxbazaar_caster.m3" />
+    <RequiredAnims index="0" value="Animation\storm_merc_luxoria_caster_requiredanims.m3a" />
+  </CModel>
+  <CModel id="SkirmisherLU" parent="MarineBase">
+    <Model value="Units\storm_minion_luxoria_ranged.m3" />
+    <RequiredAnims index="0" value="Animation\storm_minion_luxoria_ranged_requiredanims.m3a" />
+  </CModel>
+  <CModel id="SkirmisherDeathLU" parent="MarineDeathBase">
+    <Model value="Units\storm_minion_luxoria_ranged_death.m3" />
+  </CModel>
+  <CModel id="ShieldBearer" parent="MarineBase">
+    <Model value="Units\storm_minion_luxoria_melee.m3" />
+    <RequiredAnims index="0" value="Animation\storm_minion_luxoria_melee_requiredanims.m3a" />
+  </CModel>
+  <CModel id="ShieldBearerDeathLU" parent="MarineDeathBase">
+    <Model value="Units\storm_minion_luxoria_melee_death.m3" />
+  </CModel>
+  <CModel id="AcolyteLU" parent="MarineBase">
+    <Model value="Units\storm_minion_luxoria_banner.m3" />
+    <RequiredAnims index="0" value="Animation\storm_minion_luxoria_banner_requiredanims.m3a" />
+  </CModel>
+  <CModel id="WaterElementalLU" parent="MarineBase">
+    <Model value="Units\storm_pet_jainawaterelemental_base.m3" />
+    <RequiredAnims index="0" value="Animation\storm_pet_jainawaterelemental_requiredanims.m3a" />
+    <Radius value="1.000000" />
+    <SelectionRadius value="1.000000" />
+    <ShadowRadius value="1.000000" />
+  </CModel>
+  <CModel id="SunstoneBastion" parent="ImmortalBase">
+    <Model value="Assets\Models\Sunstone_Bastion.m3" />
+  </CModel>
+  <CModel id="SunstoneBastionattackimpact" parent="ImpactFX">
+    <Model value="Assets\Effects\Protoss\ImmortalMissileImpact\ImmortalMissileImpact.m3" />
+    <LowQualityModel value="ImmortalAttackImpactLow" />
+    <EditorCategories value="Race:Protoss" />
+  </CModel>
+  <CModel id="SunstoneBastionDeath" parent="ImmortalDeathBase">
+    <Model value="Assets\Models\Sunstone_Bastion_Death_00.m3" />
+  </CModel>
+  <CModel id="SunstoneBastionportrait" parent="ImmortalPortraitBase">
+    <Model value="Assets\Portraits\Protoss\ImmortalPortrait\ImmortalPortrait.m3" />
+    <Image value="Assets\Textures\ImmortalPortrait_Static.dds" />
+    <Lighting value="ImmortalPortrait" />
+  </CModel>
+  <CModel id="JumpLandDustLU" parent="RaceImpactFX" Race="Other">
+    <Model value="Assets\Effects\Other\JumpLandDust\JumpLandDust.m3" />
+  </CModel>
+  <CModel id="SunOrb" parent="OracleBase">
+    <Model value="Assets\Models\Sunorb_Ihanrii.m3" />
+  </CModel>
+  <CModel id="SunOrbDeath" parent="OracleDeathBase">
+    <Model value="Assets\Models\Sunorb_Ihanrii_Death.m3" />
+  </CModel>
+  <CModel id="SerpentCore" parent="CommandCenterBase">
+    <Model value="Units\storm_building_luxbazaar_core.m3" />
+    <SelectionRadius value="4.5" />
+    <SelectionOffset value="0.0,0.0,0.05" />
+    <SelectionLayer value="2" />
+  </CModel>
+  <CModel id="HitTestSphere">
+    <Model value="Assets\Units\Test\HitTestSphere\HitTestSphere.m3" />
+    <Radius value="0.200000" />
+    <ScaleMax value="0.200000,0.200000,0.200000" />
+    <ScaleMin value="0.200000,0.200000,0.200000" />
+    <SelectionLayer value="3" />
+  </CModel>
+  <CModel id="SerpentCorePortrait" parent="TerranBuildingPortraitBase">
+    <Model value="Assets\Portraits\Terran\AdjutantPortrait\AdjutantPortrait.m3" />
+    <Image value="Assets\Textures\AdjutantPortrait_Static.dds" />
+    <Lighting value="AdjutantPortrait" />
+  </CModel>
+  <CModel id="SerpentCoreAttackImpact" parent="ImpactFX">
+    <Model value="Assets\Effects\Terran\PlanetaryFortressMissileImpact\PlanetaryFortressMissileImpact.m3" />
+    <EditorCategories value="Race:Terran" />
+  </CModel>
+  <CModel id="SerpentCoreAttackLaunch" parent="LaunchFX">
+    <Model value="Assets\Effects\Terran\SiegeTankFireSprite\SiegeTankFireSprite.m3" />
+    <EditorCategories value="Race:Terran" />
+  </CModel>
+  <CModel id="SerpentCoreWaterOrb" parent="Unit">
+    <Model value="Units\storm_building_luxbazaar_core_water.m3" />
+    <EditorCategories value="Race:Terran" />
+    <ScaleMax value="0.800000,0.800000,0.800000" />
+    <ScaleMin value="0.800000,0.800000,0.800000" />
+  </CModel>
+  <CModel id="SandstoneGiantDeath" parent="ThorDeathBase">
+    <Model value="Units\storm_merc_luxbazaar_siegegiant_death.m3" />
+  </CModel>
+  <CModel id="WaterAttunementSplash" parent="Doodad">
+    <Model value="Assets\Doodads\WaterSplashMassive\WaterSplashMassive.m3" />
+  </CModel>
+  <CModel id="OasisBlessingModelLU" parent="Doodad">
+    <Model value="Assets\Doodads\WaterRippleMed\WaterRippleMed.m3" />
+    <Events>
+      <Anim value="Stand" />
+      <Name value="WaterRippleSmallStand" />
+      <Type value="Custom" />
+      <Time value="0.010000" />
+    </Events>
+    <Events>
+      <Anim value="Walk" />
+      <Name value="WaterRippleSmallWalk" />
+      <Type value="Custom" />
+      <Time value="0.010000" />
+    </Events>
+  </CModel>
+  <CModel id="StructureHitTestSphereLU">
+    <Model value="Assets\Units\Test\HitTestSphere\HitTestSphere.m3" />
+    <Radius value="0.200000" />
+    <ScaleMax value="0.200000,0.200000,0.200000" />
+    <ScaleMin value="0.200000,0.200000,0.200000" />
+    <SelectionLayer value="2" />
+  </CModel>
+  <CModel id="GlobeHitTestSphereLU">
+    <Model value="Assets\Units\Test\HitTestSphere\HitTestSphere.m3" />
+    <Radius value="0.200000" />
+    <ScaleMax value="0.200000,0.200000,0.200000" />
+    <ScaleMin value="0.200000,0.200000,0.200000" />
+    <SelectionLayer value="2" />
+  </CModel>
+  <CModel id="LuxoriaSolarDecreeAreaModelLU" parent="Doodad">
+    <Model value="Assets\Doodads\WaterRippleMed\WaterRippleMed.m3" />
+  </CModel>
+  <CModel id="LuxoriaImperialFlashModelLU" parent="OneShotSpellFX">
+    <Model value="Assets\Effects\Protoss\Disruptor_PurificationNova_Impact\Disruptor_PurificationNova_Impact.m3" />
+  </CModel>
+  <CModel id="SunforgedUshabtiLU">
+    <Model value="Assets\Models\LU_SunforgedUshabti.m3" />
+    <ScaleMin value="0.85,0.85,0.85" />
+    <ScaleMax value="0.85,0.85,0.85" />
+    <SelectionRadius value="0.7247058823529413" />
+    <SelectionOffset value="0,0,0" />
+  </CModel>
+  <CModel id="SolarHierophantLU">
+    <Model value="Assets\Models\LU_SolarHierophant.m3" />
+    <ScaleMin value="0.9,0.9,0.9" />
+    <ScaleMax value="0.9,0.9,0.9" />
+    <SelectionRadius value="0.56" />
+    <SelectionOffset value="0,0,0" />
+  </CModel>
+  <CModel id="SobekTempleGuardLU">
+    <Model value="Assets\Models\LU_SobekTempleGuard.m3" />
+    <ScaleMin value="0.85,0.85,0.85" />
+    <ScaleMax value="0.85,0.85,0.85" />
+    <SelectionRadius value="0.8564705882352943" />
+    <SelectionOffset value="0,0,0" />
+  </CModel>
+  <CModel id="SobekRiverOracleLU">
+    <Model value="Assets\Models\LU_SobekRiverOracle.m3" />
+    <ScaleMin value="0.9,0.9,0.9" />
+    <ScaleMax value="0.9,0.9,0.9" />
+    <SelectionRadius value="0.6222222222222223" />
+    <SelectionOffset value="0,0,0" />
+  </CModel>
+  <CModel id="LuxoriaNewUnitImpactModelLU">
+    <Model value="Assets\Effects\Protoss\Disruptor_PurificationNova_Impact\Disruptor_PurificationNova_Impact.m3" />
+  </CModel>
+  <CModel id="SobekNileCrocodileLU">
+    <Model value="Assets\Models\LU_SobekNileCrocodile.m3" />
+    <ScaleMin value="0.55,0.55,0.55" />
+    <ScaleMax value="0.55,0.55,0.55" />
+    <SelectionRadius value="1.4254545454545453" />
+    <SelectionOffset value="0,0,0" />
+  </CModel>
+  <CModel id="SobekPetsuchosLU">
+    <Model value="Assets\Models\LU_SobekPetsuchos.m3" />
+    <ScaleMin value="0.75,0.75,0.75" />
+    <ScaleMax value="0.75,0.75,0.75" />
+    <SelectionRadius value="1.2693333333333334" />
+    <SelectionOffset value="0,0,0" />
+  </CModel>
+  <CModel id="SobekPetsuchosAscendantLU">
+    <Model value="Assets\Models\LU_SobekPetsuchosAscendant.m3" />
+    <ScaleMin value="0.85,0.85,0.85" />
+    <ScaleMax value="0.85,0.85,0.85" />
+    <SelectionRadius value="1.3176470588235296" />
+    <SelectionOffset value="0,0,0" />
+  </CModel>
+  <CModel id="SobekMarshCrocodileLU">
+    <Model value="Assets\Models\LU_SobekMarshCrocodile.m3" />
+    <ScaleMin value="0.55,0.55,0.55" />
+    <ScaleMax value="0.55,0.55,0.55" />
+    <SelectionRadius value="1.6290909090909094" />
+    <SelectionOffset value="0,0,0" />
+  </CModel>
+  <CModel id="SobekScaledSentinelLU">
+    <Model value="Assets\Models\LU_SobekScaledSentinel.m3" />
+    <ScaleMin value="1.1,1.1,1.1" />
+    <ScaleMax value="1.1,1.1,1.1" />
+    <SelectionRadius value="0.5090909090909091" />
+    <SelectionOffset value="0,0,0" />
+  </CModel>
+  <CModel id="GlobeLU">
+    <Model value="Units\storm_doodad_luxoria_globe_00.m3" />
+    <Radius value="1.000000" />
+    <SelectionRadius value="1.000000" />
+    <ShadowRadius value="1.000000" />
+    <SelectionLayer value="2" />
+  </CModel>
+  <CModel id="TempleLU">
+    <Model value="Assets\Models\LU_Shrine_GroundedOrigin.m3" />
+    <Radius value="2.000000" />
+    <SelectionRadius value="3.8" />
+    <SelectionOffset value="0.0,0.0,0.05" />
+    <SelectionLayer value="2" />
+    <ShadowRadius value="2.000000" />
+  </CModel>
+  <CModel id="LuxoriaTowerDeathLU" parent="Towerlu">
+    <Model value="Units\storm_building_luxbazaar_tower_damageheavy_explosion_base_00.m3" />
+    <ScaleMin value="1.000000,1.000000,1.000000" />
+    <ScaleMax value="1.000000,1.000000,1.000000" />
+  </CModel>
+  <CModel id="LuxoriaCatacombsModelLU">
+    <Model value="Assets\Models\LU_Catacombs_Selection.m3" />
+    <Radius value="2.000000" />
+    <ScaleMax value="1,1,1" />
+    <ScaleMin value="1,1,1" />
+    <SelectionLayer value="2" />
+    <SelectionRadius value="3.45" />
+    <ShadowRadius value="2.000000" />
+    <SelectionOffset value="-0.076418,1.093661,0.050000" />
+  </CModel>
+  <CModel id="SerpentCoreDeath" parent="SerpentCore">
+    <Model value="Units\storm_building_luxbazaar_core_death.m3" />
+    <ScaleMin value="1.000000,1.000000,1.000000" />
+    <ScaleMax value="1.000000,1.000000,1.000000" />
+  </CModel>
+  <CModel id="MysticWellDeathLU" parent="MysticWellLU">
+    <Model value="Units\storm_building_luxbazaar_moonwell_death.m3" />
+    <ScaleMin value="1.000000,1.000000,1.000000" />
+    <ScaleMax value="1.000000,1.000000,1.000000" />
+  </CModel>
+</Catalog>

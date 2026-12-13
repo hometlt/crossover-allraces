@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Desc>
+    <Constant name="TechTreeHorizontalGap" val="5"/>
+    <Constant name="TechTreeHorizontalGapLarge" val="50"/>
+    <Frame type="TechTreeStructureFrame" name="TTSFT_Hybrids" template="TechTreePanel/TechTreeStructureFrameTemplate">
+        <Frame type="Label" name="BuildingNameLabel">
+            <Style val="TechTreeBuildingLabel_Prot"/>
+        </Frame>
+        <Frame type="Image" name="BuildingNameBackgroundImage">
+            <Texture val="@UI/TechTreeBuildingNameBackground_Prot"/>
+        </Frame>
+        <Frame type="Image" name="BuildingIconBackgroundImage">
+            <Texture val="@UI/TechGlossaryButtonNormal_Prot"/>
+        </Frame>
+        <Frame type="Frame" name="UnitListContainerFrame">
+            <Frame type="Frame" name="Unit0">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit1">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit2">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit3">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit4">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit5">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit6">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit7" >
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit8" template="TechTreePanel/UnitIconTemplate">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit9" template="TechTreePanel/UnitIconTemplate">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit10" template="TechTreePanel/UnitIconTemplate">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit11" template="TechTreePanel/UnitIconTemplate">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit12" template="TechTreePanel/UnitIconTemplate">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit13" template="TechTreePanel/UnitIconTemplate">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Frame type="Frame" name="Unit14" template="TechTreePanel/UnitIconTemplate">
+                <Frame type="Image" name="Background">
+                    <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                </Frame>
+            </Frame>
+            <Anchor side="Bottom" relative="$parent/UnitListContainerFrame" pos="Max" offset="0"/>
+            <Height val="300"/>
+        </Frame>
+
+        <Frame type="Label" name="UnlocksLabel">
+            <Style val="TechTreeUnlocksLabel_Prot"/>
+        </Frame>
+        <Frame type="Label" name="UnlocksColonLabel">
+            <Style val="TechTreeUnlocksLabel_Prot"/>
+        </Frame>
+        <Height val="128"/>
+    </Frame>
+    <Frame type="TechTreeStructureFrame" name="TTSFT_Wide_Hybrids" template="TechTreePanel_ZCR/TTSFT_Hybrids">
+        <Width val="350"/>
+
+        <Frame type="Frame" name="UnitListContainerFrame">
+            <Frame type="Frame" name="Unit4">
+                <Anchor side="Top" relative="$parent/Unit3" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit3" pos="Max" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit5">
+                <Anchor side="Top" relative="$parent/Unit0" pos="Max" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit0" pos="Min" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit6" >
+                <Anchor side="Top" relative="$parent/Unit5" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit5" pos="Max" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit7" >
+                <Anchor side="Top" relative="$parent/Unit6" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit6" pos="Max" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit8" >
+                <Anchor side="Top" relative="$parent/Unit7" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit7" pos="Max" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit9" >
+                <Anchor side="Top" relative="$parent/Unit8" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit8" pos="Max" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit10" >
+                <Anchor side="Top" relative="$parent/Unit5" pos="Max" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit5" pos="Min" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit11" >
+                <Anchor side="Top" relative="$parent/Unit10" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit10" pos="Max" offset="0"/>
+            </Frame>
+        </Frame>
+    </Frame>
+    <Frame type="TechTreeStructureFrame" name="TTSFT_Wider_Hybrids" template="TechTreePanel_ZCR/TTSFT_Hybrids">
+        <Width val="388"/>
+
+        <Frame type="Frame" name="UnitListContainerFrame">
+            <Frame type="Frame" name="Unit4">
+                <Anchor side="Top" relative="$parent/Unit3" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit3" pos="Max" offset="0"/>
+            </Frame>
+
+            <Frame type="Frame" name="Unit5">
+                <Anchor side="Top" relative="$parent/Unit4" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit4" pos="Max" offset="0"/>
+            </Frame>
+
+            <Frame type="Frame" name="Unit6">
+                <Anchor side="Top" relative="$parent/Unit0" pos="Max" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit0" pos="Min" offset="0"/>
+            </Frame>
+
+            <Frame type="Frame" name="Unit7">
+                <Anchor side="Top" relative="$parent/Unit6" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit6" pos="Max" offset="0"/>
+            </Frame>
+
+            <Frame type="Frame" name="Unit8">
+                <Anchor side="Top" relative="$parent/Unit7" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit7" pos="Max" offset="0"/>
+            </Frame>
+
+            <Frame type="Frame" name="Unit9">
+                <Anchor side="Top" relative="$parent/Unit8" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit8" pos="Max" offset="0"/>
+            </Frame>
+
+            <Frame type="Frame" name="Unit10">
+                <Anchor side="Top" relative="$parent/Unit9" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit9" pos="Max" offset="0"/>
+            </Frame>
+
+            <Frame type="Frame" name="Unit11">
+                <Anchor side="Top" relative="$parent/Unit10" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit10" pos="Max" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit12">
+                <Anchor side="Top" relative="$parent/Unit6" pos="Max" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit6" pos="Min" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit13">
+                <Anchor side="Top" relative="$parent/Unit12" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit12" pos="Max" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit14">
+                <Anchor side="Top" relative="$parent/Unit13" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit13" pos="Max" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit15" template="TechTreePanel/UnitIconTemplate">
+                <Anchor side="Top" relative="$parent/Unit14" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit14" pos="Max" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Unit16" template="TechTreePanel/UnitIconTemplate">
+                <Anchor side="Top" relative="$parent/Unit15" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Unit15" pos="Max" offset="0"/>
+            </Frame>
+
+        </Frame>
+    </Frame>
+    <Frame type="Frame" name="VerticalArrow_Hybrids" template="TechTreePanel/VerticalArrow">
+        <Frame type="Image" name="Head">
+            <LayerColor val="##LineColor_Prot"/>
+        </Frame>
+        <Frame type="Image" name="Tail">
+            <LayerColor val="##LineColor_Prot"/>
+        </Frame>
+    </Frame>
+    <Frame type="TechTreePanel" name="GameUI/UIContainer/FullscreenUpperContainer/HelpMenuDialogGame/NavPane/GeneralButtonListBox" file="GameUI">
+        <Height val="300"/>
+    </Frame>
+    <Frame type="TechTreePanel" name="GameUI/UIContainer/FullscreenUpperContainer/HelpMenuDialogGame/PanelFrame/TechTreePanel" file="GameUI">
+        <Frame type="Frame" name="CategoryFrame_ZHBR" >
+            <Anchor relative="$parent"/>
+            <Visible val="false"/>
+
+            <!--Line1-->
+            <Frame type="TechTreeStructureFrame" name="ZHBRIonicCrystal" template="TechTreePanel/TechTreeStructureFrameTemplate_Prot">
+                <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent" pos="Min" offset="10"/>
+                <Height val="130"/>
+                <Width val="388"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRTemple" template="TechTreePanel/TechTreeStructureFrameTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRIonicCrystal" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRIonicCrystal" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="130"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRHarvester" template="TechTreePanel/TechTreeStructureFrameTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRTemple" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRTemple" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="130"/>
+            </Frame>
+
+            <!--Line2-->
+            <Frame type="TechTreeStructureFrame" name="ZHBRVoidRift" template="TechTreePanel_ZCR/TTSFT_Wider_Hybrids">
+                <Anchor side="Top" relative="$parent/ZHBRIonicCrystal" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/ZHBRIonicCrystal" pos="Min" offset="0"/>
+                <Height val="300"/>
+                <Frame type="Frame" name="UnitListContainerFrame">
+                    <Frame type="Frame" name="Unit4">
+                        <Anchor side="Top" relative="$parent/Unit3" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit3" pos="Max" offset="0"/>
+                    </Frame>
+                    <Frame type="Frame" name="Unit5">
+                        <Anchor side="Top" relative="$parent/Unit4" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit4" pos="Max" offset="0"/>
+                    </Frame>
+                    <Frame type="Frame" name="Unit6">
+                        <Anchor side="Top" relative="$parent/Unit0" pos="Max" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit0" pos="Min" offset="0"/>
+                    </Frame>
+                    <Frame type="Frame" name="Unit7">
+                        <Anchor side="Top" relative="$parent/Unit6" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit6" pos="Max" offset="0"/>
+                    </Frame>
+                    <Frame type="Frame" name="Unit8">
+                        <Anchor side="Top" relative="$parent/Unit7" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit7" pos="Max" offset="0"/>
+                    </Frame>
+                    <Frame type="Frame" name="Unit9">
+                        <Anchor side="Top" relative="$parent/Unit8" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit8" pos="Max" offset="0"/>
+                    </Frame>
+                    <Frame type="Frame" name="Unit10">
+                        <Anchor side="Top" relative="$parent/Unit9" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit9" pos="Max" offset="0"/>
+                    </Frame>
+                    <Frame type="Frame" name="Unit11">
+                        <Anchor side="Top" relative="$parent/Unit10" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit10" pos="Max" offset="0"/>
+                    </Frame>
+
+                    <Frame type="Frame" name="Unit12" >
+                        <Anchor side="Top" relative="$parent/Unit6" pos="Max" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit6" pos="Min" offset="0"/>
+                        <Frame type="TextFormatFrame" name="FormatTooltip">
+                            <Anchor relative="$parent"/>
+                            <FormatText val="%0%%3%%1%%2%%2%%4%"/>
+                            <Replacement val="@UI/OpenStyle_TooltipHeader" index="0"/>
+                            <Replacement val="@UI/CloseStyle" index="1"/>
+                            <Replacement val="@UI/NewLine" index="2"/>
+                            <Replacement val="@Unit/Name/ZHBRConductor" index="3"/>
+                            <Replacement val="@Button/Tooltip/ZHBRConductor" index="4"/>
+                        </Frame>
+                        <Frame type="Image" name="Background">
+                            <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                        </Frame>
+                        <Frame type="Image" name="Icon">
+                            <Texture val="Assets\Icons\Hybrids\btn-hybrids-unit-conductor.dds"/>
+                            <Tooltip val="{$parent/FormatTooltip/@Text}"/>
+                        </Frame>
+                    </Frame>
+                    <Frame type="Frame" name="Unit13" >
+                        <Anchor side="Top" relative="$parent/Unit12" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit12" pos="Max" offset="0"/>
+                        <Frame type="TextFormatFrame" name="FormatTooltip">
+                            <Anchor relative="$parent"/>
+                            <FormatText val="%0%%3%%1%%2%%2%%4%"/>
+                            <Replacement val="@UI/OpenStyle_TooltipHeader" index="0"/>
+                            <Replacement val="@UI/CloseStyle" index="1"/>
+                            <Replacement val="@UI/NewLine" index="2"/>
+                            <Replacement val="@Unit/Name/ZHBRPsyon" index="3"/>
+                            <Replacement val="@Button/Tooltip/ZHBRPsyon" index="4"/>
+                        </Frame>
+                        <Frame type="Image" name="Background">
+                            <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                        </Frame>
+                        <Frame type="Image" name="Icon">
+                            <Texture val="Assets\Icons\Hybrids\btn-hybrids-unit-psyon.dds"/>
+                            <Tooltip val="{$parent/FormatTooltip/@Text}"/>
+                        </Frame>
+                    </Frame>
+                    <Frame type="Frame" name="Unit14" >
+                        <Anchor side="Top" relative="$parent/Unit13" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit13" pos="Max" offset="0"/>
+                        <Frame type="TextFormatFrame" name="FormatTooltip">
+                            <Anchor relative="$parent"/>
+                            <FormatText val="%0%%3%%1%%2%%2%%4%"/>
+                            <Replacement val="@UI/OpenStyle_TooltipHeader" index="0"/>
+                            <Replacement val="@UI/CloseStyle" index="1"/>
+                            <Replacement val="@UI/NewLine" index="2"/>
+                            <Replacement val="@Unit/Name/ZHBRPollinator" index="3"/>
+                            <Replacement val="@Button/Tooltip/ZHBRPollinator" index="4"/>
+                        </Frame>
+                        <Frame type="Image" name="Background">
+                            <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                        </Frame>
+                        <Frame type="Image" name="Icon">
+                            <Texture val="Assets\Icons\Hybrids\btn-hybrids-unit-pollinator.dds"/>
+                            <Tooltip val="{$parent/FormatTooltip/@Text}"/>
+                        </Frame>
+                    </Frame>
+                    <Frame type="Frame" name="Unit15" template="TechTreePanel/UnitIconTemplate">
+                        <Anchor side="Top" relative="$parent/Unit14" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit14" pos="Max" offset="0"/>
+                        <Frame type="TextFormatFrame" name="FormatTooltip">
+                            <Anchor relative="$parent"/>
+                            <FormatText val="%0%%3%%1%%2%%2%%4%"/>
+                            <Replacement val="@UI/OpenStyle_TooltipHeader" index="0"/>
+                            <Replacement val="@UI/CloseStyle" index="1"/>
+                            <Replacement val="@UI/NewLine" index="2"/>
+                            <Replacement val="@Unit/Name/ZHBRShapeshifter" index="3"/>
+                            <Replacement val="@Button/Tooltip/ZHBRShapeshifter" index="4"/>
+                        </Frame>
+                        <Frame type="Image" name="Background">
+                            <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                        </Frame>
+                        <Frame type="Image" name="Icon">
+                            <Texture val="Assets\Icons\Hybrids\btn-hybrids-unit-shapeshifter.dds"/>
+                            <Tooltip val="{$parent/FormatTooltip/@Text}"/>
+                        </Frame>
+                    </Frame>
+                    <Frame type="Frame" name="Unit16" template="TechTreePanel/UnitIconTemplate">
+                        <Anchor side="Top" relative="$parent/Unit15" pos="Min" offset="0"/>
+                        <Anchor side="Left" relative="$parent/Unit15" pos="Max" offset="0"/>
+                        <Frame type="TextFormatFrame" name="FormatTooltip">
+                            <Anchor relative="$parent"/>
+                            <FormatText val="%0%%3%%1%%2%%2%%4%"/>
+                            <Replacement val="@UI/OpenStyle_TooltipHeader" index="0"/>
+                            <Replacement val="@UI/CloseStyle" index="1"/>
+                            <Replacement val="@UI/NewLine" index="2"/>
+                            <Replacement val="@Unit/Name/ZHBRNemesis" index="3"/>
+                            <Replacement val="@Button/Tooltip/ZHBRNemesis" index="4"/>
+                        </Frame>
+                        <Frame type="Image" name="Background">
+                            <Texture val="@UI/UnitListBackgroundImage_Prot"/>
+                        </Frame>
+                        <Frame type="Image" name="Icon">
+                            <Texture val="Assets\Textures\wireframe-protoss-Hybridnemesis.dds"/>
+                            <Tooltip val="{$parent/FormatTooltip/@Text}"/>
+                        </Frame>
+                    </Frame>
+                    <Height val="240"/>
+                </Frame>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRHoldingCell" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRVoidRift" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRVoidRift" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="130"/>
+                <Width val="300"/>
+            </Frame>
+
+            <Frame type="TechTreeStructureFrame" name="ZHBRAmplifier" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRHarvester" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/ZHBRHarvester" pos="Min" offset="0"/>
+                <Height val="180"/>
+                <Width val="250"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRVespeneConcentrator" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRAmplifier" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRAmplifier" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+                <Width val="250"/>
+            </Frame>
+
+            <Frame type="TechTreeStructureFrame" name="ZHBRDeformer" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRHoldingCell" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/ZHBRHoldingCell" pos="Min" offset="0"/>
+                <Height val="90"/>
+                <Width val="300"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRConstruct@AntiGround" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRDeformer" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRDeformer" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="90"/>
+                <Width val="250"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRConstruct@AntiAir" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRConstruct@AntiGround" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRConstruct@AntiGround" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="90"/>
+                <Width val="250"/>
+            </Frame>
+
+            <Frame type="TechTreeStructureFrame" name="ZHBRStasisCell" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRDeformer" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/ZHBRVoidRift" pos="Min" offset="0"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRCrypt" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRStasisCell" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRStasisCell" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRTomb" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRCrypt" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRCrypt" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+
+            <Frame type="TechTreeStructureFrame" name="ZHBRCapsule" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRCrypt" pos="Max" offset="100"/>
+                <Anchor side="Left" relative="$parent/ZHBRStasisCell" pos="Min" offset="0"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRKeystone" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRCrypt" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/ZHBRCapsule" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRProjector" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRKeystone" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRKeystone" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="ZHBRVoidForge" template="TechTreePanel/TechTreeStructureFrameNoProductionTemplate_Prot">
+                <Anchor side="Top" relative="$parent/ZHBRCrypt" pos="Max" offset="100"/>
+                <Anchor side="Left" relative="$parent/ZHBRProjector" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+
+
+
+            <!--
+ZHBRIonicCrystal    ZHBRTemple       ZHBRHarvester
+   ↓                                ↓
+   ├──────────────────┐             ├──────────────────┐
+ZHBRVoidRift         ZHBRHoldingCell  ZHBRAmplifier   ZHBRVespeneConcentrator
+   │                      ├───────────────┬───────────────────────────┐
+   ↓                      ZHBRDeformer ZHBRConstruct@AntiGround-ZHBRConstruct@AntiAir
+   ├───────────────┬───────────────┐
+ZHBRStasisCell   ZHBRCrypt      ZHBRTomb
+                   ↓                ↓
+         ┌─────────┐                ┌─────────────┐
+         │         └──┬───────────┬─┘             │
+         ↓      ZHBRKeystone    ZHBRProjector     ↓
+      ZHBRCapsule                            ZHBRVoidForge
+      -->
+
+            <Frame type="Image" name="HLine_ZHBRKeystone_ZHBRProjector">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/ZHBRKeystone" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRKeystone/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRProjector/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRKeystone">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRKeystone_ZHBRProjector" pos="Max" offset="-30"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRKeystone/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRKeystone/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRProjector">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRKeystone_ZHBRProjector" pos="Max" offset="-30"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRProjector/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRProjector/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+
+            <Frame type="Image" name="HLine_ZHBRCapsule_ZHBRCrypt">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRKeystone_ZHBRProjector" pos="Min" offset="-30"/>
+                <Anchor side="Left" relative="$parent/ZHBRCapsule/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRCrypt/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRCapsule">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRCapsule_ZHBRCrypt" pos="Max" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRCapsule/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRCapsule/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+
+            <Frame type="Image" name="HLine_ZHBRTomb_ZHBRVoidForge">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRKeystone_ZHBRProjector" pos="Min" offset="-30"/>
+                <Anchor side="Left" relative="$parent/ZHBRTomb/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRVoidForge/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRVoidForge">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRKeystone_ZHBRProjector" pos="Max" offset="-30"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRVoidForge/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRVoidForge/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+
+            <Frame type="Frame" name="Arrow_ZHBRCrypt" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/ZHBRCrypt/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/HLine_ZHBRKeystone_ZHBRProjector" pos="Min" offset="-30"/>
+                <Anchor side="Left" relative="$parent/ZHBRCrypt/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRCrypt/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+            <Frame type="Frame" name="Arrow_ZHBRTomb" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/ZHBRTomb/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/HLine_ZHBRKeystone_ZHBRProjector" pos="Min" offset="-30"/>
+                <Anchor side="Left" relative="$parent/ZHBRTomb/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRTomb/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+
+
+
+            <Frame type="Image" name="HLine_ZHBRVoidRift_ZHBRHoldingCell">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/ZHBRVoidRift" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRVoidRift/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRHoldingCell/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRVoidRift">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRVoidRift_ZHBRHoldingCell" pos="Max" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRVoidRift/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRVoidRift/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRHoldingCell">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRVoidRift_ZHBRHoldingCell" pos="Min" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRHoldingCell/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRHoldingCell/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Frame" name="Arrow_ZHBRIonicCrystal" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/ZHBRIonicCrystal/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/HLine_ZHBRVoidRift_ZHBRHoldingCell" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRIonicCrystal/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRIonicCrystal/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+
+            <Frame type="Image" name="HLine_ZHBRStasisCell_ZHBRCrypt_ZHBRTomb">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/ZHBRStasisCell" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRStasisCell/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRTomb/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRStasisCell">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRStasisCell_ZHBRCrypt_ZHBRTomb" pos="Max" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRStasisCell/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRStasisCell/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRCrypt">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRStasisCell_ZHBRCrypt_ZHBRTomb" pos="Min" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRCrypt/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRCrypt/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRTomb">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRStasisCell_ZHBRCrypt_ZHBRTomb" pos="Min" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRTomb/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRTomb/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Frame" name="Arrow_ZHBRVoidRift" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/ZHBRVoidRift/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/HLine_ZHBRStasisCell_ZHBRCrypt_ZHBRTomb" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRVoidRift/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRVoidRift/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+
+            <Frame type="Image" name="HLine_ZHBRAmplifier_ZHBRVespeneConcentrator">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/ZHBRAmplifier" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRAmplifier/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRVespeneConcentrator/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRAmplifier">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRAmplifier_ZHBRVespeneConcentrator" pos="Max" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRAmplifier/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRAmplifier/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRVespeneConcentrator">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRAmplifier_ZHBRVespeneConcentrator" pos="Min" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRVespeneConcentrator/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRVespeneConcentrator/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Frame" name="Arrow_ZHBRHarvester" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/ZHBRHarvester/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/HLine_ZHBRAmplifier_ZHBRVespeneConcentrator" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRHarvester/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRHarvester/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+
+            <Frame type="Image" name="HLine_ZHBRDeformer_ZHBRConstruct@AntiGround_ZHBRConstruct@AntiAir">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/ZHBRDeformer" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRDeformer/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRConstruct@AntiAir/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRDeformer">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRDeformer_ZHBRConstruct@AntiGround_ZHBRConstruct@AntiAir" pos="Max" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRDeformer/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRDeformer/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRConstruct@AntiGround">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRDeformer_ZHBRConstruct@AntiGround_ZHBRConstruct@AntiAir" pos="Min" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRConstruct@AntiGround/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRConstruct@AntiGround/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="VLine_ZHBRConstruct@AntiAir">
+                <LayerColor val="##LineColor_Prot"/>
+                <Anchor side="Top" relative="$parent/HLine_ZHBRDeformer_ZHBRConstruct@AntiGround_ZHBRConstruct@AntiAir" pos="Min" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/ZHBRConstruct@AntiAir/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/ZHBRConstruct@AntiAir/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Frame" name="Arrow_ZHBRHoldingCell" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/ZHBRHoldingCell/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/HLine_ZHBRDeformer_ZHBRConstruct@AntiGround_ZHBRConstruct@AntiAir" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/ZHBRHoldingCell/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/ZHBRHoldingCell/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+
+
+        </Frame>
+    </Frame>
+
+
+
+</Desc>

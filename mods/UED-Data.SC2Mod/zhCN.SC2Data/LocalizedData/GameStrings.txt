@@ -1,0 +1,972 @@
+﻿Abil/Name/AbilityHightRegeneration=离子充能
+Abil/Name/ArmoryResearch2=研发 (军械库) 
+Abil/Name/ArmoryResearch22=研发 (军械库) 
+Abil/Name/BattlecruiserAttack2=战列巡航舰 — 攻击
+Abil/Name/BattlecruiserMove2=战列巡航舰 — 移动
+Abil/Name/BattlecruiserStop2=战列巡航舰 — 停止
+Abil/Name/BeaconBuild=BeaconBuild
+Abil/Name/BurrowChargeRevD2=潜地冲锋 — 加姆
+Abil/Name/BurrowChargeRevD22=低频电磁场照射
+Abil/Name/CalldownBeacon=空投信标
+Abil/Name/CalldownEnrichmentTower=空投富集塔
+Abil/Name/CrimsonEyeMorphtoCrimsonEyeSiege=CrimsonEye — 变形: CrimsonEye — 攻城
+Abil/Name/CrimsonEyeRepair=修理 
+Abil/Name/DisguiseAsStrikeTrooper=伪装: 突击步兵
+Abil/Name/DropArsenal=空投军械库
+Abil/Name/DropHeavyTower=空投重型塔
+Abil/Name/DropInfusionTower=空投注能塔
+Abil/Name/DropMissleTower=空投导弹塔
+Abil/Name/DropSuppressionTower=空投压制塔
+Abil/Name/EngineSurchargeProtocols=额外电池
+Abil/Name/EngineeringBayResearch2=研发(工程站) 
+Abil/Name/FusionCoreResearch2=研发 
+Abil/Name/LazarusDevice=拉撒路装置
+Abil/Name/LazarusDeviceAoE=拉撒路装置
+Abil/Name/LazarusRegenHealf=战地恢复
+Abil/Name/MedivacTransport2=装载-卸载(穿梭机)
+Abil/Name/MedivacTransport3=装载-卸载 (APC)
+Abil/Name/MilitaryResearchStationResearch=研发 (MilitaryResearchStation)
+Abil/Name/OnwardComrades=前进，同志们！
+Abil/Name/OperationHeadquartersTrain=训练 (作战总部)
+Abil/Name/OpticalFlare=光学闪光
+Abil/Name/OtklTowerMining=关闭富集塔
+Abil/Name/PositronicMissileStrike=正电子导弹打击
+Abil/Name/ProjectedGravityShield=投射重力护盾
+Abil/Name/PsionicSuppressionField=灵能压制场
+Abil/Name/RadarCrimsonEyeUED=雷达
+Abil/Name/RallyOperationHeadquarters=作战总部 - 设定集结点
+Abil/Name/SalvagerHarvest=采集 (回收者)
+Abil/Name/SprayUED=SprayUED
+Abil/Name/TacticsAcademyResearch=研发 (战术学院)
+Abil/Name/TeleportationNodeTrain=训练
+Abil/Name/UEDCalldownStructure=地球联合理事会建筑空投
+Abil/Name/UEDTossGrenade=地球联合理事会投掷手雷
+Abil/Name/UEDTransportShuttleOrderOut=下达卸载命令
+Abil/Name/UEDTransportShuttleOrderOutStructure=下达建筑投放命令
+Abil/Name/UpgradeToHeavyTower=变形 — 建筑 (军械库 -> 重型塔)
+Abil/Name/UpgradeToInfusionTower=变形 — 建筑 (军械库 -> 注能塔)
+Abil/Name/UpgradeToMissileTower=变形 — 建筑 (军械库 -> 导弹塔)
+Abil/Name/UpgradeToSuppressionTower=变形 — 建筑 (军械库 -> 压制塔)
+Abil/Name/WarpUEDBeacon=WarpUEDBeacon
+Abil/Name/Yamato3=亡者之歌
+Abil/Name/attackUED=攻击 — 地球联合理事会
+Abil/Name/moveUED=移动 — 地球联合理事会
+Abil/Name/que12=队列(1) 
+Abil/Name/que52=地球联合理事会 — 折跃 — 队列
+Abil/Name/stop2=停止 
+Abil/TargetMessage/attackUED=<IMG path="Assets\Textures\tutorialmouseleftbuttondown.dds" alignment="absolutemiddle"/>   地面自动攻击<n/><IMG path="Assets\Textures\tutorialmouserightbuttondown.dds" alignment="absolutemiddle"/>   取消
+Alert/Text/AmmoComplete_ued=作战单位就绪 
+Alert/Text/BuildComplete_ued=建筑就绪 
+Alert/Text/MergeComplete_ued=融合完成 
+Alert/Text/MorphComplete_ued=变形完成。
+Alert/Text/ResearchComplete_ued=研发完成 
+Alert/Text/ResourceExhausted_HighYieldMineral_ued=高产矿脉已经枯竭 
+Alert/Text/SpecializeComplete_ued=专化完成 
+Alert/Text/TrainComplete_ued=单位就绪 
+Alert/Text/TrainWorkerComplete_ued=单位就绪 
+Alert/Text/UpgradeComplete_ued=升级完成 
+Alert/Text/WarpTrainComplete_ued=折跃完成 
+Behavior/Name/AlgoritmAttackCitadelAbility=磁波加速
+Behavior/Name/AlgoritmCloakingDroneUED=CloakingDroneUED
+Behavior/Name/AlgoritmDruseBeatanField=贝塔尼姆场
+Behavior/Name/AlgoritmGarmrPeriodAttack=加姆之血
+Behavior/Name/AlgoritmIrradiationBMField=受到辐射
+Behavior/Name/AlgoritmOtklTowerMining=塔已关闭
+Behavior/Name/AlgoritmStrikeGrenade=打击手雷
+Behavior/Name/AlgoritmStrikeGrenadeAlone=打击手雷
+Behavior/Name/AlgoritmVoskreshenie2Times=战地恢复
+Behavior/Name/BeaconInbound=信标正在抵达
+Behavior/Name/BeaconrAlgoritmBoost=电离气体
+Behavior/Name/BeathaniumInfusionField=贝塔尼姆注能场
+Behavior/Name/BeathaniumInfusionField2=贝塔尼姆注能场
+Behavior/Name/CloakingDroneUED=地球联合理事会隐形无人机
+Behavior/Name/EnrichmentField=富集场
+Behavior/Name/GarmrBurrowChargeStun=GarmrStun
+Behavior/Name/Incapacitated=失去战斗能力
+Behavior/Name/MedivacSpeedBoost2=引擎超载
+Behavior/Name/OnwardComrades=前进，同志们！
+Behavior/Name/OpticalFlare=致盲
+Behavior/Name/OpticalFlare3=已复活
+Behavior/Name/OpticalFlare32=打击手雷
+Behavior/Name/OpticalFlare332=贝塔尼姆场
+Behavior/Name/OpticalFlare34=受到辐射
+Behavior/Name/PenemundeAlgoritm=佩内明德伤害
+Behavior/Name/PenemundeAlgoritmDamage=佩内明德火焰
+Behavior/Name/PenemundeAlgoritmTargetAbility=巡航导弹
+Behavior/Name/ProjectedGravityShield=重力屏障
+Behavior/Name/PsionicSuppressionField=灵能压制场
+Behavior/Name/ResourceDoublingField=资源倍增场
+Behavior/Name/StarWind=恒星风
+Behavior/Name/SupplyDrop2TomSawyer=轨道空投补给 
+Behavior/Name/UEDAlgoritmMorphAcelerationTrain=改变流程
+Behavior/Name/UEDHoldFire2=地球联合理事会停火
+Behavior/Name/UEDHoldFireB2=地球联合理事会停火
+Behavior/Name/UnitDeathPrevention=防止单位死亡
+Behavior/Tooltip/AlgoritmAttackCitadelAbility=攻击速度与射程提高，但无法移动。
+Behavior/Tooltip/AlgoritmCloakingDroneUED=该单位处于伪装状态，开火后伪装失效。
+Behavior/Tooltip/AlgoritmDruseBeatanField=晶体矿簇富含贝塔尼姆，加工时可多获得1晶体矿。
+Behavior/Tooltip/AlgoritmGarmrPeriodAttack=有毒物质降低移动速度并造成伤害。
+Behavior/Tooltip/AlgoritmIrradiationBMField=该单位近期受到低频电磁辐射，暂时无法伪装。
+Behavior/Tooltip/AlgoritmOtklTowerMining=贝塔尼姆被重新分配并主动嵌入稳定合金的晶格，提高其强度。
+Behavior/Tooltip/AlgoritmStrikeGrenade=攻击速度降低。
+Behavior/Tooltip/AlgoritmStrikeGrenadeAlone=该单位被政治顾问的打击手雷命中。若地球联合理事会已升级此效果，该单位的攻击速度降低9%。
+Behavior/Tooltip/AlgoritmVoskreshenie2Times=该单位快速恢复生命值。
+Behavior/Tooltip/BeaconInbound=该作战总部已请求部署信标，信标正在从轨道抵达。
+Behavior/Tooltip/BeaconrAlgoritmBoost=着陆舱内充有特殊气体，暂时提高信标速度。
+Behavior/Tooltip/BeathaniumInfusionField=随时间恢复生命值。
+Behavior/Tooltip/BeathaniumInfusionField2=随时间恢复生命值。
+Behavior/Tooltip/CloakingDroneUED=该战斗单位处于伪装状态，开火后伪装失效。
+Behavior/Tooltip/EnrichmentField=该晶体矿经贝塔尼姆富集，使在此采集的工人每趟多带回1晶体矿。
+Behavior/Tooltip/MedivacSpeedBoost2=移动速度提高。
+Behavior/Tooltip/OnwardComrades=附近的政治顾问鼓舞该单位作战，使其移动速度提高。
+Behavior/Tooltip/OpticalFlare=该单位被光学闪光命中，暂时失去视野、侦测与隐形能力。
+Behavior/Tooltip/OpticalFlare3=该单位刚刚复活，内部储备尚未恢复，无法再次复活。
+Behavior/Tooltip/OpticalFlare32=移动速度减慢。
+Behavior/Tooltip/OpticalFlare332=晶体矿簇受到贝塔尼姆辐射，可多提取1晶体矿。
+Behavior/Tooltip/PenemundeAlgoritm=目标持续受到伤害。
+Behavior/Tooltip/PenemundeAlgoritmDamage=该战斗单位持续受到伤害。
+Behavior/Tooltip/PenemundeAlgoritmTargetAbility=该战斗单位已成为佩内明德巡航导弹的目标。
+Behavior/Tooltip/ProjectedGravityShield=暂时赋予护盾，并隐藏目标的重型、重甲和轻甲属性。
+Behavior/Tooltip/PsionicSuppressionField=该单位受到支援穿梭机的技能影响，技能伤害降低50%。
+Behavior/Tooltip/ResourceDoublingField=使回收者带回的资源数量翻倍。<c val="FF0000">仅对回收者生效。</c></c>
+Behavior/Tooltip/StarWind=移动速度提高。
+Behavior/Tooltip/SupplyDrop2TomSawyer=该补给站额外提供8人口上限。
+Behavior/Tooltip/UEDAlgoritmMorphAcelerationTrain=当前无法征召。
+Behavior/Tooltip/UnitDeathPrevention=该单位不会立即死亡，可在5秒内复活。
+Button/Name/ArmorpiercingMode2=雷达 
+Button/Name/AssaultTank=请求城塞AAT
+Button/Name/AtmosphericOperationsLoadout=授权大气层作战配置
+Button/Name/AttackBarrage2=攻击地面 
+Button/Name/AttackBarragePeenemunde=攻击地面（佩内明德）
+Button/Name/AuthorizeCloakingDrones=请求授权：贝塔尼姆反应堆
+Button/Name/AuthorizeCommandoTraining=授权突击队训练
+Button/Name/AuthorizeEnrichedUraniumOrdinance=授权浓缩铀弹药
+Button/Name/AuthorizeExtendedMissilePayloads=授权加大导弹载荷
+Button/Name/AuthorizeFieldReloadingProtocols=授权野战装填协议
+Button/Name/AuthorizeIcarusCatalyst=授权伊卡洛斯催化剂
+Button/Name/AuthorizeLazarusRegenHealf=请求授权：战地恢复
+Button/Name/AuthorizeOpticalFlare=授权光学闪光
+Button/Name/AuthorizeProjectedGravityShield=请求授权：灵能压制场
+Button/Name/AuthorizePrototypePositronicWeaponry=授权试验性正电子武器
+Button/Name/AuthorizeSalvoFiringPatterns=请求授权：齐射模式
+Button/Name/AuthorizeStrikeGrenades=授权打击手雷
+Button/Name/AuthorizeTandemReactiveArmor=授权双层反应装甲
+Button/Name/AuthorizeTowerMining=请求授权：强化富集塔
+Button/Name/BeathaniumInfusionField=贝塔尼姆注能场
+Button/Name/BuildArsenal=空投军械库
+Button/Name/BuildBeacon=请求信标
+Button/Name/BuildStrikeTrooper=请求突击步兵
+Button/Name/BuildStrikefighter=请求突击战机
+Button/Name/BuildValkyrie=请求瓦尔基里
+Button/Name/BurrowChargeGarmr=潜地冲锋
+Button/Name/ButtonAuthorizeChargeNapoleon=请求授权：高速弹
+Button/Name/ButtonChargeNapoleon=高速弹
+Button/Name/ButtonDetectorCrimsonYea=侦测模式
+Button/Name/ButtonDrakkarFastMove=运输模式
+Button/Name/ButtonDrakkarFireMode=射击模式
+Button/Name/ButtonHurrakanUED=引擎校准
+Button/Name/ButtonIonRecharging=离子充能
+Button/Name/ButtonNapoleonDefense=护盾发生器
+Button/Name/ButtonRadarCrimsonYea=雷达模式
+Button/Name/ButtonStrikeFighterAirAttack=对空模式
+Button/Name/ButtonStrikeFighterGroundAttack=对地模式
+Button/Name/ButtonStrikeFighterSpeed=等离子燃料
+Button/Name/ButtonStrikeFighterSpeedUpgrade=请求授权：等离子燃料
+Button/Name/ButtonTowerMiningOtkl=关闭塔
+Button/Name/ButtonTowerMiningVkl=启动塔
+Button/Name/ButtonUEDResearchLightArmory=研究轻型护甲等级1
+Button/Name/ButtonUEDResearchLightArmory2=研究轻型护甲等级2
+Button/Name/ButtonUEDResearchLightArmory3=研究轻型护甲等级3
+Button/Name/ButtonUEDUpgadeStatDefense=请求授权：提高耐久
+Button/Name/ButtonUEDUpgadeStrikeFighter=请求授权：空中作战
+Button/Name/ButtonUEDUpgradePenemundeRange=请求授权：报复协议
+Button/Name/ButtonUpgadeStrikeFighterSpeed=请求授权：等离子燃料
+Button/Name/ButtonUpgradeDrakkar=请求授权：射击模式
+Button/Name/ButtonUpgradeNapoleonDefense=请求授权：护盾发生器
+Button/Name/ButtonUpgradePhosphoricFire=请求授权：磷火
+Button/Name/ButtonUpgraideDrakkar=请求授权：贝塔尼姆轻合金
+Button/Name/ButtonUpgraideDrakkarUnit=内部运动稳定器
+Button/Name/ButtonUpgraideHurrakan=请求授权：引擎校准
+Button/Name/CalldownEnrichmentTower=空投富集塔
+Button/Name/CancelUEDMorph=取消 
+Button/Name/CloakingDrone=启动隐形无人机
+Button/Name/CorruptionAbility2=腐化 
+Button/Name/Cremator=请求焚化者
+Button/Name/CrimsonEye=请求赤红之眼
+Button/Name/CrimsonEyeRepair=修理 
+Button/Name/DeployPsionicSuppressionField=产生灵能压制脉冲
+Button/Name/DesolatorMissileTank=请求台风LMT
+Button/Name/DrakkaAPCrLoad=装载 
+Button/Name/DrakkarAPC=请求德拉卡尔装甲运兵车
+Button/Name/DrakkarUnloadAll=全部卸载 
+Button/Name/Drone=变异为工蜂 
+Button/Name/DroneRepairModule=请求授权：无人机维修模块
+Button/Name/DropArsenal=空投军械库
+Button/Name/DropHeavyTower=空投重型塔
+Button/Name/DropInfusionTower=空投注能塔
+Button/Name/DropMissileTower=空投导弹塔
+Button/Name/DropSuppressionTower=空投压制塔
+Button/Name/EngineSurcharge=强化引擎
+Button/Name/EngineSurchargeProtocols=授权协议：强化引擎
+Button/Name/EnrichmentField=富集场
+Button/Name/FieldBureau=空投战地事务所
+Button/Name/Garmr=请求加姆
+Button/Name/HeavyTower=升级为重型塔
+Button/Name/Honorguard=请求荣誉卫士
+Button/Name/Huracan=请求乌拉坎
+Button/Name/IcarusCatalyst=伊卡洛斯催化剂
+Button/Name/InfusionTower=升级为注能塔
+Button/Name/LazarsRegenHealfButton=战地恢复
+Button/Name/Lazarus=请求拉撒路
+Button/Name/MainBattleTank=请求拿破仑主战坦克
+Button/Name/MilitaryResearchStation=空投军事研究站
+Button/Name/MissileSuppressionTower=升级为压制塔
+Button/Name/MissileTower=升级为导弹塔
+Button/Name/MorphtoObserverSiege2=监视模式
+Button/Name/MunitionsFactory=空投军火工厂
+Button/Name/MutatorReanimate=拉撒路装置
+Button/Name/OnwardComrades=前进，同志们！
+Button/Name/OperationHeadquarters=空投作战总部
+Button/Name/OpticalFlare=光学闪光
+Button/Name/PeenemundeMRLS=请求佩内明德多管火箭炮
+Button/Name/PermanentlyCloakedCrimsonEye=永久隐形 
+Button/Name/PhosphoricFire=磷火
+Button/Name/PoliticalAdvisor=请求政治顾问
+Button/Name/PositronicMissileStrike=发射正电子导弹打击
+Button/Name/PrecisionStrike=精确打击
+Button/Name/PrecisionStrikeDescription=佩内明德武器
+Button/Name/ProjectedGravitySheild=启动重力屏障
+Button/Name/RallyUED=设定集结点 
+Button/Name/RequestInfantry=请求步兵
+Button/Name/RequestStarships=请求星舰
+Button/Name/RequestVehicles=请求载具
+Button/Name/ResourceDoublingField=资源倍增场
+Button/Name/ResourceDoublingFieldBuild=资源倍增场
+Button/Name/Salvager=建造: 回收者
+Button/Name/SatelliteTargeting=卫星瞄准
+Button/Name/SongoftheDead=亡者之歌
+Button/Name/SpareRifleBatteries=授权备用步枪电池
+Button/Name/StarWind=恒星风
+Button/Name/StarshipMaintenancePlant=空投星舰维护厂
+Button/Name/StrikeGrenade=投掷打击手雷
+Button/Name/SupporttShuttle=请求支援穿梭机
+Button/Name/TachyonRelay=空投超光速中继站
+Button/Name/TacticsAcademy=空投战术学院
+Button/Name/Taranis=请求塔拉尼斯
+Button/Name/TeleportationNode=空投传送节点
+Button/Name/TransportShuttle=请求运输穿梭机
+Button/Name/TransportShuttleLoad=装载 
+Button/Name/TransportShuttleUnloadAll=全部卸载 
+Button/Name/UEDAuthorizeMagneticStablizer=请求授权：磁力稳定器
+Button/Name/UEDBuildAdvanced=空投高级建筑
+Button/Name/UEDBuildEazy=空投基础建筑
+Button/Name/UEDButtonAcelerationMorphNode=快速传送
+Button/Name/UEDButtonAmmunitionDepot=弹药库
+Button/Name/UEDButtonBallisticRange=弹道射程
+Button/Name/UEDButtonCitadelAbility=磁波加速
+Button/Name/UEDButtonCitadelUpgrade=请求授权：磁波加速器
+Button/Name/UEDButtonCrimsonEyePenemunde=弹道导弹制导
+Button/Name/UEDButtonGoliath=请求歌利亚战斗机器人
+Button/Name/UEDButtonGoliathPassive=远程导弹
+Button/Name/UEDButtonHonograundAbility=回旋镖导弹发射器
+Button/Name/UEDButtonLazarusbattery=拉撒路电池
+Button/Name/UEDButtonPenemundeCanAttack=普通攻击
+Button/Name/UEDButtonSpartan=请求斯巴达AAC
+Button/Name/UEDButtonStopAttackPenemunde=分散攻击
+Button/Name/UEDButtonUpgraideGoliath=请求授权：远程导弹
+Button/Name/UEDButtonUpgraideLazarusbattery=请求授权：拉撒路电池
+Button/Name/UEDDropArsenal=空投军械库副本
+Button/Name/UEDNapoleonMBTPassiveMagneticStablizer=磁力稳定器
+Button/Name/UEDRadiationofBeatania=贝塔尼姆辐射
+Button/Name/UEDSalvoFiringPatterns=齐射模式
+Button/Name/UEDVehicalsLevel1=研究重型武器瞄准调整等级1
+Button/Name/UEDVehicalsLevel2=研究重型武器瞄准调整等级2
+Button/Name/UEDVehicalsLevel3=研究重型武器瞄准调整等级3
+Button/Name/UEDWeaponsLevel1=研究轻型武器瞄准调整等级1
+Button/Name/UEDWeaponsLevel2=研究轻型武器瞄准调整等级2
+Button/Name/UEDWeaponsLevel3=研究轻型武器瞄准调整等级3
+Button/Name/UnknownButton=研究贝塔尼姆防御编程等级1
+Button/Name/UnknownButton2=研究贝塔尼姆防御编程等级2
+Button/Name/UnknownButton22=研究贝塔尼姆防御编程等级3
+Button/Name/UnknownButton3=贝塔尼姆磁场发射器
+Button/Name/UpgradeCrimsonEyeEnergy=请求授权：贝塔尼姆发生器
+Button/Name/VespenePurificationPlant=空投高能瓦斯净化厂
+Button/Tooltip/ALLRACE2UEDValkyrie=专用防空护卫舰，一轮齐射即可歼灭整支飞行编队。<n/><n/><c val="#ColorAttackInfo">可以攻击空中单位。</c>
+Button/Tooltip/ArmorpiercingMode2=使红宝石之眼能够探测视野内的隐形与潜地部队，并启用雷达。
+Button/Tooltip/Arsenal=提供后勤容量。<n/>后勤允许你部署更多单位。<n/>可转变为多种防御塔。
+Button/Tooltip/ArsenalHelpDrop=提供后勤容量。<n/>后勤允许你部署更多单位。<n/>可转变为多种防御塔。
+Button/Tooltip/AtmosphericOperationsLoadout=将外挂油箱替换为额外能量发生器，使<c val="FFFF80">突击战机</c>的初始与最大能量提高50点。
+Button/Tooltip/AttackBarrage2=攻击地面 
+Button/Tooltip/AttackBarragePeenemunde=定期以散布弹幕攻击目标点。
+Button/Tooltip/AuthorizeCloakingDrones=使<c val="FFFF80">支援穿梭机</c>的初始能量提高50点。
+Button/Tooltip/AuthorizeCommandoTraining=使<c val="FFFF80">政治顾问</c>的能量恢复速度提高25%。
+Button/Tooltip/AuthorizeEnrichedUraniumOrdinance=为荣誉卫士的回旋镖导弹装备战术核弹头，使其能对主要目标周围的敌人造成额外伤害。
+Button/Tooltip/AuthorizeExtendedMissilePayloads=使<c val="FFFF80">瓦尔基里</c>的HYDRA导弹溅射伤害半径提高0.75。
+Button/Tooltip/AuthorizeFieldReloadingProtocols=允许<c val="FFFF80">城塞AAT</c>发射“亡者之歌”导弹。
+Button/Tooltip/AuthorizeIcarusCatalyst=为<c val="ffff8a">加姆</c>注入伊卡洛斯化合物，使移动速度提高45%，并在受到致命伤害时爆炸，对周围小范围造成最高15点伤害。在随后5秒内使移动速度降低30%，再造成15点伤害，最多叠加3层。
+Button/Tooltip/AuthorizeLazarusRegenHealf=使<c val="FFFF80">拉撒路</c>能够再次复活步兵，并恢复其生命值。
+Button/Tooltip/AuthorizeOpticalFlare=使<c val="FFFF80">政治顾问</c>的光学闪光半径提高0.5。
+Button/Tooltip/AuthorizeProjectedGravityShield=使<c val="FFFF80">支援穿梭机</c>能够制造灵能压制场，阻断所有灵能技能。
+Button/Tooltip/AuthorizePrototypePositronicWeaponry=使荣誉卫士能够发射装有试验性正电子弹头的导弹，对目标区域内所有地面单位造成大量伤害。
+Button/Tooltip/AuthorizeSalvoFiringPatterns=<c val="FFFF80">台风LMT</c>采用新的射击协议，对敌方单位造成的范围伤害提高至62.5%，原为50%。
+Button/Tooltip/AuthorizeStrikeGrenades=强化<c val="FFFF80">政治顾问</c>的打击手雷，使受伤单位的攻击速度降低9%。
+Button/Tooltip/AuthorizeTandemReactiveArmor=第二层反应装甲稳定<c val="FFFF80">拿破仑主战坦克</c>的炮塔，使其能够在移动中攻击。
+Button/Tooltip/AuthorizeTowerMining=使<c val="FFFF80">空投富集塔</c>技能的冷却时间缩短50%，并允许在全图选择投放位置。
+Button/Tooltip/Beacon=地球联合理事会工程载具，可在指定地点展开，从轨道呼叫作战总部。
+Button/Tooltip/BeaconUED=地球联合理事会工程载具，可在指定地点展开，从轨道呼叫作战总部。可凭借气垫穿越水面。
+Button/Tooltip/BeathaniumInfusionField=将精炼贝塔尼姆注入附近单位的稳定合金装甲，缓慢恢复其生命值。
+Button/Tooltip/BurrowChargeGarmr=潜地冲向目标点，出地时击退周围所有单位并造成9点伤害。
+Button/Tooltip/ButtonAuthorizeChargeNapoleon=使<c val="ffff8a">拿破仑</c>在未攻击时积攒特殊炮弹。每次射击消耗一枚炮弹，并使攻击速度提高50%，最多储存3枚。
+Button/Tooltip/ButtonChargeNapoleon=使<c val="ffff8a">拿破仑</c>在未攻击时积攒特殊炮弹。每次射击消耗一枚炮弹，并使攻击速度提高50%，最多储存3枚。
+Button/Tooltip/ButtonDetectorCrimsonYea=扩大视野范围，并能探测其中的隐形与潜地部队。
+Button/Tooltip/ButtonDrakkarFastMove=德拉卡尔装甲运兵车移动更快，但无法从车内攻击。
+Button/Tooltip/ButtonDrakkarFireMode=使德拉卡尔装甲运兵车能够在移动中使用车载火炮和舱内部队同时射击。
+Button/Tooltip/ButtonHurrakanUED=移动速度提高33%。
+Button/Tooltip/ButtonIonRecharging=额外恢复200%生命值，作用于7距离内的友方单位，持续20秒。
+Button/Tooltip/ButtonNapoleonDefense=生成可自行恢复的防护屏障，拥有75点护盾，持续14秒。
+Button/Tooltip/ButtonRadarCrimsonYea=追踪半径21内敌人的移动，同时无法移动，不揭开地形视野。<n/><n/><c val="f078ff">每秒消耗<d ref="-1 * (Behavior,AlgoritmRadarCrimsonEye,Modification.VitalRegenArray[2] + Unit,CrimsonEye,EnergyRegenRate)" precision="1"/>点能量。</c>
+Button/Tooltip/ButtonStrikeFighterAirAttack=仅能攻击空中目标。
+Button/Tooltip/ButtonStrikeFighterGroundAttack=仅能攻击地面目标。
+Button/Tooltip/ButtonStrikeFighterSpeed=移动速度大幅提高，持续4秒。
+Button/Tooltip/ButtonStrikeFighterSpeedUpgrade=注入少量处理过的等离子体，大幅提高<c val="FFFF80">突击战机</c>的速度，持续4秒。
+Button/Tooltip/ButtonTowerMiningOtkl=停止对晶体矿簇进行贝塔尼姆辐射。
+Button/Tooltip/ButtonTowerMiningVkl=恢复对晶体矿簇进行贝塔尼姆辐射。
+Button/Tooltip/ButtonUEDResearchLightArmory=提高地球联合理事会所有生物单位的<c val="ffff8a">护甲</c>。
+Button/Tooltip/ButtonUEDResearchLightArmory2=提高地球联合理事会所有生物单位的<c val="ffff8a">护甲</c>。
+Button/Tooltip/ButtonUEDResearchLightArmory3=提高地球联合理事会所有生物单位的<c val="ffff8a">护甲</c>。
+Button/Tooltip/ButtonUEDUpgadeStatDefense=提高地球联合理事会固定防御建筑的生命值上限：<n/><c val="FFFF80">压制塔</c>生命值上限+100。<n/><c val="FFFF80">重型塔</c>生命值上限+125。<n/><c val="FFFF80"val="FFFF80">注能塔</c>生命值上限+125。<n/><c val="FFFF80">导弹塔</c>生命值上限+100。
+Button/Tooltip/ButtonUEDUpgadeStrikeFighter=使<c val="FFFF80">突击战机</c>能够切换对空与对地模式。
+Button/Tooltip/ButtonUEDUpgradePenemundeRange=使<c val="FFFF80">佩内明德多管火箭炮</c>导弹在赤红之眼周围的制导半径提高至13。
+Button/Tooltip/ButtonUpgadeStrikeFighterSpeed=注入少量处理过的等离子体，大幅提高<c val="FFFF80">突击战机</c>的速度，持续4秒。
+Button/Tooltip/ButtonUpgradeDrakkar=改装<c val="#ColorAttackInfo">德拉卡尔装甲运兵车</c>的内部舱室，使部队无需下车即可作战。
+Button/Tooltip/ButtonUpgradeNapoleonDefense=使<c val="FFFF80">拿破仑主战坦克</c>能够在自身周围生成自愈屏障，拥有75点护盾，持续14秒。
+Button/Tooltip/ButtonUpgradePhosphoricFire=<c val="FFFF80">乌拉坎</c>的伤害提高+3。
+Button/Tooltip/ButtonUpgraideDrakkar=改装<c val="#ColorAttackInfo">德拉卡尔装甲运兵车</c>的内部舱室，使移动速度提高15%，并可在不下车的情况下作战。
+Button/Tooltip/ButtonUpgraideDrakkarUnit=允许在德拉卡尔装甲运兵车移动时从内部舱室射击。
+Button/Tooltip/ButtonUpgraideHurrakan=使<c val="FFFF80">乌拉坎</c>的移动速度提高33%。
+Button/Tooltip/CancelUEDMorph=取消变异命令，建筑返还至原生形态。 
+Button/Tooltip/CitadelAAT=先进装甲单位，配备重型复合装甲、强力主炮，以及加快攻击速度的磁波加速器。<n/><n/><c val="FFFF8A">可以攻击地面单位。</c>
+Button/Tooltip/CloakingDrone=使指定战斗单位获得伪装，直到对其他战斗单位造成伤害，最长持续121秒。移动速度提高。<n/><n/><c val="#ColorAttackInfo">下达攻击指令前，该单位不会自行攻击。
+Button/Tooltip/CorruptionAbility2=以异虫黏液覆盖目标敌方单位，使其受到的伤害提高20%，持续<d time="30"/>。
+Button/Tooltip/CrimsonEye=低空侦察无人机。<n/><n/><c val="FFE303">具备侦测功能</c>
+Button/Tooltip/CrimsonEyeRepair=恢复一个友方单位。<n/><n/><c val="f078ff">每秒恢复<d ref="Effect,CrimsonEyeRepair,RechargeVitalRate"precision="1"/>点生命值，同时消耗<d ref="Effect,CrimsonEyeRepair,RechargeVitalRate*Effect,CrimsonEyeRepair,DrainVitalCostFactor-Unit,CrimsonEye,EnergyRegenRate"precision="1"/>点能量。</c><n/>
+Button/Tooltip/DeployPsionicSuppressionField=指定区域内受灵能活动压制影响的所有目标，其技能伤害降至原本的50%，持续12秒。
+Button/Tooltip/DrakkaAPCrLoad=将单位装载至装甲运兵车内。
+Button/Tooltip/DrakkarAPC=步兵装甲运兵车，舱内只能攻击地面目标，最大距离为5。德拉卡尔被摧毁时，内部士兵不会死亡，会安全离车。<n/><n/><c val="FFFF8A">可以攻击地面单位。</c>
+Button/Tooltip/DrakkarUnloadAll=卸载所有单位。 
+Button/Tooltip/DroneRepairModule=使<c val="FFFF80">赤红之眼</c>维修机械单位的效率提高40%，以相同能量恢复更多生命值。
+Button/Tooltip/DropHeavyTower=对重甲目标有效的对地防御建筑。<n/><n/><c val="#ColorAttackInfo">可以攻击地面单位。</c><n/><c val="FFE303">侦测单位</c>
+Button/Tooltip/DropInfusionTower=支援建筑，恢复附近所有友方单位的生命值。
+Button/Tooltip/DropMissileTower=防空建筑。<n/><n/><c val="#ColorAttackInfo">可以攻击空中单位。</c><n/><c val="FFE303">侦测单位</c>
+Button/Tooltip/EngineSurcharge=提高移动速度。
+Button/Tooltip/EngineSurchargeProtocols=使<c val="FFFF80">赤红之眼</c>的移动速度提高20%。
+Button/Tooltip/EnrichmentField=将精炼贝塔尼姆注入附近单位的稳定合金装甲，缓慢恢复其生命值。
+Button/Tooltip/EnrichmentTower=部署在晶体矿簇旁可提取更多晶体矿。
+Button/Tooltip/FieldBureau=支援政治顾问的升级建筑。<n/><n/><c val="ffff8a">解锁:</c><n/>- 政治顾问
+Button/Tooltip/Garmr=经基因改造的怪物，对轻甲目标有效，并可穿行地下，迅速跨越远距离。<n/><n/><c val="ffff8a">可以攻击地面单位。</c>
+Button/Tooltip/GarmrDownUED=经基因改造的怪物，对轻甲目标有效，并可穿行地下，迅速跨越远距离。<n/><n/><c val="ffff8a">可以攻击地面单位。</c>
+Button/Tooltip/HeavyTower=对重甲目标有效的对地防御建筑。<n/><n/><c val="#ColorAttackInfo">可以攻击地面单位。</c>
+Button/Tooltip/HonorguardCruiser=多用途掩护舰。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Button/Tooltip/Huracan=自主战斗无人机，强攻防御工事时极为有效。<n/><n/><c val="ffff8a">可以攻击地面单位。</c>
+Button/Tooltip/IcarusCatalyst=为<c val="ffff8a">加姆</c>注入伊卡洛斯化合物，提高移动速度，并在受到致命伤害时爆炸，对周围小范围造成最高15点伤害。在随后5秒内使移动速度降低30%，再造成15点伤害，最多叠加3层。
+Button/Tooltip/InfusionTower=支援建筑，恢复附近所有友方单位的生命值。<n/><n/><c val="FFE303">具备侦测能力。</c>
+Button/Tooltip/LazarsRegenHealfButton=喷洒含纳米机器人的气体，使目标能够再次复活，并恢复30点生命值，持续10秒。
+Button/Tooltip/Lazarus=战地医护单位，能够复活阵亡的地球联合理事会步兵。<n/><n/><c val="ffff8a">可以攻击地面和空中单位。</c>
+Button/Tooltip/Marine=通用型步兵。<n/><n/><c val="#ColorAttackInfo">可以对地和对空。</c> 
+Button/Tooltip/Marine2=训练有素的地球联合理事会步兵。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Button/Tooltip/MilitaryResearchStation=高级升级建筑，解锁多种飞船与载具装备授权。<n/><n/><c val="ffff8a">解锁:</c><n/>- 佩内明德多管火箭炮<n/>- 城塞AAT
+Button/Tooltip/MissileTower=防空建筑。<n/><n/><c val="FFE303">侦测单位<n/><c val="#ColorAttackInfo">可以攻击空中单位。</c>
+Button/Tooltip/MorphtoObserverSiege2=将侦测器转为监视模式，视野扩大<d ref="(Unit,ObserverSiegeMode,Sight/Unit,Observer,Sight-1)*100"/>%，但无法移动。
+Button/Tooltip/MunitionsFactory=载具支援建筑，提供基础载具的装备授权。<n/><n/><c val="ffff8a">解锁:</c><n/>- 赤红之眼<n/>- 拿破仑主战坦克<n/>- 台风LMT
+Button/Tooltip/MutatorReanimate=向目标体内释放纳米机器群，使其以满生命值复活，但失去能量。只能用于失去战斗能力的地球联合理事会步兵。每个单位最多可复活1次，间隔限制为21秒。<n\><c val="80FFFF">复活费用： <n/> 突击步兵:  15 <n/> 塔拉尼斯: 25 <n/> 拉撒路: 25 <n/> 政治顾问: 75</c><n/>
+Button/Tooltip/Napoleon=多用途主战坦克，对重甲目标有效。<n/><n/><c val="FFFF8A">可以攻击地面单位。</c>
+Button/Tooltip/OnwardComrades=鼓舞附近单位作战，暂时使移动速度提高40%。
+Button/Tooltip/OperationHeadquarters=主要建筑，用于接收采集的资源。除额外的作战总部外，可部署地球联合理事会的所有建筑。<n/><n/><c val="ffff8a">解锁:</c><n/>- 回收者<n/>- 信标
+Button/Tooltip/OpticalFlare=发射强力闪光手雷，使范围内所有敌方目标失去隐形、侦测与视野能力，持续8.5秒。揭示地形。
+Button/Tooltip/PeenemundeMRLS=远程火炮，发射导弹对目标区域造成毁灭性伤害。<n/><n/><c val="#ColorAttackInfo">可以攻击地面单位。</c>
+Button/Tooltip/PermanentlyCloakedCrimsonEye=侦测器处于永久隐形状态。 
+Button/Tooltip/PhosphoricFire=乌拉坎的武器伤害提高3。
+Button/Tooltip/PoliticalAdvisor=意识形态作战大师，可鼓舞周围部队奋战，并投掷打击与闪光手雷。<n/><n/><c val="ffff8a">可以攻击地面和空中单位。</c><n/><c val="FFE303">
+Button/Tooltip/PrecisionStrike=向指定区域发射巡航导弹，造成<d ref="Effect,PeenemundeMRLS_Damage,Amount"/>点伤害，使敌人减速25%，并在其离开火焰前持续造成逐渐提高的伤害，每秒最高100点。单枚导弹最多造成100点伤害，持续6秒。<n/><n/>使用赤红之眼扩大射程。
+Button/Tooltip/PrecisionStrikeDescription=向目标原先所在的位置发射巡航导弹，点燃区域。命中时造成<d ref="Effect,PeenemundeMRLS_Damage,Amount"/>点伤害，之后每秒造成<d ref="5*Effect,PenemundeDamageDiscreteMinimum,Amount"/>点伤害，持续4秒。
+Button/Tooltip/ProjectedGravitySheild=生成150点护盾，并隐藏单位的轻甲、重甲和重型属性，持续14秒。
+Button/Tooltip/RallyUED=将生产的单位派往指定位置。若将工人的集结点设为资源，工人会自动开始采集。
+Button/Tooltip/RapidRegeneration2=将精炼贝塔尼姆注入附近单位的稳定合金装甲，缓慢恢复其生命值。
+Button/Tooltip/RequestInfantry=
+Button/Tooltip/RequestStarships=
+Button/Tooltip/RequestVehicles=
+Button/Tooltip/ResourceDoublingField=将精炼贝塔尼姆注入附近单位的稳定合金装甲，缓慢恢复其生命值。
+Button/Tooltip/ResourceDoublingFieldBuild=先进装甲单位，配备重型复合装甲、强力主炮与远程反坦克导弹。<n/><n/><c val="FFFF8A">可以攻击地面单位。</c>
+Button/Tooltip/Salvager=地球联合理事会军队的基础资源采集单位。<n/><n/><c val="ffff8a">可以攻击地面单位。</c><n/>可以穿越水面。
+Button/Tooltip/SatelliteTargeting=该单位由轨道卫星提供瞄准，因此射程大幅延长。但导弹飞向指定坐标，不会追踪离开范围的敌方单位。
+Button/Tooltip/SiegeTank=重型坦克。可切换至攻城模式来提供远程炮火。<n/><n/><c val="FFFF8A">可以对地。</c> 
+Button/Tooltip/SongoftheDead=向目标发射反坦克导弹，造成<d ref="Effect,YamatoU3,Amount"/>点伤害。
+Button/Tooltip/SpareRifleBatteries=为<c val="ffff8a">突击步兵</c>启用额外攻击模式，提高作战射程。
+Button/Tooltip/StarWind=地球联合理事会军队的基础资源采集单位。<n/><n/><c val="ffff8a">可以攻击地面单位。</c>
+Button/Tooltip/StarshipMaintenancePlant=星舰支援建筑，提供基础舰船的装备授权。<n/><n/><c val="ffff8a">解锁:</c><n/>- 赤红之眼<n/>- 突击战机<n/>- 瓦尔基里<n/>- 运输穿梭机<n/>- 支援穿梭机
+Button/Tooltip/StrikeGrenade=投掷接触即爆的手雷，造成<d ref="Effect,BonesTossGrenadeDamage,Amount"/>点伤害，并使攻击速度降低<d ref="-Behavior,AlgoritmStrikeGrenadeAlone,Modification.AttackSpeedMultiplier+1*100"/>%，持续<d ref="(Behavior,AlgoritmStrikeGrenadeAlone,Duration)"/>秒。
+Button/Tooltip/Strikefighter=装甲多用途战斗机。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Button/Tooltip/SupplyDepot2=提供后勤。<n/>后勤容量允许你生产更多单位。<n/>此外，军械库附近的所有单位与建筑会缓慢恢复生命值。
+Button/Tooltip/SupportShuttle=战斗支援舰，可使用隐形无人机暂时隐形目标单位，也可部署灵能压制场，阻止区域内任何技能施放。<n/><n/><c val="FFE303">侦测单位</c>
+Button/Tooltip/SuppressionTower=对轻甲目标有效的对地防御建筑。<n/><n/><c val="#ColorAttackInfo">可以攻击地面单位。</c>
+Button/Tooltip/TachyonRelay=远程通信阵列，提供地球联合理事会舰队的装备授权。<n/><n/><c val="ffff8a">解锁:</c><n/>- 荣誉卫士
+Button/Tooltip/TacticsAcademy=步兵支援建筑，提供装备授权并解锁强化所有步兵单位的研究。<n/><n/><c val="ffff8a">解锁:</c><n/>- 塔拉尼斯<n/>- 拉撒路<n/>- 德拉卡尔装甲运兵车<n/>- 斯巴达AAC<n/>- 防御塔
+Button/Tooltip/Taranis=重装步兵，对密集目标有效。<n/><n/><c val="ffff8a">可以攻击地面单位。</c>
+Button/Tooltip/TeleportationNode=地球联合理事会军队的通用生产建筑，可部署任何战斗单位。<n/><n/><c val="ffff8a">解锁:</c><n/>- 加姆<n/>- 突击步兵<n/>
+Button/Tooltip/TransportShuttle=大型运输舰，可运送大批步兵与装甲载具。
+Button/Tooltip/TransportShuttleLoad=将单位装载至穿梭机舱内。
+Button/Tooltip/TransportShuttleUnloadAll=卸载所有单位。 
+Button/Tooltip/Typhoon=炮击载具，以毁灭性的导弹齐射支援进攻。<n/><n/><c val="#ColorAttackInfo">可以攻击地面单位。</c>
+Button/Tooltip/UEDAuthorizeMagneticStablizer=黑洞磁力使<c val="FFFF80">拿破仑主战坦克</c>的移动速度提高10%，并稳定炮塔，使其能够在移动中攻击。
+Button/Tooltip/UEDBuildAdvanced=向轨道舰队请求高级建筑。
+Button/Tooltip/UEDBuildEazy=向轨道舰队请求基础建筑。
+Button/Tooltip/UEDButtonAcelerationMorphNode=改良传送节点，使部队呼叫速度提高40%，建筑耐久提高100，护甲+1。
+Button/Tooltip/UEDButtonAmmunitionDepot=允许储存突击战机弹药，并在需要时提供。
+Button/Tooltip/UEDButtonBallisticRange=借助赤红之眼，可在13至25距离内制导弹道导弹，瞄准需要2秒。
+Button/Tooltip/UEDButtonCitadelAbility=装置暂时产生强磁场，使坦克无法移动，但射速提高200%，射程增加3，并对目标后方产生霰弹效果。霰弹造成6点溅射伤害，无视护甲。
+Button/Tooltip/UEDButtonCitadelUpgrade=启动波动加速器，经过短暂充能，并暂时固定<c val="FFFF80">城塞AAT</c>。充能后，主炮射速提高至3.0倍，射程增加3，炮弹还能穿透主要目标，对后方敌人额外造成6点武器伤害。额外溅射伤害无视护甲。
+Button/Tooltip/UEDButtonCrimsonEyePenemunde=帮助远处的<c val="#ColorAttackInfo">佩内明德多管火箭炮</c>将导弹引导至自身周围13半径内。
+Button/Tooltip/UEDButtonGoliath=多用途战斗机器人，对空中目标有效。<n/><n/><c val="FFFF8A">可以攻击地面和空中单位。</c>
+Button/Tooltip/UEDButtonGoliathPassive=对空攻击射程提高3。
+Button/Tooltip/UEDButtonHonograundAbility=发射11枚火箭，攻击半径4.5内被主武器“超光速激光炮”标记的单位。若没有被主武器标记的目标，则向最近的敌方单位发射11枚。每枚火箭对目标周围的每个敌方单位造成1点技能伤害，对重甲额外造成1点。技能伤害无视护甲。 <n/>
+Button/Tooltip/UEDButtonLazarusbattery=初始能量提高+75，最大能量提高+50。
+Button/Tooltip/UEDButtonPenemundeCanAttack=允许在普通模式下射击。
+Button/Tooltip/UEDButtonSpartan=多用途战斗机器人，对空中目标有效。<n/><n/><c val="FFFF8A">可以攻击地面和空中单位。</c>
+Button/Tooltip/UEDButtonStopAttackPenemunde=命令所选部队各自攻击不同目标。
+Button/Tooltip/UEDButtonUpgraideGoliath=使<c val="FFFF80">斯巴达AAC</c>的光环火箭射程提高3。
+Button/Tooltip/UEDButtonUpgraideLazarusbattery=使<c val="FFFF80">拉撒路</c>的初始能量提高+25，最大能量提高+50。此外，<c val="FFFF80">拉撒路装置</c>的冷却时间从6秒缩短至4秒。
+Button/Tooltip/UEDNapoleonMBTPassiveMagneticStablizer=拿破仑主战坦克的移动速度提高10%，并可在移动中射击。
+Button/Tooltip/UEDRadiationofBeatania=研究发现，贝塔尼姆可以嵌入晶体矿簇的晶格，使采集的资源数量增加1。
+Button/Tooltip/UEDSalvoFiringPatterns=对敌军造成的范围伤害提高至62.5%，原为50%。
+Button/Tooltip/UEDUnitGoliath=多用途战斗机器人，对空中目标有效。<n/><n/><c val="FFFF8A">可以攻击地面和空中单位。</c>
+Button/Tooltip/UEDUnitSpartan=多用途战斗机器人，对空中目标有效。<n/><n/><c val="FFFF8A">可以攻击地面和空中单位。</c>
+Button/Tooltip/UEDVehicalsLevel1=提高地球联合理事会所有载具与星舰武器的<c val="ffff8a">伤害</c>。
+Button/Tooltip/UEDVehicalsLevel2=提高地球联合理事会所有载具与星舰武器的<c val="ffff8a">伤害</c>。
+Button/Tooltip/UEDVehicalsLevel3=提高地球联合理事会所有载具与星舰武器的<c val="ffff8a">伤害</c>。
+Button/Tooltip/UEDWeaponsLevel1=提高地球联合理事会所有步兵单位的武器<c val="ffff8a">伤害</c>。
+Button/Tooltip/UEDWeaponsLevel2=提高地球联合理事会所有步兵单位的武器<c val="ffff8a">伤害</c>。
+Button/Tooltip/UEDWeaponsLevel3=提高地球联合理事会所有步兵单位的武器<c val="ffff8a">伤害</c>。
+Button/Tooltip/UnknownButton=提高地球联合理事会机械单位的<c val="ffff8a">护甲</c>。
+Button/Tooltip/UnknownButton2=提高地球联合理事会机械单位的<c val="ffff8a">护甲</c>。
+Button/Tooltip/UnknownButton22=提高地球联合理事会机械单位的<c val="ffff8a">护甲</c>。
+Button/Tooltip/UnknownButton3=以贝塔尼姆磁场照射指定区域，揭示其中所有目标。<n/>单位同时<c val="FFFF00">失去隐形，持续10秒。
+Button/Tooltip/UpgradeCrimsonEyeEnergy=使<c val="FFFF80">赤红之眼</c>的能量恢复速度提高100%。
+Button/Tooltip/VespenePurificationPlant=空投至高能瓦斯涌源上，以便采集高能瓦斯。
+Cloaking Drone Target Cooldown=无法指定在最近30秒内接受过隐形无人机的单位。
+Commander/Name/UED=地球联合理事会
+ConsoleSkin/Description/ConsoleUED=地球联合理事会最杰出头脑的最佳发明，一切都完美无缺。
+ConsoleSkin/Name/ConsoleUED=ConsoleUED
+DocInfo/DescLong=为All Races模组添加地球联合理事会种族。 <n/>开发者：UEDCommander,Dagahan,Visceroid,TomSawyer,Romanesko,SpektoR,nazzzar502<n/>
+DocInfo/Name=[AR2] 地球联合理事会
+DocInfo/PatchNote001=德拉卡尔装甲运兵车速度3.1992 -> 3.5
+DocInfo/PatchNote002=德拉卡尔装甲运兵车费用100/50 -> 150/0
+DocInfo/PatchNote003=德拉卡尔装甲运兵车运载量8 -> 4
+DocInfo/PatchNote004=德拉卡尔装甲运兵车最大乘载单位尺寸2 -> 1
+DocInfo/PatchNote005=富集场每趟额外晶体矿2 -> 1
+DocInfo/PatchNote006=佩内明德多管火箭炮射程39 -> 22
+DocInfo/PatchNote007=佩内明德多管火箭炮准备时间0 -> 1.5秒
+DocInfo/PatchNote008=佩内明德多管火箭炮属性+重型
+DocInfo/PatchNote009=台风溅射伤害比例0.5 -> 0.33
+DocInfo/PatchNote010=支援穿梭机灵能压制场持续时间10秒 -> 15秒
+DocInfo/PatchNote011=支援穿梭机隐形无人机25->50
+DocInfo/PatchNote012=运输穿梭机生命值165 -> 175
+DocInfo/PatchNote013=修正支援穿梭机护盾与战争之歌装填问题
+DocInfo/Website=https://discord.gg/2RbcjRkddw
+Effect/Name/157mmGaussCannon=157毫米高斯炮 (伤害)
+Effect/Name/90mmCannons22=弧光炮 (伤害)
+Effect/Name/90mmCannons23=弧光炮 (伤害)
+Effect/Name/90mmCannonsDummy2=90毫米火炮 — 辅助对象
+Effect/Name/90mmCannonsDummy22=90毫米火炮 — 辅助对象
+Effect/Name/ALLRACE2TomSawyerabEMPApplyDecloakBehavior=EMP
+Effect/Name/ATALaserBatteryLM2=空对空激光炮组
+Effect/Name/ATALaserBatteryU2=空对空激光炮组
+Effect/Name/ATSLaserBatteryLM2=空对地激光炮组
+Effect/Name/ATSLaserBatteryLM3=空对地激光炮组
+Effect/Name/ATSLaserBatteryU2=空对地激光炮组
+Effect/Name/ATSLaserBatteryU3=空对地激光炮组
+Effect/Name/AcidSalivaLM2=骨针 (弹体)
+Effect/Name/AcidSalivaU2=骨针
+Effect/Name/ApplyAlgoritmHonograundMarker=标记
+Effect/Name/ApplyIncapBehavior=施加 — 丧失战斗能力 — 行为
+Effect/Name/ApplyIncapStandUpTimer=施加 — 丧失战斗能力 — 起身计时器
+Effect/Name/ArsenalHealAB=ArsenalHealAB
+Effect/Name/ArsenalSearch=ArsenalSearch
+Effect/Name/BacklashRockets2=反冲火箭
+Effect/Name/BacklashRockets23=反冲火箭
+Effect/Name/BacklashRocketsLM2=反冲火箭
+Effect/Name/BacklashRocketsU2=反冲火箭
+Effect/Name/BattlecruiserDamageSet2=BattlecruiserDamageSet
+Effect/Name/BattlecruiserDamageSwitch2=BattlecruiserDamageSwitch
+Effect/Name/BattlecruiserTransientTrackerAB2=BattlecruiserTransientTrackerAB
+Effect/Name/BonesTossGrenadeDamage=投掷手榴弹 (伤害)
+Effect/Name/BonesTossGrenadeDelay=投掷手榴弹 (延迟)
+Effect/Name/BonesTossGrenadeLaunchMissile=投掷手榴弹 (发射弹体)
+Effect/Name/BurndownDamage2=燃烧伤害
+Effect/Name/BurrowChargeCasterApplyBehaviorRevD2=潜地冲锋 — 施法者 — 施加 — 行为 — Rev — D
+Effect/Name/BurrowChargeCreatePHLM2=潜地冲锋 — 创建 
+Effect/Name/BurrowChargeCreatePHSet2=潜地冲锋 — 创建 — PH — 效果组
+Effect/Name/BurrowChargeCreatePersistentRevD2=潜地冲锋 — 创建 — 持续效果 — Rev — D
+Effect/Name/BurrowChargeImpactAB2=潜地冲锋 — 命中 
+Effect/Name/BurrowChargeImpactLandSet2=潜地冲锋 — 命中 — 着陆 — 效果组
+Effect/Name/BurrowChargeImpactSetRevD2=潜地冲锋 — 命中 — 效果组 — Rev — D
+Effect/Name/BurrowChargeInitialRevD2=潜地冲锋 — 初始 — Rev — D
+Effect/Name/BurrowChargeIssueOrderRevD2=潜地冲锋 — 下达 — 指令 — Rev — D
+Effect/Name/BurrowChargeMPForcePersistent2=潜地冲锋 — MP — 力 — 持续效果
+Effect/Name/BurrowChargeMPKnockbackAB2=潜地冲锋 — MP — 击退 
+Effect/Name/BurrowChargeMPKnockbackRB2=潜地冲锋 — MP — 击退 
+Effect/Name/BurrowChargeMPTargetDamage2=潜地冲锋 — MP — 目标 — 伤害
+Effect/Name/BurrowChargeMPTargetSet2=潜地冲锋 — MP — 目标 — 效果组
+Effect/Name/BurrowChargeRemoveCasterBehaviorRevD2=潜地冲锋 — 移除 — 施法者 — 行为 — Rev — D
+Effect/Name/BurrowChargeTargetSearchRevD2=潜地冲锋 — 目标 — 搜索 — Rev — D
+Effect/Name/C10CanisterRifle2=C-10 — 霰弹步枪
+Effect/Name/C10CanisterRifle3=C-10 — 霰弹步枪
+Effect/Name/CalldownBeaconBehaviourApplication=CalldownBeaconBehaviourApplication
+Effect/Name/Coaxial145mmMachineGun=同轴14.5毫米机枪
+Effect/Name/Corruption2=腐化
+Effect/Name/CorruptionApplyBehavior2=腐化
+Effect/Name/CorruptionLaunchMissile2=腐化
+Effect/Name/CrimsonEyeRepair=修理
+Effect/Name/CrimsonEyeStarWind=赤红之眼 — 恒星风
+Effect/Name/DesolatorMissileTankRockets2=DesolatorMissileTank — 火箭
+Effect/Name/DisguiseAsStrikeTrooper=伪装: 突击步兵
+Effect/Name/DisguiseAsStrikeTrooperCU=DisguiseAsStrikeTrooperCU
+Effect/Name/DisguiseAsStrikeTrooperIssueOrder=伪装: 突击步兵 — 下达 — 指令
+Effect/Name/DisguiseAsZerglingWithWingsCUED=DisguiseAsZerglingWithWingsST
+Effect/Name/EMPApplyDecloakBehavior22=EMP
+Effect/Name/EMPLaunchMissile2=EMP
+Effect/Name/EMPLaunchMissile22=EMP
+Effect/Name/EMPSearch2=EMP
+Effect/Name/EMPSearch22=EMP
+Effect/Name/EMPSet2=EMP
+Effect/Name/EMPSet22=EMP
+Effect/Name/FlameThrowerApplyDoTBehavior=火焰喷射器 (施加 — DoT — 行为)
+Effect/Name/FlameThrowerApplyDoTBehavior2=火焰喷射器 (施加 — DoT — 行为)
+Effect/Name/FlameThrowerDamageSet=火焰喷射器 (伤害 — 效果组)
+Effect/Name/FlameThrowerDamageSet2=火焰喷射器 (伤害 — 效果组)
+Effect/Name/FlameThrowerViralPlasmaDoTDamage=火焰喷射器 (病毒等离子体 — DoT — 伤害)
+Effect/Name/GravitonBeamUnburrow2=反重力
+Effect/Name/GravitonBeamUnburrowCancel2=反重力
+Effect/Name/GravitonBeamUnburrowTake22=GravitonBeamUnburrowTake2
+Effect/Name/HighPoweredShot=高能射击
+Effect/Name/HighPoweredShotLM=高能射击 — LM
+Effect/Name/HonorguardLazer=荣誉卫士 — 激光
+Effect/Name/HonorguardLazerLM=荣誉卫士 — 激光 — LM
+Effect/Name/HurakanAttack2Set=HurakanAttack2Set
+Effect/Name/HurakanAttackSet=HurakanAttackSet
+Effect/Name/HyperjumpCreatePrecursor2=超空间跃迁 — 创建 — 前置对象
+Effect/Name/HyperjumpInitialCP2=超空间跃迁 — 初始 — CP
+Effect/Name/HyperjumpInitialDelaySuppressWeaponAB2=HyperjumpInitialDelaySuppressWeaponAB
+Effect/Name/HyperjumpInitialDelaySuppressWeaponRB2=HyperjumpInitialDelaySuppressWeaponRB
+Effect/Name/HyperjumpTeleport2=超空间跃迁 — 传送
+Effect/Name/HyperjumpTeleportAB2=超空间跃迁 — 传送 — AB
+Effect/Name/HyperjumpTeleportInAB2=超空间跃迁 — 传送 — 入 — AB
+Effect/Name/HyperjumpTeleportOutAB2=超空间跃迁 — 传送 — 出 — AB
+Effect/Name/HyperjumpTeleportSet2=超空间跃迁 — 传送 — 效果组
+Effect/Name/IncapDeath=丧失战斗能力 — 死亡
+Effect/Name/InfernalFlameThrower2=地狱火喷射器
+Effect/Name/InfernalFlameThrowerCP2=地狱火喷射器
+Effect/Name/InfernalFlameThrowerE2=地狱火喷射器
+Effect/Name/InstantMorphUnburrowAB2=瞬时 — 变形 — 出地 
+Effect/Name/InstantMorphUnburrowABNoChecks2=瞬时 — 变形 — 出地 — AB — 不检查
+Effect/Name/InstantUnburrow2=瞬时 — 出地
+Effect/Name/InterceptorBeamDamage2=脉冲 — 火炮 (伤害)
+Effect/Name/InterceptorBeamPersistent2=拦截机射线
+Effect/Name/KillRemove2=杀死 — 移除
+Effect/Name/LanzerTorpedoes2=光环导弹 (持续效果)
+Effect/Name/LanzerTorpedoesDamage2=光环导弹 (伤害)
+Effect/Name/LanzerTorpedoesLM2=光环导弹 (发射弹体)
+Effect/Name/LazarusReanimate=LazarusReanimate
+Effect/Name/LiberatorDamageMissileLM3=解放者 — 伤害 — 弹体 — LM
+Effect/Name/LiberatorMissileBurstPersistent3=解放者 — 弹体 — 连射 — 持续效果
+Effect/Name/LiberatorMissileDamage3=解放者 — 弹体 — 伤害
+Effect/Name/LongboltMissile2=长箭飞弹
+Effect/Name/LongboltMissileLM2=长箭飞弹
+Effect/Name/LongboltMissileU2=长箭飞弹
+Effect/Name/MakePrecursorYoink2=创建 — 前置对象 — 绑架
+Effect/Name/MedivacSpeedBoost2=医疗运输机 — 速度 — 增强
+Effect/Name/OnwardComradesSearch=前进，同志们！ — 搜索
+Effect/Name/Onwards=前进 (施加 — 增益)
+Effect/Name/OracleWeaponCreatePersistent2=先知 — 武器 — 创建 — 持续效果
+Effect/Name/PeenemundeMRLS=佩内明德多管火箭炮
+Effect/Name/PeenemundeMRLSLM=佩内明德多管火箭炮 — LM
+Effect/Name/PeenemundeMRLS_Damage=主要伤害
+Effect/Name/PhaserArray=相位阵列
+Effect/Name/PsiDecimatorDamage=ArsenalDamage
+Effect/Name/RemoveCoreRecallingBehaviorVikingAir2=移除 — 核心 — 召回 — 行为 — 维京战机 — 空中
+Effect/Name/RemoveCoreRecallingBehaviorVikingGround2=移除 — 核心 — 召回 — 行为 — 维京战机 — 地面
+Effect/Name/RemoveRecallingBehaviorVikingAir2=移除 — 召回 — 行为 — 维京战机 — 空中
+Effect/Name/RemoveRecallingBehaviorVikingGround2=移除 — 召回 — 行为 — 维京战机 — 地面
+Effect/Name/SprayUED=SprayUED
+Effect/Name/Stimpack2=强化剂 (施加 — 增益)
+Effect/Name/StrengtheningShield=护盾强化
+Effect/Name/StrengtheningShieldAB=护盾强化 — AB
+Effect/Name/StrikeTrooperRifle=C-141 AC突击步枪 — 步枪
+Effect/Name/SuicideRemove2=自爆 — 移除
+Effect/Name/SuicideRemove3=自爆 — 移除
+Effect/Name/SuicideRemove4=自爆 — 移除
+Effect/Name/SupplyDropApplyBehavior2TomSawyer=空投补给 (施加行为)
+Effect/Name/SupplyDropApplyTempBehavior2TomSawyer=空投补给 (施加 — 临时 — 行为)
+Effect/Name/SwarmHostMPUnburrow2=虫群宿主 — MP — 出地
+Effect/Name/TaranisCP=TaranisCP
+Effect/Name/TaranisDamage=TaranisDamage
+Effect/Name/TaranisLM=TaranisLM
+Effect/Name/TaranisScreecherMissilesCarpetBombDamage=TaranisScreecherMissilesCarpetBombDamage
+Effect/Name/TaranisScreecherMissilesCarpetBombSearchArea=TaranisScreecherMissilesCarpetBombSearchArea
+Effect/Name/TaranisScreecherMissilesCreateCarpetBombPersistent=TaranisScreecherMissilesCreateCarpetBombPersistent
+Effect/Name/TaranisScreecherMissilesSet=TaranisScreecherMissilesSet
+Effect/Name/TransfusionImpactSet2=哺液 — 命中 — 效果组
+Effect/Name/TwinGatlingCannons2=双联格林机关炮 (伤害)
+Effect/Name/Type769BattleRifleMultishot=769型战斗步枪 — 多重射击
+Effect/Name/TyphoonDamage=台风 — 伤害
+Effect/Name/TyphoonDamageSet=台风 — 伤害 — 效果组
+Effect/Name/TyphoonLM=台风 — LM
+Effect/Name/TyphoonRockets=台风 — 火箭
+Effect/Name/UEDApplyAlgoritmMarkerStructure=建筑标记
+Effect/Name/UEDCloakingDroneTimeCheckerSet=地球联合理事会 — 隐形无人机 — 时间检查 — 效果组
+Effect/Name/UEDCloakingDroneTimerTrackerAB=地球联合理事会 — 隐形无人机 — 计时器 — 追踪器 — AB
+Effect/Name/UEDEffectTransportShuttleOrderOut=下令穿梭机卸载
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOut=从穿梭机卸载
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOutFirst=穿梭机卸载中间步骤
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOutStructure=从穿梭机卸载建筑
+Effect/Name/UEDFire=火焰喷射器 (持续效果)
+Effect/Name/UEDFireE=火焰喷射器 (枚举 — 区域)
+Effect/Name/UEDFireUFull=火焰喷射器 (伤害)
+Effect/Name/UEDFireUFull2=火焰喷射器 (伤害)
+Effect/Name/UEDHoldFire=地球联合理事会停火
+Effect/Name/UEDHoldFireB2=地球联合理事会停火 — B
+Effect/Name/UEDLazarusResurrectLazarusEnergyCost=地球联合理事会 - 拉撒路 - 复活 - 拉撒路 - 能量 - 消耗
+Effect/Name/UEDLazarusResurrectLazarusSet=拉撒路 — 复活 — 拉撒路 — 效果组
+Effect/Name/UEDLazarusResurrectPoliticalAdvisorEnergyCost=地球联合理事会 - 拉撒路 - 复活 - PoliticalAdvisor - 能量 - 消耗
+Effect/Name/UEDLazarusResurrectPoliticalAdvisorSet=拉撒路 — 复活 — 政治顾问 — 效果组
+Effect/Name/UEDLazarusResurrectStrikeTrooperEnergyCost=地球联合理事会 - 拉撒路 - 复活 - StrikeTrooper - 能量 - 消耗
+Effect/Name/UEDLazarusResurrectStrikeTrooperSet=拉撒路 — 复活 — 打击 — 突击步兵 — 效果组
+Effect/Name/UEDLazarusResurrectTaranisEnergyCost=地球联合理事会 - 拉撒路 - 复活 - 塔拉尼斯 - 能量 - 消耗
+Effect/Name/UEDLazarusResurrectTaranisSet=拉撒路 — 复活 — 塔拉尼斯 — 效果组
+Effect/Name/UEDLazarusResurrectionEnergyCostSwitch=拉撒路 — 复活 — 能量 — 消耗 — 切换
+Effect/Name/UEDNukeCP=UEDNukeCP
+Effect/Name/UEDNukeCalldown=UEDNukeCalldown
+Effect/Name/UEDNukeDamage=UEDNukeDamage
+Effect/Name/UEDNukeDetonateCP=UEDNukeDetonateCP
+Effect/Name/UEDNukeGuidedCP=UEDNukeGuidedCP
+Effect/Name/UEDNukeSuicide=UEDNukeSuicide
+Effect/Name/UEDNukeSwitch=UEDNukeSwitch
+Effect/Name/UEDProjectedGravityShieldCreatePersistent=投射重力护盾 — 创建 — 持续效果
+Effect/Name/UEDProjectedGravityShieldRemoveBehavior=投射重力护盾 — 移除 — 行为
+Effect/Name/UEDRemoveMarkerTransportShuttleStructure=移除建筑标记
+Effect/Name/UEDResoursesAB=UEDResoursesAB
+Effect/Name/UEDResoursesSearch=UEDResoursesSearch
+Effect/Name/UEDSetTransportShuttlMarker=标记
+Effect/Name/UEDWH=UEDWH
+Effect/Name/UEDWH1=UEDWH
+Effect/Name/UEDWHLM=UEDWHLM
+Effect/Name/UEDWHLM2=UEDWHLM2
+Effect/Name/UEDWeaponsFree=UEDWeaponsFree
+Effect/Name/UltraliskWeaponCooldownIssueOrder2=雷兽 — 武器 — 冷却时间 — 下达 — 指令
+Effect/Name/ValkyrieDamageMissileLM=瓦尔基里伤害导弹 — LM
+Effect/Name/ValkyrieMissileBurstPersistent=瓦尔基里 — 弹体 — 连射 — 持续效果
+Effect/Name/ValkyrieMissileDamage=瓦尔基里 — 弹体 — 伤害
+Effect/Name/VisionBuffTrooperDownApplyBehavior=视野 — 增益 — 突击步兵 — 下 — 施加 — 行为
+Effect/Name/Yamato2=大和炮 (弹体)
+Effect/Name/Yamato3=大和炮 (弹体)
+Effect/Name/YamatoU2=大和炮 (伤害)
+Effect/Name/YamatoU3=大和炮 (伤害)
+Effect/Name/YoinkApplyBehavior2=绑架 (施加行为)
+Effect/Name/YoinkApplyBehaviorVikingAir2=绑架 — 施加 — 行为 — 维京战机 — 空中
+Effect/Name/YoinkApplyBehaviorVikingGround2=绑架 — 施加 — 行为 — 维京战机 — 地面
+Effect/Name/YoinkApplyTentacleBehavior2=绑架
+Effect/Name/YoinkApplyTentacleBehaviorVikingAir2=绑架 — 施加 — 触手 — 行为 — 维京战机 — 空中
+Effect/Name/YoinkApplyTentacleBehaviorVikingGround2=绑架 — 施加 — 触手 — 行为 — 维京战机 — 地面
+Effect/Name/YoinkCancelOrders2=绑架 — 取消 — 指令
+Effect/Name/YoinkCancelOrdersVikingAir2=绑架 — 取消 — 指令 — 维京战机 — 空中
+Effect/Name/YoinkCancelOrdersVikingGround2=绑架 — 取消 — 指令 — 维京战机 — 地面
+Effect/Name/YoinkDelayPersistent2=绑架
+Effect/Name/YoinkDelayPersistentVikingAir2=绑架 — 延迟 — 持续效果 — 维京战机 — 空中
+Effect/Name/YoinkDelayPersistentVikingGround2=绑架 — 延迟 — 持续效果 — 维京战机 — 地面
+Effect/Name/YoinkFinishDummy2=绑架 — 完成 — 辅助对象
+Effect/Name/YoinkImpactDummy2=绑架 — 命中 — 辅助对象
+Effect/Name/YoinkImpactDummyVikingAir2=绑架 — 命中 — 辅助对象 — 维京战机 — 空中
+Effect/Name/YoinkImpactDummyVikingGround2=绑架 — 命中 — 辅助对象 — 维京战机 — 地面
+Effect/Name/YoinkImpactSet2=绑架
+Effect/Name/YoinkImpactSetVikingAir2=绑架 — 命中 — 效果组 — 维京战机 — 空中
+Effect/Name/YoinkImpactSetVikingGround2=绑架 — 命中 — 效果组 — 维京战机 — 地面
+Effect/Name/YoinkIssueAssaultModeOrder2=绑架 — 下达 — 机甲模式 — 指令
+Effect/Name/YoinkIssueFighterModeOrder2=绑架 — 下达 — 战机模式 — 指令
+Effect/Name/YoinkLaunchMissile2=绑架
+Effect/Name/YoinkLaunchMissileVikingAir2=绑架 — 发射 — 弹体 — 维京战机 — 空中
+Effect/Name/YoinkLaunchMissileVikingGround2=绑架 — 发射 — 弹体 — 维京战机 — 地面
+Effect/Name/YoinkLaunchTarget2=绑架
+Effect/Name/YoinkLaunchTargetVikingAir2=绑架 — 发射 — 目标 — 维京战机 — 空中
+Effect/Name/YoinkLaunchTargetVikingGround2=绑架 — 发射 — 目标 — 维京战机 — 地面
+Effect/Name/YoinkMarkerBehavior2=绑架 — 标记 — 行为
+Effect/Name/YoinkMarkerBehaviorVikingAir2=绑架 — 标记 — 行为 — 维京战机 — 空中
+Effect/Name/YoinkMarkerBehaviorVikingGround2=绑架 — 标记 — 行为 — 维京战机 — 地面
+Effect/Name/YoinkRemoveBehavior2=绑架 — 移除 — 行为
+Effect/Name/YoinkRemoveBehaviorVikingAir2=绑架 — 移除 — 行为 — 维京战机 — 空中
+Effect/Name/YoinkRemoveBehaviorVikingGround2=绑架 — 移除 — 行为 — 维京战机 — 地面
+Effect/Name/YoinkRemoveTentacleBehavior2=绑架
+Effect/Name/YoinkRemoveTentacleBehaviorVikingAir2=绑架 — 移除 — 触手 — 行为 — 维京战机 — 空中
+Effect/Name/YoinkRemoveTentacleBehaviorVikingGround2=绑架 — 移除 — 触手 — 行为 — 维京战机 — 地面
+Effect/Name/YoinkSet2=绑架
+Effect/Name/YoinkSetVikingAir2=绑架 — 效果组 — 维京战机 — 空中
+Effect/Name/YoinkSetVikingGround2=绑架 — 效果组 — 维京战机 — 地面
+Effect/Name/YoinkStartCreatePlaceholder2=绑架 — 开始 — 创建 — 占位对象
+Effect/Name/YoinkStartCreatePlaceholderVikingAir2=绑架 — 开始 — 创建 — 占位对象 — 维京战机 — 空中
+Effect/Name/YoinkStartCreatePlaceholderVikingGround2=绑架 — 开始 — 创建 — 占位对象 — 维京战机 — 地面
+Effect/Name/YoinkStartSet2=绑架 — 开始 — 效果组
+Effect/Name/YoinkStartSetVikingAir2=绑架 — 开始 — 效果组 — 维京战机 — 空中
+Effect/Name/YoinkStartSetVikingGround2=绑架 — 开始 — 效果组 — 维京战机 — 地面
+Effect/Name/YoinkStartSwitch2=绑架 — 开始 — 切换
+Error/CloakingDroneAndGravityShieldNotCompatible=隐形无人机与重力护盾不能共存。
+Error/MustTargetDeadUED=必须以失去战斗能力的地球联合理事会步兵为目标。
+Error/NoOperationsHeadquarters=作战总部距离过远。
+Error/RecentlyResurrected=目标近期刚刚复活。
+Error/TargetIsAlive=目标还活着！
+Error/TowerAlreadyDeployed=该晶体矿已被富集。
+Napoleon=<d ref="$BehaviorStackCount:AlgoritmChargeNapoleon$"/>
+Param/Value/lib_A98E5278_786603CC=Emenasaur
+Param/Value/lib_UEDC_093B85AF=回收者：未在采集 - 已移除模型
+Param/Value/lib_UEDC_09710622=传送节点：已移除模型
+Param/Value/lib_UEDC_3AC80B99=已装入运输载具：压制塔
+Param/Value/lib_UEDC_3EFA3BF1=信标：舱体飞行中
+Param/Value/lib_UEDC_47D89A92=护盾强化：移除效果和护盾
+Param/Value/lib_UEDC_71F49E44=信标
+Param/Value/lib_UEDC_71F51577=单位正在接受治疗 - 已创建模型
+Param/Value/lib_UEDC_7705E4DD=护盾强化：已施加护盾
+Param/Value/lib_UEDC_9DF12FBA=拉撒路：已治疗单位
+Param/Value/lib_UEDC_A4936F58=已装入运输载具：注能塔
+Param/Value/lib_UEDC_AA438F07=默认调试消息
+Param/Value/lib_UEDC_B91749C2=已关闭被治疗单位的护盾
+Param/Value/lib_UEDC_BBE0195E=单位治疗已结束 - 已移除模型
+Param/Value/lib_UEDC_D1EFFAE7=已装入运输载具：军械库
+Param/Value/lib_UEDC_D33C255E=护盾强化：已使用技能
+Param/Value/lib_UEDC_D9A31477=回收者：正在采集资源 - 已创建采集模型
+Param/Value/lib_UEDC_DE419BC4=已装入运输载具：重型塔
+Param/Value/lib_UEDC_E67CD027=回收者：正在采集资源
+Param/Value/lib_UEDC_EB857FBC=已装入运输载具：导弹塔
+Param/Value/lib_UEDC_ED4FD10E=信标：已请求
+Param/Value/lib_UEDC_F5EA6F4F=传送节点：正在建造
+Param/Value/lib_UEDC_FA42AC5C=单位倒地 (救援：拉撒路)
+Param/Value/lib_UEDC_FC5746E0=回收者已交还晶体矿，增益额外提供+2
+Param/Value/lib_UEDC_FE782E8A=信标：全部就绪
+Race/Name/UED=地球联合理事会
+RaceBannerPack/Name/ued=地球联合理事会
+RequirementNode/Tooltip/CountBehaviorAlgoritmDetectorCrimsonEyeQueuedOrBetterAtUnit4247236544=启用地形扫描
+RequirementNode/Tooltip/CountBehaviorAlgoritmRadarCrimsonEyeCompleteOnlyAtUnit641276906=需要处于雷达模式
+RequirementNode/Tooltip/CountBehaviorDrakkarAlgoritmFireModeCompleteOnlyAtUnit2223558209=切换至射击模式
+RequirementNode/Tooltip/CountUnitArsenalCompleteOnly774868845TechTreeCheat=军械库
+RequirementNode/Tooltip/CountUnitFieldBureauCompleteOnly4230245010TechTreeCheat=战地事务所
+RequirementNode/Tooltip/CountUnitMilitaryResearchStationCompleteOnly1297919308TechTreeCheat=军事研究站
+RequirementNode/Tooltip/CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheat=军火工厂
+RequirementNode/Tooltip/CountUnitOperationHeadquartersCompleteOnly4096103108TechTreeCheat=作战总部
+RequirementNode/Tooltip/CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat=星舰维护厂
+RequirementNode/Tooltip/CountUnitTachyonRelayCompleteOnly1624553677TechTreeCheat=超光速中继站
+RequirementNode/Tooltip/CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat=战术学院
+RequirementNode/Tooltip/CountUnitTeleportationNodeCompleteOnly1050033704TechTreeCheat=传送节点
+RequirementNode/Tooltip/CountUpgradeCloakingDroneCompleteOnly3677374083TechTreeCheat=在军事研究站授权隐形无人机
+RequirementNode/Tooltip/CountUpgradeDroneRepairModuleCompleteOnly1486123922TechTreeCheat=在军事研究站授权无人机维修模块
+RequirementNode/Tooltip/CountUpgradeEnrichedUraniumOrdinanceCompleteOnly768012575TechTreeCheat=在超光速中继站研发浓缩铀弹药
+RequirementNode/Tooltip/CountUpgradeFieldReloadingProtocolsCompleteOnly4168119920TechTreeCheat=在军事研究站请求授权野战充能协议。
+RequirementNode/Tooltip/CountUpgradeIcarusCatalystCompleteOnly1346811636TechTreeCheat=在战术学院授权伊卡洛斯催化剂。
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly1472416998TechTreeCheat=在战术学院授权光学闪光。
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly2492091267TechTreeCheat=在战术学院授权光学闪光
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly3878674128TechTreeCheat=在战地事务所授权光学闪光。
+RequirementNode/Tooltip/CountUpgradeProjectedGravityShieldCompleteOnly2631128835TechTreeCheat=在军事研究站授权投射重力护盾
+RequirementNode/Tooltip/CountUpgradePrototypePositronicWeaponryCompleteOnly3746198949TechTreeCheat=在军事研究站授权试验性正电子武器
+RequirementNode/Tooltip/CountUpgradeSalvoFiringPatternCompleteOnly1107140307TechTreeCheat=在军火工厂请求授权齐射协议。
+RequirementNode/Tooltip/CountUpgradeStimpackCompleteOnly80611996TechTreeCheat=在兵营的科技实验室中研发强化剂 
+RequirementNode/Tooltip/CountUpgradeStrikeGrenadeCompleteOnly3906007869TechTreeCheat=在战地事务所授权打击手雷
+RequirementNode/Tooltip/CountUpgradeUEDLazarusbatteryCompleteOnly1851522583TechTreeCheat=在战地事务所请求授权拉撒路电池。
+RequirementNode/Tooltip/CountUpgradeUEDMagneticStablizerCompleteOnly3995574838TechTreeCheat=在军火工厂请求授权磁力稳定器。
+RequirementNode/Tooltip/CountUpgradeUEDSpeedProjectileCompleteOnly248930777TechTreeCheat=在军火工厂授权高速弹。
+RequirementNode/Tooltip/CountUpgradeUEDUpgradeGoliathCompleteOnly3730296824TechTreeCheat=在军火工厂请求远程导弹。
+RequirementNode/Tooltip/CountUpgradeUEDUpgradeStrikeFighterCompleteOnly2376924074=在星舰维护厂请求授权空中作战。
+RequirementNode/Tooltip/CountUpgradeUpgradeAbilityCitadelUEDCompleteOnly4231854201TechTreeCheat=在军事研究站请求授权磁波加速器。
+RequirementNode/Tooltip/CountUpgradeUpgradeAbilityNapoleonCompleteOnly112302149TechTreeCheat=在军火工厂请求授权护盾发生器。
+RequirementNode/Tooltip/CountUpgradeUpgradeEnergeCrimsonEyeCompleteOnly1822776953TechTreeCheat=在军事研究站请求授权额外电池
+RequirementNode/Tooltip/CountUpgradeUpgradeLazarusRegenHealfCompleteOnly75911983TechTreeCheat=在战地事务所请求授权战地恢复。
+RequirementNode/Tooltip/CountUpgradeUpgradeOpticalFlareCompleteOnly375218549TechTreeCheat=在战地事务所请求授权光学闪光。
+RequirementNode/Tooltip/CountUpgradeUpgradePenemundeRangeCompleteOnly1902206435TechTreeCheat=在军事研究站请求授权“报复”协议。
+RequirementNode/Tooltip/CountUpgradeUpgradePhosphoricFireCompleteOnly31503868TechTreeCheat=在军事研究站授权磷质凝固汽油。
+RequirementNode/Tooltip/CountUpgradeUpgradeSpeedHurakanCompleteOnly2128754568TechTreeCheat=在战术学院请求授权引擎校准。
+RequirementNode/Tooltip/CountUpgradeUpgradeSpeedStrikeFighterCompleteOnly1813016030TechTreeCheat=在星舰维护厂请求授权等离子燃料。
+RequirementNode/Tooltip/CountUpgradeUpgradeTowerMiningCompleteOnly2951428645TechTreeCheat=在战术学院请求授权富集塔。
+RequirementNode/Tooltip/CountUpgradeUpgraideDrakkarCompleteOnly3974058837TechTreeCheat=在战术学院请求授权内部运动稳定器。
+RequirementNode/Tooltip/CountUpgradeUpgraideDrakkarCompleteOnly753916929TechTreeCheat=在战术学院请求授权射击模式。
+RequirementNode/Tooltip/Not3932054009CountBehaviorUEDAlgoritmHaveTrainQueuedOrBetterAtUnit=没有生产
+RequirementNode/Tooltip/Or3028896835CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheatCountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat=军火工厂或星舰维护厂
+RequirementNode/Tooltip/Or3319937022CountUnitArsenalCompleteOnly774868845TechTreeCheatCountUnitMissileTowerCompleteOnlyTechTreeCheatCountUnitHeavyTowerCompleteOnlyTechTreeCheatCountUnitSuppressionTowerCompleteOnlyTechTreeCheatCountUnitInfusionTowerCompleteOnlyTechTreeCheat=军械库或任意防御塔
+Reward/Name/ued=地球联合理事会
+UEDErrorChangeGunFly=附近需要星舰维护厂或作战总部。
+UEDErrorGraviShields=
+UI/Building=正在建造 
+UI/HelpMenuDialogTechGlossary_Control_Unit/Category/UEDUnits=地球联合理事会 — 单位
+UI/Mutating=变形
+UI/ResourceSupplyToolTip_UED=所有存活单位都占用人口。建造军械库以提高人口上限。
+Unit/Category/TerranUnits=人类 
+Unit/Category/UED=地球联合理事会
+Unit/Category/UEDUnits=地球联合理事会
+Unit/Category/ZergUnits=异虫 
+Unit/LifeArmorName/UEDArmor=地球联合理事会适应性稳定合金装甲
+Unit/LifeArmorName/UEDArmorBio=地球联合理事会贝塔尼姆灌注甲壳
+Unit/LifeArmorName/UEDArmorCMC400A=CMC-400A动力装甲
+Unit/LifeArmorName/ZergGroundArmor=异虫地面单位甲壳 
+Unit/Name/ALLRACE2UEDValkyrie=瓦尔基里
+Unit/Name/ATALaserBatteryLMWeapon2=空对空激光炮组 
+Unit/Name/ATSLaserBatteryLMWeapon2=空对地激光炮组 
+Unit/Name/ATSLaserBatteryLMWeapon3=空对地激光炮组 
+Unit/Name/AcidSalivaWeapon2=酸性唾液 
+Unit/Name/Arsenal=军械库
+Unit/Name/Arsenal3=军械库
+Unit/Name/Arsenal4=军械库
+Unit/Name/ArsenalHelpDrop=军械库援助空投
+Unit/Name/BacklashRocketsLMWeapon2=反冲火箭 
+Unit/Name/BeaconUED=地球联合理事会信标
+Unit/Name/BoomerangMissileLaunchers=回旋镖导弹发射器
+Unit/Name/Changeling=拟态雏虫 
+Unit/Name/CitadelAAT=城塞AAT
+Unit/Name/CorruptionWeapon2=腐化 
+Unit/Name/CrimsonEye=赤红之眼
+Unit/Name/CrimsonEye2=赤红之眼
+Unit/Name/DrakkarAPC=德拉卡尔装甲运兵车
+Unit/Name/EnrichmentTower=富集塔
+Unit/Name/FieldBureau=战地事务所
+Unit/Name/Garmr=加姆
+Unit/Name/GarmrDownUED=加姆
+Unit/Name/HeavyTower=重型塔
+Unit/Name/HonorguardCruiser=荣誉卫士
+Unit/Name/Huracan=乌拉坎
+Unit/Name/InfusionTower=注能塔
+Unit/Name/Lazarus=拉撒路
+Unit/Name/LongboltMissileWeapon2=长箭飞弹 
+Unit/Name/MCHL4GrenadeLauncher=MCHL-4榴弹发射器
+Unit/Name/MilitaryResearchStation=军事研究站
+Unit/Name/MissileTower=导弹塔
+Unit/Name/MunitionsFactory=军火工厂
+Unit/Name/Napoleon=拿破仑主战坦克
+Unit/Name/Observer2=侦测器 
+Unit/Name/OperationHeadquarters=作战总部
+Unit/Name/OpticalFlareLMWeapon=光学闪光LM武器
+Unit/Name/PeenemundeMRLS=佩内明德多管火箭炮
+Unit/Name/PeenemundeMRLSWeapon=佩内明德多管火箭炮
+Unit/Name/PoliticalAdvisor=政治顾问
+Unit/Name/PsionicSuppressionField=灵能压制场
+Unit/Name/PsionicSuppressionField2=灵能压制场
+Unit/Name/Salvager=回收者
+Unit/Name/SongoftheDead=亡者之歌
+Unit/Name/StarshipMaintenancePlant=星舰维护厂
+Unit/Name/StrikeTrooper=突击步兵
+Unit/Name/StrikeTrooperChangeling=突击步兵
+Unit/Name/Strikefighter=突击战机
+Unit/Name/SupportShuttle=支援穿梭机
+Unit/Name/SuppressionTower=压制塔
+Unit/Name/TachyonLaserCannons=超光速激光炮
+Unit/Name/TachyonRelay=超光速中继站
+Unit/Name/TacticsAcademy=战术学院
+Unit/Name/Taranis=塔拉尼斯
+Unit/Name/TeleportationNode=传送节点
+Unit/Name/TransportShuttle=运输穿梭机
+Unit/Name/Typhoon=台风LMT
+Unit/Name/TyphoonWeapon=台风
+Unit/Name/UEDDropPod=地球联合理事会空降舱
+Unit/Name/UEDSpartanWeaponAir=斯巴达防空
+Unit/Name/UEDTossGrenadeWeapon=UEDTossGrenadeWeapon
+Unit/Name/UEDUnitGoliath=歌利亚战斗机器人
+Unit/Name/UEDUnitSpartan=斯巴达AAC
+Unit/Name/ValkyrieDamageMissile=瓦尔基里伤害导弹
+Unit/Name/VespenePurificationPlant=高能瓦斯净化厂
+Unit/Name/VespenePurificationPlantRich=富集高能瓦斯净化厂
+Unit/Name/VikingFighterWeapon2=维京战机 
+Upgrade/Name/AtmosphericOperationsLoadout=大气层作战配置
+Upgrade/Name/CloakingDrone=隐形无人机
+Upgrade/Name/CommandoTraining=突击队训练
+Upgrade/Name/DroneRepairModule=无人机维修模块
+Upgrade/Name/EnginSurchargeProtocols=引擎超载协议
+Upgrade/Name/EnrichedUraniumOrdinance=浓缩铀弹药
+Upgrade/Name/ExtendedMissilePayloads=加大导弹载荷
+Upgrade/Name/FieldReloadingProtocols=野战装填协议
+Upgrade/Name/IcarusCatalyst=伊卡洛斯催化剂
+Upgrade/Name/OpticalFlare=光学闪光
+Upgrade/Name/ProjectedGravityShield=投射重力护盾
+Upgrade/Name/PrototypePositronicWeaponry=试验性正电子武器
+Upgrade/Name/SalvoFiringPattern=齐射模式
+Upgrade/Name/SpareRifleBatteries=备用步枪电池
+Upgrade/Name/SprayUED=SprayUED
+Upgrade/Name/StrikeGrenade=打击手雷
+Upgrade/Name/TandemReactiveArmor=双层反应装甲
+Upgrade/Name/UEDAdvisorUpgradeBecauseEditorIsFunctionalHelp=地球联合理事会顾问升级 (自动升级)
+Upgrade/Name/UEDArmorLevel1=贝塔尼姆防御编程等级1
+Upgrade/Name/UEDArmorLevel2=贝塔尼姆防御编程等级2
+Upgrade/Name/UEDArmorLevel3=贝塔尼姆防御编程等级3
+Upgrade/Name/UEDArmorLightLevel1=轻型护甲等级1
+Upgrade/Name/UEDArmorLightLevel2=轻型护甲等级2
+Upgrade/Name/UEDArmorLightLevel3=轻型护甲等级3
+Upgrade/Name/UEDBannerUpgrade=地球联合理事会旗帜升级
+Upgrade/Name/UEDCommander=地球联合理事会指挥官
+Upgrade/Name/UEDLazarusbattery=拉撒路电池
+Upgrade/Name/UEDMagneticStablizer=磁力稳定器
+Upgrade/Name/UEDOrbitalConstruction=UEDOrbitalConstruction
+Upgrade/Name/UEDPackageOfMedicines=药品包
+Upgrade/Name/UEDSpeedProjectile=高速弹
+Upgrade/Name/UEDUpgradeGoliath=远程导弹
+Upgrade/Name/UEDUpgradeStrikeFighterSpeed=等离子燃料
+Upgrade/Name/UEDVehicalsLevel1=重型武器瞄准调整等级1
+Upgrade/Name/UEDVehicalsLevel2=重型武器瞄准调整等级2
+Upgrade/Name/UEDVehicalsLevel3=重型武器瞄准调整等级3
+Upgrade/Name/UEDWeaponsLevel1=轻型武器瞄准调整等级1
+Upgrade/Name/UEDWeaponsLevel2=轻型武器瞄准调整等级2
+Upgrade/Name/UEDWeaponsLevel3=轻型武器瞄准调整等级3
+Upgrade/Name/UpgradeAbilityCitadelUED=磁波加速
+Upgrade/Name/UpgradeAbilityNapoleon=护盾发生器
+Upgrade/Name/UpgradeBeataniumGenerator=贝塔尼姆反应堆
+Upgrade/Name/UpgradeEnergeCrimsonEye=额外电池
+Upgrade/Name/UpgradeEnergeSupportShutl=贝塔尼姆反应堆
+Upgrade/Name/UpgradePenemundeRange=“报复”协议
+Upgrade/Name/UpgradePhosphoricFire=磷火
+Upgrade/Name/UpgradeSpeedCrimsonEye=强化引擎
+Upgrade/Name/UpgradeSpeedHurakan=引擎校准
+Upgrade/Name/UpgradeSpeedStrikeFighter=等离子燃料
+Upgrade/Name/UpgradeTowerMining=富集塔
+Upgrade/Name/UpgraideDrakkar=射击模式
+Weapon/Name/145mmMachineGun=同轴14.5毫米机枪
+Weapon/Name/157mmGaussCannon=157毫米高斯炮
+Weapon/Name/90mmCannons22=157毫米高斯炮
+Weapon/Name/90mmCannons23=125毫米高斯炮
+Weapon/Name/BacklashRockets2=128T型等离子炮
+Weapon/Name/BattlecruiserWeaponSwitch2=战列巡航舰武器切换
+Weapon/Name/BoomerangMissileLaunchers=回旋镖导弹发射器
+Weapon/Name/CitadelCannon=M25穿甲炮
+Weapon/Name/CombustiveGob=燃烧黏液
+Weapon/Name/Cremator=«LPO-80»喷火器
+Weapon/Name/DrakkarMachineGun=车载P15机枪
+Weapon/Name/HALOMissiles=光环导弹
+Weapon/Name/HALOMissiles2=光环导弹
+Weapon/Name/HighPoweredShot=高能射击
+Weapon/Name/Huracan=LCF-80突击喷火器
+Weapon/Name/Huracan2=LCF-80突击喷火器
+Weapon/Name/LSC330GaussCarabine=LSC-330高斯卡宾枪
+Weapon/Name/LanzerTorpedoes2=追踪导弹
+Weapon/Name/LaserDefenseCannon=激光防御炮
+Weapon/Name/MCHL4GrenadeLauncher=MCHL-4榴弹发射器
+Weapon/Name/NapoleonCannon=拿破仑主炮
+Weapon/Name/PeneemundeWeapon=T-20制导导弹
+Weapon/Name/PhaserArray=相位阵列
+Weapon/Name/StrikeTrooperRifle=C-141 AC突击步枪
+Weapon/Name/TachyonLaserCannons=超光速激光炮
+Weapon/Name/Twin25mmMachineGun=双联25毫米自动炮
+Weapon/Name/Type769BattleRifle=769型战斗步枪 (旧)
+Weapon/Name/Type769BattleRifle2=769型战斗步枪
+Weapon/Name/TyphoonWeapon=T-15制导导弹
+Weapon/Name/TyphoonWeaponAIR=T-21制导导弹
+Weapon/Name/TyphoonWeaponGrond=T-15制导导弹
+Weapon/Name/UEDGoliathGunAir=光环火箭
+Weapon/Name/UEDGoliathGunGround=H11通用机枪
+Weapon/Name/UEDPenemundeGunClose=精确打击
+Weapon/Name/UEDPenemundeGunRange=“报复”弹道导弹
+Weapon/Tip/BoomerangMissileLaunchers=
+Weapon/Tip/Cremator=
+Weapon/Tip/HALOMissiles=<c val="#ColorAttackInfo">造成范围伤害。<n/>最大半径2内
+Weapon/Tip/HALOMissiles2=<c val="#ColorAttackInfo">对半径0.8范围内造成伤害。
+Weapon/Tip/HighPoweredShot=<c val="#ColorAttackInfo">最小射程：5
+Weapon/Tip/TachyonLaserCannons=
+Weapon/Tip/TyphoonWeaponGrond=<c val="#ColorAttackInfo">对区域造成伤害。<n/>在半径0.8内。
+Weapon/Tip/UEDPenemundeGunRange=<c val="#ColorAttackInfo">对以下范围内造成伤害：<n/>半径1.25。

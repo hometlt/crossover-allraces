@@ -1,0 +1,972 @@
+﻿Abil/Name/AbilityHightRegeneration=Ionenaufladung
+Abil/Name/ArmoryResearch2=Erforschen (Waffenlager)
+Abil/Name/ArmoryResearch22=Erforschen (Waffenlager)
+Abil/Name/BattlecruiserAttack2=Schwerer Kreuzer — Angriff
+Abil/Name/BattlecruiserMove2=Schwerer Kreuzer — Bewegen
+Abil/Name/BattlecruiserStop2=Schwerer Kreuzer — Stoppen
+Abil/Name/BeaconBuild=BeaconBuild
+Abil/Name/BurrowChargeRevD2=Unterirdischer Ansturm — Garmr
+Abil/Name/BurrowChargeRevD22=Bestrahlung mit niederfrequentem elektromagnetischem Feld
+Abil/Name/CalldownBeacon=Signalgeber anfordern
+Abil/Name/CalldownEnrichmentTower=Anreicherungsturm anfordern
+Abil/Name/CrimsonEyeMorphtoCrimsonEyeSiege=CrimsonEye — Umwandeln: CrimsonEye — Belagerung
+Abil/Name/CrimsonEyeRepair=Reparatur
+Abil/Name/DisguiseAsStrikeTrooper=Verkleidung: Stoßtruppler
+Abil/Name/DropArsenal=Arsenal abwerfen
+Abil/Name/DropHeavyTower=Schweren Turm abwerfen
+Abil/Name/DropInfusionTower=Infusionsturm abwerfen
+Abil/Name/DropMissleTower=Raketenturm abwerfen
+Abil/Name/DropSuppressionTower=Unterdrückungsturm abwerfen
+Abil/Name/EngineSurchargeProtocols=Zusatzbatterie
+Abil/Name/EngineeringBayResearch2=Erforschen (Maschinendock)
+Abil/Name/FusionCoreResearch2=Erforschen
+Abil/Name/LazarusDevice=Lazarus-Apparat
+Abil/Name/LazarusDeviceAoE=Lazarus-Apparat
+Abil/Name/LazarusRegenHealf=Feldregeneration
+Abil/Name/MedivacTransport2=Einladen und ausladen (Shuttle)
+Abil/Name/MedivacTransport3=Einladen und ausladen (Transportpanzer)
+Abil/Name/MilitaryResearchStationResearch=Erforschen (MilitaryResearchStation)
+Abil/Name/OnwardComrades=Vorwärts, Genossen!
+Abil/Name/OperationHeadquartersTrain=Ausbilden (Operationshauptquartier)
+Abil/Name/OpticalFlare=Blendgranate
+Abil/Name/OtklTowerMining=Anreicherungsturm deaktivieren
+Abil/Name/PositronicMissileStrike=Positronenraketenschlag
+Abil/Name/ProjectedGravityShield=Projizierter Gravitationsschild
+Abil/Name/PsionicSuppressionField=Psi-Unterdrückungsfeld
+Abil/Name/RadarCrimsonEyeUED=Radar
+Abil/Name/RallyOperationHeadquarters=Operationshauptquartier - Sammelpunkt festlegen
+Abil/Name/SalvagerHarvest=Abbauen (Bergungsarbeiter)
+Abil/Name/SprayUED=SprayUED
+Abil/Name/TacticsAcademyResearch=Erforschen (Taktikakademie)
+Abil/Name/TeleportationNodeTrain=Ausbilden
+Abil/Name/UEDCalldownStructure=VED: Gebäude anfordern
+Abil/Name/UEDTossGrenade=VED: Granate werfen
+Abil/Name/UEDTransportShuttleOrderOut=Landebefehl
+Abil/Name/UEDTransportShuttleOrderOutStructure=Befehl zum Gebäudeabwurf
+Abil/Name/UpgradeToHeavyTower=Umwandeln — Gebäude (Arsenal-> Schwerer Turm)
+Abil/Name/UpgradeToInfusionTower=Umwandeln — Gebäude (Arsenal-> Infusionsturm)
+Abil/Name/UpgradeToMissileTower=Umwandeln — Gebäude (Arsenal-> Raketenturm)
+Abil/Name/UpgradeToSuppressionTower=Umwandeln — Gebäude (Arsenal-> Unterdrückungsturm)
+Abil/Name/WarpUEDBeacon=WarpUEDBeacon
+Abil/Name/Yamato3=Gesang der Toten
+Abil/Name/attackUED=Angriff — VED
+Abil/Name/moveUED=Bewegen — VED
+Abil/Name/que12=Warteschlange (1)
+Abil/Name/que52=VED — Warp — Warteschlange
+Abil/Name/stop2=Stoppen
+Abil/TargetMessage/attackUED=<IMG path="Assets\Textures\tutorialmouseleftbuttondown.dds" alignment="absolutemiddle"/>   auf den Boden als automatischer Angriff<n/><IMG path="Assets\Textures\tutorialmouserightbuttondown.dds" alignment="absolutemiddle"/>   Abbrechen
+Alert/Text/AmmoComplete_ued=Munition bereit. 
+Alert/Text/BuildComplete_ued=Gebäude fertiggestellt. 
+Alert/Text/MergeComplete_ued=Verschmelzung abgeschlossen. 
+Alert/Text/MorphComplete_ued=Umwandlung abgeschlossen.
+Alert/Text/ResearchComplete_ued=Forschung abgeschlossen. 
+Alert/Text/ResourceExhausted_HighYieldMineral_ued=Ergiebige Mineralien vollständig abgebaut. 
+Alert/Text/SpecializeComplete_ued=Spezialisierung abgeschlossen. 
+Alert/Text/TrainComplete_ued=Einheit bereit. 
+Alert/Text/TrainWorkerComplete_ued=Einheit bereit. 
+Alert/Text/UpgradeComplete_ued=Upgrade durchgeführt. 
+Alert/Text/WarpTrainComplete_ued=Warp abgeschlossen. 
+Behavior/Name/AlgoritmAttackCitadelAbility=Magnetwellenbeschleunigung
+Behavior/Name/AlgoritmCloakingDroneUED=CloakingDroneUED
+Behavior/Name/AlgoritmDruseBeatanField=Beathaniumfeld
+Behavior/Name/AlgoritmGarmrPeriodAttack=Garmrs Blut
+Behavior/Name/AlgoritmIrradiationBMField=Bestrahlt
+Behavior/Name/AlgoritmOtklTowerMining=Turm deaktiviert
+Behavior/Name/AlgoritmStrikeGrenade=Schlaggranate
+Behavior/Name/AlgoritmStrikeGrenadeAlone=Schlaggranate
+Behavior/Name/AlgoritmVoskreshenie2Times=Feldregeneration
+Behavior/Name/BeaconInbound=Signalgeber im Anflug
+Behavior/Name/BeaconrAlgoritmBoost=Ionisiertes Gas
+Behavior/Name/BeathaniumInfusionField=Beathanium-Infusionsfeld
+Behavior/Name/BeathaniumInfusionField2=Beathanium-Infusionsfeld
+Behavior/Name/CloakingDroneUED=VED-Tarndrohne
+Behavior/Name/EnrichmentField=Anreicherungsfeld
+Behavior/Name/GarmrBurrowChargeStun=GarmrStun
+Behavior/Name/Incapacitated=Kampfunfähig
+Behavior/Name/MedivacSpeedBoost2=Triebwerk überlastet
+Behavior/Name/OnwardComrades=Vorwärts, Genossen!
+Behavior/Name/OpticalFlare=Geblendet
+Behavior/Name/OpticalFlare3=Wiederbelebt
+Behavior/Name/OpticalFlare32=Schlaggranate
+Behavior/Name/OpticalFlare332=Beathaniumfeld
+Behavior/Name/OpticalFlare34=Bestrahlt
+Behavior/Name/PenemundeAlgoritm=Schaden durch Peenemünde
+Behavior/Name/PenemundeAlgoritmDamage=Peenemünde-Feuer
+Behavior/Name/PenemundeAlgoritmTargetAbility=Marschflugkörper
+Behavior/Name/ProjectedGravityShield=Gravitationsbarriere
+Behavior/Name/PsionicSuppressionField=Psi-Unterdrückungsfeld
+Behavior/Name/ResourceDoublingField=Ressourcenverdopplungsfeld
+Behavior/Name/StarWind=Sternenwind
+Behavior/Name/SupplyDrop2TomSawyer=Versorgungsabwurf 
+Behavior/Name/UEDAlgoritmMorphAcelerationTrain=Änderungsverfahren
+Behavior/Name/UEDHoldFire2=VED: Feuer einstellen
+Behavior/Name/UEDHoldFireB2=VED: Feuer einstellen
+Behavior/Name/UnitDeathPrevention=Verhindern des Einheitentods
+Behavior/Tooltip/AlgoritmAttackCitadelAbility=Angriffsgeschwindigkeit und Reichweite sind erhöht, Bewegung ist jedoch nicht möglich.
+Behavior/Tooltip/AlgoritmCloakingDroneUED=Diese Einheit ist getarnt. Sobald sie das Feuer eröffnet, wird die Tarnung aufgehoben.
+Behavior/Tooltip/AlgoritmDruseBeatanField=Die Mineraliendruse ist mit Beathanium angereichert. Bei der Verarbeitung können daraus 1 zusätzliche Mineralien gewonnen werden.
+Behavior/Tooltip/AlgoritmGarmrPeriodAttack=Giftstoffe verringern die Bewegungsgeschwindigkeit und verursachen Schaden.
+Behavior/Tooltip/AlgoritmIrradiationBMField=Diese Einheit war kürzlich niederfrequenter elektromagnetischer Strahlung ausgesetzt. Tarnung ist vorübergehend nicht verfügbar.
+Behavior/Tooltip/AlgoritmOtklTowerMining=Beathanium wird umverteilt und aktiv in das Kristallgitter der Stabillegierung eingebaut, wodurch deren Festigkeit zunimmt.
+Behavior/Tooltip/AlgoritmStrikeGrenade=Die Angriffsgeschwindigkeit ist verringert.
+Behavior/Tooltip/AlgoritmStrikeGrenadeAlone=Diese Einheit wurde von der Schlaggranate eines Politischen Beraters getroffen. Hat das VED den Effekt verbessert, wird ihre Angriffsgeschwindigkeit um 9% verringert.
+Behavior/Tooltip/AlgoritmVoskreshenie2Times=Die Einheit regeneriert schnell Trefferpunkte.
+Behavior/Tooltip/BeaconInbound=Dieses Operationshauptquartier hat einen Signalgeber angefordert, der sich bereits aus dem Orbit im Anflug befindet.
+Behavior/Tooltip/BeaconrAlgoritmBoost=Die Landekapsel wurde mit einem Spezialgas gefüllt, das die Geschwindigkeit des Signalgebers vorübergehend erhöht.
+Behavior/Tooltip/BeathaniumInfusionField=Regeneriert Trefferpunkte im Laufe der Zeit.
+Behavior/Tooltip/BeathaniumInfusionField2=Regeneriert Trefferpunkte im Laufe der Zeit.
+Behavior/Tooltip/CloakingDroneUED=Diese Kampfeinheit ist getarnt. Sobald sie das Feuer eröffnet, wird die Tarnung aufgehoben.
+Behavior/Tooltip/EnrichmentField=Dieses Mineralienfeld ist mit Beathanium angereichert. Arbeiter liefern von hier bei jeder Rückkehr 1 zusätzliche Mineralien ab.
+Behavior/Tooltip/MedivacSpeedBoost2=Die Bewegungsgeschwindigkeit ist erhöht.
+Behavior/Tooltip/OnwardComrades=Ein Politischer Berater in der Nähe spornt diese Einheit zum Kampf an. Ihre Bewegungsgeschwindigkeit ist erhöht.
+Behavior/Tooltip/OpticalFlare=Diese Einheit wurde von einem Lichtblitz geblendet. Sie kann vorübergehend weder verborgene Ziele aufdecken noch Tarnung einsetzen.
+Behavior/Tooltip/OpticalFlare3=Diese Einheit wurde erst kürzlich wiederbelebt. Ihre inneren Reserven haben sich noch nicht erholt, daher ist eine erneute Wiederbelebung nicht möglich.
+Behavior/Tooltip/OpticalFlare32=Die Bewegungsgeschwindigkeit ist verringert.
+Behavior/Tooltip/OpticalFlare332=Die Mineraliendruse wird mit Beathanium bestrahlt. Daraus können 1 zusätzliche Mineralien gewonnen werden.
+Behavior/Tooltip/PenemundeAlgoritm=Das Ziel erleidet fortlaufend Schaden.
+Behavior/Tooltip/PenemundeAlgoritmDamage=Die Kampfeinheit erleidet kontinuierlich Schaden.
+Behavior/Tooltip/PenemundeAlgoritmTargetAbility=Die Kampfeinheit ist das Ziel eines Peenemünde-Marschflugkörpers.
+Behavior/Tooltip/ProjectedGravityShield=Gewährt vorübergehend Schilde und verbirgt die Attribute des Ziels: massiv, gepanzert und leicht.
+Behavior/Tooltip/PsionicSuppressionField=Diese Einheit wurde von einer Fähigkeit des Unterstützungsshuttles getroffen. Ihr Fähigkeitsschaden ist um 50% verringert.
+Behavior/Tooltip/ResourceDoublingField=Verdoppelt die Ressourcenmenge, die Bergungsarbeiter abliefern. <c val="FF0000">Wirkt nur auf Bergungsarbeiter.</c></c>
+Behavior/Tooltip/StarWind=Die Bewegungsgeschwindigkeit ist erhöht.
+Behavior/Tooltip/SupplyDrop2TomSawyer=Dieses Versorgungsdepot stellt 8 zusätzliche Versorgung zur Verfügung. 
+Behavior/Tooltip/UEDAlgoritmMorphAcelerationTrain=Die Einberufung ist nicht verfügbar.
+Behavior/Tooltip/UnitDeathPrevention=Diese Einheit stirbt nicht sofort. Sie kann innerhalb von 5 Sek. wiederbelebt werden.
+Button/Name/ArmorpiercingMode2=Radar 
+Button/Name/AssaultTank=Sturmpanzer Zitadelle anfordern
+Button/Name/AtmosphericOperationsLoadout=Genehmigung anfordern: Atmosphärenausrüstung
+Button/Name/AttackBarrage2=Bodenziel angreifen
+Button/Name/AttackBarragePeenemunde=Peenemünde-Bodenbeschuss
+Button/Name/AuthorizeCloakingDrones=Genehmigung anfordern: Beathaniumreaktor
+Button/Name/AuthorizeCommandoTraining=Genehmigung anfordern: Kommandoausbildung
+Button/Name/AuthorizeEnrichedUraniumOrdinance=Genehmigung anfordern: Munition mit angereichertem Uran
+Button/Name/AuthorizeExtendedMissilePayloads=Genehmigung anfordern: Vergrößerte Raketensprengköpfe
+Button/Name/AuthorizeFieldReloadingProtocols=Genehmigung anfordern: Feldnachladeprotokolle
+Button/Name/AuthorizeIcarusCatalyst=Genehmigung anfordern: Ikarus-Katalysator
+Button/Name/AuthorizeLazarusRegenHealf=Genehmigung anfordern: Feldregeneration
+Button/Name/AuthorizeOpticalFlare=Genehmigung anfordern: Blendgranate
+Button/Name/AuthorizeProjectedGravityShield=Genehmigung anfordern: Psionisches Energieunterdrückungsfeld
+Button/Name/AuthorizePrototypePositronicWeaponry=Genehmigung anfordern: Prototyp-Positronenwaffen
+Button/Name/AuthorizeSalvoFiringPatterns=Genehmigung anfordern: Salvenfeuerprotokolle
+Button/Name/AuthorizeStrikeGrenades=Genehmigung anfordern: Schlaggranaten
+Button/Name/AuthorizeTandemReactiveArmor=Genehmigung anfordern: Tandem-Reaktivpanzerung
+Button/Name/AuthorizeTowerMining=Genehmigung anfordern: Verstärkter Anreicherungsturm
+Button/Name/BeathaniumInfusionField=Beathanium-Infusionsfeld
+Button/Name/BuildArsenal=Arsenal anfordern
+Button/Name/BuildBeacon=Signalgeber anfordern
+Button/Name/BuildStrikeTrooper=Stoßtruppler anfordern
+Button/Name/BuildStrikefighter=Angriffsjäger anfordern
+Button/Name/BuildValkyrie=Walküre anfordern
+Button/Name/BurrowChargeGarmr=Unterirdischer Ansturm
+Button/Name/ButtonAuthorizeChargeNapoleon=Genehmigung anfordern: Schnellfeuergeschoss
+Button/Name/ButtonChargeNapoleon=Schnellfeuergeschoss
+Button/Name/ButtonDetectorCrimsonYea=Detektionsmodus
+Button/Name/ButtonDrakkarFastMove=Transportmodus
+Button/Name/ButtonDrakkarFireMode=Feuermodus
+Button/Name/ButtonHurrakanUED=Triebwerkskalibrierung
+Button/Name/ButtonIonRecharging=Ionenaufladung
+Button/Name/ButtonNapoleonDefense=Schildgenerator
+Button/Name/ButtonRadarCrimsonYea=Radarmodus
+Button/Name/ButtonStrikeFighterAirAttack=Luftabwehrmodus
+Button/Name/ButtonStrikeFighterGroundAttack=Bodenangriffsmodus
+Button/Name/ButtonStrikeFighterSpeed=Plasmatreibstoff
+Button/Name/ButtonStrikeFighterSpeedUpgrade=Genehmigung anfordern: Plasmatreibstoff
+Button/Name/ButtonTowerMiningOtkl=Turm deaktivieren
+Button/Name/ButtonTowerMiningVkl=Turm aktivieren
+Button/Name/ButtonUEDResearchLightArmory=Leichte Panzerung, Stufe 1 erforschen
+Button/Name/ButtonUEDResearchLightArmory2=Leichte Panzerung, Stufe 2 erforschen
+Button/Name/ButtonUEDResearchLightArmory3=Leichte Panzerung, Stufe 3 erforschen
+Button/Name/ButtonUEDUpgadeStatDefense=Genehmigung anfordern: Erhöhte Haltbarkeit
+Button/Name/ButtonUEDUpgadeStrikeFighter=Genehmigung anfordern: Luftkampf
+Button/Name/ButtonUEDUpgradePenemundeRange=Genehmigung anfordern: Vergeltungsprotokoll
+Button/Name/ButtonUpgadeStrikeFighterSpeed=Genehmigung anfordern: Plasmatreibstoff
+Button/Name/ButtonUpgradeDrakkar=Genehmigung anfordern: Feuermodus
+Button/Name/ButtonUpgradeNapoleonDefense=Genehmigung anfordern: Schildgenerator
+Button/Name/ButtonUpgradePhosphoricFire=Genehmigung anfordern: Phosphorfeuer
+Button/Name/ButtonUpgraideDrakkar=Genehmigung anfordern: Leichte Beathaniumlegierung
+Button/Name/ButtonUpgraideDrakkarUnit=Interner Bewegungsstabilisator
+Button/Name/ButtonUpgraideHurrakan=Genehmigung anfordern: Triebwerkskalibrierung
+Button/Name/CalldownEnrichmentTower=Anreicherungsturm anfordern
+Button/Name/CancelUEDMorph=Abbrechen 
+Button/Name/CloakingDrone=Tarndrohne aktivieren
+Button/Name/CorruptionAbility2=Korrumpierung 
+Button/Name/Cremator=Kremator anfordern
+Button/Name/CrimsonEye=Purpurauge anfordern
+Button/Name/CrimsonEyeRepair=Reparieren 
+Button/Name/DeployPsionicSuppressionField=Impuls zur Unterdrückung psionischer Energie erzeugen
+Button/Name/DesolatorMissileTank=Leichten Raketenpanzer Typhoon anfordern
+Button/Name/DrakkaAPCrLoad=Einladen
+Button/Name/DrakkarAPC=Transportpanzer Drakkar anfordern
+Button/Name/DrakkarUnloadAll=Alle entladen
+Button/Name/Drone=Zu Drohne morphen 
+Button/Name/DroneRepairModule=Genehmigung anfordern: Drohnenreparaturmodul
+Button/Name/DropArsenal=Arsenal abwerfen
+Button/Name/DropHeavyTower=Schweren Turm abwerfen
+Button/Name/DropInfusionTower=Infusionsturm abwerfen
+Button/Name/DropMissileTower=Raketenturm abwerfen
+Button/Name/DropSuppressionTower=Unterdrückungsturm abwerfen
+Button/Name/EngineSurcharge=Verstärktes Triebwerk
+Button/Name/EngineSurchargeProtocols=Genehmigung anfordern: Verstärktes Triebwerk
+Button/Name/EnrichmentField=Anreicherungsfeld
+Button/Name/FieldBureau=Feldbüro anfordern
+Button/Name/Garmr=Garmr anfordern
+Button/Name/HeavyTower=Verbesserung: Schwerer Turm
+Button/Name/Honorguard=Ehrenwache anfordern
+Button/Name/Huracan=Huracan anfordern
+Button/Name/IcarusCatalyst=Ikarus-Katalysator
+Button/Name/InfusionTower=Verbesserung: Infusionsturm
+Button/Name/LazarsRegenHealfButton=Feldregeneration
+Button/Name/Lazarus=Lazarus anfordern
+Button/Name/MainBattleTank=Kampfpanzer Napoleon anfordern
+Button/Name/MilitaryResearchStation=Militärforschungsstation anfordern
+Button/Name/MissileSuppressionTower=Verbesserung: Unterdrückungsturm
+Button/Name/MissileTower=Zum Raketenturm aufrüsten
+Button/Name/MorphtoObserverSiege2=Überwachungsmodus
+Button/Name/MunitionsFactory=Munitionsfabrik anfordern
+Button/Name/MutatorReanimate=Lazarus-Apparat
+Button/Name/OnwardComrades=Vorwärts, Genossen!
+Button/Name/OperationHeadquarters=Operationshauptquartier anfordern
+Button/Name/OpticalFlare=Blendgranate
+Button/Name/PeenemundeMRLS=Mehrfachraketenwerfer Peenemünde anfordern
+Button/Name/PermanentlyCloakedCrimsonEye=Dauerhaft getarnt
+Button/Name/PhosphoricFire=Phosphorfeuer
+Button/Name/PoliticalAdvisor=Politischen Berater anfordern
+Button/Name/PositronicMissileStrike=Positronenraketenschlag ausführen
+Button/Name/PrecisionStrike=Präzisionsschlag
+Button/Name/PrecisionStrikeDescription=Peenemünde-Waffen
+Button/Name/ProjectedGravitySheild=Gravitationsbarriere aktivieren
+Button/Name/RallyUED=Sammelpunkt festlegen 
+Button/Name/RequestInfantry=Infanterie anfordern
+Button/Name/RequestStarships=Raumschiffe anfordern
+Button/Name/RequestVehicles=Fahrzeuge anfordern
+Button/Name/ResourceDoublingField=Ressourcenverdopplungsfeld
+Button/Name/ResourceDoublingFieldBuild=Ressourcenverdopplungsfeld
+Button/Name/Salvager=Bauen: Bergungsarbeiter
+Button/Name/SatelliteTargeting=Satellitenzielerfassung
+Button/Name/SongoftheDead=Gesang der Toten
+Button/Name/SpareRifleBatteries=Genehmigung anfordern: Ersatzgewehrbatterien
+Button/Name/StarWind=Sternenwind
+Button/Name/StarshipMaintenancePlant=Raumschiffwartungswerk anfordern
+Button/Name/StrikeGrenade=Schlaggranate werfen
+Button/Name/SupporttShuttle=Unterstützungsshuttle anfordern
+Button/Name/TachyonRelay=Tachyonenrelais anfordern
+Button/Name/TacticsAcademy=Taktikakademie anfordern
+Button/Name/Taranis=Taranis anfordern
+Button/Name/TeleportationNode=Teleportationsknoten anfordern
+Button/Name/TransportShuttle=Transportshuttle anfordern
+Button/Name/TransportShuttleLoad=Einladen
+Button/Name/TransportShuttleUnloadAll=Alle entladen
+Button/Name/UEDAuthorizeMagneticStablizer=Genehmigung anfordern: Magnetstabilisator
+Button/Name/UEDBuildAdvanced=Fortschrittliche Gebäude anfordern
+Button/Name/UEDBuildEazy=Grundlegende Gebäude anfordern
+Button/Name/UEDButtonAcelerationMorphNode=Schnelle Teleportation
+Button/Name/UEDButtonAmmunitionDepot=Munitionsdepot
+Button/Name/UEDButtonBallisticRange=Ballistische Reichweite
+Button/Name/UEDButtonCitadelAbility=Magnetwellenbeschleunigung
+Button/Name/UEDButtonCitadelUpgrade=Genehmigung anfordern: Magnetwellenbeschleuniger
+Button/Name/UEDButtonCrimsonEyePenemunde=Lenkung ballistischer Raketen
+Button/Name/UEDButtonGoliath=Goliath-Kampfroboter anfordern
+Button/Name/UEDButtonGoliathPassive=Langstreckenraketen
+Button/Name/UEDButtonHonograundAbility=Bumerang-Raketenwerfer
+Button/Name/UEDButtonLazarusbattery=Lazarus-Batterie
+Button/Name/UEDButtonPenemundeCanAttack=Standardangriff
+Button/Name/UEDButtonSpartan=Luftabwehrfahrzeug Spartan anfordern
+Button/Name/UEDButtonStopAttackPenemunde=Verteilter Angriff
+Button/Name/UEDButtonUpgraideGoliath=Genehmigung anfordern: Langstreckenraketen
+Button/Name/UEDButtonUpgraideLazarusbattery=Genehmigung anfordern: Lazarus-Batterie
+Button/Name/UEDDropArsenal=Arsenalabwurf: Kopie
+Button/Name/UEDNapoleonMBTPassiveMagneticStablizer=Magnetstabilisator
+Button/Name/UEDRadiationofBeatania=Beathaniumstrahlung
+Button/Name/UEDSalvoFiringPatterns=Salvenfeuerprotokolle
+Button/Name/UEDVehicalsLevel1=Zieljustierung schwerer Waffen, Stufe 1 erforschen
+Button/Name/UEDVehicalsLevel2=Zieljustierung schwerer Waffen, Stufe 2 erforschen
+Button/Name/UEDVehicalsLevel3=Zieljustierung schwerer Waffen, Stufe 3 erforschen
+Button/Name/UEDWeaponsLevel1=Zieljustierung leichter Waffen, Stufe 1 erforschen
+Button/Name/UEDWeaponsLevel2=Zieljustierung leichter Waffen, Stufe 2 erforschen
+Button/Name/UEDWeaponsLevel3=Zieljustierung leichter Waffen, Stufe 3 erforschen
+Button/Name/UnknownButton=Beathanium-Schutzprogrammierung, Stufe 1 erforschen
+Button/Name/UnknownButton2=Beathanium-Schutzprogrammierung, Stufe 2 erforschen
+Button/Name/UnknownButton22=Beathanium-Schutzprogrammierung, Stufe 3 erforschen
+Button/Name/UnknownButton3=Beathanium-Magnetfeldemitter
+Button/Name/UpgradeCrimsonEyeEnergy=Genehmigung anfordern: Beathaniumgenerator
+Button/Name/VespenePurificationPlant=Vespinreinigungsanlage anfordern
+Button/Tooltip/ALLRACE2UEDValkyrie=Spezialisierte Luftabwehrkorvette, die ganze Staffeln mit einer einzigen Salve vernichten kann.<n/><n/><c val="#ColorAttackInfo">Kann Lufteinheiten angreifen.</c>
+Button/Tooltip/ArmorpiercingMode2=Ermöglicht dem Rubinauge, getarnte und eingegrabene Einheiten in seinem Sichtbereich aufzudecken, und aktiviert das Radar.
+Button/Tooltip/Arsenal=Stellt Logistikkapazität bereit.<n/>Logistik ermöglicht den Einsatz zusätzlicher Einheiten.<n/>Kann in verschiedene Verteidigungstürme umgewandelt werden.
+Button/Tooltip/ArsenalHelpDrop=Stellt Logistikkapazität bereit.<n/>Logistik ermöglicht den Einsatz zusätzlicher Einheiten.<n/>Kann in verschiedene Verteidigungstürme umgewandelt werden.
+Button/Tooltip/AtmosphericOperationsLoadout=Der Austausch externer Treibstofftanks gegen zusätzliche Energiegeneratoren erhöht die Anfangs- und Maximalenergie von <c val="FFFF80">Angriffsjägern</c> um 50.
+Button/Tooltip/AttackBarrage2=Bodenziel angreifen
+Button/Tooltip/AttackBarragePeenemunde=Beschießt den Zielpunkt regelmäßig mit gestreuten Salven.
+Button/Tooltip/AuthorizeCloakingDrones=Erhöht die Anfangsenergie von <c val="FFFF80">Unterstützungsshuttles</c> um 50.
+Button/Tooltip/AuthorizeCommandoTraining=Erhöht die Energieregeneration des <c val="FFFF80">Politischen Beraters</c> um 25%.
+Button/Tooltip/AuthorizeEnrichedUraniumOrdinance=Taktische Nuklearsprengköpfe ermöglichen den Bumerang-Raketen der Ehrenwache, Gegnern um das Hauptziel zusätzlichen Schaden zuzufügen.
+Button/Tooltip/AuthorizeExtendedMissilePayloads=Vergrößert den Flächenschadensradius der HYDRA-Raketen von <c val="FFFF80">Walküren</c> um 0.75.
+Button/Tooltip/AuthorizeFieldReloadingProtocols=Ermöglicht <c val="FFFF80">Sturmpanzern Zitadelle</c>, Raketen des Typs „Gesang der Toten“ abzufeuern.
+Button/Tooltip/AuthorizeIcarusCatalyst=<c val="ffff8a">Garmrs</c> erhalten eine Injektion des Ikarus-Wirkstoffs, die ihre Bewegungsgeschwindigkeit um 45% erhöht. Bei tödlichem Schaden explodieren sie und verursachen bis zu 15 Schaden in einem kleinen Umkreis. Für die folgenden 5 Sek. werden getroffene Ziele um 30% verlangsamt und erleiden weitere 15 Schaden. Bis zu 3-mal stapelbar.
+Button/Tooltip/AuthorizeLazarusRegenHealf=Ermöglicht <c val="FFFF80">Lazarus</c>, Infanteristen erneut wiederzubeleben und ihre Trefferpunkte wiederherzustellen.
+Button/Tooltip/AuthorizeOpticalFlare=Vergrößert den Radius der Blendgranate von <c val="FFFF80">Politischen Beratern</c> um 0.5.
+Button/Tooltip/AuthorizeProjectedGravityShield=Ermöglicht <c val="FFFF80">Unterstützungsshuttles</c>, ein Psi-Unterdrückungsfeld zu erzeugen, das alle psionischen Fähigkeiten blockiert.
+Button/Tooltip/AuthorizePrototypePositronicWeaponry=Ermöglicht Ehrenwachen, Prototypraketen mit Positronensprengköpfen abzufeuern, die allen Bodeneinheiten im Zielgebiet schweren Schaden zufügen.
+Button/Tooltip/AuthorizeSalvoFiringPatterns=Neue Feuerprotokolle für den <c val="FFFF80">Leichten Raketenpanzer Typhoon</c> erhöhen den Flächenschaden an Gegnern auf 62.5% statt 50%.
+Button/Tooltip/AuthorizeStrikeGrenades=Verstärkt die Schlaggranaten des <c val="FFFF80">Politischen Beraters</c>, sodass sie die Angriffsgeschwindigkeit getroffener Einheiten um 9% verringern.
+Button/Tooltip/AuthorizeTandemReactiveArmor=Eine zweite Schicht Reaktivpanzerung stabilisiert den Turm des <c val="FFFF80">Kampfpanzers Napoleon</c> und ermöglicht ihm, während der Bewegung anzugreifen.
+Button/Tooltip/AuthorizeTowerMining=Verringert die Abklingzeit von <c val="FFFF80">Anreicherungsturm anfordern</c> um 50% und ermöglicht die Wahl des Abwurforts auf der gesamten Karte.
+Button/Tooltip/Beacon=Pionierfahrzeug des VED. Kann sich an einem gewählten Ort aufstellen, um ein Operationshauptquartier aus dem Orbit anzufordern.
+Button/Tooltip/BeaconUED=Pionierfahrzeug des VED. Kann sich an einem gewählten Ort aufstellen, um ein Operationshauptquartier aus dem Orbit anzufordern. Kann Gewässer auf einem Luftkissen überqueren.
+Button/Tooltip/BeathaniumInfusionField=Reichert die Stabillegierungspanzerung von Einheiten in der Nähe mit gereinigtem Beathanium an und regeneriert langsam ihre Trefferpunkte.
+Button/Tooltip/BurrowChargeGarmr=Gräbt sich ein und stürmt zum Zielpunkt. Beim Ausgraben werden alle Einheiten in der Nähe zurückgestoßen und erleiden 9 Schaden.
+Button/Tooltip/ButtonAuthorizeChargeNapoleon=Ermöglicht <c val="ffff8a">Napoleon</c>, Spezialgeschosse zu sammeln, solange er nicht angreift. Jedes Geschoss wird beim Feuern verbraucht und erhöht die Angriffsgeschwindigkeit um 50%. Maximal 3 Geschosse können gespeichert werden.
+Button/Tooltip/ButtonChargeNapoleon=Ermöglicht <c val="ffff8a">Napoleon</c>, Spezialgeschosse zu sammeln, solange er nicht angreift. Jedes Geschoss wird beim Feuern verbraucht und erhöht die Angriffsgeschwindigkeit um 50%. Maximal 3 Geschosse können gespeichert werden.
+Button/Tooltip/ButtonDetectorCrimsonYea=Erhöht die Sichtreichweite und deckt darin getarnte und eingegrabene Einheiten auf.
+Button/Tooltip/ButtonDrakkarFastMove=Der Transportpanzer Drakkar bewegt sich schneller, Einheiten im Innenraum können jedoch nicht angreifen.
+Button/Tooltip/ButtonDrakkarFireMode=Ermöglicht dem Transportpanzer Drakkar, während der Bewegung sowohl mit seiner montierten Kanone als auch aus dem Innenraum zu feuern.
+Button/Tooltip/ButtonHurrakanUED=Erhöht die Bewegungsgeschwindigkeit um 33%.
+Button/Tooltip/ButtonIonRecharging=Stellt bei verbündeten Einheiten zusätzlich 200% Trefferpunkte innerhalb einer Reichweite von 7 über 20 Sek. wieder her.
+Button/Tooltip/ButtonNapoleonDefense=Erzeugt eine selbstregenerierende Schutzbarriere mit 75 Schildpunkten für 14 Sek.
+Button/Tooltip/ButtonRadarCrimsonYea=Verfolgt gegnerische Bewegungen in einem Radius von 21, verhindert jedoch die eigene Bewegung. Deckt das Gelände nicht auf.<n/><n/><c val="f078ff">Verbraucht <d ref="-1 * (Behavior,AlgoritmRadarCrimsonEye,Modification.VitalRegenArray[2] + Unit,CrimsonEye,EnergyRegenRate)" precision="1"/> Energie pro Sekunde.</c>
+Button/Tooltip/ButtonStrikeFighterAirAttack=Kann nur Luftziele angreifen.
+Button/Tooltip/ButtonStrikeFighterGroundAttack=Kann nur Bodenziele angreifen.
+Button/Tooltip/ButtonStrikeFighterSpeed=Erhöht die Bewegungsgeschwindigkeit für 4 Sek. erheblich.
+Button/Tooltip/ButtonStrikeFighterSpeedUpgrade=Eine kleine Einspritzung aufbereiteten Plasmas erhöht die Geschwindigkeit des <c val="FFFF80">Angriffsjägers</c> für 4 Sek. erheblich.
+Button/Tooltip/ButtonTowerMiningOtkl=Stoppt die Beathaniumbestrahlung der Mineraliendrusen.
+Button/Tooltip/ButtonTowerMiningVkl=Setzt die Beathaniumbestrahlung der Mineraliendrusen fort.
+Button/Tooltip/ButtonUEDResearchLightArmory=Verbessert die <c val="ffff8a">Panzerung</c> aller biologischen Einheiten des VED.
+Button/Tooltip/ButtonUEDResearchLightArmory2=Verbessert die <c val="ffff8a">Panzerung</c> aller biologischen Einheiten des VED.
+Button/Tooltip/ButtonUEDResearchLightArmory3=Verbessert die <c val="ffff8a">Panzerung</c> aller biologischen Einheiten des VED.
+Button/Tooltip/ButtonUEDUpgadeStatDefense=Erhöht die Trefferpunkte der stationären Verteidigungsanlagen des VED:<n/><c val="FFFF80">Unterdrückungsturm</c>: +100 Trefferpunkte.<n/><c val="FFFF80">Schwerer Turm</c>: +125 Trefferpunkte.<n/><c val="FFFF80"val="FFFF80">Infusionsturm</c>: +125 Trefferpunkte.<n/><c val="FFFF80">Raketenturm</c>: +100 Trefferpunkte.
+Button/Tooltip/ButtonUEDUpgadeStrikeFighter=Ermöglicht dem <c val="FFFF80">Angriffsjäger</c>, zwischen Luft- und Bodenangriffsmodus zu wechseln.
+Button/Tooltip/ButtonUEDUpgradePenemundeRange=Erhöht den Lenkradius der Raketen des <c val="FFFF80">Mehrfachraketenwerfers Peenemünde</c> um das Purpurauge auf 13.
+Button/Tooltip/ButtonUpgadeStrikeFighterSpeed=Eine kleine Einspritzung aufbereiteten Plasmas erhöht die Geschwindigkeit des <c val="FFFF80">Angriffsjägers</c> für 4 Sek. erheblich.
+Button/Tooltip/ButtonUpgradeDrakkar=Der Umbau des Innenraums des <c val="#ColorAttackInfo">Transportpanzers Drakkar</c> ermöglicht es, aus dem Fahrzeug heraus zu kämpfen.
+Button/Tooltip/ButtonUpgradeNapoleonDefense=Ermöglicht dem <c val="FFFF80">Kampfpanzer Napoleon</c>, eine selbstregenerierende Schutzbarriere mit 75 Schildpunkten für 14 Sek. um sich zu erzeugen.
+Button/Tooltip/ButtonUpgradePhosphoricFire=<c val="FFFF80">Huracans</c> erhalten +3 Schaden.
+Button/Tooltip/ButtonUpgraideDrakkar=Der Umbau des Innenraums des <c val="#ColorAttackInfo">Transportpanzers Drakkar</c> erhöht die Bewegungsgeschwindigkeit um 15% und ermöglicht es, aus dem Fahrzeug heraus zu kämpfen.
+Button/Tooltip/ButtonUpgraideDrakkarUnit=Ermöglicht es, während der Bewegung aus dem Innenraum des Transportpanzers Drakkar zu feuern.
+Button/Tooltip/ButtonUpgraideHurrakan=Erhöht die Bewegungsgeschwindigkeit von <c val="FFFF80">Huracan</c> um 33%.
+Button/Tooltip/CancelUEDMorph=Bricht den Mutationsbefehl ab, wodurch die Struktur wieder in ihren ursprünglichen Zustand übergeht. 
+Button/Tooltip/CitadelAAT=Fortschrittliche Panzereinheit mit schwerer Verbundpanzerung, einer mächtigen Hauptkanone und einem Magnetwellenbeschleuniger für schnellere Angriffe.<n/><n/><c val="FFFF8A">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/CloakingDrone=Tarnt die gewählte Kampfeinheit, bis sie einer anderen Einheit Schaden zufügt, höchstens jedoch 121 Sek. lang. Die Bewegungsgeschwindigkeit wird erhöht.<n/><n/><c val="#ColorAttackInfo">Die Einheit greift nicht selbstständig an, bis sie einen Angriffsbefehl erhält.
+Button/Tooltip/CorruptionAbility2=Überzieht eine Zieleinheit mit Zerg-Schleim und erhöht somit <d time="30"/> lang den erlittenen Schaden um 20%.
+Button/Tooltip/CrimsonEye=Aufklärungsdrohne für geringe Flughöhen.<n/><n/><c val="FFE303">Verfügt über Detektion.</c>
+Button/Tooltip/CrimsonEyeRepair=Stellt eine verbündete Einheit wieder her.<n/><n/><c val="f078ff">Regeneriert <d ref="Effect,CrimsonEyeRepair,RechargeVitalRate"precision="1"/> Trefferpunkte pro Sekunde und verbraucht dabei <d ref="Effect,CrimsonEyeRepair,RechargeVitalRate*Effect,CrimsonEyeRepair,DrainVitalCostFactor-Unit,CrimsonEye,EnergyRegenRate"precision="1"/> Energie.</c><n/>
+Button/Tooltip/DeployPsionicSuppressionField=Alle im Zielgebiet von der Psi-Unterdrückung betroffenen Ziele verursachen nur 50% Fähigkeitsschaden für die nächsten 12 Sek.
+Button/Tooltip/DrakkaAPCrLoad=Lädt Einheiten in den Innenraum des Transportpanzers.
+Button/Tooltip/DrakkarAPC=Gepanzerter Infanterietransporter. Aus dem Innenraum können nur Bodenziele in einer maximalen Entfernung von 5 angegriffen werden. Wird der Drakkar zerstört, überleben die Insassen und verlassen das Fahrzeug unversehrt.<n/><n/><c val="FFFF8A">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/DrakkarUnloadAll=Lädt alle Einheiten aus.
+Button/Tooltip/DroneRepairModule=Ermöglicht dem <c val="FFFF80">Purpurauge</c>, mechanische Einheiten um 40% effizienter zu reparieren: mehr Trefferpunkte bei gleichem Energieverbrauch.
+Button/Tooltip/DropHeavyTower=Verteidigungsgebäude gegen Bodenziele, besonders wirksam gegen gepanzerte Gegner.<n/><n/><c val="#ColorAttackInfo">Kann Bodeneinheiten angreifen.</c><n/><c val="FFE303">Detektor</c>
+Button/Tooltip/DropInfusionTower=Unterstützungsgebäude. Regeneriert die Trefferpunkte aller verbündeten Einheiten in der Nähe.
+Button/Tooltip/DropMissileTower=Verteidigungsgebäude gegen Lufteinheiten.<n/><n/><c val="#ColorAttackInfo">Kann Lufteinheiten angreifen.</c><n/><c val="FFE303">Detektor</c>
+Button/Tooltip/EngineSurcharge=Erhöht die Bewegungsgeschwindigkeit.
+Button/Tooltip/EngineSurchargeProtocols=Erhöht die Bewegungsgeschwindigkeit des <c val="FFFF80">Purpurauges</c> um 20%.
+Button/Tooltip/EnrichmentField=Reichert die Stabillegierungspanzerung von Einheiten in der Nähe mit gereinigtem Beathanium an und regeneriert langsam ihre Trefferpunkte.
+Button/Tooltip/EnrichmentTower=Ermöglicht eine höhere Mineralienausbeute, wenn er neben Mineraliendrusen errichtet wird.
+Button/Tooltip/FieldBureau=Forschungsgebäude zur Unterstützung Politischer Berater.<n/><n/><c val="ffff8a">Schaltet frei:</c><n/>- Politischer Berater
+Button/Tooltip/Garmr=Genetisch erschaffene Monstrosität. Wirksam gegen leicht gepanzerte Ziele und kann durch Tunnel schnell große Entfernungen unter der Erde zurücklegen.<n/><n/><c val="ffff8a">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/GarmrDownUED=Genetisch erschaffene Monstrosität. Wirksam gegen leicht gepanzerte Ziele und kann durch Tunnel schnell große Entfernungen unter der Erde zurücklegen.<n/><n/><c val="ffff8a">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/HeavyTower=Verteidigungsgebäude gegen Bodenziele, besonders wirksam gegen gepanzerte Gegner.<n/><n/><c val="#ColorAttackInfo">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/HonorguardCruiser=Vielseitiges Geleitschiff.<n/><n/><c val="#ColorAttackInfo">Kann Boden- und Lufteinheiten angreifen.</c>
+Button/Tooltip/Huracan=Autonome Kampfdrohne. Besonders wirksam beim Sturm auf Befestigungen.<n/><n/><c val="ffff8a">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/IcarusCatalyst=<c val="ffff8a">Garmrs</c> erhalten eine Injektion des Ikarus-Wirkstoffs, die ihre Bewegungsgeschwindigkeit erhöht. Bei tödlichem Schaden explodieren sie und verursachen bis zu 15 Schaden in einem kleinen Umkreis. Für die folgenden 5 Sek. werden getroffene Ziele um 30% verlangsamt und erleiden weitere 15 Schaden. Bis zu 3-mal stapelbar.
+Button/Tooltip/InfusionTower=Unterstützungsgebäude. Regeneriert die Trefferpunkte aller verbündeten Einheiten in der Nähe.<n/><n/><c val="FFE303">Verfügt über Ortung.</c>
+Button/Tooltip/LazarsRegenHealfButton=Versprüht Gas mit Nanobots, das eine erneute Wiederbelebung ermöglicht und 30 Trefferpunkte über 10 Sek. wiederherstellt.
+Button/Tooltip/Lazarus=Sanitäter. Kann gefallene Infanteristen des VED wiederbeleben.<n/><n/><c val="ffff8a">Kann Boden- und Lufteinheiten angreifen.</c>
+Button/Tooltip/Marine=Allzweck-Infanterie.<n/><n/><c val="#ColorAttackInfo">Kann Boden- und Lufteinheiten angreifen.</c> 
+Button/Tooltip/Marine2=Hervorragend ausgebildete Infanterie des Direktorats.<n/><n/><c val="#ColorAttackInfo">Kann Boden- und Lufteinheiten angreifen.</c>
+Button/Tooltip/MilitaryResearchStation=Fortschrittliches Forschungsgebäude. Schaltet verschiedene Ausrüstungsgenehmigungen für Raumschiffe und Fahrzeuge frei.<n/><n/><c val="ffff8a">Schaltet frei:</c><n/>- Mehrfachraketenwerfer Peenemünde<n/>- Sturmpanzer Zitadelle
+Button/Tooltip/MissileTower=Verteidigungsgebäude gegen Lufteinheiten.<n/><n/><c val="FFE303">Detektor<n/><c val="#ColorAttackInfo">Kann Lufteinheiten angreifen.</c>
+Button/Tooltip/MorphtoObserverSiege2=Versetzt den Beobachter in den Überwachungsmodus. Sein Sichtradius erhöht sich um <d ref="(Unit,ObserverSiegeMode,Sight/Unit,Observer,Sight-1)*100"/>%, er kann sich jedoch nicht mehr bewegen.
+Button/Tooltip/MunitionsFactory=Unterstützungsgebäude für Fahrzeuge. Bietet Ausrüstungsgenehmigungen für grundlegende Fahrzeuge.<n/><n/><c val="ffff8a">Schaltet frei:</c><n/>- Purpurauge<n/>- Kampfpanzer Napoleon<n/>- Leichter Raketenpanzer Typhoon
+Button/Tooltip/MutatorReanimate=Setzt einen Nanoschwarm im Organismus der Zieleinheit frei und belebt sie mit vollen Trefferpunkten, jedoch ohne Energie wieder. Kann nur auf kampfunfähige VED-Infanterie angewandt werden. Jede Einheit kann höchstens 1-mal innerhalb von 21 Sek. wiederbelebt werden. <n\> <c val="80FFFF">Wiederbelebungskosten: <n/> Stoßtruppler:  15 <n/> Taranis: 25 <n/> Lazarus: 25 <n/> Politischer Berater: 75</c><n/>
+Button/Tooltip/Napoleon=Vielseitiger Kampfpanzer, wirksam gegen gepanzerte Ziele.<n/><n/><c val="FFFF8A">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/OnwardComrades=Spornt Einheiten in der Nähe zum Kampf an und erhöht ihre Bewegungsgeschwindigkeit vorübergehend um 40%.
+Button/Tooltip/OperationHeadquarters=Hauptgebäude. Nimmt abgebaute Ressourcen entgegen. Kann alle VED-Gebäude außer zusätzlichen Operationshauptquartieren aufstellen.<n/><n/><c val="ffff8a">Schaltet frei:</c><n/>- Bergungsarbeiter<n/>- Signalgeber
+Button/Tooltip/OpticalFlare=Feuert eine starke Blendgranate ab. Alle Gegner im Wirkungsbereich werden für 8.5 Sek. geblendet und verlieren Tarnung und Detektion. Deckt das Gelände auf.
+Button/Tooltip/PeenemundeMRLS=Langstreckenartillerie. Feuert Raketen ab, die im Zielgebiet verheerenden Schaden verursachen.<n/><n/><c val="#ColorAttackInfo">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/PermanentlyCloakedCrimsonEye=Der Beobachter ist dauerhaft getarnt. 
+Button/Tooltip/PhosphoricFire=Erhöht den Waffenschaden von Huracan um 3.
+Button/Tooltip/PoliticalAdvisor=Meisterin der ideologischen Kriegsführung. Spornt Truppen in ihrer Nähe zu größerem Kampfeinsatz an. Kann Schlag- und Blendgranaten werfen.<n/><n/><c val="ffff8a">Kann Boden- und Lufteinheiten angreifen.</c><n/><c val="FFE303">
+Button/Tooltip/PrecisionStrike=Feuert einen Marschflugkörper ins Zielgebiet und verursacht <d ref="Effect,PeenemundeMRLS_Damage,Amount"/> Schaden. Verlangsamt Gegner um 25% + verursacht zunehmenden Schaden, bis sie die Flammen verlassen, bis zu 100 pro Sekunde. Eine Rakete kann insgesamt bis zu 100 Schaden verursachen. Hält 6 Sek. an.<n/><n/>Verwendet das Purpurauge, um die Reichweite zu erhöhen.
+Button/Tooltip/PrecisionStrikeDescription=Feuert einen Marschflugkörper auf die letzte Position des Ziels und setzt das Gebiet in Brand. Verursacht beim Einschlag <d ref="Effect,PeenemundeMRLS_Damage,Amount"/> Schaden. Das Feuer verursacht <d ref="5*Effect,PenemundeDamageDiscreteMinimum,Amount"/> Schaden pro Sekunde und hält 4 Sek. an.
+Button/Tooltip/ProjectedGravitySheild=Erzeugt eine Barriere mit 150 Schildpunkten und verbirgt für 14 Sek. die Attribute der Einheit: leicht, gepanzert und massiv.
+Button/Tooltip/RallyUED=Schickt erstellte Einheiten zum festgelegten Punkt. Arbeiter, die zu Ressourcen geschickt werden, beginnen automatisch mit dem Abbau. 
+Button/Tooltip/RapidRegeneration2=Reichert die Stabillegierungspanzerung von Einheiten in der Nähe mit gereinigtem Beathanium an und regeneriert langsam ihre Trefferpunkte.
+Button/Tooltip/RequestInfantry=
+Button/Tooltip/RequestStarships=
+Button/Tooltip/RequestVehicles=
+Button/Tooltip/ResourceDoublingField=Reichert die Stabillegierungspanzerung von Einheiten in der Nähe mit gereinigtem Beathanium an und regeneriert langsam ihre Trefferpunkte.
+Button/Tooltip/ResourceDoublingFieldBuild=Fortschrittliche Panzereinheit mit schwerer Verbundpanzerung, einer mächtigen Hauptkanone und weitreichenden Panzerabwehrlenkraketen.<n/><n/><c val="FFFF8A">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/Salvager=Grundlegende Einheit zum Ressourcenabbau für die Armee des Direktorats.<n/><n/><c val="ffff8a">Kann Bodeneinheiten angreifen.</c><n/>Kann Gewässer überqueren.
+Button/Tooltip/SatelliteTargeting=Ein Orbitalsatellit übernimmt die Zielerfassung dieser Einheit und ermöglicht deutlich größere Reichweiten. Die Raketen steuern jedoch feste Koordinaten an und verfolgen keine Gegner, die sich aus dem Wirkungsbereich bewegen.
+Button/Tooltip/SiegeTank=Schwerer Panzer. Kann in den Belagerungsmodus wechseln, um zu einem Artilleriegeschütz zu werden.<n/><n/><c val="FFFF8A">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/SongoftheDead=Feuert eine Panzerabwehrlenkrakete auf das Ziel ab und verursacht <d ref="Effect,YamatoU3,Amount"/> Schaden.
+Button/Tooltip/SpareRifleBatteries=Schaltet für <c val="ffff8a">Stoßtruppler</c> ein zusätzliches Angriffsmuster frei, das ihre Kampfreichweite erhöht.
+Button/Tooltip/StarWind=Grundlegende Einheit zum Ressourcenabbau für die Armee des Direktorats.<n/><n/><c val="ffff8a">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/StarshipMaintenancePlant=Unterstützungsgebäude für Raumschiffe. Bietet Ausrüstungsgenehmigungen für grundlegende Schiffe.<n/><n/><c val="ffff8a">Schaltet frei:</c><n/>- Purpurauge<n/>- Angriffsjäger<n/>- Walküre<n/>- Transportshuttle<n/>- Unterstützungsshuttle
+Button/Tooltip/StrikeGrenade=Wirft eine Granate, die beim Aufprall explodiert. Verursacht <d ref="Effect,BonesTossGrenadeDamage,Amount"/> Schaden und verringert die Angriffsgeschwindigkeit um <d ref="-Behavior,AlgoritmStrikeGrenadeAlone,Modification.AttackSpeedMultiplier+1*100"/>% für <d ref="(Behavior,AlgoritmStrikeGrenadeAlone,Duration)"/> Sek.
+Button/Tooltip/Strikefighter=Gepanzerter Mehrzweckjäger.<n/><n/><c val="#ColorAttackInfo">Kann Boden- und Lufteinheiten angreifen.</c>
+Button/Tooltip/SupplyDepot2=Stellt Logistik bereit.<n/>Logistikkapazität ermöglicht die Produktion weiterer Einheiten.<n/>Zusätzlich regenerieren alle Einheiten und Gebäude in der Nähe eines Arsenals langsam Trefferpunkte.
+Button/Tooltip/SupportShuttle=Kampfunterstützungsschiff. Setzt eine Tarndrohne ein, die eine Zieleinheit vorübergehend tarnt, und erzeugt ein Psi-Unterdrückungsfeld, das den Einsatz sämtlicher Fähigkeiten im Gebiet verhindert.<n/><n/><c val="FFE303">Detektor</c>
+Button/Tooltip/SuppressionTower=Verteidigungsgebäude gegen Bodenziele, besonders wirksam gegen leicht gepanzerte Gegner.<n/><n/><c val="#ColorAttackInfo">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/TachyonRelay=Kommunikationsanlage mit großer Reichweite. Bietet Ausrüstungsgenehmigungen für die Flotte des Direktorats.<n/><n/><c val="ffff8a">Schaltet frei:</c><n/>- Ehrenwache
+Button/Tooltip/TacticsAcademy=Unterstützungsgebäude für Infanterie. Bietet Ausrüstungsgenehmigungen und schaltet Forschungsprojekte zur Verbesserung aller Infanterieeinheiten frei.<n/><n/><c val="ffff8a">Schaltet frei:</c><n/>- Taranis-Einheiten<n/>- Lazarus-Einheiten<n/>- Transportpanzer Drakkar<n/>- Luftabwehrfahrzeug Spartan<n/>- Verteidigungstürme
+Button/Tooltip/Taranis=Schwer bewaffnete Infanterie, wirksam gegen eng beieinanderstehende Ziele.<n/><n/><c val="ffff8a">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/TeleportationNode=Universelles Produktionsgebäude der Armee des Direktorats. Kann sämtliche Kampfeinheiten bereitstellen.<n/><n/><c val="ffff8a">Schaltet frei:</c><n/>- Garmr<n/>- Stoßtruppler<n/>
+Button/Tooltip/TransportShuttle=Großes Transportschiff für umfangreiche Infanterietrupps und gepanzerte Fahrzeuge.
+Button/Tooltip/TransportShuttleLoad=Lädt Einheiten in den Laderaum des Shuttles.
+Button/Tooltip/TransportShuttleUnloadAll=Lädt alle Einheiten aus.
+Button/Tooltip/Typhoon=Artilleriefahrzeug. Unterstützt die Offensive mit verheerenden Raketensalven.<n/><n/><c val="#ColorAttackInfo">Kann Bodeneinheiten angreifen.</c>
+Button/Tooltip/UEDAuthorizeMagneticStablizer=Die magnetische Kraft eines schwarzen Lochs erhöht die Bewegungsgeschwindigkeit des <c val="FFFF80">Kampfpanzers Napoleon</c> um 10% und stabilisiert den Turm, sodass er während der Bewegung feuern kann.
+Button/Tooltip/UEDBuildAdvanced=Fordert fortschrittliche Gebäude von der Flotte im Orbit an.
+Button/Tooltip/UEDBuildEazy=Fordert grundlegende Gebäude von der Flotte im Orbit an.
+Button/Tooltip/UEDButtonAcelerationMorphNode=Verbessert den Teleportationsknoten und beschleunigt die Truppenanforderung um 40%. Erhöht außerdem die Trefferpunkte des Gebäudes um 100 und gewährt +1 Panzerung.
+Button/Tooltip/UEDButtonAmmunitionDepot=Ermöglicht die Lagerung von Munition für Angriffsjäger und ihre Ausgabe nach Bedarf.
+Button/Tooltip/UEDButtonBallisticRange=Mithilfe des Purpurauges können ballistische Raketen über Entfernungen von 13 bis 25 gelenkt werden. Die Zielerfassung dauert 2 Sek.
+Button/Tooltip/UEDButtonCitadelAbility=Das Gerät erzeugt vorübergehend starke Magnetfelder, die den Panzer unbeweglich machen, aber seine Feuerrate um 200% und seine Reichweite um 3 erhöhen. Hinter dem Hauptziel entsteht ein Schroteffekt, der 6 Flächenschaden verursacht und Panzerung ignoriert.
+Button/Tooltip/UEDButtonCitadelUpgrade=Aktiviert den Wellenbeschleuniger mit einem kurzen Ladezyklus und macht den <c val="FFFF80">Sturmpanzer Zitadelle</c> vorübergehend unbeweglich. Nach dem Aufladen feuert die Hauptkanone 3.0-mal so schnell, ihre Reichweite steigt um 3 und ihre Geschosse durchschlagen das Hauptziel, um Gegnern dahinter 6 zusätzlichen Waffenschaden zuzufügen. Der zusätzliche Flächenschaden ignoriert Panzerung.
+Button/Tooltip/UEDButtonCrimsonEyePenemunde=Hilft, die Raketen des <c val="#ColorAttackInfo">Mehrfachraketenwerfers Peenemünde</c> aus enormer Entfernung auf Ziele in einem Radius von 13 um sich zu lenken.
+Button/Tooltip/UEDButtonGoliath=Vielseitiger Kampfroboter, wirksam gegen Luftziele.<n/><n/><c val="FFFF8A">Kann Boden- und Lufteinheiten angreifen.</c>
+Button/Tooltip/UEDButtonGoliathPassive=Erhöht die Angriffsreichweite gegen Luftziele um 3.
+Button/Tooltip/UEDButtonHonograundAbility=Feuert 11 Raketen auf eine von der Hauptwaffe „Tachyonenlaserkanonen“ markierte Einheit innerhalb einer Reichweite von 4.5. Ist kein Ziel markiert, werden 11 Raketen auf die nächste gegnerische Einheit abgefeuert. Jede Rakete verursacht 1 Fähigkeitsschaden mit 1 Bonusschaden gegen gepanzerte Ziele an allen Gegnern um die Zieleinheit. Der Fähigkeitsschaden ignoriert Panzerung. <n/>
+Button/Tooltip/UEDButtonLazarusbattery=Gewährt +75 Anfangsenergie und +50 Maximalenergie.
+Button/Tooltip/UEDButtonPenemundeCanAttack=Erlaubt das Feuern im normalen Modus.
+Button/Tooltip/UEDButtonSpartan=Vielseitiger Kampfroboter, wirksam gegen Luftziele.<n/><n/><c val="FFFF8A">Kann Boden- und Lufteinheiten angreifen.</c>
+Button/Tooltip/UEDButtonStopAttackPenemunde=Befiehlt den ausgewählten Einheiten, ausschließlich unterschiedliche Ziele anzugreifen.
+Button/Tooltip/UEDButtonUpgraideGoliath=Erhöht die Reichweite der Hallo-Raketen des <c val="FFFF80">Luftabwehrfahrzeugs Spartan</c> um 3.
+Button/Tooltip/UEDButtonUpgraideLazarusbattery=Gewährt <c val="FFFF80">Lazarus</c> +25 Anfangsenergie und +50 Maximalenergie. Verringert außerdem die Abklingzeit des <c val="FFFF80">Lazarus-Apparats</c> von 6 auf 4 Sek.
+Button/Tooltip/UEDNapoleonMBTPassiveMagneticStablizer=Erhöht die Bewegungsgeschwindigkeit des Kampfpanzers Napoleon um 10% und ermöglicht ihm zugleich, während der Bewegung zu feuern.
+Button/Tooltip/UEDRadiationofBeatania=Beathanium kann sich in das Kristallgitter einer Mineraliendruse einlagern und dadurch die Ressourcenausbeute um 1 erhöhen.
+Button/Tooltip/UEDSalvoFiringPatterns=Der Flächenschaden an gegnerischen Truppen ist auf 62.5% statt 50% erhöht.
+Button/Tooltip/UEDUnitGoliath=Vielseitiger Kampfroboter, wirksam gegen Luftziele.<n/><n/><c val="FFFF8A">Kann Boden- und Lufteinheiten angreifen.</c>
+Button/Tooltip/UEDUnitSpartan=Vielseitiger Kampfroboter, wirksam gegen Luftziele.<n/><n/><c val="FFFF8A">Kann Boden- und Lufteinheiten angreifen.</c>
+Button/Tooltip/UEDVehicalsLevel1=Erhöht den <c val="ffff8a">Waffenschaden</c> aller Fahrzeuge und Raumschiffe des Direktorats.
+Button/Tooltip/UEDVehicalsLevel2=Erhöht den <c val="ffff8a">Waffenschaden</c> aller Fahrzeuge und Raumschiffe des Direktorats.
+Button/Tooltip/UEDVehicalsLevel3=Erhöht den <c val="ffff8a">Waffenschaden</c> aller Fahrzeuge und Raumschiffe des Direktorats.
+Button/Tooltip/UEDWeaponsLevel1=Erhöht den <c val="ffff8a">Waffenschaden</c> aller Infanterieeinheiten des Direktorats.
+Button/Tooltip/UEDWeaponsLevel2=Erhöht den <c val="ffff8a">Waffenschaden</c> aller Infanterieeinheiten des Direktorats.
+Button/Tooltip/UEDWeaponsLevel3=Erhöht den <c val="ffff8a">Waffenschaden</c> aller Infanterieeinheiten des Direktorats.
+Button/Tooltip/UnknownButton=Verbessert die <c val="ffff8a">Panzerung</c> mechanischer Einheiten des VED.
+Button/Tooltip/UnknownButton2=Verbessert die <c val="ffff8a">Panzerung</c> mechanischer Einheiten des VED.
+Button/Tooltip/UnknownButton22=Verbessert die <c val="ffff8a">Panzerung</c> mechanischer Einheiten des VED.
+Button/Tooltip/UnknownButton3=Bestrahlt und enthüllt alle Einheiten im Zielgebiet mit einem Beathanium-Magnetfeld.<n/>Die Einheiten <c val="FFFF00">verlieren dabei für 10 Sek. ihre Tarnung.
+Button/Tooltip/UpgradeCrimsonEyeEnergy=Erhöht die Energieregeneration des <c val="FFFF80">Purpurauges</c> um 100%.
+Button/Tooltip/VespenePurificationPlant=Wird auf einem Vespingeysir abgesetzt und ermöglicht den Abbau von Vespingas.
+Cloaking Drone Target Cooldown=Eine Einheit, die vor weniger als 30 Sek. eine Tarndrohne erhalten hat, kann nicht als Ziel gewählt werden.
+Commander/Name/UED=VED
+ConsoleSkin/Description/ConsoleUED=Die beste Erfindung der klügsten Köpfe des VED. Hier ist alles perfekt.
+ConsoleSkin/Name/ConsoleUED=ConsoleUED
+DocInfo/DescLong=Fügt die Fraktion VED zu den All Races-Mods hinzu <n/>Entwickler: UEDCommander,Dagahan,Visceroid,TomSawyer,Romanesko,SpektoR,nazzzar502<n/>
+DocInfo/Name=[AR2] VED
+DocInfo/PatchNote001=Transportpanzer Drakkar: Geschwindigkeit 3.1992 -> 3.5
+DocInfo/PatchNote002=Transportpanzer Drakkar: Kosten 100/50 -> 150/0
+DocInfo/PatchNote003=Transportpanzer Drakkar: Transportkapazität 8 -> 4
+DocInfo/PatchNote004=Transportpanzer Drakkar: maximale Frachtgröße 2 -> 1
+DocInfo/PatchNote005=Anreicherungsfeld: zusätzliche Mineralien pro Zyklus 2 -> 1
+DocInfo/PatchNote006=Mehrfachraketenwerfer Peenemünde: Reichweite 39 -> 22
+DocInfo/PatchNote007=Mehrfachraketenwerfer Peenemünde: Vorbereitungszeit 0 -> 1.5 Sek.
+DocInfo/PatchNote008=Mehrfachraketenwerfer Peenemünde: +Attribut „massiv“
+DocInfo/PatchNote009=Typhoon: Flächenschadensanteil 0.5 -> 0.33
+DocInfo/PatchNote010=Unterstützungsshuttle: Dauer des Psi-Unterdrückungsfelds 10 Sek. -> 15 Sek.
+DocInfo/PatchNote011=Unterstützungsshuttle: Tarndrohne 25->50
+DocInfo/PatchNote012=Transportshuttle: Trefferpunkte 165 -> 175
+DocInfo/PatchNote013=Schild des Unterstützungsshuttles und Nachladen von SongOfWar korrigiert
+DocInfo/Website=https://discord.gg/2RbcjRkddw
+Effect/Name/157mmGaussCannon=157-mm-Gaußkanone (Schaden)
+Effect/Name/90mmCannons22=Arclite-Kanone (Schaden)
+Effect/Name/90mmCannons23=Arclite-Kanone (Schaden)
+Effect/Name/90mmCannonsDummy2=90-mm-Kanonen — Hilfsobjekt
+Effect/Name/90mmCannonsDummy22=90-mm-Kanonen — Hilfsobjekt
+Effect/Name/ALLRACE2TomSawyerabEMPApplyDecloakBehavior=EMP
+Effect/Name/ATALaserBatteryLM2=LL-Laserbatterie
+Effect/Name/ATALaserBatteryU2=LL-Laserbatterie
+Effect/Name/ATSLaserBatteryLM2=LB-Laserbatterie
+Effect/Name/ATSLaserBatteryLM3=LB-Laserbatterie
+Effect/Name/ATSLaserBatteryU2=LB-Laserbatterie
+Effect/Name/ATSLaserBatteryU3=LB-Laserbatterie
+Effect/Name/AcidSalivaLM2=Nadelstacheln (Geschoss)
+Effect/Name/AcidSalivaU2=Nadelstacheln
+Effect/Name/ApplyAlgoritmHonograundMarker=Markierung
+Effect/Name/ApplyIncapBehavior=Anwenden — Kampfunfähigkeit — Verhalten
+Effect/Name/ApplyIncapStandUpTimer=Anwenden — Kampfunfähigkeit — Timer zum Aufstehen
+Effect/Name/ArsenalHealAB=ArsenalHealAB
+Effect/Name/ArsenalSearch=ArsenalSearch
+Effect/Name/BacklashRockets2=Backlash-Raketen
+Effect/Name/BacklashRockets23=Backlash-Raketen
+Effect/Name/BacklashRocketsLM2=Backlash-Raketen
+Effect/Name/BacklashRocketsU2=Backlash-Raketen
+Effect/Name/BattlecruiserDamageSet2=BattlecruiserDamageSet
+Effect/Name/BattlecruiserDamageSwitch2=BattlecruiserDamageSwitch
+Effect/Name/BattlecruiserTransientTrackerAB2=BattlecruiserTransientTrackerAB
+Effect/Name/BonesTossGrenadeDamage=Granate werfen (Schaden)
+Effect/Name/BonesTossGrenadeDelay=Granate werfen (Verzögerung)
+Effect/Name/BonesTossGrenadeLaunchMissile=Granate werfen (Geschoss abfeuern)
+Effect/Name/BurndownDamage2=Brandschaden
+Effect/Name/BurrowChargeCasterApplyBehaviorRevD2=Unterirdischer Ansturm — Anwender — Anwenden — Verhalten — Rev — D
+Effect/Name/BurrowChargeCreatePHLM2=Unterirdischer Ansturm — Erstellen 
+Effect/Name/BurrowChargeCreatePHSet2=Unterirdischer Ansturm — Erstellen — PH — Effektgruppe
+Effect/Name/BurrowChargeCreatePersistentRevD2=Unterirdischer Ansturm — Erstellen — Anhaltender Effekt — Rev — D
+Effect/Name/BurrowChargeImpactAB2=Unterirdischer Ansturm — Einschlag 
+Effect/Name/BurrowChargeImpactLandSet2=Unterirdischer Ansturm — Einschlag — Landen — Effektgruppe
+Effect/Name/BurrowChargeImpactSetRevD2=Unterirdischer Ansturm — Einschlag — Effektgruppe — Rev — D
+Effect/Name/BurrowChargeInitialRevD2=Unterirdischer Ansturm — Anfang — Rev — D
+Effect/Name/BurrowChargeIssueOrderRevD2=Unterirdischer Ansturm — Erteilen — Befehl — Rev — D
+Effect/Name/BurrowChargeMPForcePersistent2=Unterirdischer Ansturm — MP — Kraft — Anhaltender Effekt
+Effect/Name/BurrowChargeMPKnockbackAB2=Unterirdischer Ansturm — MP — Rückstoß 
+Effect/Name/BurrowChargeMPKnockbackRB2=Unterirdischer Ansturm — MP — Rückstoß 
+Effect/Name/BurrowChargeMPTargetDamage2=Unterirdischer Ansturm — MP — Ziel — Schaden
+Effect/Name/BurrowChargeMPTargetSet2=Unterirdischer Ansturm — MP — Ziel — Effektgruppe
+Effect/Name/BurrowChargeRemoveCasterBehaviorRevD2=Unterirdischer Ansturm — Entfernen — Anwender — Verhalten — Rev — D
+Effect/Name/BurrowChargeTargetSearchRevD2=Unterirdischer Ansturm — Ziel — Suche — Rev — D
+Effect/Name/C10CanisterRifle2=C-10 — Kanistergewehr
+Effect/Name/C10CanisterRifle3=C-10 — Kanistergewehr
+Effect/Name/CalldownBeaconBehaviourApplication=CalldownBeaconBehaviourApplication
+Effect/Name/Coaxial145mmMachineGun=Koaxiales 14.5-mm-Maschinengewehr
+Effect/Name/Corruption2=Korrumpierung
+Effect/Name/CorruptionApplyBehavior2=Korrumpierung
+Effect/Name/CorruptionLaunchMissile2=Korrumpierung
+Effect/Name/CrimsonEyeRepair=Reparatur
+Effect/Name/CrimsonEyeStarWind=Purpurauge — Sternenwind
+Effect/Name/DesolatorMissileTankRockets2=DesolatorMissileTank — Rakete
+Effect/Name/DisguiseAsStrikeTrooper=Verkleidung: Stoßtruppler
+Effect/Name/DisguiseAsStrikeTrooperCU=DisguiseAsStrikeTrooperCU
+Effect/Name/DisguiseAsStrikeTrooperIssueOrder=Verkleidung: Stoßtruppler — Erteilen — Befehl
+Effect/Name/DisguiseAsZerglingWithWingsCUED=DisguiseAsZerglingWithWingsST
+Effect/Name/EMPApplyDecloakBehavior22=EMP
+Effect/Name/EMPLaunchMissile2=EMP
+Effect/Name/EMPLaunchMissile22=EMP
+Effect/Name/EMPSearch2=EMP
+Effect/Name/EMPSearch22=EMP
+Effect/Name/EMPSet2=EMP
+Effect/Name/EMPSet22=EMP
+Effect/Name/FlameThrowerApplyDoTBehavior=Flammenwerfer (Anwenden — DoT — Verhalten)
+Effect/Name/FlameThrowerApplyDoTBehavior2=Flammenwerfer (Anwenden — DoT — Verhalten)
+Effect/Name/FlameThrowerDamageSet=Flammenwerfer (Schaden — Effektgruppe)
+Effect/Name/FlameThrowerDamageSet2=Flammenwerfer (Schaden — Effektgruppe)
+Effect/Name/FlameThrowerViralPlasmaDoTDamage=Flammenwerfer (Virales Plasma — DoT — Schaden)
+Effect/Name/GravitonBeamUnburrow2=Antigravitation
+Effect/Name/GravitonBeamUnburrowCancel2=Antigravitation
+Effect/Name/GravitonBeamUnburrowTake22=GravitonBeamUnburrowTake2
+Effect/Name/HighPoweredShot=Hochleistungsschuss
+Effect/Name/HighPoweredShotLM=Hochleistungsschuss — LM
+Effect/Name/HonorguardLazer=Ehrenwache — Laser
+Effect/Name/HonorguardLazerLM=Ehrenwache — Laser — LM
+Effect/Name/HurakanAttack2Set=HurakanAttack2Set
+Effect/Name/HurakanAttackSet=HurakanAttackSet
+Effect/Name/HyperjumpCreatePrecursor2=Hypersprung — Erstellen — Vorläufer
+Effect/Name/HyperjumpInitialCP2=Hypersprung — Anfang — CP
+Effect/Name/HyperjumpInitialDelaySuppressWeaponAB2=HyperjumpInitialDelaySuppressWeaponAB
+Effect/Name/HyperjumpInitialDelaySuppressWeaponRB2=HyperjumpInitialDelaySuppressWeaponRB
+Effect/Name/HyperjumpTeleport2=Hypersprung — Teleportieren
+Effect/Name/HyperjumpTeleportAB2=Hypersprung — Teleportieren — AB
+Effect/Name/HyperjumpTeleportInAB2=Hypersprung — Teleportieren — Eingang — AB
+Effect/Name/HyperjumpTeleportOutAB2=Hypersprung — Teleportieren — Ausgang — AB
+Effect/Name/HyperjumpTeleportSet2=Hypersprung — Teleportieren — Effektgruppe
+Effect/Name/IncapDeath=Kampfunfähigkeit — Tod
+Effect/Name/InfernalFlameThrower2=Flammenwerfer "Inferno"
+Effect/Name/InfernalFlameThrowerCP2=Flammenwerfer "Inferno"
+Effect/Name/InfernalFlameThrowerE2=Flammenwerfer "Inferno"
+Effect/Name/InstantMorphUnburrowAB2=Sofort — Umwandeln — Ausgraben 
+Effect/Name/InstantMorphUnburrowABNoChecks2=Sofort — Umwandeln — Ausgraben — AB — Ohne Prüfungen
+Effect/Name/InstantUnburrow2=Sofort — Ausgraben
+Effect/Name/InterceptorBeamDamage2=Impuls — Kanone (Schaden)
+Effect/Name/InterceptorBeamPersistent2=Interceptor-Strahl
+Effect/Name/KillRemove2=Töten — Entfernen
+Effect/Name/LanzerTorpedoes2=HALO-Raketen (Anhaltender Effekt)
+Effect/Name/LanzerTorpedoesDamage2=HALO-Raketen (Schaden)
+Effect/Name/LanzerTorpedoesLM2=HALO-Raketen (Geschoss abfeuern)
+Effect/Name/LazarusReanimate=LazarusReanimate
+Effect/Name/LiberatorDamageMissileLM3=Falke — Schaden — Geschoss — LM
+Effect/Name/LiberatorMissileBurstPersistent3=Falke — Geschoss — Salve — Anhaltender Effekt
+Effect/Name/LiberatorMissileDamage3=Falke — Geschoss — Schaden
+Effect/Name/LongboltMissile2=Kapillar-Rakete
+Effect/Name/LongboltMissileLM2=Kapillar-Rakete
+Effect/Name/LongboltMissileU2=Kapillar-Rakete
+Effect/Name/MakePrecursorYoink2=Erstellen — Vorläufer — Verschleppen
+Effect/Name/MedivacSpeedBoost2=Medivac — Geschwindigkeit — Verstärkung
+Effect/Name/OnwardComradesSearch=Vorwärts, Genossen! — Suche
+Effect/Name/Onwards=Vorwärts (Anwenden — Stärkung)
+Effect/Name/OracleWeaponCreatePersistent2=Orakel — Waffe — Erstellen — Anhaltender Effekt
+Effect/Name/PeenemundeMRLS=Mehrfachraketenwerfer Peenemünde
+Effect/Name/PeenemundeMRLSLM=Mehrfachraketenwerfer Peenemünde — LM
+Effect/Name/PeenemundeMRLS_Damage=Hauptschaden
+Effect/Name/PhaserArray=Phaserphalanx
+Effect/Name/PsiDecimatorDamage=ArsenalDamage
+Effect/Name/RemoveCoreRecallingBehaviorVikingAir2=Entfernen — Kern — Rückruf — Verhalten — Viking — Luft
+Effect/Name/RemoveCoreRecallingBehaviorVikingGround2=Entfernen — Kern — Rückruf — Verhalten — Viking — Boden
+Effect/Name/RemoveRecallingBehaviorVikingAir2=Entfernen — Rückruf — Verhalten — Viking — Luft
+Effect/Name/RemoveRecallingBehaviorVikingGround2=Entfernen — Rückruf — Verhalten — Viking — Boden
+Effect/Name/SprayUED=SprayUED
+Effect/Name/Stimpack2=Stimpack (Anwenden — Stärkung)
+Effect/Name/StrengtheningShield=Schildverstärkung
+Effect/Name/StrengtheningShieldAB=Schildverstärkung — AB
+Effect/Name/StrikeTrooperRifle=C-141-AC-Sturmgewehr — Gewehr
+Effect/Name/SuicideRemove2=Selbstzerstörung — Entfernen
+Effect/Name/SuicideRemove3=Selbstzerstörung — Entfernen
+Effect/Name/SuicideRemove4=Selbstzerstörung — Entfernen
+Effect/Name/SupplyDropApplyBehavior2TomSawyer=Versorgung — Abwurf (Verhalten anwenden)
+Effect/Name/SupplyDropApplyTempBehavior2TomSawyer=Versorgung — Abwurf (Anwenden — Temporär — Verhalten)
+Effect/Name/SwarmHostMPUnburrow2=Schwarmwirt — MP — Ausgraben
+Effect/Name/TaranisCP=TaranisCP
+Effect/Name/TaranisDamage=TaranisDamage
+Effect/Name/TaranisLM=TaranisLM
+Effect/Name/TaranisScreecherMissilesCarpetBombDamage=TaranisScreecherMissilesCarpetBombDamage
+Effect/Name/TaranisScreecherMissilesCarpetBombSearchArea=TaranisScreecherMissilesCarpetBombSearchArea
+Effect/Name/TaranisScreecherMissilesCreateCarpetBombPersistent=TaranisScreecherMissilesCreateCarpetBombPersistent
+Effect/Name/TaranisScreecherMissilesSet=TaranisScreecherMissilesSet
+Effect/Name/TransfusionImpactSet2=Transfusion — Einschlag — Effektgruppe
+Effect/Name/TwinGatlingCannons2=Zwillings-Gatlingkanone (Schaden)
+Effect/Name/Type769BattleRifleMultishot=Type-769-Kampfgewehr — Mehrfachschuss
+Effect/Name/TyphoonDamage=Typhoon — Schaden
+Effect/Name/TyphoonDamageSet=Typhoon — Schaden — Effektgruppe
+Effect/Name/TyphoonLM=Typhoon — LM
+Effect/Name/TyphoonRockets=Typhoon — Rakete
+Effect/Name/UEDApplyAlgoritmMarkerStructure=Gebäudemarkierung
+Effect/Name/UEDCloakingDroneTimeCheckerSet=VED — Tarndrohne — Zeitprüfung — Effektgruppe
+Effect/Name/UEDCloakingDroneTimerTrackerAB=VED — Tarndrohne — Timer — Verfolgung — AB
+Effect/Name/UEDEffectTransportShuttleOrderOut=Shuttle-Entladen befehlen
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOut=Aus dem Shuttle entladen
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOutFirst=Zwischenschritt beim Shuttle-Entladen
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOutStructure=Gebäude aus dem Shuttle entladen
+Effect/Name/UEDFire=Flammenwerfer (Anhaltender Effekt)
+Effect/Name/UEDFireE=Flammenwerfer (Aufzählung — Bereich)
+Effect/Name/UEDFireUFull=Flammenwerfer (Schaden)
+Effect/Name/UEDFireUFull2=Flammenwerfer (Schaden)
+Effect/Name/UEDHoldFire=VED: Feuer einstellen
+Effect/Name/UEDHoldFireB2=VED: Feuer einstellen — B
+Effect/Name/UEDLazarusResurrectLazarusEnergyCost=VED - Lazarus - Wiederbeleben - Lazarus - Energie - Kosten
+Effect/Name/UEDLazarusResurrectLazarusSet=Lazarus — Wiederbeleben — Lazarus — Effektgruppe
+Effect/Name/UEDLazarusResurrectPoliticalAdvisorEnergyCost=VED - Lazarus - Wiederbeleben - PoliticalAdvisor - Energie - Kosten
+Effect/Name/UEDLazarusResurrectPoliticalAdvisorSet=Lazarus — Wiederbeleben — Politischer Berater — Effektgruppe
+Effect/Name/UEDLazarusResurrectStrikeTrooperEnergyCost=VED - Lazarus - Wiederbeleben - StrikeTrooper - Energie - Kosten
+Effect/Name/UEDLazarusResurrectStrikeTrooperSet=Lazarus — Wiederbeleben — Schlag — Stoßtruppler — Effektgruppe
+Effect/Name/UEDLazarusResurrectTaranisEnergyCost=VED - Lazarus - Wiederbeleben - Taranis - Energie - Kosten
+Effect/Name/UEDLazarusResurrectTaranisSet=Lazarus — Wiederbeleben — Taranis — Effektgruppe
+Effect/Name/UEDLazarusResurrectionEnergyCostSwitch=Lazarus — Wiederbelebung — Energie — Kosten — Umschalter
+Effect/Name/UEDNukeCP=UEDNukeCP
+Effect/Name/UEDNukeCalldown=UEDNukeCalldown
+Effect/Name/UEDNukeDamage=UEDNukeDamage
+Effect/Name/UEDNukeDetonateCP=UEDNukeDetonateCP
+Effect/Name/UEDNukeGuidedCP=UEDNukeGuidedCP
+Effect/Name/UEDNukeSuicide=UEDNukeSuicide
+Effect/Name/UEDNukeSwitch=UEDNukeSwitch
+Effect/Name/UEDProjectedGravityShieldCreatePersistent=Projizierter Gravitationsschild — Erstellen — Anhaltender Effekt
+Effect/Name/UEDProjectedGravityShieldRemoveBehavior=Projizierter Gravitationsschild — Entfernen — Verhalten
+Effect/Name/UEDRemoveMarkerTransportShuttleStructure=Gebäudemarkierung entfernen
+Effect/Name/UEDResoursesAB=UEDResoursesAB
+Effect/Name/UEDResoursesSearch=UEDResoursesSearch
+Effect/Name/UEDSetTransportShuttlMarker=Markierung
+Effect/Name/UEDWH=UEDWH
+Effect/Name/UEDWH1=UEDWH
+Effect/Name/UEDWHLM=UEDWHLM
+Effect/Name/UEDWHLM2=UEDWHLM2
+Effect/Name/UEDWeaponsFree=UEDWeaponsFree
+Effect/Name/UltraliskWeaponCooldownIssueOrder2=Ultralisk — Waffe — Abklingzeit — Erteilen — Befehl
+Effect/Name/ValkyrieDamageMissileLM=Walküre — Schaden — Geschoss — LM
+Effect/Name/ValkyrieMissileBurstPersistent=Walküre — Geschoss — Salve — Anhaltender Effekt
+Effect/Name/ValkyrieMissileDamage=Walküre — Geschoss — Schaden
+Effect/Name/VisionBuffTrooperDownApplyBehavior=Sicht — Stärkung — Stoßtruppler — Abwärts — Anwenden — Verhalten
+Effect/Name/Yamato2=Yamato-Kanone (Geschoss)
+Effect/Name/Yamato3=Yamato-Kanone (Geschoss)
+Effect/Name/YamatoU2=Yamato-Kanone (Schaden)
+Effect/Name/YamatoU3=Yamato-Kanone (Schaden)
+Effect/Name/YoinkApplyBehavior2=Verschleppen (Verhalten anwenden)
+Effect/Name/YoinkApplyBehaviorVikingAir2=Verschleppen — Anwenden — Verhalten — Viking — Luft
+Effect/Name/YoinkApplyBehaviorVikingGround2=Verschleppen — Anwenden — Verhalten — Viking — Boden
+Effect/Name/YoinkApplyTentacleBehavior2=Verschleppen
+Effect/Name/YoinkApplyTentacleBehaviorVikingAir2=Verschleppen — Anwenden — Tentakel — Verhalten — Viking — Luft
+Effect/Name/YoinkApplyTentacleBehaviorVikingGround2=Verschleppen — Anwenden — Tentakel — Verhalten — Viking — Boden
+Effect/Name/YoinkCancelOrders2=Verschleppen — Abbrechen — Befehle
+Effect/Name/YoinkCancelOrdersVikingAir2=Verschleppen — Abbrechen — Befehle — Viking — Luft
+Effect/Name/YoinkCancelOrdersVikingGround2=Verschleppen — Abbrechen — Befehle — Viking — Boden
+Effect/Name/YoinkDelayPersistent2=Verschleppen
+Effect/Name/YoinkDelayPersistentVikingAir2=Verschleppen — Verzögerung — Anhaltender Effekt — Viking — Luft
+Effect/Name/YoinkDelayPersistentVikingGround2=Verschleppen — Verzögerung — Anhaltender Effekt — Viking — Boden
+Effect/Name/YoinkFinishDummy2=Verschleppen — Abschluss — Hilfsobjekt
+Effect/Name/YoinkImpactDummy2=Verschleppen — Einschlag — Hilfsobjekt
+Effect/Name/YoinkImpactDummyVikingAir2=Verschleppen — Einschlag — Hilfsobjekt — Viking — Luft
+Effect/Name/YoinkImpactDummyVikingGround2=Verschleppen — Einschlag — Hilfsobjekt — Viking — Boden
+Effect/Name/YoinkImpactSet2=Verschleppen
+Effect/Name/YoinkImpactSetVikingAir2=Verschleppen — Einschlag — Effektgruppe — Viking — Luft
+Effect/Name/YoinkImpactSetVikingGround2=Verschleppen — Einschlag — Effektgruppe — Viking — Boden
+Effect/Name/YoinkIssueAssaultModeOrder2=Verschleppen — Erteilen — Sturmmodus — Befehl
+Effect/Name/YoinkIssueFighterModeOrder2=Verschleppen — Erteilen — Jägermodus — Befehl
+Effect/Name/YoinkLaunchMissile2=Verschleppen
+Effect/Name/YoinkLaunchMissileVikingAir2=Verschleppen — Start — Geschoss — Viking — Luft
+Effect/Name/YoinkLaunchMissileVikingGround2=Verschleppen — Start — Geschoss — Viking — Boden
+Effect/Name/YoinkLaunchTarget2=Verschleppen
+Effect/Name/YoinkLaunchTargetVikingAir2=Verschleppen — Start — Ziel — Viking — Luft
+Effect/Name/YoinkLaunchTargetVikingGround2=Verschleppen — Start — Ziel — Viking — Boden
+Effect/Name/YoinkMarkerBehavior2=Verschleppen — Markierung — Verhalten
+Effect/Name/YoinkMarkerBehaviorVikingAir2=Verschleppen — Markierung — Verhalten — Viking — Luft
+Effect/Name/YoinkMarkerBehaviorVikingGround2=Verschleppen — Markierung — Verhalten — Viking — Boden
+Effect/Name/YoinkRemoveBehavior2=Verschleppen — Entfernen — Verhalten
+Effect/Name/YoinkRemoveBehaviorVikingAir2=Verschleppen — Entfernen — Verhalten — Viking — Luft
+Effect/Name/YoinkRemoveBehaviorVikingGround2=Verschleppen — Entfernen — Verhalten — Viking — Boden
+Effect/Name/YoinkRemoveTentacleBehavior2=Verschleppen
+Effect/Name/YoinkRemoveTentacleBehaviorVikingAir2=Verschleppen — Entfernen — Tentakel — Verhalten — Viking — Luft
+Effect/Name/YoinkRemoveTentacleBehaviorVikingGround2=Verschleppen — Entfernen — Tentakel — Verhalten — Viking — Boden
+Effect/Name/YoinkSet2=Verschleppen
+Effect/Name/YoinkSetVikingAir2=Verschleppen — Effektgruppe — Viking — Luft
+Effect/Name/YoinkSetVikingGround2=Verschleppen — Effektgruppe — Viking — Boden
+Effect/Name/YoinkStartCreatePlaceholder2=Verschleppen — Start — Erstellen — Platzhalter
+Effect/Name/YoinkStartCreatePlaceholderVikingAir2=Verschleppen — Start — Erstellen — Platzhalter — Viking — Luft
+Effect/Name/YoinkStartCreatePlaceholderVikingGround2=Verschleppen — Start — Erstellen — Platzhalter — Viking — Boden
+Effect/Name/YoinkStartSet2=Verschleppen — Start — Effektgruppe
+Effect/Name/YoinkStartSetVikingAir2=Verschleppen — Start — Effektgruppe — Viking — Luft
+Effect/Name/YoinkStartSetVikingGround2=Verschleppen — Start — Effektgruppe — Viking — Boden
+Effect/Name/YoinkStartSwitch2=Verschleppen — Start — Umschalter
+Error/CloakingDroneAndGravityShieldNotCompatible=Tarndrohne und Gravitationsschild sind nicht miteinander kompatibel.
+Error/MustTargetDeadUED=Als Ziel muss eine kampfunfähige Infanterieeinheit des VED gewählt werden.
+Error/NoOperationsHeadquarters=Das Operationshauptquartier ist zu weit entfernt.
+Error/RecentlyResurrected=Das Ziel wurde kürzlich wiederbelebt.
+Error/TargetIsAlive=Das Ziel lebt noch!
+Error/TowerAlreadyDeployed=Dieses Mineralienfeld ist bereits angereichert.
+Napoleon=<d ref="$BehaviorStackCount:AlgoritmChargeNapoleon$"/>
+Param/Value/lib_A98E5278_786603CC=Emenasaur
+Param/Value/lib_UEDC_093B85AF=Bergungsarbeiter: kein Abbau - Modell entfernt
+Param/Value/lib_UEDC_09710622=Teleportationsknoten: Modell entfernt
+Param/Value/lib_UEDC_3AC80B99=In Transport geladen: Unterdrückungsturm
+Param/Value/lib_UEDC_3EFA3BF1=Signalgeber: Kapsel im Flug
+Param/Value/lib_UEDC_47D89A92=Schildverstärkung: Effekt und Schild entfernen
+Param/Value/lib_UEDC_71F49E44=Signalgeber
+Param/Value/lib_UEDC_71F51577=Einheit wird geheilt - Modell erstellt
+Param/Value/lib_UEDC_7705E4DD=Schildverstärkung: Schild angewendet
+Param/Value/lib_UEDC_9DF12FBA=Lazarus: Einheit geheilt
+Param/Value/lib_UEDC_A4936F58=In Transport geladen: Infusionsturm
+Param/Value/lib_UEDC_AA438F07=Standard-Debugnachricht
+Param/Value/lib_UEDC_B91749C2=Schild der geheilten Einheit deaktiviert
+Param/Value/lib_UEDC_BBE0195E=Einheit wird nicht mehr geheilt - Modell entfernt
+Param/Value/lib_UEDC_D1EFFAE7=In Transport geladen: Arsenal
+Param/Value/lib_UEDC_D33C255E=Schildverstärkung: Fähigkeit eingesetzt
+Param/Value/lib_UEDC_D9A31477=Bergungsarbeiter: Ressourcenabbau - Abbaumodell erstellt
+Param/Value/lib_UEDC_DE419BC4=In Transport geladen: Schwerer Turm
+Param/Value/lib_UEDC_E67CD027=Bergungsarbeiter: Ressourcenabbau
+Param/Value/lib_UEDC_EB857FBC=In Transport geladen: Raketenturm
+Param/Value/lib_UEDC_ED4FD10E=Signalgeber: angefordert
+Param/Value/lib_UEDC_F5EA6F4F=Teleportationsknoten: im Bau
+Param/Value/lib_UEDC_FA42AC5C=Einheit gefallen (Rettung: Lazarus)
+Param/Value/lib_UEDC_FC5746E0=Bergungsarbeiter lieferte Mineralien, +2 durch Stärkung
+Param/Value/lib_UEDC_FE782E8A=Signalgeber: alles bereit
+Race/Name/UED=VED
+RaceBannerPack/Name/ued=VED
+RequirementNode/Tooltip/CountBehaviorAlgoritmDetectorCrimsonEyeQueuedOrBetterAtUnit4247236544=Geländescan aktivieren
+RequirementNode/Tooltip/CountBehaviorAlgoritmRadarCrimsonEyeCompleteOnlyAtUnit641276906=In den Radarmodus wechseln
+RequirementNode/Tooltip/CountBehaviorDrakkarAlgoritmFireModeCompleteOnlyAtUnit2223558209=In den Feuermodus wechseln
+RequirementNode/Tooltip/CountUnitArsenalCompleteOnly774868845TechTreeCheat=Arsenal
+RequirementNode/Tooltip/CountUnitFieldBureauCompleteOnly4230245010TechTreeCheat=Feldbüro
+RequirementNode/Tooltip/CountUnitMilitaryResearchStationCompleteOnly1297919308TechTreeCheat=Militärforschungsstation
+RequirementNode/Tooltip/CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheat=Munitionsfabrik
+RequirementNode/Tooltip/CountUnitOperationHeadquartersCompleteOnly4096103108TechTreeCheat=Operationshauptquartier
+RequirementNode/Tooltip/CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat=Raumschiffwartungswerk
+RequirementNode/Tooltip/CountUnitTachyonRelayCompleteOnly1624553677TechTreeCheat=Tachyonenrelais
+RequirementNode/Tooltip/CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat=Taktikakademie
+RequirementNode/Tooltip/CountUnitTeleportationNodeCompleteOnly1050033704TechTreeCheat=Teleportationsknoten
+RequirementNode/Tooltip/CountUpgradeCloakingDroneCompleteOnly3677374083TechTreeCheat=„Tarndrohne“ bei „Militärforschungsstation“ genehmigen
+RequirementNode/Tooltip/CountUpgradeDroneRepairModuleCompleteOnly1486123922TechTreeCheat=„Drohnenreparaturmodul“ bei „Militärforschungsstation“ genehmigen
+RequirementNode/Tooltip/CountUpgradeEnrichedUraniumOrdinanceCompleteOnly768012575TechTreeCheat=Munition mit angereichertem Uran am Tachyonenrelais erforschen
+RequirementNode/Tooltip/CountUpgradeFieldReloadingProtocolsCompleteOnly4168119920TechTreeCheat=Beantragt die Genehmigung für Feldnachladeprotokolle in der Militärforschungsstation.
+RequirementNode/Tooltip/CountUpgradeIcarusCatalystCompleteOnly1346811636TechTreeCheat=Lasst den Ikarus-Katalysator in der Taktikakademie genehmigen.
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly1472416998TechTreeCheat=Lasst die Blendgranate in der Taktikakademie genehmigen.
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly2492091267TechTreeCheat=„Blendgranate“ bei „Taktikakademie“ genehmigen
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly3878674128TechTreeCheat=Lasst die Blendgranate im Feldbüro genehmigen.
+RequirementNode/Tooltip/CountUpgradeProjectedGravityShieldCompleteOnly2631128835TechTreeCheat=„Projizierter Gravitationsschild“ bei „Militärforschungsstation“ genehmigen
+RequirementNode/Tooltip/CountUpgradePrototypePositronicWeaponryCompleteOnly3746198949TechTreeCheat=„Prototyp-Positronenwaffen“ bei „Militärforschungsstation“ genehmigen
+RequirementNode/Tooltip/CountUpgradeSalvoFiringPatternCompleteOnly1107140307TechTreeCheat=Beantragt die Genehmigung für Salvenfeuerprotokolle in der Munitionsfabrik.
+RequirementNode/Tooltip/CountUpgradeStimpackCompleteOnly80611996TechTreeCheat=Stimpacks im Tech-Labor der Kaserne erforschen 
+RequirementNode/Tooltip/CountUpgradeStrikeGrenadeCompleteOnly3906007869TechTreeCheat=„Schlaggranaten“ bei „Feldbüro“ genehmigen
+RequirementNode/Tooltip/CountUpgradeUEDLazarusbatteryCompleteOnly1851522583TechTreeCheat=Beantragt die Genehmigung für die Lazarus-Batterie im Feldbüro.
+RequirementNode/Tooltip/CountUpgradeUEDMagneticStablizerCompleteOnly3995574838TechTreeCheat=Beantragt die Genehmigung für den Magnetstabilisator in der Munitionsfabrik.
+RequirementNode/Tooltip/CountUpgradeUEDSpeedProjectileCompleteOnly248930777TechTreeCheat=Lasst das Schnellfeuergeschoss in der Munitionsfabrik genehmigen.
+RequirementNode/Tooltip/CountUpgradeUEDUpgradeGoliathCompleteOnly3730296824TechTreeCheat=Fordert Langstreckenraketen in der Munitionsfabrik an.
+RequirementNode/Tooltip/CountUpgradeUEDUpgradeStrikeFighterCompleteOnly2376924074=Beantragt die Genehmigung für Luftkampf im Raumschiffwartungswerk.
+RequirementNode/Tooltip/CountUpgradeUpgradeAbilityCitadelUEDCompleteOnly4231854201TechTreeCheat=Beantragt die Genehmigung für den Magnetwellenbeschleuniger in der Militärforschungsstation.
+RequirementNode/Tooltip/CountUpgradeUpgradeAbilityNapoleonCompleteOnly112302149TechTreeCheat=Beantragt die Genehmigung für den Schildgenerator in der Munitionsfabrik.
+RequirementNode/Tooltip/CountUpgradeUpgradeEnergeCrimsonEyeCompleteOnly1822776953TechTreeCheat=„Zusatzbatterie“ bei „Militärforschungsstation“ genehmigen
+RequirementNode/Tooltip/CountUpgradeUpgradeLazarusRegenHealfCompleteOnly75911983TechTreeCheat=Beantragt die Genehmigung für Feldregeneration im Feldbüro.
+RequirementNode/Tooltip/CountUpgradeUpgradeOpticalFlareCompleteOnly375218549TechTreeCheat=Beantragt die Genehmigung für die Blendgranate im Feldbüro.
+RequirementNode/Tooltip/CountUpgradeUpgradePenemundeRangeCompleteOnly1902206435TechTreeCheat=Beantragt die Genehmigung für das Protokoll „Vergeltung“ in der Militärforschungsstation.
+RequirementNode/Tooltip/CountUpgradeUpgradePhosphoricFireCompleteOnly31503868TechTreeCheat=Lasst Phosphornapalm in der Militärforschungsstation genehmigen.
+RequirementNode/Tooltip/CountUpgradeUpgradeSpeedHurakanCompleteOnly2128754568TechTreeCheat=Beantragt die Genehmigung zur Triebwerkskalibrierung in der Taktikakademie.
+RequirementNode/Tooltip/CountUpgradeUpgradeSpeedStrikeFighterCompleteOnly1813016030TechTreeCheat=Beantragt die Genehmigung für Plasmatreibstoff im Raumschiffwartungswerk.
+RequirementNode/Tooltip/CountUpgradeUpgradeTowerMiningCompleteOnly2951428645TechTreeCheat=Beantragt die Genehmigung für den Anreicherungsturm in der Taktikakademie.
+RequirementNode/Tooltip/CountUpgradeUpgraideDrakkarCompleteOnly3974058837TechTreeCheat=Beantragt die Genehmigung für einen internen Bewegungsstabilisator in der Taktikakademie.
+RequirementNode/Tooltip/CountUpgradeUpgraideDrakkarCompleteOnly753916929TechTreeCheat=Beantragt die Genehmigung für den Feuermodus in der Taktikakademie.
+RequirementNode/Tooltip/Not3932054009CountBehaviorUEDAlgoritmHaveTrainQueuedOrBetterAtUnit=Produktion muss ruhen
+RequirementNode/Tooltip/Or3028896835CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheatCountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat=Munitionsfabrik oder Raumschiffwartungswerk
+RequirementNode/Tooltip/Or3319937022CountUnitArsenalCompleteOnly774868845TechTreeCheatCountUnitMissileTowerCompleteOnlyTechTreeCheatCountUnitHeavyTowerCompleteOnlyTechTreeCheatCountUnitSuppressionTowerCompleteOnlyTechTreeCheatCountUnitInfusionTowerCompleteOnlyTechTreeCheat=Arsenal oder Beliebiger Turm
+Reward/Name/ued=VED
+UEDErrorChangeGunFly=Ein Raumschiffwartungswerk oder ein Operationshauptquartier muss sich in der Nähe befinden.
+UEDErrorGraviShields=
+UI/Building=Im Bau 
+UI/HelpMenuDialogTechGlossary_Control_Unit/Category/UEDUnits=VED — Einheiten
+UI/Mutating=Umwandeln
+UI/ResourceSupplyToolTip_UED=Alle lebenden Einheiten benötigen Versorgung. Baut Arsenale, um die Versorgung zu erhöhen.
+Unit/Category/TerranUnits=Terraner 
+Unit/Category/UED=VED
+Unit/Category/UEDUnits=VED
+Unit/Category/ZergUnits=Zerg
+Unit/LifeArmorName/UEDArmor=Adaptive VED-Stabillegierungspanzerung
+Unit/LifeArmorName/UEDArmorBio=Beathaniumverstärkter VED-Panzer
+Unit/LifeArmorName/UEDArmorCMC400A=CMC-400A-Kampfanzug
+Unit/LifeArmorName/ZergGroundArmor=Bodenpanzer (Zerg)
+Unit/Name/ALLRACE2UEDValkyrie=Walküre
+Unit/Name/ATALaserBatteryLMWeapon2=LL-Laserbatterie 
+Unit/Name/ATSLaserBatteryLMWeapon2=LB-Laserbatterie 
+Unit/Name/ATSLaserBatteryLMWeapon3=LB-Laserbatterie 
+Unit/Name/AcidSalivaWeapon2=Säurespeichel 
+Unit/Name/Arsenal=Arsenal
+Unit/Name/Arsenal3=Arsenal
+Unit/Name/Arsenal4=Arsenal
+Unit/Name/ArsenalHelpDrop=Arsenal-Hilfsabwurf
+Unit/Name/BacklashRocketsLMWeapon2=Backlash-Raketen 
+Unit/Name/BeaconUED=VED-Signalgeber
+Unit/Name/BoomerangMissileLaunchers=Bumerang-Raketenwerfer
+Unit/Name/Changeling=Formling 
+Unit/Name/CitadelAAT=Sturmpanzer Zitadelle
+Unit/Name/CorruptionWeapon2=Korrumpierung 
+Unit/Name/CrimsonEye=Purpurauge
+Unit/Name/CrimsonEye2=Purpurauge
+Unit/Name/DrakkarAPC=Transportpanzer Drakkar
+Unit/Name/EnrichmentTower=Anreicherungsturm
+Unit/Name/FieldBureau=Feldbüro
+Unit/Name/Garmr=Garmr
+Unit/Name/GarmrDownUED=Garmr
+Unit/Name/HeavyTower=Schwerer Turm
+Unit/Name/HonorguardCruiser=Ehrenwache
+Unit/Name/Huracan=Huracan
+Unit/Name/InfusionTower=Infusionsturm
+Unit/Name/Lazarus=Lazarus
+Unit/Name/LongboltMissileWeapon2=Kapillar-Rakete 
+Unit/Name/MCHL4GrenadeLauncher=MCHL-4-Granatwerfer
+Unit/Name/MilitaryResearchStation=Militärforschungsstation
+Unit/Name/MissileTower=Raketenturm
+Unit/Name/MunitionsFactory=Munitionsfabrik
+Unit/Name/Napoleon=Kampfpanzer Napoleon
+Unit/Name/Observer2=Beobachter
+Unit/Name/OperationHeadquarters=Operationshauptquartier
+Unit/Name/OpticalFlareLMWeapon=Blendgranate — LM — Waffe
+Unit/Name/PeenemundeMRLS=Mehrfachraketenwerfer Peenemünde
+Unit/Name/PeenemundeMRLSWeapon=Mehrfachraketenwerfer Peenemünde
+Unit/Name/PoliticalAdvisor=Politischer Berater
+Unit/Name/PsionicSuppressionField=Psi-Unterdrückungsfeld
+Unit/Name/PsionicSuppressionField2=Psi-Unterdrückungsfeld
+Unit/Name/Salvager=Bergungsarbeiter
+Unit/Name/SongoftheDead=Gesang der Toten
+Unit/Name/StarshipMaintenancePlant=Raumschiffwartungswerk
+Unit/Name/StrikeTrooper=Stoßtruppler
+Unit/Name/StrikeTrooperChangeling=Stoßtruppler
+Unit/Name/Strikefighter=Angriffsjäger
+Unit/Name/SupportShuttle=Unterstützungsshuttle
+Unit/Name/SuppressionTower=Unterdrückungsturm
+Unit/Name/TachyonLaserCannons=Tachyonenlaserkanonen
+Unit/Name/TachyonRelay=Tachyonenrelais
+Unit/Name/TacticsAcademy=Taktikakademie
+Unit/Name/Taranis=Taranis
+Unit/Name/TeleportationNode=Teleportationsknoten
+Unit/Name/TransportShuttle=Transportshuttle
+Unit/Name/Typhoon=Leichter Raketenpanzer Typhoon
+Unit/Name/TyphoonWeapon=Typhoon
+Unit/Name/UEDDropPod=VED-Landekapsel
+Unit/Name/UEDSpartanWeaponAir=Spartan-Luftabwehr
+Unit/Name/UEDTossGrenadeWeapon=UEDTossGrenadeWeapon
+Unit/Name/UEDUnitGoliath=Goliath-Kampfroboter
+Unit/Name/UEDUnitSpartan=Luftabwehrfahrzeug Spartan
+Unit/Name/ValkyrieDamageMissile=Walküre — Schaden — Geschoss
+Unit/Name/VespenePurificationPlant=Vespinreinigungsanlage
+Unit/Name/VespenePurificationPlantRich=Reiche Vespinreinigungsanlage
+Unit/Name/VikingFighterWeapon2=Viking - Kampfflieger 
+Upgrade/Name/AtmosphericOperationsLoadout=Atmosphärenausrüstung
+Upgrade/Name/CloakingDrone=Tarndrohne
+Upgrade/Name/CommandoTraining=Kommandoausbildung
+Upgrade/Name/DroneRepairModule=Drohnenreparaturmodul
+Upgrade/Name/EnginSurchargeProtocols=Triebwerksüberlastungsprotokolle
+Upgrade/Name/EnrichedUraniumOrdinance=Munition mit angereichertem Uran
+Upgrade/Name/ExtendedMissilePayloads=Vergrößerte Raketensprengköpfe
+Upgrade/Name/FieldReloadingProtocols=Feldnachladeprotokolle
+Upgrade/Name/IcarusCatalyst=Ikarus-Katalysator
+Upgrade/Name/OpticalFlare=Blendgranate
+Upgrade/Name/ProjectedGravityShield=Projizierter Gravitationsschild
+Upgrade/Name/PrototypePositronicWeaponry=Prototyp-Positronenwaffen
+Upgrade/Name/SalvoFiringPattern=Salvenfeuerprotokoll
+Upgrade/Name/SpareRifleBatteries=Ersatzgewehrbatterien
+Upgrade/Name/SprayUED=SprayUED
+Upgrade/Name/StrikeGrenade=Schlaggranate
+Upgrade/Name/TandemReactiveArmor=Tandem-Reaktivpanzerung
+Upgrade/Name/UEDAdvisorUpgradeBecauseEditorIsFunctionalHelp=VED: Beraterupgrade (Automatisch verbessert)
+Upgrade/Name/UEDArmorLevel1=Beathanium-Schutzprogrammierung, Stufe 1
+Upgrade/Name/UEDArmorLevel2=Beathanium-Schutzprogrammierung, Stufe 2
+Upgrade/Name/UEDArmorLevel3=Beathanium-Schutzprogrammierung, Stufe 3
+Upgrade/Name/UEDArmorLightLevel1=Leichte Panzerung, Stufe 1
+Upgrade/Name/UEDArmorLightLevel2=Leichte Panzerung, Stufe 2
+Upgrade/Name/UEDArmorLightLevel3=Leichte Panzerung, Stufe 3
+Upgrade/Name/UEDBannerUpgrade=VED: Bannerupgrade
+Upgrade/Name/UEDCommander=VED-Kommandant
+Upgrade/Name/UEDLazarusbattery=Lazarus-Batterie
+Upgrade/Name/UEDMagneticStablizer=Magnetstabilisator
+Upgrade/Name/UEDOrbitalConstruction=UEDOrbitalConstruction
+Upgrade/Name/UEDPackageOfMedicines=Medikamentenpaket
+Upgrade/Name/UEDSpeedProjectile=Schnellfeuergeschoss
+Upgrade/Name/UEDUpgradeGoliath=Langstreckenraketen
+Upgrade/Name/UEDUpgradeStrikeFighterSpeed=Plasmatreibstoff
+Upgrade/Name/UEDVehicalsLevel1=Zieljustierung schwerer Waffen, Stufe 1
+Upgrade/Name/UEDVehicalsLevel2=Zieljustierung schwerer Waffen, Stufe 2
+Upgrade/Name/UEDVehicalsLevel3=Zieljustierung schwerer Waffen, Stufe 3
+Upgrade/Name/UEDWeaponsLevel1=Zieljustierung leichter Waffen, Stufe 1
+Upgrade/Name/UEDWeaponsLevel2=Zieljustierung leichter Waffen, Stufe 2
+Upgrade/Name/UEDWeaponsLevel3=Zieljustierung leichter Waffen, Stufe 3
+Upgrade/Name/UpgradeAbilityCitadelUED=Magnetwellenbeschleunigung
+Upgrade/Name/UpgradeAbilityNapoleon=Schildgenerator
+Upgrade/Name/UpgradeBeataniumGenerator=Beathaniumreaktor
+Upgrade/Name/UpgradeEnergeCrimsonEye=Zusatzbatterie
+Upgrade/Name/UpgradeEnergeSupportShutl=Beathaniumreaktor
+Upgrade/Name/UpgradePenemundeRange=Vergeltungsprotokoll
+Upgrade/Name/UpgradePhosphoricFire=Phosphorfeuer
+Upgrade/Name/UpgradeSpeedCrimsonEye=Verstärktes Triebwerk
+Upgrade/Name/UpgradeSpeedHurakan=Triebwerkskalibrierung
+Upgrade/Name/UpgradeSpeedStrikeFighter=Plasmatreibstoff
+Upgrade/Name/UpgradeTowerMining=Anreicherungsturm
+Upgrade/Name/UpgraideDrakkar=Feuermodus
+Weapon/Name/145mmMachineGun=Koaxiales 14.5-mm-Maschinengewehr
+Weapon/Name/157mmGaussCannon=157-mm-Gaußkanone
+Weapon/Name/90mmCannons22=157-mm-Gaußkanone
+Weapon/Name/90mmCannons23=125-mm-Gaußkanone
+Weapon/Name/BacklashRockets2=Type-128T-Plasmakanone
+Weapon/Name/BattlecruiserWeaponSwitch2=Waffenwechsel des Schweren Kreuzers
+Weapon/Name/BoomerangMissileLaunchers=Bumerang-Raketenwerfer
+Weapon/Name/CitadelCannon=Panzerbrechende M25-Kanone
+Weapon/Name/CombustiveGob=Brennbarer Speichel
+Weapon/Name/Cremator=Flammenwerfer „LPO-80“
+Weapon/Name/DrakkarMachineGun=Montiertes P15-Maschinengewehr
+Weapon/Name/HALOMissiles=HALO-Raketen
+Weapon/Name/HALOMissiles2=HALO-Raketen
+Weapon/Name/HighPoweredShot=Hochleistungsschuss
+Weapon/Name/Huracan=LCF-80-Sturmflammenwerfer
+Weapon/Name/Huracan2=LCF-80-Sturmflammenwerfer
+Weapon/Name/LSC330GaussCarabine=LSC-330-Gaußkarabiner
+Weapon/Name/LanzerTorpedoes2=Zielsuchende Raketen
+Weapon/Name/LaserDefenseCannon=Laserabwehrkanone
+Weapon/Name/MCHL4GrenadeLauncher=MCHL-4-Granatwerfer
+Weapon/Name/NapoleonCannon=Napoleons Kanone
+Weapon/Name/PeneemundeWeapon=T-20-Lenkraketen
+Weapon/Name/PhaserArray=Phaserphalanx
+Weapon/Name/StrikeTrooperRifle=C-141-AC-Sturmgewehr
+Weapon/Name/TachyonLaserCannons=Tachyonenlaserkanonen
+Weapon/Name/Twin25mmMachineGun=25-mm-Zwillingsmaschinenkanone
+Weapon/Name/Type769BattleRifle=Type-769-Kampfgewehr (Alt)
+Weapon/Name/Type769BattleRifle2=Type-769-Kampfgewehr
+Weapon/Name/TyphoonWeapon=T-15-Lenkraketen
+Weapon/Name/TyphoonWeaponAIR=T-21-Lenkraketen
+Weapon/Name/TyphoonWeaponGrond=T-15-Lenkraketen
+Weapon/Name/UEDGoliathGunAir=Hallo-Raketen
+Weapon/Name/UEDGoliathGunGround=Universalmaschinengewehr H11
+Weapon/Name/UEDPenemundeGunClose=Präzisionsschlag
+Weapon/Name/UEDPenemundeGunRange=Ballistische Rakete „Vergeltung“
+Weapon/Tip/BoomerangMissileLaunchers=
+Weapon/Tip/Cremator=
+Weapon/Tip/HALOMissiles=<c val="#ColorAttackInfo">Verursacht Flächenschaden<n/>innerhalb eines Radius von bis zu 2
+Weapon/Tip/HALOMissiles2=<c val="#ColorAttackInfo">Verursacht Flächenschaden in einem Radius von 0.8.
+Weapon/Tip/HighPoweredShot=<c val="#ColorAttackInfo">Mindestreichweite: 5
+Weapon/Tip/TachyonLaserCannons=
+Weapon/Tip/TyphoonWeaponGrond=<c val="#ColorAttackInfo">Verursacht Schaden in einem Gebiet<n/>innerhalb eines Radius von 0.8.
+Weapon/Tip/UEDPenemundeGunRange=<c val="#ColorAttackInfo">Verursacht Flächenschaden innerhalb von<n/>ein Radius von 1.25.

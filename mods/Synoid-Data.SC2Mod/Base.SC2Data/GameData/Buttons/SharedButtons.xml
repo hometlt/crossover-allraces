@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton parent="ARSynoidDataTerranCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="ALLRACE2SynoidSearchlightCancel">
+        <EditorCategories value="Race:Terran"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="Cancel"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataTerranCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="ALLRACE2SynoidLockdownCancel">
+        <EditorCategories value="Race:Terran"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="Cancel"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-command-attack.dds" id="AR2_Synoid@KaroleanWalkerAttackBarrage">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+        <SimpleDisplayText value="SimpleDisplay/Attack"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_Synoid_Buoy_Charged" id="SynoidBuoyChargePower">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_Synoid_Iron_Fletcher_Charged" id="SynoidIronFletcherChargePower">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_Synoid_Brainwash_Link_Cancel" id="SynoidCenserWithdrawBrainwashLink">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="Interceptor_Mode_Passive" id="SynoidGriffinActivateDefenseFieldPassive">
+        <TooltipFlags index="ShowHotkey" value="0"/>
+        <TooltipFlags index="ShowLevel" value="0"/>
+        <TooltipFlags index="ShowResources" value="0"/>
+        <TooltipFlags index="ShowSupply" value="0"/>
+        <TooltipFlags index="ShowCooldown" value="0"/>
+        <TooltipFlags index="ShowAutocast" value="0"/>
+        <AlertIcon value="Assets\Textures\btn-shield-protoss-plasmashields.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-zerglinghardenedshield.dds" id="AtrocityShields">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-terran-defensivematrix.dds" id="BlimpDefensiveMatrix">
+        <TintRacially value="1"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_Synoid_Mind_Control_Link" id="SynoidMindControlLink">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_Synoid_Brainwash_Link" id="SynoidBrainWashLink">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_Synoid_Mind_Control_Storm" id="SynoidMindControlStorm">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_Synoid_Mind_Control_Tower" id="SynoidMindControlTower">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-terran-salvage.dds" id="SynoidSalvage">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="BuoyTeleport" id="SynoidBuoyJump">
+        <AlertIcon value="Assets\Textures\btn-ability-terran-warpjump.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\BTN-Ability-Terran-Decloak-color.dds" id="SynoidBloodLetterDecloak">
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeySet value="Cloak"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-terran-cloak-color.dds" id="SynoidBloodLetterCloak">
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeyAlias value="CloakOnBanshee"/>
+        <HotkeySet value="Cloak"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn-Synoid-Greater-WarDrone" id="SynoidDeployGreaterWarDrones2">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_MidasIgnitor_Explode_Ability" id="SynoidMidasIngiterExplode">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="UmpireRush" id="ALLRACE2SynoidUmpireRush">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_Synoid_Psionic_Pulse_Ability" id="SynoidPsionicPulse">
+        <AlertIcon value="Assets\Textures\btn-ability-terran-snipe-color.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <HidesForSimpleText value="0"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-protoss-arguslink.dds" id="SynExtras">
+        <TintRacially value="1"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-stetmann-stetzonegenerator-health.dds" id="HealArea">
+        <AlertIcon value="Assets\Textures\btn-ability-terran-defensivematrix.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-zeratul-sentry-reflectionshield.dds" id="CrematorUpgradeTooltip">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-protoss-fenix-dragoonsuit-weapon.dds" id="ResearchChopperCharges">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-zeratul-sentry-reflectionshield.dds" id="ResearchPhalanxBarrier">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-terran-widowminehidden.dds" id="ResearchStealthCharge">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="Thermal_Bio_Targeting_Assistance" id="PhalanxProtect">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-swann-multilockweaponsystem.dds" id="EverymanMissiles">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-protoss-fenix-adept-recochetglaiveupgraded.dds" id="Ricoshot">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn-synoid-unit-sentry-blue" id="MediTruck">
+        <AlertIcon value="Assets\Textures\wireframe-terran-sentry-shield3.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-hornerhan-battlecruiser-laser.dds" id="EnableAshigaraBatteries">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-hornerhan-battlecruiser-yamato.dds" id="DisableAshigaraBatteries">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_ability_Synoid_Mag_Mine" id="MagMine">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-chopper" id="Chopper">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="Buoy"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-crusader" id="Phalanx">
+        <Tooltip value="Button/Tooltip/RailCannonWalker"/>
+        <AlertTooltip value="Button/Tooltip/RailCannonWalker"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-zerglinghardenedshield.dds" id="ResearchAtrocityShield">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-unit-alienmech" id="Atrocity">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-mengsk-earthsplitterordnance-earthsplitterbombardment.dds" id="AnathemaMyoko">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-progression-hornerhan-12-yamatocannons.dds" id="ResearchAshigaraBatteries">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-terran-troopermengskflamethrower.dds" id="Cremator">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-medivacplatform" id="SuperHangar">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-terran-dominionhousing00.dds" id="SuperGarrison">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-psiemitter" id="HealEmitter">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="SynoidIronFletcher" id="IronFletcher">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-swann-pulsecannon.dds" id="IronFletcherStackTooltip">
+        <AlertIcon value="Assets\Textures\btn-upgrade-mengsk-armory-smartservos.dds"/>
+        <HotkeyAlias value="ResearchEnergyEfficiency"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-terran-load.dds" id="BlimpLoad">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="BunkerLoad"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="BlimpUnloadAll">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="BunkerUnloadAll"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn-synoid-unit-Warden-Airship" id="BlimpSynoid">
+        <AlertIcon value="Assets\Icons\Synoid\SynoidWardenAirship.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-ultraliskburrowchargestun.dds" id="BlimpLockdown">
+        <AlertIcon value="Assets\Textures\btn-ability-mengsk-viking-cheatdeath.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-protoss-fenix-arbiterchampiondetectionresearch.dds" id="Spotlight">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="SynoidSuperAssembly" id="SuperAssembly">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\ui_tipicon_campaign_korhal02-psidestroyer.dds" id="SuperPowerRequirement">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn_UltrasonicPulse" id="SynoidUltrasonicPulse">
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-critter-utilitybot.dds" id="TankBuster">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="Synoid_Mech_Wea_Upg_lv1" id="SynoidUpgradeMechanicalWeaponsLevel1">
+        <EditorCategories value="Race:Synoid"/>
+        <Hotkey value="Button/Hotkey/TerranVehicleAndShipWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="Synoid_Mech_Wea_Upg_lv2" id="SynoidUpgradeMechanicalWeaponsLevel2">
+        <Hotkey value="Button/Hotkey/TerranVehicleAndShipWeaponsLevel1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeyAlias value="TerranVehicleAndShipWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="Synoid_Mech_Wea_Upg_lv3" id="SynoidUpgradeMechanicalWeaponsLevel3">
+        <Hotkey value="Button/Hotkey/TerranVehicleAndShipWeaponsLevel1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeyAlias value="TerranVehicleAndShipWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="Synoid_Mech_Armor_Upg_lv1" id="UpgradeMechanicalPlatingLevel1">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="Synoid_Mech_Armor_Upg_lv2" id="UpgradeMechanicalPlatingLevel2">
+        <Hotkey value="Button/Hotkey/TerranVehicleAndShipPlatingLevel1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeyAlias value="TerranVehicleAndShipPlatingLevel1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="Synoid_Mech_Armor_Upg_lv3" id="UpgradeMechanicalPlatingLevel3">
+        <Hotkey value="Button/Hotkey/TerranVehicleAndShipPlatingLevel1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeyAlias value="TerranVehicleAndShipPlatingLevel1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-synoid-unit-rancor" id="Rancor">
+        <Tooltip value="Button/Tooltip/RancorSynoid"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-protoss-blackhole.dds" id="WarhoundSawblade">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-predator-fightermode" id="SynoidGriffon">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn-synoid-ability-armmissilestrike" id="MissileStrikeArm">
+        <AlertIcon value="Assets\Icons\Synoid\btn-synoid-ability-armmissilestrike.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-terran-cerberus.dds" id="SynoidCapitalShip">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel1.dds" id="SynoidInfantryArmorLevel1">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel2.dds" id="SynoidInfantryArmorLevel2">
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeyAlias value="TerranInfantryArmorLevel1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel3.dds" id="SynoidInfantryArmorLevel3">
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeyAlias value="TerranInfantryArmorLevel1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel1.dds" id="SynoidInfantryWeaponsLevel1">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel2.dds" id="SynoidInfantryWeaponsLevel2">
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeyAlias value="TerranInfantryWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel3.dds" id="SynoidInfantryWeaponsLevel3">
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeyAlias value="TerranInfantryWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-mengsk-earthsplitterordnance-earthsplitterbombardment.dds" id="SynoidMissileStrike">
+        <HidesForSimpleText value="0"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="GriffonInterceptormode" id="SynoidGriffinActivateDefenseField">
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeySet value="ActivateDefenseField"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="BuoySiege" id="SynoidBuoyActivateSiegeMode">
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeySet value="BuoyActivateSiegeMode"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="BuoyUnSiege" id="SynoidBuoyDeactivateSiegeMode">
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeySet value="BuoyDeactivateSiegeMode"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-zerg-swarmfrenzy.dds" id="ZerglingProjection">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-hellstormmissileturret" id="DeployHellstormMissileTurret">
+        <Tooltip value="Button/Tooltip/HellstormTurret"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-hornerhan-starport.dds" id="DeployHangar">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value=""/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-mycochoir" id="MycoChoir">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-xanthos-fighterjet.dds" id="DeployWarDrones">
+        <AlertIcon value="Assets\Textures\btn-upgrade-terran-nova-detector.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-terran-dominionhousing01.dds" id="DeploySatComTower">
+        <Tooltip value="Button/Tooltip/SatComTower"/>
+        <AlertTooltip value="Button/Tooltip/CommandOutpost"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn-synoid-building-macroprocessor" id="GreaterProcessor">
+        <AlertIcon value="Assets\Icons\Synoid\btn-synoid-building-macroprocessor.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-microprocessor" id="MycoProcessor">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="DeploySatComTower"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\ui_tipicon_campaign_korhal02-psidestroyer.dds" id="Requisition">
+        <ChargeText value="Button/ChargeText/Requisition"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\ui_tipicon_campaign_korhal02-psidestroyer_reactivating.dds" id="RequisitionSource">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-terran-behemothreactor.dds" id="RequisitionRange">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn-synoid-upgrade-moreinterceptors" id="LinkWarDroneFabricationOverdrive">
+        <AlertIcon value="Assets\Icons\Synoid\btn-synoid-upgrade-moreinterceptors.dds"/>
+        <Hotkey value="Button/Hotkey/ResearchExplosiveGenerator"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn-synoid-upgrade-regenbiosteel" id="ResearchRegenerativeBioSteel">
+        <AlertIcon value="Assets\Textures\btn-progression-hornerhan-11-mechhealing.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn-synoid-ability-shortsighted" id="SatComSpyBot">
+        <AlertIcon value="Assets\Icons\Synoid\btn-synoid-ability-shortsighted.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="Enthralled" id="EnthralledSynoid">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-powermatrixamplifier" id="PowerMatrixAmplifier">
+        <AlertIcon value="Assets\Icons\Synoid\btn-synoid-building-powermatrixamplifier.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value=""/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="btn-synoid-ability-orbitaldropstructure" id="DeployStructure">
+        <AlertIcon value="Assets\Icons\Synoid\btn-synoid-ability-orbitaldropstructure.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="TerranBuild"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="SynoidAssembly" id="Assembly">
+        <AlertName value="Button/Name/Grunt"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-collection-covertops-ghost.dds" id="Bloodletter">
+        <AlertIcon value="Assets\Textures\btn-unit-collection-ghost-eidolon.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-hornerhan-viking-piercingattacks.dds" id="BloodletterBleed">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-mengsk-ghost-pyrokineticimmolation_orange.dds" id="Indoctrinate">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-terran-nuclearstrike-color.dds" id="NukePackArm">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-terran-dominionhousing02.dds" id="Garrison">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value=""/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-terran-electricfield.dds" id="AnathemaLightningStorm">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-psiindoctrinator" id="DeployPsiIndoctrinator">
+        <AlertIcon value="Assets\Icons\Synoid\btn-synoid-building-psiindoctrinator.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value=""/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-terran-widowmine.dds" id="MidasIgniter">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-stetmann-hydraliskmissilepoweron.dds" id="ResearchJavelinMissiles">
+        <Name value="Button/Name/ResearchExplosiveGenerator"/>
+        <Hotkey value="Button/Hotkey/ResearchExplosiveGenerator"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-stetmann-banelingmanashield.dds" id="RetributionField2">
+        <AlertIcon value="Assets\Textures\btn-ability-terran-emp-color.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-stetmann-banelingmanashield.dds" id="LinkEMPShockwave">
+        <Name value="Button/Name/EMPShockwave"/>
+        <AlertIcon value="Assets\Textures\btn-ability-terran-emp-color.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-banelingmanashieldefficiency.dds" id="DeployRepairBots">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-terran-psidisintegratorpowerlink.dds" id="SatUplink">
+        <Tooltip value="Button/Tooltip/SateliteUplink"/>
+        <AlertTooltip value="Button/Tooltip/SateliteUplink"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value=""/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-critter-labbot.dds" id="Prospector">
+        <AlertIcon value="Assets\Textures\btn-critter-labbot.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-nukepack" id="NukePack">
+        <Name value="Button/Name/TeastNukePack"/>
+        <Tooltip value="Button/Tooltip/TeastNukePack"/>
+        <AlertName value="Button/Name/TeastNukePack"/>
+        <AlertTooltip value="Button/Tooltip/TeastNukePack"/>
+        <AlertIcon value="Assets\Icons\Synoid\btn-synoid-unit-nukepack.dds"/>
+        <Hotkey value="Button/Hotkey/TeastNukePack"/>
+        <EditorCategories value="Race:Synoid"/>
+        <HotkeyAlias value=""/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-gatecontrol" id="PowerSupply">
+        <AlertIcon value="Assets\Textures\btn-unit-terran-dom-grunt.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value=""/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-biosynth" id="BioSynthFacility">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="SynoidMunitionDepot" id="MunitionsDepot">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value=""/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-terran-stimpack-color.dds" id="Stim2">
+        <EditorCategories value="Race:Synoid"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-warbot" id="SynoidDeployARES">
+        <Name value="Button/Name/TeastARES"/>
+        <Tooltip value="Button/Tooltip/Warbot"/>
+        <AlertName value="Button/Name/TeastARES"/>
+        <AlertTooltip value="Button/Tooltip/Warbot"/>
+        <AlertIcon value="Assets\Icons\Synoid\btn-synoid-unit-ares.dds"/>
+        <Hotkey value="Button/Hotkey/Warbot"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\talent-swann-level05-vespenedrone.dds" id="UmpireCraft">
+        <Hotkey value="Button/Hotkey/Umpire Craft"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidButton" icon="wireframe-terran-servitor" id="Servitor">
+        <AlertIcon value="Assets\Textures\btn-unit-terran-dom-grunt.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-armory-smartservos.dds" id="ResearchEnergyEfficiency">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-progression-hornerhan-8-supplydepot.dds" id="ResearchExplosiveDrop">
+        <Hotkey value="Button/Hotkey/ResearchExplosiveGenerator"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-progression-hornerhan-8-supplydepot.dds" id="ExplodingGeneratorDrop">
+        <AlertIcon value="Assets\Textures\BTN-Ability-Terran-CalldownExtraSupplies-color.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-mengsk-commandcenter-drafttroopers.dds" id="ResearchGruntHealth">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-terran-shredder.dds" id="WalkerBeacon">
+        <TintRacially value="1"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\wireframe-nova-sabotagedrone.dds" id="Buoy">
+        <EditorCategories value="Race:Synoid"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-techupgrade-terran-330mmbarragecannon.dds" id="SynoidWarbotA">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-ability-terran-haywiremissile.dds" id="SynoidWarbotB">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+    <CButton parent="ARSynoidDataSynoidCommandButton" icon="Assets\Textures\btn-upgrade-terran-twin-linkedflamethrower.dds" id="SynoidWarbotC">
+        <EditorCategories value="Race:Synoid"/>
+    </CButton>
+</Catalog>

@@ -1,0 +1,972 @@
+﻿Abil/Name/AbilityHightRegeneration=Ионная подзарядка
+Abil/Name/ArmoryResearch2=Исследовать (Арсенал)
+Abil/Name/ArmoryResearch22=Исследовать (Арсенал)
+Abil/Name/BattlecruiserAttack2=Крейсер — Атака
+Abil/Name/BattlecruiserMove2=Крейсер — Перемещение
+Abil/Name/BattlecruiserStop2=Крейсер — Остановить
+Abil/Name/BeaconBuild=BeaconBuild
+Abil/Name/BurrowChargeRevD2=Подземный рывок — Гармр
+Abil/Name/BurrowChargeRevD22=Облучение низкочастотным электромагнитным полем
+Abil/Name/CalldownBeacon=Высадить маяк
+Abil/Name/CalldownEnrichmentTower=Вызов башни обогащения
+Abil/Name/CrimsonEyeMorphtoCrimsonEyeSiege=CrimsonEye — Трансформировать: CrimsonEye — Осада
+Abil/Name/CrimsonEyeRepair=Ремонт
+Abil/Name/DisguiseAsStrikeTrooper=Маскировка облика: Ударный пехотинец
+Abil/Name/DropArsenal=Высадить цейхгауз
+Abil/Name/DropHeavyTower=Высадить орудийную башню
+Abil/Name/DropInfusionTower=Высадить башню восстановления
+Abil/Name/DropMissleTower=Высадить ракетную башню
+Abil/Name/DropSuppressionTower=Высадить башню подавления
+Abil/Name/EngineSurchargeProtocols=Дополнительный аккумулятор
+Abil/Name/EngineeringBayResearch2=Исследовать (Инженерный комплекс)
+Abil/Name/FusionCoreResearch2=Исследовать
+Abil/Name/LazarusDevice=Устройство Лазаруса
+Abil/Name/LazarusDeviceAoE=Устройство Лазаруса
+Abil/Name/LazarusRegenHealf=Полевое восстановление
+Abil/Name/MedivacTransport2=Погрузка и выгрузка (Шаттл)
+Abil/Name/MedivacTransport3=Погрузка и выгрузка (БТР)
+Abil/Name/MilitaryResearchStationResearch=Исследовать (MilitaryResearchStation)
+Abil/Name/OnwardComrades=В бой, товарищи!
+Abil/Name/OperationHeadquartersTrain=Подготовить (Штаб операции)
+Abil/Name/OpticalFlare=Ослепляющая вспышка
+Abil/Name/OtklTowerMining=Отключить башню обогащения
+Abil/Name/PositronicMissileStrike=Удар позитронной ракетой
+Abil/Name/ProjectedGravityShield=Проецируемый гравитационный щит
+Abil/Name/PsionicSuppressionField=Поле подавления псионики
+Abil/Name/RadarCrimsonEyeUED=Радар
+Abil/Name/RallyOperationHeadquarters=Штаб операции - Задать точку сбора
+Abil/Name/SalvagerHarvest=Добывать (Сборщик)
+Abil/Name/SprayUED=SprayUED
+Abil/Name/TacticsAcademyResearch=Исследовать (Академия тактики)
+Abil/Name/TeleportationNodeTrain=Подготовить
+Abil/Name/UEDCalldownStructure=ОЗД: высадка строения
+Abil/Name/UEDTossGrenade=ОЗД: бросок гранаты
+Abil/Name/UEDTransportShuttleOrderOut=Приказ на высадку
+Abil/Name/UEDTransportShuttleOrderOutStructure=Приказ на высадку здания
+Abil/Name/UpgradeToHeavyTower=Трансформировать — Строение (Цейхгауз-> Орудийная башня)
+Abil/Name/UpgradeToInfusionTower=Трансформировать — Строение (Цейхгауз-> Башня восстановления)
+Abil/Name/UpgradeToMissileTower=Трансформировать — Строение (Цейхгауз-> Ракетная башня)
+Abil/Name/UpgradeToSuppressionTower=Трансформировать — Строение (Цейхгауз-> Башня подавления)
+Abil/Name/WarpUEDBeacon=WarpUEDBeacon
+Abil/Name/Yamato3=Песнь мертвых
+Abil/Name/attackUED=Атака — ОЗД
+Abil/Name/moveUED=Перемещение — ОЗД
+Abil/Name/que12=Очередь (1)
+Abil/Name/que52=ОЗД — Искривление — Очередь
+Abil/Name/stop2=Остановить
+Abil/TargetMessage/attackUED=<IMG path="Assets\Textures\tutorialmouseleftbuttondown.dds" alignment="absolutemiddle"/> (по земле) – автоатака<n/><IMG path="Assets\Textures\tutorialmouserightbuttondown.dds" alignment="absolutemiddle"/> – отмена
+Alert/Text/AmmoComplete_ued=Создание боеприпасов завершено. 
+Alert/Text/BuildComplete_ued=Строительство завершено.
+Alert/Text/MergeComplete_ued=Слияние завершено. 
+Alert/Text/MorphComplete_ued=Преобразование завершено.
+Alert/Text/ResearchComplete_ued=Исследование завершено.
+Alert/Text/ResourceExhausted_HighYieldMineral_ued=Богатое месторождение минералов истощено. 
+Alert/Text/SpecializeComplete_ued=Процесс специализации завершен. 
+Alert/Text/TrainComplete_ued=Боевая единица готова. 
+Alert/Text/TrainWorkerComplete_ued=Боевая единица готова. 
+Alert/Text/UpgradeComplete_ued=Улучшение завершено. 
+Alert/Text/WarpTrainComplete_ued=Вызов завершен. 
+Behavior/Name/AlgoritmAttackCitadelAbility=Магнитно-волновое ускорение
+Behavior/Name/AlgoritmCloakingDroneUED=CloakingDroneUED
+Behavior/Name/AlgoritmDruseBeatanField=Поле беатания
+Behavior/Name/AlgoritmGarmrPeriodAttack=Кровь Гармра
+Behavior/Name/AlgoritmIrradiationBMField=Облучение
+Behavior/Name/AlgoritmOtklTowerMining=Башня отключена
+Behavior/Name/AlgoritmStrikeGrenade=Ударная граната
+Behavior/Name/AlgoritmStrikeGrenadeAlone=Ударная граната
+Behavior/Name/AlgoritmVoskreshenie2Times=Полевое восстановление
+Behavior/Name/BeaconInbound=Маяк на подлете
+Behavior/Name/BeaconrAlgoritmBoost=Ионизированный газ
+Behavior/Name/BeathaniumInfusionField=Поле восстановления беатания
+Behavior/Name/BeathaniumInfusionField2=Поле восстановления беатания
+Behavior/Name/CloakingDroneUED=Маскировочный дрон ОЗД
+Behavior/Name/EnrichmentField=Поле обогащения
+Behavior/Name/GarmrBurrowChargeStun=GarmrStun
+Behavior/Name/Incapacitated=Выведен из строя
+Behavior/Name/MedivacSpeedBoost2=Двигатель форсирован
+Behavior/Name/OnwardComrades=В бой, товарищи!
+Behavior/Name/OpticalFlare=Ослеплён
+Behavior/Name/OpticalFlare3=Воскрешён
+Behavior/Name/OpticalFlare32=Ударная граната
+Behavior/Name/OpticalFlare332=Поле беатания
+Behavior/Name/OpticalFlare34=Облучение
+Behavior/Name/PenemundeAlgoritm=Урон от «Пенемюнде»
+Behavior/Name/PenemundeAlgoritmDamage=Огонь «Пенемюнде»
+Behavior/Name/PenemundeAlgoritmTargetAbility=Крылатая ракета
+Behavior/Name/ProjectedGravityShield=Гравитационный барьер
+Behavior/Name/PsionicSuppressionField=Поле подавления псионики
+Behavior/Name/ResourceDoublingField=Поле удвоения ресурсов
+Behavior/Name/StarWind=Звездный ветер
+Behavior/Name/SupplyDrop2TomSawyer=Сброс припасов 
+Behavior/Name/UEDAlgoritmMorphAcelerationTrain=Процедура изменения
+Behavior/Name/UEDHoldFire2=ОЗД: не стрелять
+Behavior/Name/UEDHoldFireB2=ОЗД: не стрелять
+Behavior/Name/UnitDeathPrevention=Предотвращение гибели боевой единицы
+Behavior/Tooltip/AlgoritmAttackCitadelAbility=Скорость и дальность атаки увеличены, но передвижение невозможно.
+Behavior/Tooltip/AlgoritmCloakingDroneUED=Эта боевая единица замаскирована. При открытии огня маскировка спадает.
+Behavior/Tooltip/AlgoritmDruseBeatanField=Друза минералов насыщена беатанием, поэтому при переработке из нее можно получить на 1 ед. минералов больше.
+Behavior/Tooltip/AlgoritmGarmrPeriodAttack=Токсичные вещества снижают скорость передвижения и наносят урон.
+Behavior/Tooltip/AlgoritmIrradiationBMField=Эта боевая единица недавно подверглась низкочастотному электромагнитному облучению. Маскировка временно недоступна.
+Behavior/Tooltip/AlgoritmOtklTowerMining=Беатаний перераспределяется и активно внедряется в кристаллическую решетку стабилосплава, повышая его прочность.
+Behavior/Tooltip/AlgoritmStrikeGrenade=Скорость атаки снижена.
+Behavior/Tooltip/AlgoritmStrikeGrenadeAlone=Эта боевая единица поражена ударной гранатой политического советника. Если ОЗД исследовал соответствующее улучшение, ее скорость атаки снижается на 9%.
+Behavior/Tooltip/AlgoritmVoskreshenie2Times=Боевая единица быстро восстанавливает здоровье.
+Behavior/Tooltip/BeaconInbound=Этот штаб операции запросил высадку маяка. Он уже направляется с орбиты.
+Behavior/Tooltip/BeaconrAlgoritmBoost=Десантная капсула заполнена специальным газом, который временно повышает скорость маяка.
+Behavior/Tooltip/BeathaniumInfusionField=Постепенно восстанавливает здоровье.
+Behavior/Tooltip/BeathaniumInfusionField2=Постепенно восстанавливает здоровье.
+Behavior/Tooltip/CloakingDroneUED=Эта боевая единица замаскирована. При открытии огня маскировка спадает.
+Behavior/Tooltip/EnrichmentField=Это месторождение минералов обогащено беатанием. Рабочие доставляют с него на 1 ед. минералов больше за каждый рейс.
+Behavior/Tooltip/MedivacSpeedBoost2=Скорость передвижения повышена.
+Behavior/Tooltip/OnwardComrades=Находящийся поблизости политический советник воодушевляет эту боевую единицу. Скорость передвижения повышена.
+Behavior/Tooltip/OpticalFlare=Эта боевая единица ослеплена вспышкой. Она временно не может обнаруживать скрытые цели и использовать маскировку.
+Behavior/Tooltip/OpticalFlare3=Эта боевая единица недавно воскрешена. Ее внутренние резервы еще не восстановились, поэтому повторное воскрешение невозможно.
+Behavior/Tooltip/OpticalFlare32=Скорость передвижения снижена.
+Behavior/Tooltip/OpticalFlare332=Друза минералов подвергается излучению беатания. Из нее можно добыть на 1 ед. минералов больше.
+Behavior/Tooltip/PenemundeAlgoritm=Цель постоянно получает урон.
+Behavior/Tooltip/PenemundeAlgoritmDamage=Боевая единица непрерывно получает урон.
+Behavior/Tooltip/PenemundeAlgoritmTargetAbility=Боевая единица стала целью крылатой ракеты «Пенемюнде».
+Behavior/Tooltip/ProjectedGravityShield=Временно дает щиты и скрывает характеристики цели: массивная, бронированная, легкая.
+Behavior/Tooltip/PsionicSuppressionField=Эта боевая единица поражена способностью шаттла поддержки. Урон от ее способностей снижен на 50%.
+Behavior/Tooltip/ResourceDoublingField=Удваивает количество ресурсов, доставляемых сборщиками. <c val="FF0000">Действует только на сборщиков.</c></c>
+Behavior/Tooltip/StarWind=Скорость передвижения повышена.
+Behavior/Tooltip/SupplyDrop2TomSawyer=Это хранилище предоставляет дополнительно 8 ед. припасов. 
+Behavior/Tooltip/UEDAlgoritmMorphAcelerationTrain=Призыв недоступен.
+Behavior/Tooltip/UnitDeathPrevention=Эта боевая единица погибает не сразу: ее можно воскресить в течение 5 сек.
+Button/Name/ArmorpiercingMode2=Радар 
+Button/Name/AssaultTank=Запросить ТШТ «Цитадель»
+Button/Name/AtmosphericOperationsLoadout=Запрос авторизации: Оснащение для атмосферных операций
+Button/Name/AttackBarrage2=Атаковать поверхность
+Button/Name/AttackBarragePeenemunde=Обстрелять землю из «Пенемюнде»
+Button/Name/AuthorizeCloakingDrones=Запрос авторизации: Беатаниевый реактор
+Button/Name/AuthorizeCommandoTraining=Запрос авторизации: Подготовка спецназа
+Button/Name/AuthorizeEnrichedUraniumOrdinance=Запрос авторизации: Боеприпасы с обогащенным ураном
+Button/Name/AuthorizeExtendedMissilePayloads=Запрос авторизации: Увеличенные боеголовки ракет
+Button/Name/AuthorizeFieldReloadingProtocols=Запрос авторизации: Протоколы полевой перезарядки
+Button/Name/AuthorizeIcarusCatalyst=Запрос авторизации: Катализатор «Икар»
+Button/Name/AuthorizeLazarusRegenHealf=Запрос авторизации: Полевое восстановление
+Button/Name/AuthorizeOpticalFlare=Запрос авторизации: Ослепляющая вспышка
+Button/Name/AuthorizeProjectedGravityShield=Запрос авторизации: Поле подавления псионической энергии
+Button/Name/AuthorizePrototypePositronicWeaponry=Запрос авторизации: Экспериментальное позитронное оружие
+Button/Name/AuthorizeSalvoFiringPatterns=Запрос авторизации: Протоколы залповой стрельбы
+Button/Name/AuthorizeStrikeGrenades=Запрос авторизации: Ударные гранаты
+Button/Name/AuthorizeTandemReactiveArmor=Запрос авторизации: Тандемная динамическая защита
+Button/Name/AuthorizeTowerMining=Запрос авторизации: Усиленная башня обогащения
+Button/Name/BeathaniumInfusionField=Поле восстановления беатания
+Button/Name/BuildArsenal=Высадить цейхгауз
+Button/Name/BuildBeacon=Запросить маяк
+Button/Name/BuildStrikeTrooper=Запросить ударного пехотинца
+Button/Name/BuildStrikefighter=Запросить штурмовик
+Button/Name/BuildValkyrie=Запросить валькирию
+Button/Name/BurrowChargeGarmr=Подземный рывок
+Button/Name/ButtonAuthorizeChargeNapoleon=Запрос авторизации: Скоростной снаряд
+Button/Name/ButtonChargeNapoleon=Скоростной снаряд
+Button/Name/ButtonDetectorCrimsonYea=Режим обнаружения
+Button/Name/ButtonDrakkarFastMove=Транспортный режим
+Button/Name/ButtonDrakkarFireMode=Режим стрельбы
+Button/Name/ButtonHurrakanUED=Калибровка двигателей
+Button/Name/ButtonIonRecharging=Ионная подзарядка
+Button/Name/ButtonNapoleonDefense=Генератор щита
+Button/Name/ButtonRadarCrimsonYea=Режим радара
+Button/Name/ButtonStrikeFighterAirAttack=Зенитный режим
+Button/Name/ButtonStrikeFighterGroundAttack=Режим атаки наземных целей
+Button/Name/ButtonStrikeFighterSpeed=Плазменное топливо
+Button/Name/ButtonStrikeFighterSpeedUpgrade=Запрос авторизации: Плазменное топливо
+Button/Name/ButtonTowerMiningOtkl=Отключить башню
+Button/Name/ButtonTowerMiningVkl=Включить башню
+Button/Name/ButtonUEDResearchLightArmory=Исследовать: Легкая броня, уровень 1
+Button/Name/ButtonUEDResearchLightArmory2=Исследовать: Легкая броня, уровень 2
+Button/Name/ButtonUEDResearchLightArmory3=Исследовать: Легкая броня, уровень 3
+Button/Name/ButtonUEDUpgadeStatDefense=Запрос авторизации: Повышенная прочность
+Button/Name/ButtonUEDUpgadeStrikeFighter=Запрос авторизации: Воздушный бой
+Button/Name/ButtonUEDUpgradePenemundeRange=Запрос авторизации: Протокол «Возмездие»
+Button/Name/ButtonUpgadeStrikeFighterSpeed=Запрос авторизации: Плазменное топливо
+Button/Name/ButtonUpgradeDrakkar=Запрос авторизации: Режим стрельбы
+Button/Name/ButtonUpgradeNapoleonDefense=Запрос авторизации: Генератор щита
+Button/Name/ButtonUpgradePhosphoricFire=Запрос авторизации: Фосфорный огонь
+Button/Name/ButtonUpgraideDrakkar=Запрос авторизации: Легкий беатаниевый сплав
+Button/Name/ButtonUpgraideDrakkarUnit=Внутренний стабилизатор движения
+Button/Name/ButtonUpgraideHurrakan=Запрос авторизации: Калибровка двигателей
+Button/Name/CalldownEnrichmentTower=Вызов башни обогащения
+Button/Name/CancelUEDMorph=Отменить
+Button/Name/CloakingDrone=Активировать маскировочный дрон
+Button/Name/CorruptionAbility2=Порча 
+Button/Name/Cremator=Запросить Крематор
+Button/Name/CrimsonEye=Запросить рубиновое око
+Button/Name/CrimsonEyeRepair=Ремонтировать 
+Button/Name/DeployPsionicSuppressionField=Создать импульс подавления псионической энергии
+Button/Name/DesolatorMissileTank=Запросить ЛРТ «Тайфун»
+Button/Name/DrakkaAPCrLoad=Загрузить 
+Button/Name/DrakkarAPC=Запросить БМП «Драккар»
+Button/Name/DrakkarUnloadAll=Выгрузить всех 
+Button/Name/Drone=Мутировать в рабочего 
+Button/Name/DroneRepairModule=Запрос авторизации: Ремонтный модуль дрона
+Button/Name/DropArsenal=Высадить цейхгауз
+Button/Name/DropHeavyTower=Высадить орудийную башню
+Button/Name/DropInfusionTower=Высадить башню восстановления
+Button/Name/DropMissileTower=Высадить ракетную башню
+Button/Name/DropSuppressionTower=Высадить башню подавления
+Button/Name/EngineSurcharge=Усиленный двигатель
+Button/Name/EngineSurchargeProtocols=Запрос авторизации: Усиленный двигатель
+Button/Name/EnrichmentField=Поле обогащения
+Button/Name/FieldBureau=Высадить полевое бюро
+Button/Name/Garmr=Запросить Гармра
+Button/Name/HeavyTower=Улучшение: Орудийная башня
+Button/Name/Honorguard=Запросить почетного стража
+Button/Name/Huracan=Запросить Хуракана
+Button/Name/IcarusCatalyst=Катализатор «Икар»
+Button/Name/InfusionTower=Улучшение: Башня восстановления
+Button/Name/LazarsRegenHealfButton=Полевое восстановление
+Button/Name/Lazarus=Запросить Лазаруса
+Button/Name/MainBattleTank=Запросить ОБТ «Наполеон»
+Button/Name/MilitaryResearchStation=Высадить военно-исследовательскую станцию
+Button/Name/MissileSuppressionTower=Улучшение: Башня подавления
+Button/Name/MissileTower=Преобразовать в ракетную башню
+Button/Name/MorphtoObserverSiege2=Режим наблюдения
+Button/Name/MunitionsFactory=Высадить фабрику боеприпасов
+Button/Name/MutatorReanimate=Устройство Лазаруса
+Button/Name/OnwardComrades=В бой, товарищи!
+Button/Name/OperationHeadquarters=Высадить штаб операции
+Button/Name/OpticalFlare=Ослепляющая вспышка
+Button/Name/PeenemundeMRLS=Запросить МРУ «Пенемюнде»
+Button/Name/PermanentlyCloakedCrimsonEye=Постоянная маскировка 
+Button/Name/PhosphoricFire=Фосфорный огонь
+Button/Name/PoliticalAdvisor=Запросить политического советника
+Button/Name/PositronicMissileStrike=Нанести удар позитронной ракетой
+Button/Name/PrecisionStrike=Точечный удар
+Button/Name/PrecisionStrikeDescription=Оружие «Пенемюнде»
+Button/Name/ProjectedGravitySheild=Активировать гравитационный барьер
+Button/Name/RallyUED=Задать точку сбора 
+Button/Name/RequestInfantry=Запросить пехоту
+Button/Name/RequestStarships=Запросить звездолеты
+Button/Name/RequestVehicles=Запросить технику
+Button/Name/ResourceDoublingField=Поле удвоения ресурсов
+Button/Name/ResourceDoublingFieldBuild=Поле удвоения ресурсов
+Button/Name/Salvager=Построить: Сборщик
+Button/Name/SatelliteTargeting=Спутниковое наведение
+Button/Name/SongoftheDead=Песнь мертвых
+Button/Name/SpareRifleBatteries=Запрос авторизации: Запасные батареи винтовок
+Button/Name/StarWind=Звездный ветер
+Button/Name/StarshipMaintenancePlant=Высадить завод обслуживания звездолетов
+Button/Name/StrikeGrenade=Бросить ударную гранату
+Button/Name/SupporttShuttle=Запросить Шаттл поддержки
+Button/Name/TachyonRelay=Высадить тахионное реле
+Button/Name/TacticsAcademy=Высадить академию тактики
+Button/Name/Taranis=Запросить Тараниса
+Button/Name/TeleportationNode=Высадить узел телепортации
+Button/Name/TransportShuttle=Запросить Транспортный шаттл
+Button/Name/TransportShuttleLoad=Загрузить 
+Button/Name/TransportShuttleUnloadAll=Выгрузить всех 
+Button/Name/UEDAuthorizeMagneticStablizer=Запрос авторизации: Магнитный стабилизатор
+Button/Name/UEDBuildAdvanced=Вызвать передовые строения
+Button/Name/UEDBuildEazy=Вызвать базовые строения
+Button/Name/UEDButtonAcelerationMorphNode=Быстрая телепортация
+Button/Name/UEDButtonAmmunitionDepot=Склад боеприпасов
+Button/Name/UEDButtonBallisticRange=Баллистическая дальность
+Button/Name/UEDButtonCitadelAbility=Магнитно-волновое ускорение
+Button/Name/UEDButtonCitadelUpgrade=Запрос авторизации: Магнитно-волновой ускоритель
+Button/Name/UEDButtonCrimsonEyePenemunde=Наведение баллистических ракет
+Button/Name/UEDButtonGoliath=Запросить боевого робота «Голиаф»
+Button/Name/UEDButtonGoliathPassive=Дальнобойные ракеты
+Button/Name/UEDButtonHonograundAbility=Ракетные установки «Бумеранг»
+Button/Name/UEDButtonLazarusbattery=Аккумулятор Лазаруса
+Button/Name/UEDButtonPenemundeCanAttack=Обычная атака
+Button/Name/UEDButtonSpartan=Запросить ПВС «Спартанец»
+Button/Name/UEDButtonStopAttackPenemunde=Рассредоточенная атака
+Button/Name/UEDButtonUpgraideGoliath=Запрос авторизации: Дальнобойные ракеты
+Button/Name/UEDButtonUpgraideLazarusbattery=Запрос авторизации: Аккумулятор Лазаруса
+Button/Name/UEDDropArsenal=Высадка цейхгауза: копия
+Button/Name/UEDNapoleonMBTPassiveMagneticStablizer=Магнитный стабилизатор
+Button/Name/UEDRadiationofBeatania=Излучение беатания
+Button/Name/UEDSalvoFiringPatterns=Протоколы залповой стрельбы
+Button/Name/UEDVehicalsLevel1=Исследовать: Настройка наведения тяжелого оружия, уровень 1
+Button/Name/UEDVehicalsLevel2=Исследовать: Настройка наведения тяжелого оружия, уровень 2
+Button/Name/UEDVehicalsLevel3=Исследовать: Настройка наведения тяжелого оружия, уровень 3
+Button/Name/UEDWeaponsLevel1=Исследовать: Настройка наведения легкого оружия, уровень 1
+Button/Name/UEDWeaponsLevel2=Исследовать: Настройка наведения легкого оружия, уровень 2
+Button/Name/UEDWeaponsLevel3=Исследовать: Настройка наведения легкого оружия, уровень 3
+Button/Name/UnknownButton=Исследовать: Программирование беатаниевой защиты, уровень 1
+Button/Name/UnknownButton2=Исследовать: Программирование беатаниевой защиты, уровень 2
+Button/Name/UnknownButton22=Исследовать: Программирование беатаниевой защиты, уровень 3
+Button/Name/UnknownButton3=Излучатель беатаниевого магнитного поля
+Button/Name/UpgradeCrimsonEyeEnergy=Запрос авторизации: Беатаниевый генератор
+Button/Name/VespenePurificationPlant=Высадить станцию очистки веспена
+Button/Tooltip/ALLRACE2UEDValkyrie=Специализированный зенитный корвет, способный уничтожить целую эскадрилью одним залпом.<n/><n/><c val="#ColorAttackInfo">Атакует воздушные цели.</c>
+Button/Tooltip/ArmorpiercingMode2=Позволяет рубиновому оку обнаруживать замаскированные и закопанные боевые единицы в радиусе обзора, а также включает радар.
+Button/Tooltip/Arsenal=Увеличивает лимит логистики.<n/>Логистика позволяет развертывать дополнительные боевые единицы.<n/>Может преобразовываться в различные оборонительные башни.
+Button/Tooltip/ArsenalHelpDrop=Увеличивает лимит логистики.<n/>Логистика позволяет развертывать дополнительные боевые единицы.<n/>Может преобразовываться в различные оборонительные башни.
+Button/Tooltip/AtmosphericOperationsLoadout=Замена внешних топливных баков дополнительными генераторами увеличивает начальный и максимальный запас энергии <c val="FFFF80">штурмовиков</c> на 50 ед.
+Button/Tooltip/AttackBarrage2=Атаковать поверхность
+Button/Tooltip/AttackBarragePeenemunde=Периодически обстреливает указанную точку с разбросом.
+Button/Tooltip/AuthorizeCloakingDrones=Увеличивает начальный запас энергии <c val="FFFF80">шаттлов поддержки</c> на 50 ед.
+Button/Tooltip/AuthorizeCommandoTraining=Повышает скорость восстановления энергии <c val="FFFF80">политического советника</c> на 25%.
+Button/Tooltip/AuthorizeEnrichedUraniumOrdinance=Тактические ядерные боеголовки позволяют ракетам «Бумеранг» почетного стража наносить дополнительный урон противникам вокруг основной цели.
+Button/Tooltip/AuthorizeExtendedMissilePayloads=Увеличивает радиус поражения ракет «ГИДРА», выпускаемых <c val="FFFF80">валькириями</c>, на 0.75.
+Button/Tooltip/AuthorizeFieldReloadingProtocols=Позволяет танкам <c val="FFFF80">ТШТ «Цитадель»</c> выпускать ракеты «Песнь мертвых».
+Button/Tooltip/AuthorizeIcarusCatalyst=<c val="ffff8a">Гармры</c> получают инъекцию состава «Икар», повышающую скорость передвижения на 45%. При получении смертельного урона они взрываются, нанося до 15 ед. урона в небольшом радиусе. На следующие 5 сек. взрыв снижает скорость передвижения пораженных целей на 30% и наносит еще 15 ед. урона. Эффект суммируется до 3 раз.
+Button/Tooltip/AuthorizeLazarusRegenHealf=Позволяет <c val="FFFF80">Лазарусу</c> повторно воскрешать пехотинцев, а также восстанавливать им здоровье.
+Button/Tooltip/AuthorizeOpticalFlare=Увеличивает радиус ослепляющей вспышки <c val="FFFF80">политических советников</c> на 0.5.
+Button/Tooltip/AuthorizeProjectedGravityShield=Позволяет <c val="FFFF80">шаттлам поддержки</c> создавать поле подавления псионики, блокирующее все псионические способности.
+Button/Tooltip/AuthorizePrototypePositronicWeaponry=Позволяет почетным стражам запускать экспериментальные ракеты с позитронными боеголовками, наносящие огромный урон всем наземным боевым единицам в указанной области.
+Button/Tooltip/AuthorizeSalvoFiringPatterns=Новые протоколы стрельбы для <c val="FFFF80">ЛРТ «Тайфун»</c> повышают урон по области до 62.5% с 50%.
+Button/Tooltip/AuthorizeStrikeGrenades=Усиливает ударные гранаты <c val="FFFF80">политического советника</c>: они снижают скорость атаки пораженных боевых единиц на 9%.
+Button/Tooltip/AuthorizeTandemReactiveArmor=Второй слой динамической защиты стабилизирует башню <c val="FFFF80">ОБТ «Наполеон»</c>, позволяя вести огонь на ходу.
+Button/Tooltip/AuthorizeTowerMining=Уменьшает время восстановления способности <c val="FFFF80">«Вызов башни обогащения»</c> на 50% и позволяет выбирать точку высадки по всей карте.
+Button/Tooltip/Beacon=Инженерная машина ОЗД. Может развернуться в указанной точке для вызова штаба операции с орбиты.
+Button/Tooltip/BeaconUED=Инженерная машина ОЗД. Может развернуться в указанной точке для вызова штаба операции с орбиты. Может пересекать воду на воздушной подушке.
+Button/Tooltip/BeathaniumInfusionField=Насыщает обшивку ближайших боевых единиц из стабилосплава очищенным беатанием, постепенно восстанавливая им здоровье.
+Button/Tooltip/BurrowChargeGarmr=Закапывается и стремительно движется к указанной точке. При выходе из-под земли отбрасывает все ближайшие боевые единицы и наносит им 9 ед. урона.
+Button/Tooltip/ButtonAuthorizeChargeNapoleon=Позволяет <c val="ffff8a">«Наполеону»</c> накапливать специальные снаряды, пока он не атакует. Каждый снаряд расходуется при выстреле и повышает скорость атаки на 50%. Можно накопить до 3 снарядов.
+Button/Tooltip/ButtonChargeNapoleon=Позволяет <c val="ffff8a">«Наполеону»</c> накапливать специальные снаряды, пока он не атакует. Каждый снаряд расходуется при выстреле и повышает скорость атаки на 50%. Можно накопить до 3 снарядов.
+Button/Tooltip/ButtonDetectorCrimsonYea=Увеличивает радиус обзора и позволяет обнаруживать в нем замаскированные и закопанные боевые единицы.
+Button/Tooltip/ButtonDrakkarFastMove=БМП «Драккар» передвигается быстрее, но находящиеся внутри боевые единицы не могут атаковать.
+Button/Tooltip/ButtonDrakkarFireMode=Позволяет вести огонь на ходу как из установленной пушки БМП «Драккар», так и из ее десантного отделения.
+Button/Tooltip/ButtonHurrakanUED=Повышает скорость передвижения на 33%.
+Button/Tooltip/ButtonIonRecharging=Восстанавливает союзным боевым единицам дополнительно 200% здоровья в радиусе 7 за 20 сек.
+Button/Tooltip/ButtonNapoleonDefense=Создает самовосстанавливающийся защитный барьер с 75 ед. щитов на 14 сек.
+Button/Tooltip/ButtonRadarCrimsonYea=Позволяет отслеживать перемещения противников в радиусе 21, но лишает возможности передвигаться. Не дает обзор местности.<n/><n/><c val="f078ff">Расходует <d ref="-1 * (Behavior,AlgoritmRadarCrimsonEye,Modification.VitalRegenArray[2] + Unit,CrimsonEye,EnergyRegenRate)" precision="1"/> ед. энергии в секунду.</c>
+Button/Tooltip/ButtonStrikeFighterAirAttack=Может атаковать только воздушные цели.
+Button/Tooltip/ButtonStrikeFighterGroundAttack=Может атаковать только наземные цели.
+Button/Tooltip/ButtonStrikeFighterSpeed=Значительно повышает скорость передвижения на 4 сек.
+Button/Tooltip/ButtonStrikeFighterSpeedUpgrade=Впрыск небольшого количества подготовленной плазмы значительно повышает скорость <c val="FFFF80">штурмовика</c> на 4 сек.
+Button/Tooltip/ButtonTowerMiningOtkl=Прекращает облучение друз минералов беатанием.
+Button/Tooltip/ButtonTowerMiningVkl=Возобновляет облучение друз минералов беатанием.
+Button/Tooltip/ButtonUEDResearchLightArmory=Улучшает <c val="ffff8a">броню</c> всех биологических боевых единиц ОЗД.
+Button/Tooltip/ButtonUEDResearchLightArmory2=Улучшает <c val="ffff8a">броню</c> всех биологических боевых единиц ОЗД.
+Button/Tooltip/ButtonUEDResearchLightArmory3=Улучшает <c val="ffff8a">броню</c> всех биологических боевых единиц ОЗД.
+Button/Tooltip/ButtonUEDUpgadeStatDefense=Повышает прочность стационарных оборонительных сооружений ОЗД:<n/><c val="FFFF80">Башня подавления</c>: +100 к прочности.<n/><c val="FFFF80">Орудийная башня</c>: +125 к прочности.<n/><c val="FFFF80"val="FFFF80">Башня восстановления</c>: +125 к прочности.<n/><c val="FFFF80">Ракетная башня</c>: +100 к прочности.
+Button/Tooltip/ButtonUEDUpgadeStrikeFighter=Позволяет <c val="FFFF80">штурмовику</c> переключаться между режимами атаки воздушных и наземных целей.
+Button/Tooltip/ButtonUEDUpgradePenemundeRange=Увеличивает радиус наведения ракет <c val="FFFF80">МРУ «Пенемюнде»</c> вокруг рубинового ока до 13.
+Button/Tooltip/ButtonUpgadeStrikeFighterSpeed=Впрыск небольшого количества подготовленной плазмы значительно повышает скорость <c val="FFFF80">штурмовика</c> на 4 сек.
+Button/Tooltip/ButtonUpgradeDrakkar=Переоборудование десантного отделения <c val="#ColorAttackInfo">БМП «Драккар»</c> позволяет пехоте вести бой, не покидая машину.
+Button/Tooltip/ButtonUpgradeNapoleonDefense=Позволяет <c val="FFFF80">ОБТ «Наполеон»</c> создавать вокруг себя самовосстанавливающийся барьер с 75 ед. щитов на 14 сек.
+Button/Tooltip/ButtonUpgradePhosphoricFire=<c val="FFFF80">Хураканы</c> получают +3 к урону.
+Button/Tooltip/ButtonUpgraideDrakkar=Переоборудование десантного отделения <c val="#ColorAttackInfo">БМП «Драккар»</c> повышает скорость передвижения на 15% и позволяет пехоте вести бой, не покидая машину.
+Button/Tooltip/ButtonUpgraideDrakkarUnit=Позволяет вести огонь на ходу из десантного отделения БМП «Драккар».
+Button/Tooltip/ButtonUpgraideHurrakan=Повышает скорость передвижения <c val="FFFF80">Хуракана</c> на 33%.
+Button/Tooltip/CancelUEDMorph=Отменить приказ о мутации, вернув строение в исходное состояние.
+Button/Tooltip/CitadelAAT=Передовая бронетехника с тяжелой композитной броней, мощным главным орудием и магнитно-волновым ускорителем для повышения скорострельности.<n/><n/><c val="FFFF8A">Атакует наземные цели.</c>
+Button/Tooltip/CloakingDrone=Маскирует указанную боевую единицу до нанесения ею урона другой боевой единице, но не дольше чем на 121 сек. Скорость передвижения повышается.<n/><n/><c val="#ColorAttackInfo">Боевая единица не атакует самостоятельно, пока не получит приказ атаковать.
+Button/Tooltip/CorruptionAbility2=Покрывает выбранного противника липкой слизью, увеличивая получаемый им урон на 20% на протяжении <d time="30"/>
+Button/Tooltip/CrimsonEye=Разведывательный дрон, летающий на малой высоте.<n/><n/><c val="FFE303">Обладает функцией обнаружения.</c>
+Button/Tooltip/CrimsonEyeRepair=Восстанавливает союзную боевую единицу.<n/><n/><c val="f078ff">Восстанавливает <d ref="Effect,CrimsonEyeRepair,RechargeVitalRate"precision="1"/> ед. здоровья в секунду, расходуя <d ref="Effect,CrimsonEyeRepair,RechargeVitalRate*Effect,CrimsonEyeRepair,DrainVitalCostFactor-Unit,CrimsonEye,EnergyRegenRate"precision="1"/> ед. энергии.</c><n/>
+Button/Tooltip/DeployPsionicSuppressionField=Все цели в указанной области, пораженные подавлением псионической активности, наносят лишь 50% урона способностями в течение следующих 12 сек.
+Button/Tooltip/DrakkaAPCrLoad=Загружает боевые единицы в десантное отделение бронетранспортера.
+Button/Tooltip/DrakkarAPC=Бронетранспортер для пехоты. Изнутри можно атаковать только наземные цели на расстоянии не более 5. При уничтожении «Драккара» находящиеся внутри солдаты выживают и безопасно покидают машину.<n/><n/><c val="FFFF8A">Атакует наземные цели.</c>
+Button/Tooltip/DrakkarUnloadAll=Выгружает все войска.
+Button/Tooltip/DroneRepairModule=Позволяет <c val="FFFF80">рубиновому оку</c> ремонтировать механические боевые единицы на 40% эффективнее: больше здоровья за то же количество энергии.
+Button/Tooltip/DropHeavyTower=Оборонительное строение против наземных целей, эффективное против бронированных противников.<n/><n/><c val="#ColorAttackInfo">Атакует наземные цели.</c><n/><c val="FFE303">Детектор</c>
+Button/Tooltip/DropInfusionTower=Строение поддержки. Восстанавливает здоровье всех ближайших союзных боевых единиц.
+Button/Tooltip/DropMissileTower=Средство противовоздушной обороны.<n/><n/><c val="#ColorAttackInfo">Атакует только воздушные цели.</c><n/><c val="FFE303">Детектор</c>
+Button/Tooltip/EngineSurcharge=Повышает скорость передвижения.
+Button/Tooltip/EngineSurchargeProtocols=Повышает скорость передвижения <c val="FFFF80">рубинового ока</c> на 20%.
+Button/Tooltip/EnrichmentField=Насыщает обшивку ближайших боевых единиц из стабилосплава очищенным беатанием, постепенно восстанавливая им здоровье.
+Button/Tooltip/EnrichmentTower=Установка рядом с друзами минералов позволяет добывать больше минералов.
+Button/Tooltip/FieldBureau=Строение улучшений для политических советников.<n/><n/><c val="ffff8a">Открывает:</c><n/>- Политический советник
+Button/Tooltip/Garmr=Чудовище, созданное генной инженерией. Эффективно против легких целей. Может быстро преодолевать большие расстояния, прокладывая туннели под землей.<n/><n/><c val="ffff8a">Атакует наземные цели.</c>
+Button/Tooltip/GarmrDownUED=Чудовище, созданное генной инженерией. Эффективно против легких целей. Может быстро преодолевать большие расстояния, прокладывая туннели под землей.<n/><n/><c val="ffff8a">Атакует наземные цели.</c>
+Button/Tooltip/HeavyTower=Оборонительное строение против наземных целей, эффективное против бронированных противников.<n/><n/><c val="#ColorAttackInfo">Атакует наземные цели.</c>
+Button/Tooltip/HonorguardCruiser=Универсальный корабль прикрытия.<n/><n/><c val="#ColorAttackInfo">Атакует наземные и воздушные цели.</c>
+Button/Tooltip/Huracan=Автономный боевой дрон. Исключительно эффективен при штурме укреплений.<n/><n/><c val="ffff8a">Атакует наземные цели.</c>
+Button/Tooltip/IcarusCatalyst=<c val="ffff8a">Гармры</c> получают инъекцию состава «Икар», повышающую скорость передвижения. При получении смертельного урона они взрываются, нанося до 15 ед. урона в небольшом радиусе. На следующие 5 сек. взрыв снижает скорость передвижения пораженных целей на 30% и наносит еще 15 ед. урона. Эффект суммируется до 3 раз.
+Button/Tooltip/InfusionTower=Строение поддержки. Восстанавливает здоровье всех ближайших союзных боевых единиц.<n/><n/><c val="FFE303">Обнаруживает замаскированные и закопанные цели.</c>
+Button/Tooltip/LazarsRegenHealfButton=Распыление газа с нанороботами позволяет повторно воскрешать боевые единицы и восстанавливает 30 ед. здоровья за 10 сек.
+Button/Tooltip/Lazarus=Боевой медик. Может возвращать к жизни погибших пехотинцев ОЗД.<n/><n/><c val="ffff8a">Атакует наземные и воздушные цели.</c>
+Button/Tooltip/Marine=Пехота общего назначения.<n/><n/><c val="#ColorAttackInfo">Атакует наземные и воздушные цели.</c> 
+Button/Tooltip/Marine2=Отлично подготовленная пехота Директората.<n/><n/><c val="#ColorAttackInfo">Атакует наземные и воздушные цели.</c>
+Button/Tooltip/MilitaryResearchStation=Передовое исследовательское строение. Открывает доступ к разрешениям на оснащение космических кораблей и наземной техники.<n/><n/><c val="ffff8a">Открывает:</c><n/>- МРУ «Пенемюнде»<n/>- ТШТ «Цитадель»
+Button/Tooltip/MissileTower=Оборонительное строение против воздушных целей.<n/><n/><c val="FFE303">Детектор<n/><c val="#ColorAttackInfo">Атакует воздушные цели.</c>
+Button/Tooltip/MorphtoObserverSiege2=Переводит наблюдателя в режим наблюдения. Его радиус обзора увеличивается на <d ref="(Unit,ObserverSiegeMode,Sight/Unit,Observer,Sight-1)*100"/>%, но он теряет возможность передвигаться.
+Button/Tooltip/MunitionsFactory=Строение поддержки техники. Предоставляет разрешения на оснащение базовых машин.<n/><n/><c val="ffff8a">Открывает:</c><n/>- Рубиновое око<n/>- ОБТ «Наполеон»<n/>- ЛРТ «Тайфун»
+Button/Tooltip/MutatorReanimate=Вводит нанорой в организм указанной боевой единицы, воскрешая ее с полным здоровьем и без энергии. Можно применять только к выведенной из строя пехоте ОЗД. Каждую боевую единицу можно воскресить не более 1 раза за 21 сек. <n\> <c val="80FFFF">Стоимость воскрешения: <n/> Ударный пехотинец:  15 <n/> Таранис: 25 <n/> Лазарус: 25 <n/> Политический советник: 75</c><n/>
+Button/Tooltip/Napoleon=Универсальный основной боевой танк, эффективный против бронированных целей.<n/><n/><c val="FFFF8A">Атакует наземные цели.</c>
+Button/Tooltip/OnwardComrades=Воодушевляет ближайшие боевые единицы, временно повышая их скорость передвижения на 40%.
+Button/Tooltip/OperationHeadquarters=Основное строение. Принимает добытые ресурсы. Может развертывать все строения ОЗД, кроме дополнительных штабов операции.<n/><n/><c val="ffff8a">Открывает:</c><n/>- Сборщик<n/>- Маяк
+Button/Tooltip/OpticalFlare=Выпускает мощную световую гранату. На 8.5 сек. ослепляет всех противников в области действия, лишая их маскировки и возможности обнаруживать скрытые цели. Дает обзор местности.
+Button/Tooltip/PeenemundeMRLS=Дальнобойная артиллерия. Запускает ракеты, наносящие сокрушительный урон в указанной области.<n/><n/><c val="#ColorAttackInfo">Атакует наземные цели.</c>
+Button/Tooltip/PermanentlyCloakedCrimsonEye=Наблюдатель постоянно замаскирован. 
+Button/Tooltip/PhosphoricFire=Увеличивает урон оружия Хуракана на 3 ед.
+Button/Tooltip/PoliticalAdvisor=Мастер идеологической войны. Воодушевляет окружающие войска, помогая им сражаться с большим рвением. Может бросать ударные и световые гранаты.<n/><n/><c val="ffff8a">Атакует наземные и воздушные цели.</c><n/><c val="FFE303">
+Button/Tooltip/PrecisionStrike=Запускает крылатую ракету в указанную область, нанося <d ref="Effect,PeenemundeMRLS_Damage,Amount"/> ед. урона. Замедляет передвижение противника на 25% + наносит нарастающий урон, пока он остается в огне, вплоть до 100 ед. в секунду. Одна ракета может нанести до 100 ед. урона. Огонь действует 6 сек.<n/><n/>Используйте рубиновое око, чтобы увеличить дальность.
+Button/Tooltip/PrecisionStrikeDescription=Запускает крылатую ракету в точку, где находилась цель, поджигая область. При попадании наносит <d ref="Effect,PeenemundeMRLS_Damage,Amount"/> ед. урона. Огонь наносит <d ref="5*Effect,PenemundeDamageDiscreteMinimum,Amount"/> ед. урона в секунду и действует 4 сек.
+Button/Tooltip/ProjectedGravitySheild=Создает барьер с 150 ед. щитов, скрывая характеристики боевой единицы — легкая, бронированная, массивная — на 14 сек.
+Button/Tooltip/RallyUED=Отправляет созданные войска в указанную точку. Рабочие, отправленные на месторождение минералов или веспена, автоматически начнут добычу ресурсов.
+Button/Tooltip/RapidRegeneration2=Насыщает обшивку ближайших боевых единиц из стабилосплава очищенным беатанием, постепенно восстанавливая им здоровье.
+Button/Tooltip/RequestInfantry=
+Button/Tooltip/RequestStarships=
+Button/Tooltip/RequestVehicles=
+Button/Tooltip/ResourceDoublingField=Насыщает обшивку ближайших боевых единиц из стабилосплава очищенным беатанием, постепенно восстанавливая им здоровье.
+Button/Tooltip/ResourceDoublingFieldBuild=Передовая бронетехника с тяжелой композитной броней, мощным главным орудием и дальнобойными ПТУР.<n/><n/><c val="FFFF8A">Атакует наземные цели.</c>
+Button/Tooltip/Salvager=Основной добытчик ресурсов для армии Директората.<n/><n/><c val="ffff8a">Атакует наземные цели.</c><n/>Может пересекать воду.
+Button/Tooltip/SatelliteTargeting=Наведение этой боевой единицы обеспечивает орбитальный спутник, значительно увеличивая дальность стрельбы. Однако ракеты летят в заданные координаты и не преследуют противников, вышедших из области поражения.
+Button/Tooltip/SiegeTank=Тяжелый танк. В осадном режиме становится дальнобойной артиллерийской установкой.<n/><n/><c val="FFFF8A">Атакует только наземные цели.</c>
+Button/Tooltip/SongoftheDead=Выпускает ПТУР по цели, нанося <d ref="Effect,YamatoU3,Amount"/> ед. урона.
+Button/Tooltip/SpareRifleBatteries=Открывает дополнительный режим атаки для <c val="ffff8a">ударных пехотинцев</c>, увеличивая их дальность стрельбы.
+Button/Tooltip/StarWind=Основной добытчик ресурсов для армии Директората.<n/><n/><c val="ffff8a">Атакует наземные цели.</c>
+Button/Tooltip/StarshipMaintenancePlant=Строение поддержки звездолетов. Предоставляет разрешения на оснащение базовых кораблей.<n/><n/><c val="ffff8a">Открывает:</c><n/>- Рубиновое око<n/>- Штурмовик<n/>- Валькирия<n/>- Транспортный шаттл<n/>- Шаттл поддержки
+Button/Tooltip/StrikeGrenade=Бросает гранату, взрывающуюся при контакте. Наносит <d ref="Effect,BonesTossGrenadeDamage,Amount"/> ед. урона и снижает скорость атаки на <d ref="-Behavior,AlgoritmStrikeGrenadeAlone,Modification.AttackSpeedMultiplier+1*100"/>% на <d ref="(Behavior,AlgoritmStrikeGrenadeAlone,Duration)"/> сек.
+Button/Tooltip/Strikefighter=Бронированный многоцелевой истребитель.<n/><n/><c val="#ColorAttackInfo">Атакует наземные и воздушные цели.</c>
+Button/Tooltip/SupplyDepot2=Обеспечивает логистику.<n/>Лимит логистики позволяет создавать больше боевых единиц.<n/>Кроме того, все боевые единицы и строения рядом с цейхгаузом постепенно восстанавливают здоровье.
+Button/Tooltip/SupportShuttle=Корабль боевой поддержки. Использует маскировочный дрон, временно скрывающий указанную боевую единицу, и создает поле подавления псионики, запрещающее применение любых способностей в области действия.<n/><n/><c val="FFE303">Детектор</c>
+Button/Tooltip/SuppressionTower=Оборонительное строение против наземных целей, эффективное против легких противников.<n/><n/><c val="#ColorAttackInfo">Атакует наземные цели.</c>
+Button/Tooltip/TachyonRelay=Комплекс дальней связи. Предоставляет разрешения на оснащение флота Директората.<n/><n/><c val="ffff8a">Открывает:</c><n/>- Почётный страж
+Button/Tooltip/TacticsAcademy=Строение поддержки пехоты. Предоставляет разрешения на оснащение и открывает исследования, усиливающие всю пехоту.<n/><n/><c val="ffff8a">Открывает:</c><n/>- Таранисы<n/>- Лазарусы<n/>- БМП «Драккар»<n/>- ПВС «Спартанец»<n/>- Оборонительные башни
+Button/Tooltip/Taranis=Тяжеловооруженный пехотинец, эффективный против скоплений противников.<n/><n/><c val="ffff8a">Атакует наземные цели.</c>
+Button/Tooltip/TeleportationNode=Универсальное производственное строение армии Директората. Может развертывать любые боевые единицы.<n/><n/><c val="ffff8a">Открывает:</c><n/>- Гармр<n/>- Ударный пехотинец<n/>
+Button/Tooltip/TransportShuttle=Крупный транспортный корабль для перевозки больших отрядов пехоты и бронетехники.
+Button/Tooltip/TransportShuttleLoad=Загружает боевые единицы в грузовой отсек шаттла.
+Button/Tooltip/TransportShuttleUnloadAll=Выгружает все войска.
+Button/Tooltip/Typhoon=Артиллерийская машина. Поддерживает наступление разрушительными ракетными залпами.<n/><n/><c val="#ColorAttackInfo">Атакует наземные цели.</c>
+Button/Tooltip/UEDAuthorizeMagneticStablizer=Магнитная сила черной дыры повышает скорость передвижения <c val="FFFF80">ОБТ «Наполеон»</c> на 10% и стабилизирует башню, позволяя стрелять на ходу.
+Button/Tooltip/UEDBuildAdvanced=Запрашивает передовые строения у орбитального флота.
+Button/Tooltip/UEDBuildEazy=Запрашивает базовые строения у орбитального флота.
+Button/Tooltip/UEDButtonAcelerationMorphNode=Улучшает узел телепортации, ускоряя вызов войск на 40%. Также повышает прочность строения на 100 ед. и дает +1 к броне.
+Button/Tooltip/UEDButtonAmmunitionDepot=Позволяет хранить боеприпасы для штурмовиков и выдавать их по мере необходимости.
+Button/Tooltip/UEDButtonBallisticRange=С помощью рубинового ока баллистические ракеты можно наводить на расстояние от 13 до 25. Наведение занимает 2 сек.
+Button/Tooltip/UEDButtonCitadelAbility=Устройство временно создает мощные магнитные поля, обездвиживая танк, но повышая скорострельность на 200% и дальность атаки на 3. За основной целью возникает картечный разлет, наносящий 6 ед. урона по области без учета брони.
+Button/Tooltip/UEDButtonCitadelUpgrade=Включает волновой ускоритель, запуская короткую зарядку и временно обездвиживая <c val="FFFF80">ТШТ «Цитадель»</c>. После зарядки главное орудие стреляет в 3.0 раза быстрее, дальность увеличивается на 3, а снаряды пробивают основную цель, нанося 6 ед. дополнительного урона противникам позади нее. Дополнительный урон по области игнорирует броню.
+Button/Tooltip/UEDButtonCrimsonEyePenemunde=Помогает наводить ракеты <c val="#ColorAttackInfo">МРУ «Пенемюнде»</c> с огромного расстояния на цели в радиусе 13 вокруг себя.
+Button/Tooltip/UEDButtonGoliath=Универсальный боевой робот, эффективный против воздушных целей.<n/><n/><c val="FFFF8A">Атакует наземные и воздушные цели.</c>
+Button/Tooltip/UEDButtonGoliathPassive=Увеличивает дальность атаки воздушных целей на 3.
+Button/Tooltip/UEDButtonHonograundAbility=Выпускает 11 ракет по цели, отмеченной главным оружием «Тахионные лазерные пушки», в радиусе 4.5. Если главное оружие не отметило цель, выпускает 11 ракеты по ближайшей вражеской боевой единице. Каждая ракета наносит 1 ед. урона способностью с бонусом 1 ед. против бронированных целей всем противникам рядом с целью. Урон способности игнорирует броню. <n/>
+Button/Tooltip/UEDButtonLazarusbattery=Дает +75 к начальному и +50 к максимальному запасу энергии.
+Button/Tooltip/UEDButtonPenemundeCanAttack=Разрешает стрельбу в обычном режиме.
+Button/Tooltip/UEDButtonSpartan=Универсальный боевой робот, эффективный против воздушных целей.<n/><n/><c val="FFFF8A">Атакует наземные и воздушные цели.</c>
+Button/Tooltip/UEDButtonStopAttackPenemunde=Приказывает выбранным боевым единицам атаковать строго разные цели.
+Button/Tooltip/UEDButtonUpgraideGoliath=Увеличивает дальность ракет «Халло» у <c val="FFFF80">ПВС «Спартанец»</c> на 3.
+Button/Tooltip/UEDButtonUpgraideLazarusbattery=Дает <c val="FFFF80">Лазарусу</c> +25 к начальному и +50 к максимальному запасу энергии. Также уменьшает время восстановления <c val="FFFF80">«Устройства Лазаруса»</c> с 6 до 4 сек.
+Button/Tooltip/UEDNapoleonMBTPassiveMagneticStablizer=Повышает скорость передвижения ОБТ «Наполеон» на 10% и позволяет ему одновременно стрелять на ходу.
+Button/Tooltip/UEDRadiationofBeatania=Беатаний способен встраиваться в кристаллическую решетку друзы минералов, увеличивая добычу ресурсов на 1 ед.
+Button/Tooltip/UEDSalvoFiringPatterns=Урон по области, наносимый вражеским войскам, повышен до 62.5% с 50%.
+Button/Tooltip/UEDUnitGoliath=Универсальный боевой робот, эффективный против воздушных целей.<n/><n/><c val="FFFF8A">Атакует наземные и воздушные цели.</c>
+Button/Tooltip/UEDUnitSpartan=Универсальный боевой робот, эффективный против воздушных целей.<n/><n/><c val="FFFF8A">Атакует наземные и воздушные цели.</c>
+Button/Tooltip/UEDVehicalsLevel1=Увеличивает <c val="ffff8a">урон</c> оружия всей техники и всех звездолетов Директората.
+Button/Tooltip/UEDVehicalsLevel2=Увеличивает <c val="ffff8a">урон</c> оружия всей техники и всех звездолетов Директората.
+Button/Tooltip/UEDVehicalsLevel3=Увеличивает <c val="ffff8a">урон</c> оружия всей техники и всех звездолетов Директората.
+Button/Tooltip/UEDWeaponsLevel1=Увеличивает <c val="ffff8a">урон</c> оружия всей пехоты Директората.
+Button/Tooltip/UEDWeaponsLevel2=Увеличивает <c val="ffff8a">урон</c> оружия всей пехоты Директората.
+Button/Tooltip/UEDWeaponsLevel3=Увеличивает <c val="ffff8a">урон</c> оружия всей пехоты Директората.
+Button/Tooltip/UnknownButton=Улучшает <c val="ffff8a">броню</c> механических боевых единиц ОЗД.
+Button/Tooltip/UnknownButton2=Улучшает <c val="ffff8a">броню</c> механических боевых единиц ОЗД.
+Button/Tooltip/UnknownButton22=Улучшает <c val="ffff8a">броню</c> механических боевых единиц ОЗД.
+Button/Tooltip/UnknownButton3=Облучает всех в указанной области магнитным полем беатания и обнаруживает их.<n/>При этом боевые единицы <c val="FFFF00">теряют маскировку на 10 сек.
+Button/Tooltip/UpgradeCrimsonEyeEnergy=Повышает скорость восстановления энергии <c val="FFFF80">рубинового ока</c> на 100%.
+Button/Tooltip/VespenePurificationPlant=Вызывается на веспеновый гейзер для добычи веспена.
+Cloaking Drone Target Cooldown=Нельзя выбрать боевую единицу, на которую маскировочный дрон был применен менее 30 сек. назад.
+Commander/Name/UED=ОЗД
+ConsoleSkin/Description/ConsoleUED=Лучшее изобретение лучших умов ОЗД. Здесь все безупречно.
+ConsoleSkin/Name/ConsoleUED=ConsoleUED
+DocInfo/DescLong=Добавляет расу ОЗД в моды All Races <n/>Разработчики: UEDCommander,Dagahan,Visceroid,TomSawyer,Romanesko,SpektoR,nazzzar502<n/>
+DocInfo/Name=[AR2] ОЗД
+DocInfo/PatchNote001=БМП «Драккар»: скорость 3.1992 -> 3.5
+DocInfo/PatchNote002=БМП «Драккар»: стоимость 100/50 -> 150/0
+DocInfo/PatchNote003=БМП «Драккар»: вместимость 8 -> 4
+DocInfo/PatchNote004=БМП «Драккар»: максимальный размер груза 2 -> 1
+DocInfo/PatchNote005=Поле обогащения: дополнительные минералы за цикл 2 -> 1
+DocInfo/PatchNote006=МРУ «Пенемюнде»: дальность 39 -> 22
+DocInfo/PatchNote007=МРУ «Пенемюнде»: время подготовки 0 -> 1.5 сек.
+DocInfo/PatchNote008=МРУ «Пенемюнде»: +атрибут «массивный»
+DocInfo/PatchNote009=Тайфун: доля урона по области 0.5 -> 0.33
+DocInfo/PatchNote010=Шаттл поддержки: длительность поля подавления псионики 10 сек. -> 15 сек.
+DocInfo/PatchNote011=Шаттл поддержки: маскировочный дрон 25->50
+DocInfo/PatchNote012=Транспортный шаттл: запас здоровья 165 -> 175
+DocInfo/PatchNote013=Исправлен щит шаттла поддержки и перезарядка SongOfWar
+DocInfo/Website=https://discord.gg/2RbcjRkddw
+Effect/Name/157mmGaussCannon=157-мм пушка Гаусса (Урон)
+Effect/Name/90mmCannons22=Пушка «Радуга» (Урон)
+Effect/Name/90mmCannons23=Пушка «Радуга» (Урон)
+Effect/Name/90mmCannonsDummy2=90-мм пушки — Вспомогательный объект
+Effect/Name/90mmCannonsDummy22=90-мм пушки — Вспомогательный объект
+Effect/Name/ALLRACE2TomSawyerabEMPApplyDecloakBehavior=ЭМИ
+Effect/Name/ATALaserBatteryLM2=Лазерная батарея «воздух-воздух»
+Effect/Name/ATALaserBatteryU2=Лазерная батарея «воздух-воздух»
+Effect/Name/ATSLaserBatteryLM2=Лазерная батарея «воздух-земля»
+Effect/Name/ATSLaserBatteryLM3=Лазерная батарея «воздух-земля»
+Effect/Name/ATSLaserBatteryU2=Лазерная батарея «воздух-земля»
+Effect/Name/ATSLaserBatteryU3=Лазерная батарея «воздух-земля»
+Effect/Name/AcidSalivaLM2=Костяные иглы (Снаряд)
+Effect/Name/AcidSalivaU2=Костяные иглы
+Effect/Name/ApplyAlgoritmHonograundMarker=Метка
+Effect/Name/ApplyIncapBehavior=Наложение — Недееспособность — Поведение
+Effect/Name/ApplyIncapStandUpTimer=Наложение — Недееспособность — Таймер подъёма
+Effect/Name/ArsenalHealAB=ArsenalHealAB
+Effect/Name/ArsenalSearch=ArsenalSearch
+Effect/Name/BacklashRockets2=Ракеты «Бумеранг»
+Effect/Name/BacklashRockets23=Ракеты «Бумеранг»
+Effect/Name/BacklashRocketsLM2=Ракеты «Бумеранг»
+Effect/Name/BacklashRocketsU2=Ракеты «Бумеранг»
+Effect/Name/BattlecruiserDamageSet2=BattlecruiserDamageSet
+Effect/Name/BattlecruiserDamageSwitch2=BattlecruiserDamageSwitch
+Effect/Name/BattlecruiserTransientTrackerAB2=BattlecruiserTransientTrackerAB
+Effect/Name/BonesTossGrenadeDamage=Бросить гранату (Урон)
+Effect/Name/BonesTossGrenadeDelay=Бросить гранату (Задержка)
+Effect/Name/BonesTossGrenadeLaunchMissile=Бросить гранату (Запуск снаряда)
+Effect/Name/BurndownDamage2=Урон от горения
+Effect/Name/BurrowChargeCasterApplyBehaviorRevD2=Подземный рывок — Применяющий — Наложение — Поведение — Rev — D
+Effect/Name/BurrowChargeCreatePHLM2=Подземный рывок — Создание 
+Effect/Name/BurrowChargeCreatePHSet2=Подземный рывок — Создание — PH — Набор эффектов
+Effect/Name/BurrowChargeCreatePersistentRevD2=Подземный рывок — Создание — Периодический эффект — Rev — D
+Effect/Name/BurrowChargeImpactAB2=Подземный рывок — Попадание 
+Effect/Name/BurrowChargeImpactLandSet2=Подземный рывок — Попадание — Приземлиться — Набор эффектов
+Effect/Name/BurrowChargeImpactSetRevD2=Подземный рывок — Попадание — Набор эффектов — Rev — D
+Effect/Name/BurrowChargeInitialRevD2=Подземный рывок — Начальный — Rev — D
+Effect/Name/BurrowChargeIssueOrderRevD2=Подземный рывок — Выдать — Приказ — Rev — D
+Effect/Name/BurrowChargeMPForcePersistent2=Подземный рывок — MP — Сила — Периодический эффект
+Effect/Name/BurrowChargeMPKnockbackAB2=Подземный рывок — MP — Отбрасывание 
+Effect/Name/BurrowChargeMPKnockbackRB2=Подземный рывок — MP — Отбрасывание 
+Effect/Name/BurrowChargeMPTargetDamage2=Подземный рывок — MP — Цель — Урон
+Effect/Name/BurrowChargeMPTargetSet2=Подземный рывок — MP — Цель — Набор эффектов
+Effect/Name/BurrowChargeRemoveCasterBehaviorRevD2=Подземный рывок — Снятие — Применяющий — Поведение — Rev — D
+Effect/Name/BurrowChargeTargetSearchRevD2=Подземный рывок — Цель — Поиск — Rev — D
+Effect/Name/C10CanisterRifle2=C-10 — Карабин
+Effect/Name/C10CanisterRifle3=C-10 — Карабин
+Effect/Name/CalldownBeaconBehaviourApplication=CalldownBeaconBehaviourApplication
+Effect/Name/Coaxial145mmMachineGun=Спаренный 14.5-мм пулемет
+Effect/Name/Corruption2=Порча
+Effect/Name/CorruptionApplyBehavior2=Порча
+Effect/Name/CorruptionLaunchMissile2=Порча
+Effect/Name/CrimsonEyeRepair=Ремонт
+Effect/Name/CrimsonEyeStarWind=Рубиновое око — Звездный ветер
+Effect/Name/DesolatorMissileTankRockets2=DesolatorMissileTank — Ракета
+Effect/Name/DisguiseAsStrikeTrooper=Маскировка облика: Ударный пехотинец
+Effect/Name/DisguiseAsStrikeTrooperCU=DisguiseAsStrikeTrooperCU
+Effect/Name/DisguiseAsStrikeTrooperIssueOrder=Маскировка облика: Ударный пехотинец — Выдать — Приказ
+Effect/Name/DisguiseAsZerglingWithWingsCUED=DisguiseAsZerglingWithWingsST
+Effect/Name/EMPApplyDecloakBehavior22=ЭМИ
+Effect/Name/EMPLaunchMissile2=ЭМИ
+Effect/Name/EMPLaunchMissile22=ЭМИ
+Effect/Name/EMPSearch2=ЭМИ
+Effect/Name/EMPSearch22=ЭМИ
+Effect/Name/EMPSet2=ЭМИ
+Effect/Name/EMPSet22=ЭМИ
+Effect/Name/FlameThrowerApplyDoTBehavior=Огнемёт (Наложение — DoT — Поведение)
+Effect/Name/FlameThrowerApplyDoTBehavior2=Огнемёт (Наложение — DoT — Поведение)
+Effect/Name/FlameThrowerDamageSet=Огнемёт (Урон — Набор эффектов)
+Effect/Name/FlameThrowerDamageSet2=Огнемёт (Урон — Набор эффектов)
+Effect/Name/FlameThrowerViralPlasmaDoTDamage=Огнемёт (Вирусная плазма — DoT — Урон)
+Effect/Name/GravitonBeamUnburrow2=Антигравитация
+Effect/Name/GravitonBeamUnburrowCancel2=Антигравитация
+Effect/Name/GravitonBeamUnburrowTake22=GravitonBeamUnburrowTake2
+Effect/Name/HighPoweredShot=Мощный выстрел
+Effect/Name/HighPoweredShotLM=Мощный выстрел — LM
+Effect/Name/HonorguardLazer=Почётный страж — Лазер
+Effect/Name/HonorguardLazerLM=Почётный страж — Лазер — LM
+Effect/Name/HurakanAttack2Set=HurakanAttack2Set
+Effect/Name/HurakanAttackSet=HurakanAttackSet
+Effect/Name/HyperjumpCreatePrecursor2=Гиперпрыжок — Создание — Предшественник
+Effect/Name/HyperjumpInitialCP2=Гиперпрыжок — Начальный — CP
+Effect/Name/HyperjumpInitialDelaySuppressWeaponAB2=HyperjumpInitialDelaySuppressWeaponAB
+Effect/Name/HyperjumpInitialDelaySuppressWeaponRB2=HyperjumpInitialDelaySuppressWeaponRB
+Effect/Name/HyperjumpTeleport2=Гиперпрыжок — Телепортировать
+Effect/Name/HyperjumpTeleportAB2=Гиперпрыжок — Телепортировать — AB
+Effect/Name/HyperjumpTeleportInAB2=Гиперпрыжок — Телепортировать — Вход — AB
+Effect/Name/HyperjumpTeleportOutAB2=Гиперпрыжок — Телепортировать — Выход — AB
+Effect/Name/HyperjumpTeleportSet2=Гиперпрыжок — Телепортировать — Набор эффектов
+Effect/Name/IncapDeath=Недееспособность — Смерть
+Effect/Name/InfernalFlameThrower2=Огнемет «Адское пламя»
+Effect/Name/InfernalFlameThrowerCP2=Огнемет «Адское пламя»
+Effect/Name/InfernalFlameThrowerE2=Огнемет «Адское пламя»
+Effect/Name/InstantMorphUnburrowAB2=Мгновенно — Трансформировать — Выкопаться 
+Effect/Name/InstantMorphUnburrowABNoChecks2=Мгновенно — Трансформировать — Выкопаться — AB — Без проверок
+Effect/Name/InstantUnburrow2=Мгновенно — Выкопаться
+Effect/Name/InterceptorBeamDamage2=Импульс — Орудие (Урон)
+Effect/Name/InterceptorBeamPersistent2=Луч перехватчика
+Effect/Name/KillRemove2=Убийство — Снятие
+Effect/Name/LanzerTorpedoes2=Ракеты HALO (Периодический эффект)
+Effect/Name/LanzerTorpedoesDamage2=Ракеты HALO (Урон)
+Effect/Name/LanzerTorpedoesLM2=Ракеты HALO (Запуск снаряда)
+Effect/Name/LazarusReanimate=LazarusReanimate
+Effect/Name/LiberatorDamageMissileLM3=«Освободитель» — Урон — Снаряд — LM
+Effect/Name/LiberatorMissileBurstPersistent3=«Освободитель» — Снаряд — Очередь — Периодический эффект
+Effect/Name/LiberatorMissileDamage3=«Освободитель» — Снаряд — Урон
+Effect/Name/LongboltMissile2=Дальнобойные ракеты
+Effect/Name/LongboltMissileLM2=Дальнобойные ракеты
+Effect/Name/LongboltMissileU2=Дальнобойные ракеты
+Effect/Name/MakePrecursorYoink2=Создание — Предшественник — Притягивание
+Effect/Name/MedivacSpeedBoost2=Медэвак — Скорость — Усиление
+Effect/Name/OnwardComradesSearch=Вперёд, товарищи! — Поиск
+Effect/Name/Onwards=Вперёд (Наложение — Усиление)
+Effect/Name/OracleWeaponCreatePersistent2=Оракул — Оружие — Создание — Периодический эффект
+Effect/Name/PeenemundeMRLS=МРУ «Пенемюнде»
+Effect/Name/PeenemundeMRLSLM=МРУ «Пенемюнде» — LM
+Effect/Name/PeenemundeMRLS_Damage=Основной урон
+Effect/Name/PhaserArray=Фазерная батарея
+Effect/Name/PsiDecimatorDamage=ArsenalDamage
+Effect/Name/RemoveCoreRecallingBehaviorVikingAir2=Снятие — Ядро — Возвращение — Поведение — «Викинг» — Воздух
+Effect/Name/RemoveCoreRecallingBehaviorVikingGround2=Снятие — Ядро — Возвращение — Поведение — «Викинг» — Земля
+Effect/Name/RemoveRecallingBehaviorVikingAir2=Снятие — Возвращение — Поведение — «Викинг» — Воздух
+Effect/Name/RemoveRecallingBehaviorVikingGround2=Снятие — Возвращение — Поведение — «Викинг» — Земля
+Effect/Name/SprayUED=SprayUED
+Effect/Name/Stimpack2=Стимуляторы (Наложение — Усиление)
+Effect/Name/StrengtheningShield=Усиление щита
+Effect/Name/StrengtheningShieldAB=Усиление щита — AB
+Effect/Name/StrikeTrooperRifle=Штурмовая винтовка C-141 AC — Винтовка
+Effect/Name/SuicideRemove2=Самоуничтожение — Снятие
+Effect/Name/SuicideRemove3=Самоуничтожение — Снятие
+Effect/Name/SuicideRemove4=Самоуничтожение — Снятие
+Effect/Name/SupplyDropApplyBehavior2TomSawyer=Лимит снабжения — Сброс (Наложение поведения)
+Effect/Name/SupplyDropApplyTempBehavior2TomSawyer=Лимит снабжения — Сброс (Наложение — Временный — Поведение)
+Effect/Name/SwarmHostMPUnburrow2=Роевик — MP — Выкопаться
+Effect/Name/TaranisCP=TaranisCP
+Effect/Name/TaranisDamage=TaranisDamage
+Effect/Name/TaranisLM=TaranisLM
+Effect/Name/TaranisScreecherMissilesCarpetBombDamage=TaranisScreecherMissilesCarpetBombDamage
+Effect/Name/TaranisScreecherMissilesCarpetBombSearchArea=TaranisScreecherMissilesCarpetBombSearchArea
+Effect/Name/TaranisScreecherMissilesCreateCarpetBombPersistent=TaranisScreecherMissilesCreateCarpetBombPersistent
+Effect/Name/TaranisScreecherMissilesSet=TaranisScreecherMissilesSet
+Effect/Name/TransfusionImpactSet2=Переливание — Попадание — Набор эффектов
+Effect/Name/TwinGatlingCannons2=Спаренная пушка Гатлинга (Урон)
+Effect/Name/Type769BattleRifleMultishot=Боевая винтовка Type-769 — Многократный выстрел
+Effect/Name/TyphoonDamage=Тайфун — Урон
+Effect/Name/TyphoonDamageSet=Тайфун — Урон — Набор эффектов
+Effect/Name/TyphoonLM=Тайфун — LM
+Effect/Name/TyphoonRockets=Тайфун — Ракета
+Effect/Name/UEDApplyAlgoritmMarkerStructure=Метка строения
+Effect/Name/UEDCloakingDroneTimeCheckerSet=ОЗД — Маскировочный дрон — Проверка времени — Набор эффектов
+Effect/Name/UEDCloakingDroneTimerTrackerAB=ОЗД — Маскировочный дрон — Таймер — Отслеживание — AB
+Effect/Name/UEDEffectTransportShuttleOrderOut=Приказ на выгрузку из шаттла
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOut=Выгрузка из шаттла
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOutFirst=Посредник выгрузки из шаттла
+Effect/Name/UEDEffektPeriodTransportShuttleOrderOutStructure=Выгрузка строения из шаттла
+Effect/Name/UEDFire=Огнемёт (Периодический эффект)
+Effect/Name/UEDFireE=Огнемёт (Перебор — Область)
+Effect/Name/UEDFireUFull=Огнемёт (Урон)
+Effect/Name/UEDFireUFull2=Огнемёт (Урон)
+Effect/Name/UEDHoldFire=ОЗД: не стрелять
+Effect/Name/UEDHoldFireB2=ОЗД: не стрелять — B
+Effect/Name/UEDLazarusResurrectLazarusEnergyCost=ОЗД - Лазарус - Воскрешение - Лазарус - Энергия - Стоимость
+Effect/Name/UEDLazarusResurrectLazarusSet=Лазарус — Воскрешение — Лазарус — Набор эффектов
+Effect/Name/UEDLazarusResurrectPoliticalAdvisorEnergyCost=ОЗД - Лазарус - Воскрешение - PoliticalAdvisor - Энергия - Стоимость
+Effect/Name/UEDLazarusResurrectPoliticalAdvisorSet=Лазарус — Воскрешение — Политический советник — Набор эффектов
+Effect/Name/UEDLazarusResurrectStrikeTrooperEnergyCost=ОЗД - Лазарус - Воскрешение - StrikeTrooper - Энергия - Стоимость
+Effect/Name/UEDLazarusResurrectStrikeTrooperSet=Лазарус — Воскрешение — Удар — Ударный пехотинец — Набор эффектов
+Effect/Name/UEDLazarusResurrectTaranisEnergyCost=ОЗД - Лазарус - Воскрешение - Таранис - Энергия - Стоимость
+Effect/Name/UEDLazarusResurrectTaranisSet=Лазарус — Воскрешение — Таранис — Набор эффектов
+Effect/Name/UEDLazarusResurrectionEnergyCostSwitch=Лазарус — Воскрешение — Энергия — Стоимость — Переключатель
+Effect/Name/UEDNukeCP=UEDNukeCP
+Effect/Name/UEDNukeCalldown=UEDNukeCalldown
+Effect/Name/UEDNukeDamage=UEDNukeDamage
+Effect/Name/UEDNukeDetonateCP=UEDNukeDetonateCP
+Effect/Name/UEDNukeGuidedCP=UEDNukeGuidedCP
+Effect/Name/UEDNukeSuicide=UEDNukeSuicide
+Effect/Name/UEDNukeSwitch=UEDNukeSwitch
+Effect/Name/UEDProjectedGravityShieldCreatePersistent=Проецируемый гравитационный щит — Создание — Периодический эффект
+Effect/Name/UEDProjectedGravityShieldRemoveBehavior=Проецируемый гравитационный щит — Снятие — Поведение
+Effect/Name/UEDRemoveMarkerTransportShuttleStructure=Удалить метку строения
+Effect/Name/UEDResoursesAB=UEDResoursesAB
+Effect/Name/UEDResoursesSearch=UEDResoursesSearch
+Effect/Name/UEDSetTransportShuttlMarker=Метка
+Effect/Name/UEDWH=UEDWH
+Effect/Name/UEDWH1=UEDWH
+Effect/Name/UEDWHLM=UEDWHLM
+Effect/Name/UEDWHLM2=UEDWHLM2
+Effect/Name/UEDWeaponsFree=UEDWeaponsFree
+Effect/Name/UltraliskWeaponCooldownIssueOrder2=Ультралиск — Оружие — Время восстановления — Выдать — Приказ
+Effect/Name/ValkyrieDamageMissileLM=Валькирия — Урон — Снаряд — LM
+Effect/Name/ValkyrieMissileBurstPersistent=Валькирия — Снаряд — Очередь — Периодический эффект
+Effect/Name/ValkyrieMissileDamage=Валькирия — Снаряд — Урон
+Effect/Name/VisionBuffTrooperDownApplyBehavior=Обзор — Усиление — Ударный пехотинец — Вниз — Наложение — Поведение
+Effect/Name/Yamato2=Орудие «Ямато» (Снаряд)
+Effect/Name/Yamato3=Орудие «Ямато» (Снаряд)
+Effect/Name/YamatoU2=Орудие «Ямато» (Урон)
+Effect/Name/YamatoU3=Орудие «Ямато» (Урон)
+Effect/Name/YoinkApplyBehavior2=Притягивание (Наложение поведения)
+Effect/Name/YoinkApplyBehaviorVikingAir2=Притягивание — Наложение — Поведение — «Викинг» — Воздух
+Effect/Name/YoinkApplyBehaviorVikingGround2=Притягивание — Наложение — Поведение — «Викинг» — Земля
+Effect/Name/YoinkApplyTentacleBehavior2=Притягивание
+Effect/Name/YoinkApplyTentacleBehaviorVikingAir2=Притягивание — Наложение — Щупальце — Поведение — «Викинг» — Воздух
+Effect/Name/YoinkApplyTentacleBehaviorVikingGround2=Притягивание — Наложение — Щупальце — Поведение — «Викинг» — Земля
+Effect/Name/YoinkCancelOrders2=Притягивание — Отменить — Приказы
+Effect/Name/YoinkCancelOrdersVikingAir2=Притягивание — Отменить — Приказы — «Викинг» — Воздух
+Effect/Name/YoinkCancelOrdersVikingGround2=Притягивание — Отменить — Приказы — «Викинг» — Земля
+Effect/Name/YoinkDelayPersistent2=Притягивание
+Effect/Name/YoinkDelayPersistentVikingAir2=Притягивание — Задержка — Периодический эффект — «Викинг» — Воздух
+Effect/Name/YoinkDelayPersistentVikingGround2=Притягивание — Задержка — Периодический эффект — «Викинг» — Земля
+Effect/Name/YoinkFinishDummy2=Притягивание — Завершение — Вспомогательный объект
+Effect/Name/YoinkImpactDummy2=Притягивание — Попадание — Вспомогательный объект
+Effect/Name/YoinkImpactDummyVikingAir2=Притягивание — Попадание — Вспомогательный объект — «Викинг» — Воздух
+Effect/Name/YoinkImpactDummyVikingGround2=Притягивание — Попадание — Вспомогательный объект — «Викинг» — Земля
+Effect/Name/YoinkImpactSet2=Притягивание
+Effect/Name/YoinkImpactSetVikingAir2=Притягивание — Попадание — Набор эффектов — «Викинг» — Воздух
+Effect/Name/YoinkImpactSetVikingGround2=Притягивание — Попадание — Набор эффектов — «Викинг» — Земля
+Effect/Name/YoinkIssueAssaultModeOrder2=Притягивание — Выдать — Штурмовой режим — Приказ
+Effect/Name/YoinkIssueFighterModeOrder2=Притягивание — Выдать — Боевой режим — Приказ
+Effect/Name/YoinkLaunchMissile2=Притягивание
+Effect/Name/YoinkLaunchMissileVikingAir2=Притягивание — Запуск — Снаряд — «Викинг» — Воздух
+Effect/Name/YoinkLaunchMissileVikingGround2=Притягивание — Запуск — Снаряд — «Викинг» — Земля
+Effect/Name/YoinkLaunchTarget2=Притягивание
+Effect/Name/YoinkLaunchTargetVikingAir2=Притягивание — Запуск — Цель — «Викинг» — Воздух
+Effect/Name/YoinkLaunchTargetVikingGround2=Притягивание — Запуск — Цель — «Викинг» — Земля
+Effect/Name/YoinkMarkerBehavior2=Притягивание — Метка — Поведение
+Effect/Name/YoinkMarkerBehaviorVikingAir2=Притягивание — Метка — Поведение — «Викинг» — Воздух
+Effect/Name/YoinkMarkerBehaviorVikingGround2=Притягивание — Метка — Поведение — «Викинг» — Земля
+Effect/Name/YoinkRemoveBehavior2=Притягивание — Снятие — Поведение
+Effect/Name/YoinkRemoveBehaviorVikingAir2=Притягивание — Снятие — Поведение — «Викинг» — Воздух
+Effect/Name/YoinkRemoveBehaviorVikingGround2=Притягивание — Снятие — Поведение — «Викинг» — Земля
+Effect/Name/YoinkRemoveTentacleBehavior2=Притягивание
+Effect/Name/YoinkRemoveTentacleBehaviorVikingAir2=Притягивание — Снятие — Щупальце — Поведение — «Викинг» — Воздух
+Effect/Name/YoinkRemoveTentacleBehaviorVikingGround2=Притягивание — Снятие — Щупальце — Поведение — «Викинг» — Земля
+Effect/Name/YoinkSet2=Притягивание
+Effect/Name/YoinkSetVikingAir2=Притягивание — Набор эффектов — «Викинг» — Воздух
+Effect/Name/YoinkSetVikingGround2=Притягивание — Набор эффектов — «Викинг» — Земля
+Effect/Name/YoinkStartCreatePlaceholder2=Притягивание — Начало — Создание — Заполнитель
+Effect/Name/YoinkStartCreatePlaceholderVikingAir2=Притягивание — Начало — Создание — Заполнитель — «Викинг» — Воздух
+Effect/Name/YoinkStartCreatePlaceholderVikingGround2=Притягивание — Начало — Создание — Заполнитель — «Викинг» — Земля
+Effect/Name/YoinkStartSet2=Притягивание — Начало — Набор эффектов
+Effect/Name/YoinkStartSetVikingAir2=Притягивание — Начало — Набор эффектов — «Викинг» — Воздух
+Effect/Name/YoinkStartSetVikingGround2=Притягивание — Начало — Набор эффектов — «Викинг» — Земля
+Effect/Name/YoinkStartSwitch2=Притягивание — Начало — Переключатель
+Error/CloakingDroneAndGravityShieldNotCompatible=Маскировочный дрон и гравитационный щит несовместимы.
+Error/MustTargetDeadUED=Необходимо выбрать выведенную из строя пехотную боевую единицу ОЗД.
+Error/NoOperationsHeadquarters=Штаб операции находится слишком далеко.
+Error/RecentlyResurrected=Цель недавно воскрешена.
+Error/TargetIsAlive=Цель еще жива!
+Error/TowerAlreadyDeployed=Это месторождение минералов уже обогащено.
+Napoleon=<d ref="$BehaviorStackCount:AlgoritmChargeNapoleon$"/>
+Param/Value/lib_A98E5278_786603CC=Emenasaur
+Param/Value/lib_UEDC_093B85AF=Сборщик: добыча не ведётся - Модель удалена
+Param/Value/lib_UEDC_09710622=Узел телепортации: модель удалена
+Param/Value/lib_UEDC_3AC80B99=В транспорт загружено: Башня подавления
+Param/Value/lib_UEDC_3EFA3BF1=Маяк: капсула в полёте
+Param/Value/lib_UEDC_47D89A92=Усиление щита: удаление эффекта и щита
+Param/Value/lib_UEDC_71F49E44=Маяк
+Param/Value/lib_UEDC_71F51577=Боевая единица получает лечение - Модель создана
+Param/Value/lib_UEDC_7705E4DD=Усиление щита: щит наложен
+Param/Value/lib_UEDC_9DF12FBA=Лазарус: боевая единица вылечена
+Param/Value/lib_UEDC_A4936F58=В транспорт загружено: Башня восстановления
+Param/Value/lib_UEDC_AA438F07=Стандартное отладочное сообщение
+Param/Value/lib_UEDC_B91749C2=Щит вылеченной боевой единицы отключён
+Param/Value/lib_UEDC_BBE0195E=Лечение боевой единицы прекратилось - Модель удалена
+Param/Value/lib_UEDC_D1EFFAE7=В транспорт загружено: Цейхгауз
+Param/Value/lib_UEDC_D33C255E=Усиление щита: способность использована
+Param/Value/lib_UEDC_D9A31477=Сборщик: добыча ресурсов - Создана модель добычи
+Param/Value/lib_UEDC_DE419BC4=В транспорт загружено: Орудийная башня
+Param/Value/lib_UEDC_E67CD027=Сборщик: добыча ресурсов
+Param/Value/lib_UEDC_EB857FBC=В транспорт загружено: Ракетная башня
+Param/Value/lib_UEDC_ED4FD10E=Маяк: заказан
+Param/Value/lib_UEDC_F5EA6F4F=Узел телепортации: строительство
+Param/Value/lib_UEDC_FA42AC5C=Боевая единица пала (Спасение: Лазарус)
+Param/Value/lib_UEDC_FC5746E0=Сборщик доставил минералы, +2 от усиления
+Param/Value/lib_UEDC_FE782E8A=Маяк: всё готово
+Race/Name/UED=ОЗД
+RaceBannerPack/Name/ued=ОЗД
+RequirementNode/Tooltip/CountBehaviorAlgoritmDetectorCrimsonEyeQueuedOrBetterAtUnit4247236544=Включить сканирование местности
+RequirementNode/Tooltip/CountBehaviorAlgoritmRadarCrimsonEyeCompleteOnlyAtUnit641276906=Перейти в режим радара
+RequirementNode/Tooltip/CountBehaviorDrakkarAlgoritmFireModeCompleteOnlyAtUnit2223558209=Перейти в режим стрельбы
+RequirementNode/Tooltip/CountUnitArsenalCompleteOnly774868845TechTreeCheat=Цейхгауз
+RequirementNode/Tooltip/CountUnitFieldBureauCompleteOnly4230245010TechTreeCheat=Полевое бюро
+RequirementNode/Tooltip/CountUnitMilitaryResearchStationCompleteOnly1297919308TechTreeCheat=Военно-исследовательская станция
+RequirementNode/Tooltip/CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheat=Фабрика боеприпасов
+RequirementNode/Tooltip/CountUnitOperationHeadquartersCompleteOnly4096103108TechTreeCheat=Штаб операции
+RequirementNode/Tooltip/CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat=Завод обслуживания звездолётов
+RequirementNode/Tooltip/CountUnitTachyonRelayCompleteOnly1624553677TechTreeCheat=Тахионное реле
+RequirementNode/Tooltip/CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat=Академия тактики
+RequirementNode/Tooltip/CountUnitTeleportationNodeCompleteOnly1050033704TechTreeCheat=Узел телепортации
+RequirementNode/Tooltip/CountUpgradeCloakingDroneCompleteOnly3677374083TechTreeCheat=Разрешить использование «Маскировочный дрон» в «Военно-исследовательская станция»
+RequirementNode/Tooltip/CountUpgradeDroneRepairModuleCompleteOnly1486123922TechTreeCheat=Разрешить использование «Ремонтный модуль дрона» в «Военно-исследовательская станция»
+RequirementNode/Tooltip/CountUpgradeEnrichedUraniumOrdinanceCompleteOnly768012575TechTreeCheat=Исследовать боеприпасы с обогащенным ураном в тахионном реле
+RequirementNode/Tooltip/CountUpgradeFieldReloadingProtocolsCompleteOnly4168119920TechTreeCheat=Запросите разрешение на протоколы полевой перезарядки на военно-исследовательской станции.
+RequirementNode/Tooltip/CountUpgradeIcarusCatalystCompleteOnly1346811636TechTreeCheat=Получите разрешение на катализатор «Икар» в академии тактики.
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly1472416998TechTreeCheat=Получите разрешение на ослепляющую вспышку в академии тактики.
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly2492091267TechTreeCheat=Разрешить использование «Ослепляющая вспышка» в «Академия тактики»
+RequirementNode/Tooltip/CountUpgradeOpticalFlareCompleteOnly3878674128TechTreeCheat=Получите разрешение на ослепляющую вспышку в полевом бюро.
+RequirementNode/Tooltip/CountUpgradeProjectedGravityShieldCompleteOnly2631128835TechTreeCheat=Разрешить использование «Проецируемый гравитационный щит» в «Военно-исследовательская станция»
+RequirementNode/Tooltip/CountUpgradePrototypePositronicWeaponryCompleteOnly3746198949TechTreeCheat=Разрешить использование «Экспериментальное позитронное оружие» в «Военно-исследовательская станция»
+RequirementNode/Tooltip/CountUpgradeSalvoFiringPatternCompleteOnly1107140307TechTreeCheat=Запросите разрешение на протоколы залповой стрельбы на фабрике боеприпасов.
+RequirementNode/Tooltip/CountUpgradeStimpackCompleteOnly80611996TechTreeCheat=Разработать стимуляторы в лаборатории казарм 
+RequirementNode/Tooltip/CountUpgradeStrikeGrenadeCompleteOnly3906007869TechTreeCheat=Разрешить использование «Ударные гранаты» в «Полевое бюро»
+RequirementNode/Tooltip/CountUpgradeUEDLazarusbatteryCompleteOnly1851522583TechTreeCheat=Запросите разрешение на аккумулятор Лазаруса в полевом бюро.
+RequirementNode/Tooltip/CountUpgradeUEDMagneticStablizerCompleteOnly3995574838TechTreeCheat=Запросите разрешение на магнитный стабилизатор на фабрике боеприпасов.
+RequirementNode/Tooltip/CountUpgradeUEDSpeedProjectileCompleteOnly248930777TechTreeCheat=Получите разрешение на скоростной снаряд на фабрике боеприпасов.
+RequirementNode/Tooltip/CountUpgradeUEDUpgradeGoliathCompleteOnly3730296824TechTreeCheat=Запросите дальнобойные ракеты на фабрике боеприпасов.
+RequirementNode/Tooltip/CountUpgradeUEDUpgradeStrikeFighterCompleteOnly2376924074=Запросите разрешение на воздушный бой на заводе обслуживания звездолетов.
+RequirementNode/Tooltip/CountUpgradeUpgradeAbilityCitadelUEDCompleteOnly4231854201TechTreeCheat=Запросите разрешение на магнитно-волновой ускоритель на военно-исследовательской станции.
+RequirementNode/Tooltip/CountUpgradeUpgradeAbilityNapoleonCompleteOnly112302149TechTreeCheat=Запросите разрешение на генератор щита на фабрике боеприпасов.
+RequirementNode/Tooltip/CountUpgradeUpgradeEnergeCrimsonEyeCompleteOnly1822776953TechTreeCheat=Разрешить использование «Дополнительный аккумулятор» в «Военно-исследовательская станция»
+RequirementNode/Tooltip/CountUpgradeUpgradeLazarusRegenHealfCompleteOnly75911983TechTreeCheat=Запросите разрешение на полевое восстановление в полевом бюро.
+RequirementNode/Tooltip/CountUpgradeUpgradeOpticalFlareCompleteOnly375218549TechTreeCheat=Запросите разрешение на ослепляющую вспышку в полевом бюро.
+RequirementNode/Tooltip/CountUpgradeUpgradePenemundeRangeCompleteOnly1902206435TechTreeCheat=Запросите разрешение на протокол «Возмездие» на военно-исследовательской станции.
+RequirementNode/Tooltip/CountUpgradeUpgradePhosphoricFireCompleteOnly31503868TechTreeCheat=Получите разрешение на фосфорный напалм на военно-исследовательской станции.
+RequirementNode/Tooltip/CountUpgradeUpgradeSpeedHurakanCompleteOnly2128754568TechTreeCheat=Запросите разрешение на калибровку двигателей в академии тактики.
+RequirementNode/Tooltip/CountUpgradeUpgradeSpeedStrikeFighterCompleteOnly1813016030TechTreeCheat=Запросите разрешение на плазменное топливо на заводе обслуживания звездолетов.
+RequirementNode/Tooltip/CountUpgradeUpgradeTowerMiningCompleteOnly2951428645TechTreeCheat=Запросите разрешение на башню обогащения в академии тактики.
+RequirementNode/Tooltip/CountUpgradeUpgraideDrakkarCompleteOnly3974058837TechTreeCheat=Запросите разрешение на внутренний стабилизатор движения в академии тактики.
+RequirementNode/Tooltip/CountUpgradeUpgraideDrakkarCompleteOnly753916929TechTreeCheat=Запросите разрешение на режим стрельбы в академии тактики.
+RequirementNode/Tooltip/Not3932054009CountBehaviorUEDAlgoritmHaveTrainQueuedOrBetterAtUnit=Производство должно быть остановлено
+RequirementNode/Tooltip/Or3028896835CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheatCountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat=Фабрика боеприпасов или Завод обслуживания звездолётов
+RequirementNode/Tooltip/Or3319937022CountUnitArsenalCompleteOnly774868845TechTreeCheatCountUnitMissileTowerCompleteOnlyTechTreeCheatCountUnitHeavyTowerCompleteOnlyTechTreeCheatCountUnitSuppressionTowerCompleteOnlyTechTreeCheatCountUnitInfusionTowerCompleteOnlyTechTreeCheat=Цейхгауз или Любая башня
+Reward/Name/ued=ОЗД
+UEDErrorChangeGunFly=Рядом требуется завод обслуживания звездолетов или штаб операции.
+UEDErrorGraviShields=
+UI/Building=Прогресс
+UI/HelpMenuDialogTechGlossary_Control_Unit/Category/UEDUnits=ОЗД — Боевые единицы
+UI/Mutating=Трансформировать
+UI/ResourceSupplyToolTip_UED=Все живые боевые единицы требуют снабжения. Стройте цейхгаузы, чтобы увеличить лимит снабжения.
+Unit/Category/TerranUnits=Терраны
+Unit/Category/UED=ОЗД
+Unit/Category/UEDUnits=ОЗД
+Unit/Category/ZergUnits=Зерги
+Unit/LifeArmorName/UEDArmor=Адаптивная обшивка ОЗД из стабилосплава
+Unit/LifeArmorName/UEDArmorBio=Панцирь ОЗД с беатаниевой пропиткой
+Unit/LifeArmorName/UEDArmorCMC400A=Силовой доспех CMC-400A
+Unit/LifeArmorName/ZergGroundArmor=Панцирь наземных зергов
+Unit/Name/ALLRACE2UEDValkyrie=Валькирия
+Unit/Name/ATALaserBatteryLMWeapon2=Лазерная батарея «воздух-воздух» 
+Unit/Name/ATSLaserBatteryLMWeapon2=Лазерная батарея «воздух-земля» 
+Unit/Name/ATSLaserBatteryLMWeapon3=Лазерная батарея «воздух-земля» 
+Unit/Name/AcidSalivaWeapon2=Кислотная слюна 
+Unit/Name/Arsenal=Цейхгауз
+Unit/Name/Arsenal3=Цейхгауз
+Unit/Name/Arsenal4=Цейхгауз
+Unit/Name/ArsenalHelpDrop=Вспомогательная высадка цейхгауза
+Unit/Name/BacklashRocketsLMWeapon2=Ракеты «Бумеранг» 
+Unit/Name/BeaconUED=Маяк ОЗД
+Unit/Name/BoomerangMissileLaunchers=Ракетные установки «Бумеранг»
+Unit/Name/Changeling=Мимикрид 
+Unit/Name/CitadelAAT=ТШТ «Цитадель»
+Unit/Name/CorruptionWeapon2=Порча 
+Unit/Name/CrimsonEye=Рубиновое око
+Unit/Name/CrimsonEye2=Рубиновое око
+Unit/Name/DrakkarAPC=БМП «Драккар»
+Unit/Name/EnrichmentTower=Башня обогащения
+Unit/Name/FieldBureau=Полевое бюро
+Unit/Name/Garmr=Гармр
+Unit/Name/GarmrDownUED=Гармр
+Unit/Name/HeavyTower=Орудийная башня
+Unit/Name/HonorguardCruiser=Почётный страж
+Unit/Name/Huracan=Хуракан
+Unit/Name/InfusionTower=Башня восстановления
+Unit/Name/Lazarus=Лазарус
+Unit/Name/LongboltMissileWeapon2=Дальнобойные ракеты 
+Unit/Name/MCHL4GrenadeLauncher=Гранатомет MCHL-4
+Unit/Name/MilitaryResearchStation=Военно-исследовательская станция
+Unit/Name/MissileTower=Ракетная башня
+Unit/Name/MunitionsFactory=Фабрика боеприпасов
+Unit/Name/Napoleon=ОБТ «Наполеон»
+Unit/Name/Observer2=Наблюдатель
+Unit/Name/OperationHeadquarters=Штаб операции
+Unit/Name/OpticalFlareLMWeapon=Ослепляющая вспышка — LM — Оружие
+Unit/Name/PeenemundeMRLS=МРУ «Пенемюнде»
+Unit/Name/PeenemundeMRLSWeapon=МРУ «Пенемюнде»
+Unit/Name/PoliticalAdvisor=Политический советник
+Unit/Name/PsionicSuppressionField=Поле подавления псионики
+Unit/Name/PsionicSuppressionField2=Поле подавления псионики
+Unit/Name/Salvager=Сборщик
+Unit/Name/SongoftheDead=Песнь мертвых
+Unit/Name/StarshipMaintenancePlant=Завод обслуживания звездолётов
+Unit/Name/StrikeTrooper=Ударный пехотинец
+Unit/Name/StrikeTrooperChangeling=Ударный пехотинец
+Unit/Name/Strikefighter=Штурмовик
+Unit/Name/SupportShuttle=Шаттл поддержки
+Unit/Name/SuppressionTower=Башня подавления
+Unit/Name/TachyonLaserCannons=Тахионные лазерные пушки
+Unit/Name/TachyonRelay=Тахионное реле
+Unit/Name/TacticsAcademy=Академия тактики
+Unit/Name/Taranis=Таранис
+Unit/Name/TeleportationNode=Узел телепортации
+Unit/Name/TransportShuttle=Транспортный шаттл
+Unit/Name/Typhoon=ЛРТ «Тайфун»
+Unit/Name/TyphoonWeapon=Тайфун
+Unit/Name/UEDDropPod=Десантная капсула ОЗД
+Unit/Name/UEDSpartanWeaponAir=Зенитное оружие «Спартанца»
+Unit/Name/UEDTossGrenadeWeapon=UEDTossGrenadeWeapon
+Unit/Name/UEDUnitGoliath=Боевой робот «Голиаф»
+Unit/Name/UEDUnitSpartan=ПВС «Спартанец»
+Unit/Name/ValkyrieDamageMissile=Валькирия — Урон — Снаряд
+Unit/Name/VespenePurificationPlant=Станция очистки веспена
+Unit/Name/VespenePurificationPlantRich=Богатая станция очистки веспена
+Unit/Name/VikingFighterWeapon2=Истребитель «Викинг» 
+Upgrade/Name/AtmosphericOperationsLoadout=Оснащение для атмосферных операций
+Upgrade/Name/CloakingDrone=Маскировочный дрон
+Upgrade/Name/CommandoTraining=Подготовка спецназа
+Upgrade/Name/DroneRepairModule=Ремонтный модуль дрона
+Upgrade/Name/EnginSurchargeProtocols=Протоколы форсирования двигателя
+Upgrade/Name/EnrichedUraniumOrdinance=Боеприпасы с обогащенным ураном
+Upgrade/Name/ExtendedMissilePayloads=Увеличенные боеголовки ракет
+Upgrade/Name/FieldReloadingProtocols=Протоколы полевой перезарядки
+Upgrade/Name/IcarusCatalyst=Катализатор «Икар»
+Upgrade/Name/OpticalFlare=Ослепляющая вспышка
+Upgrade/Name/ProjectedGravityShield=Проецируемый гравитационный щит
+Upgrade/Name/PrototypePositronicWeaponry=Экспериментальное позитронное оружие
+Upgrade/Name/SalvoFiringPattern=Протокол залповой стрельбы
+Upgrade/Name/SpareRifleBatteries=Запасные батареи винтовок
+Upgrade/Name/SprayUED=SprayUED
+Upgrade/Name/StrikeGrenade=Ударная граната
+Upgrade/Name/TandemReactiveArmor=Тандемная динамическая защита
+Upgrade/Name/UEDAdvisorUpgradeBecauseEditorIsFunctionalHelp=ОЗД: улучшение советника (Автоматическое улучшение)
+Upgrade/Name/UEDArmorLevel1=Программирование беатаниевой защиты, уровень 1
+Upgrade/Name/UEDArmorLevel2=Программирование беатаниевой защиты, уровень 2
+Upgrade/Name/UEDArmorLevel3=Программирование беатаниевой защиты, уровень 3
+Upgrade/Name/UEDArmorLightLevel1=Легкая броня, уровень 1
+Upgrade/Name/UEDArmorLightLevel2=Легкая броня, уровень 2
+Upgrade/Name/UEDArmorLightLevel3=Легкая броня, уровень 3
+Upgrade/Name/UEDBannerUpgrade=ОЗД: улучшение знамени
+Upgrade/Name/UEDCommander=Командир ОЗД
+Upgrade/Name/UEDLazarusbattery=Аккумулятор Лазаруса
+Upgrade/Name/UEDMagneticStablizer=Магнитный стабилизатор
+Upgrade/Name/UEDOrbitalConstruction=UEDOrbitalConstruction
+Upgrade/Name/UEDPackageOfMedicines=Набор медикаментов
+Upgrade/Name/UEDSpeedProjectile=Скоростной снаряд
+Upgrade/Name/UEDUpgradeGoliath=Дальнобойные ракеты
+Upgrade/Name/UEDUpgradeStrikeFighterSpeed=Плазменное топливо
+Upgrade/Name/UEDVehicalsLevel1=Настройка наведения тяжелого оружия, уровень 1
+Upgrade/Name/UEDVehicalsLevel2=Настройка наведения тяжелого оружия, уровень 2
+Upgrade/Name/UEDVehicalsLevel3=Настройка наведения тяжелого оружия, уровень 3
+Upgrade/Name/UEDWeaponsLevel1=Настройка наведения легкого оружия, уровень 1
+Upgrade/Name/UEDWeaponsLevel2=Настройка наведения легкого оружия, уровень 2
+Upgrade/Name/UEDWeaponsLevel3=Настройка наведения легкого оружия, уровень 3
+Upgrade/Name/UpgradeAbilityCitadelUED=Магнитно-волновое ускорение
+Upgrade/Name/UpgradeAbilityNapoleon=Генератор щита
+Upgrade/Name/UpgradeBeataniumGenerator=Беатаниевый реактор
+Upgrade/Name/UpgradeEnergeCrimsonEye=Дополнительный аккумулятор
+Upgrade/Name/UpgradeEnergeSupportShutl=Беатаниевый реактор
+Upgrade/Name/UpgradePenemundeRange=Протокол «Возмездие»
+Upgrade/Name/UpgradePhosphoricFire=Фосфорный огонь
+Upgrade/Name/UpgradeSpeedCrimsonEye=Усиленный двигатель
+Upgrade/Name/UpgradeSpeedHurakan=Калибровка двигателей
+Upgrade/Name/UpgradeSpeedStrikeFighter=Плазменное топливо
+Upgrade/Name/UpgradeTowerMining=Башня обогащения
+Upgrade/Name/UpgraideDrakkar=Режим стрельбы
+Weapon/Name/145mmMachineGun=Спаренный 14.5-мм пулемет
+Weapon/Name/157mmGaussCannon=157-мм пушка Гаусса
+Weapon/Name/90mmCannons22=157-мм пушка Гаусса
+Weapon/Name/90mmCannons23=125-мм пушка Гаусса
+Weapon/Name/BacklashRockets2=Плазменная пушка Type-128T
+Weapon/Name/BattlecruiserWeaponSwitch2=Переключение оружия крейсера
+Weapon/Name/BoomerangMissileLaunchers=Ракетные установки «Бумеранг»
+Weapon/Name/CitadelCannon=Бронебойная пушка M25
+Weapon/Name/CombustiveGob=Горючий плевок
+Weapon/Name/Cremator=Огнемет «LPO-80»
+Weapon/Name/DrakkarMachineGun=Установленный пулемет P15
+Weapon/Name/HALOMissiles=Ракеты HALO
+Weapon/Name/HALOMissiles2=Ракеты HALO
+Weapon/Name/HighPoweredShot=Мощный выстрел
+Weapon/Name/Huracan=Штурмовой огнемет LCF-80
+Weapon/Name/Huracan2=Штурмовой огнемет LCF-80
+Weapon/Name/LSC330GaussCarabine=Карабин Гаусса LSC-330
+Weapon/Name/LanzerTorpedoes2=Ракеты «Гончая»
+Weapon/Name/LaserDefenseCannon=Лазерная оборонительная пушка
+Weapon/Name/MCHL4GrenadeLauncher=Гранатомет MCHL-4
+Weapon/Name/NapoleonCannon=Пушка «Наполеона»
+Weapon/Name/PeneemundeWeapon=Управляемые ракеты T-20
+Weapon/Name/PhaserArray=Фазерная батарея
+Weapon/Name/StrikeTrooperRifle=Штурмовая винтовка C-141 AC
+Weapon/Name/TachyonLaserCannons=Тахионные лазерные пушки
+Weapon/Name/Twin25mmMachineGun=Спаренная 25-мм автопушка
+Weapon/Name/Type769BattleRifle=Боевая винтовка Type-769 (Старый)
+Weapon/Name/Type769BattleRifle2=Боевая винтовка Type-769
+Weapon/Name/TyphoonWeapon=Управляемые ракеты T-15
+Weapon/Name/TyphoonWeaponAIR=Управляемые ракеты T-21
+Weapon/Name/TyphoonWeaponGrond=Управляемые ракеты T-15
+Weapon/Name/UEDGoliathGunAir=Ракеты «Халло»
+Weapon/Name/UEDGoliathGunGround=Универсальный пулемет H11
+Weapon/Name/UEDPenemundeGunClose=Точечный удар
+Weapon/Name/UEDPenemundeGunRange=Баллистическая ракета «Возмездие»
+Weapon/Tip/BoomerangMissileLaunchers=
+Weapon/Tip/Cremator=
+Weapon/Tip/HALOMissiles=<c val="#ColorAttackInfo">Наносит урон по области<n/>в радиусе до 2
+Weapon/Tip/HALOMissiles2=<c val="#ColorAttackInfo">Наносит урон по области в радиусе 0.8.
+Weapon/Tip/HighPoweredShot=<c val="#ColorAttackInfo">Минимальная дальность: 5
+Weapon/Tip/TachyonLaserCannons=
+Weapon/Tip/TyphoonWeaponGrond=<c val="#ColorAttackInfo">Наносит урон в области<n/>в радиусе 0.8.
+Weapon/Tip/UEDPenemundeGunRange=<c val="#ColorAttackInfo">Наносит урон по области в пределах<n/>радиус 1.25.

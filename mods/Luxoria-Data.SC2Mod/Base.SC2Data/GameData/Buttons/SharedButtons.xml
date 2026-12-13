@@ -1,0 +1,404 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PhysicalWeapons1.dds" id="LuxoriaPhysicalWeaponsLevel1">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PhysicalWeapons2.dds" id="LuxoriaPhysicalWeaponsLevel2">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PhysicalWeapons3.dds" id="LuxoriaPhysicalWeaponsLevel3">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_MagicalWeapons1.dds" id="LuxoriaMagicalWeaponsLevel1">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_MagicalWeapons2.dds" id="LuxoriaMagicalWeaponsLevel2">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_MagicalWeapons3.dds" id="LuxoriaMagicalWeaponsLevel3">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PhysicalArmor1.dds" id="LuxoriaPhysicalArmorLevel1">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PhysicalArmor2.dds" id="LuxoriaPhysicalArmorLevel2">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PhysicalArmor3.dds" id="LuxoriaPhysicalArmorLevel3">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_MagicalArmor1.dds" id="LuxoriaMagicalArmorLevel1">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_MagicalArmor2.dds" id="LuxoriaMagicalArmorLevel2">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_MagicalArmor3.dds" id="LuxoriaMagicalArmorLevel3">
+  </CButton>
+  <CButton parent="ARLuxoriaDataNeutralCommandButton" icon="Assets\Textures\BTN-Status-Detector.dds" id="FeralSenseslu">
+    <AlertTooltip value="Button/Tooltip/MonkeySensesLU2" />
+    <EditorCategories value="Race:Neutral" />
+    <TintRacially value="1" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Assets\Textures\btn-ability-protoss-blink.dds" id="MovementUnlockUpgradeLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Catacombs.dds" id="CatacombsLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_GummingShot.dds" id="DuneMawStickySnareLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Assets\Textures\btn-ability-zerg-fungalgrowth.dds" id="DuneMawStickySnareResearchButtonLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneFire.dds" id="GlobeAttuneFireButtonKeep2">
+    <Name value="Attune Fire" />
+    <Tooltip value="Button/Tooltip/GlobeAttuneFireKeepButtonLU2" />
+    <AlertTooltip value="Button/Tooltip/GlobeAttuneFireKeepButtonLU3" />
+    <Hotkey value="FireAttunement" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneWater.dds" id="WaterAttunementTowerlu">
+    <Name value="Attune Water Tower lu" />
+    <Tooltip value="Button/Tooltip/WaterAttunementTowerluLU2" />
+    <AlertTooltip value="Button/Tooltip/GlobeAttuneWaterkeepButton2LU2" />
+    <Hotkey value="waterattunement" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Tower.dds" id="TowerLU">
+    <Name value="Unit/Name/TowerLU" />
+    <Hotkey value="towerlu" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_DuneMaw.dds" id="DuneMawLU">
+    <Name value="Unit/Name/DuneMawLU" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_DuneMawArtillery.dds" id="SwitchPreyLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Assets\Textures\btn-ability-protoss-gravitonbeam.dds" id="DuneMawGroundingResearchLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_SandShark.dds" id="SandSharkluunit">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_SandShark.dds" id="SandSharkluunit2">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="LU_Tombshell" id="TombshellSiegebreakerShellLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="LU_Tombshell" id="TombshellLU">
+    <Name value="Unit/Name/TombshellLU" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="LU_Tombshell" id="TombshellSpikedShellLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="LU_Powerball" id="TombshellPowerballLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="LU_DuneSovereign_Icon" id="DuneSovereignLU">
+    <Name value="Unit/Name/DuneSovereignLU" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="LU_DuneSovereignLunge_Icon" id="DuneSovereignLungeLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Burning.dds" id="DuneSovereignCrownfireLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Assets\Textures\btn-ability-zerg-deeptunnel.dds" id="SandSharkDeepTunnelButtonLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Assets\Textures\btn-ability-terran-holdfire.dds" id="SandstoneGiantCeaseBombardmentButtonLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Assets\Textures\btn-ability-terran-holdfire.dds" id="SandstoneGiantHoldMeleeButtonLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Assets\Textures\btn-ability-protoss-cliffwalk.dds" id="SandstoneGiantToweringConstructButtonLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_SandstoneGiant.dds" id="SandstoneGiantlu">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Sorceror.dds" id="SorcererLU">
+    <Hotkey value="Sorcererlu" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\Lu_Sandfall.dds" id="SandfallLU">
+    <Hotkey value="Sandfall" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Sandstorm.dds" id="SandstormLU">
+    <Hotkey value="SandstormLU" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Meditate.dds" id="MeditateOnLU">
+    <Hotkey value="MeditateOnLU" />
+  </CButton>
+  <CButton id="MeditateOffLU" parent="MeditateOnLU">
+    <Name value="Button/Name/MeditateOffLU" />
+    <Tooltip value="Button/Tooltip/MeditateOffLU" />
+    <AlertName value="Button/Name/MeditateOffLU" />
+    <AlertTooltip value="Button/Tooltip/MeditateOffLU" />
+    <Hotkey value="MeditateOffLU" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Shrine.dds" id="Shrinelu">
+    <Hotkey value="shrinelu" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_ImmortalizationRites.dds" id="ImmortalizationRitesLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_JackalGuardian.dds" id="JackalGuardianLU">
+    <Hotkey value="LUJackal" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU-JackalKnockbackAttack.dds" id="GuardiansRebukeLU">
+    <Hotkey value="Grebuke" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_RelentlessPursuit.dds" id="RelentlessPursuitlu">
+    <AlertTooltip value="Button/Tooltip/GuardianJackalRelentlessPursuitLU" />
+    <Hotkey value="P" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Assets\Textures\BTN-Ability-Protoss-HardenedShields.dds" id="UnyieldingJudgmentLU">
+    <Hotkey value="U" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Acolyte.dds" id="AcolyteLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Blinded.dds" id="BlindingBeamLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_LuxoriaRangeWeapon.dds" id="CatapultRefuelButtonLU">
+    <Name value="Refuel" />
+    <Tooltip value="catapultrefuel" />
+    <Hotkey value="refuelcata" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataProtossCommandButton" icon="Icons\LU_Blinded.dds" id="BlindingBolt">
+    <Name value="Button/Name/ArcaneSigils2" />
+    <Tooltip value="Button/Tooltip/ArcaneSigils2" />
+    <AlertName value="Button/Name/ProtossShieldsLevel12" />
+    <AlertTooltip value="Button/Tooltip/ProtossShieldsLevel12" />
+    <EditorCategories value="Race:Protoss" />
+    <HotkeyAlias value="ArcaneSigils" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Assets\Textures\BTN-Ability-Protoss-HardenedShields.dds" id="AtEasy">
+    <HidesForSimpleText value="0" />
+    <Hotkey value="bracelu" />
+    <Name value="Cancel Brace" />
+    <Tooltip value="" />
+    <AlertName value="Button/Name/ShieldBearerBraceLUOff" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_ChannelAttunement.dds" id="ChannelAttunement">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_CleavingStrike.dds" id="CleavingStrikeLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_ConjureFromTheSands.dds" id="ConjurefromtheSandsLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Dawn.dds" id="DawnPhoenixLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_DesertMonkey.dds" id="DesertMonkeyLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButtonBase" id="ChanneledSunlight">
+    <AlertName value="Button/Name/FocussedSunlightLU" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Dusk.dds" id="DuskPhoenixLu">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_FocusedLens.dds" id="FocusedBeamLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_ScorchingImpact.dds" id="KineticFeedbacklu">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Phoenix.dds" id="PhoenixLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_LuxoriaMeleeWeapon.dds" id="SearingEdgeLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Burning.dds" id="SearingSandsLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_FocusedLens.dds" id="SolarBeamLU">
+    <Hotkey value="Button/Hotkey/FocusedBeamLU2" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneFire.dds" id="GlobeAttuneFireButtonKeep">
+    <Name value="Attune Fire" />
+    <Tooltip value="Button/Tooltip/GlobeAttuneFireKeepButtonLU2" />
+    <AlertTooltip value="Button/Tooltip/GlobeAttuneFireKeepButtonLU2" />
+    <Hotkey value="FireAttunement" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneFire.dds" id="GlobeAttuneFireButtonLU">
+    <Name value="Attune Fire" />
+    <Tooltip value="FireAttuneLU" />
+    <Hotkey value="FireAttunement" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneFire.dds" id="GlobeAttuneFireButtonCataputl">
+    <Name value="Attune Fire" />
+    <Tooltip value="FireAttuneCatap" />
+    <AlertTooltip value="FireAttuneCatap" />
+    <Hotkey value="FireAttunement" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneWater.dds" id="GlobeAttuneWaterkeepButton">
+    <Name value="Attune Water cata" />
+    <Tooltip value="Button/Tooltip/GlobeAttuneWaterkeepButtonLU2" />
+    <AlertTooltip value="Button/Tooltip/GlobeAttuneWaterkeepButtonLU2" />
+    <Hotkey value="waterattunement" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneWater.dds" id="GlobeAttuneWaterButtonLU">
+    <Name value="Attune Water" />
+    <Tooltip value="WaterAttuneLU" />
+    <Hotkey value="waterattunement" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_ErodingBolt.dds" id="ErodingBoltsLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneWater.dds" id="GlobeAttuneWaterButtonCatapult">
+    <Name value="Attune Water cata" />
+    <Tooltip value="WaterAttuneCat" />
+    <AlertTooltip value="Button/Tooltip/GlobeAttuneWaterButtonLU2" />
+    <Hotkey value="waterattunement" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_OasisBlessing.dds" id="GlobeAttuneWaterButtonLU2">
+    <Name value="Attune Water ele" />
+    <Hotkey value="waterattunement" />
+    <HotkeyAlias value="GlobeAttuneWaterButtonLU" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Globe.dds" id="GlobeLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_InitimidatingAura.dds" id="IntimidatingAuraLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Keep.dds" id="KeepLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_KindlePower.dds" id="KindlePower">
+  </CButton>
+  <CButton parent="ARLuxoriaDataTerranCommandButton" icon="Icons\LU_SunSpear.dds" id="SandSpearsLU">
+    <AlertName value="Button/Name/Marine2" />
+    <AlertTooltip value="Button/Tooltip/Sandspearlu" />
+    <Hotkey value="Button/Hotkey/Marine2" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataNeutralCommandButton" icon="Assets\Textures\BTN-Status-Detector.dds" id="MonkeySensesLU">
+    <EditorCategories value="Race:Neutral" />
+    <TintRacially value="1" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_TempleGuard.dds" id="TempleGuardLU">
+    <Hotkey value="LUTEMPLEGUARD" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_ChainLightning.dds" id="TempleGuardChainLightningLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_ClosedCircuit.dds" id="ClosedCircuitLU">
+    <Hotkey value="LUClosedCircuit" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataZergCommandButton" icon="Assets\Textures\btn-ability-zerg-gather.dds" id="GatherZerg2">
+    <EditorCategories value="Race:Zerg" />
+    <TintRacially value="1" />
+    <HotkeyAlias value="GatherProt" />
+    <Universal value="1" />
+    <SimpleDisplayText value="SimpleDisplay/Gather" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Assets\Textures\BTN-Ability-Protoss-HardenedShields.dds" id="LUBraceON">
+    <TooltipImage value="" />
+    <HidesForSimpleText value="0" />
+    <Name value="Brace" />
+    <Tooltip value="" />
+    <Hotkey value="B" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataProtossCommandButton" icon="Icons\LU_LuxoriaArmor.dds" id="ArcaneSigils">
+    <AlertName value="Button/Name/ProtossShieldsLevel12" />
+    <AlertTooltip value="Button/Tooltip/ProtossShieldsLevel12" />
+    <EditorCategories value="Race:Protoss" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_NumbingWaters.dds" id="NumbingWaterslu">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_OasisBlessing.dds" id="OasisBlessingLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_OasisConduit.dds" id="OasisConduitLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PreservingRite.dds" id="PreservingRitesLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PressurizedCannons.dds" id="PressurizedCannonsLUUpgrade">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PressurizedCannons.dds" id="PressurizedCannonsLUUpgrade2">
+    <HotkeyAlias value="PressurizedCannonsLUUpgrade" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Pyramid.dds" id="PyramidLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_ShieldBearer.dds" id="ShieldBearerLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Saber.dds" id="SaberLU">
+    <Name value="Button/Name/Saberlu" />
+    <Tooltip value="Button/Tooltip/Saberlu" />
+    <AlertName value="Button/Name/Saberlu" />
+    <AlertTooltip value="Button/Tooltip/Saberlu" />
+    <Hotkey value="Button/Hotkey/Saberlu" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_SolarPrism.dds" id="SolarPrismLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_SunBlessing.dds" id="SunsBlessingLU">
+    <AlertName value="Button/Name/OasisBlessingLU2" />
+    <AlertTooltip value="Button/Tooltip/OasisBlessingLU2" />
+    <HotkeyAlias value="OasisBlessingLU" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_LuxoriaRangeWeapon.dds" id="ScouringSandLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_SerpentBrazier.dds" id="SerpentBrazierLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_MysticWell.dds" id="MysticWellLU">
+    <AlertName value="Button/Name/SerpentBrazierLU2" />
+    <AlertTooltip value="Button/Tooltip/SerpentBrazierLU2" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_SerpentCore.dds" id="SerpentCoreLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_UnnaturalPhysique.dds" id="UnnaturalPhysiqueLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_WaterElemental.dds" id="WaterElementalLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_FocusedLens.dds" id="AerialRefractionLU">
+    <EditorCategories value="Race:Luxoria" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_DesertMonkey.dds" id="LuxoriaCommanderEconomyPerk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="Lux_Icon" id="LuxoriaCommanderLevel02Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Globe.dds" id="LuxoriaCommanderLevel03Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Burning.dds" id="LuxoriaCommanderLevel04Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_OasisBlessing.dds" id="LuxoriaCommanderLevel05Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Sandstorm.dds" id="LuxoriaCommanderLevel06Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_SunBlessing.dds" id="LuxoriaCommanderLevel07Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Keep.dds" id="LuxoriaCommanderLevel08Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Globe.dds" id="LuxoriaCommanderLevel09Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="Lux_Icon" id="LuxoriaCommanderLevel10Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Sorceror.dds" id="LuxoriaCommanderLevel11Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PreservingRite.dds" id="LuxoriaCommanderLevel12Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Tower.dds" id="LuxoriaCommanderLevel13Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Globe.dds" id="LuxoriaCommanderLevel14Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="Lux_Icon" id="LuxoriaCommanderLevel15Perk">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneFire.dds" id="LuxoriaSolarDecree">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneWater.dds" id="LuxoriaOasisManifestation">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="Lux_Icon" id="LuxoriaGrandConfluence">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Sandstorm.dds" id="LuxoriaDuneTempest">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneFire.dds" id="LuxoriaPrestigeSolarHegemon">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_PreservingRite.dds" id="LuxoriaPrestigeRitualConclave">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Globe.dds" id="LuxoriaPrestigeLivingNetwork">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_AttuneWater.dds" id="MasteryLuxoriaBlessingDuration">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaButton" icon="Lux_Icon" id="MasteryLuxoriaProjectionCooldown">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Globe.dds" id="MasteryLuxoriaEnergyMax">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Keep.dds" id="MasteryLuxoriaMusterPotency">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Acolyte.dds" id="MasteryLuxoriaAcolyteConstruction">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Globe.dds" id="MasteryLuxoriaConfluenceDuration">
+  </CButton>
+  <CButton parent="ARLuxoriaDataTerranCommandButton" icon="Icons\LU_Acolyte.dds" id="AcolyteArmyExcludeLU">
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataTerranCommandButton" icon="Icons\LU_Acolyte.dds" id="AcolyteArmyIncludeLU">
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_OasisBlessing.dds" id="LuxoriaPrestigeOasisHierophant">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_ShieldBearer.dds" id="SunforgedStoneGuardLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Sorceror.dds" id="SolarBenedictionLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Sorceror.dds" id="SobekHealingWatersLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_JackalGuardian.dds" id="SunforgedUshabtiLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Sorceror.dds" id="SolarHierophantLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_TempleGuard.dds" id="SobekTempleGuardLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_Sorceror.dds" id="SobekRiverOracleLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_DuneMaw.dds" id="SobekNileCrocodileLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_DuneMaw.dds" id="SobekPetsuchosLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_DuneMaw.dds" id="SobekPetsuchosAscendantLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_DuneMaw.dds" id="SobekMarshCrocodileLU">
+  </CButton>
+  <CButton parent="ARLuxoriaDataLuxoriaCommandButton" icon="Icons\LU_TempleGuard.dds" id="SobekScaledSentinelLU">
+  </CButton>
+</Catalog>

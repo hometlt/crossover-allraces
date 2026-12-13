@@ -1,0 +1,11 @@
+include "TriggerLibs/natives"
+unitgroup lib1_gv_luxoriaRisingStructures;
+fixed lib1_gv_luxoriaRiseStartHeight;
+fixed lib1_gv_luxoriaRiseEndHeight;
+trigger lib1_gt_LuxoriaInit;
+trigger lib1_gt_LuxoriaConstructionRise;
+trigger lib1_gt_AdvancedConstructionAutoUser;
+trigger lib1_gt_AdvancedConstructionAutoAutoCast;
+void lib1_InitVariables ();
+
+

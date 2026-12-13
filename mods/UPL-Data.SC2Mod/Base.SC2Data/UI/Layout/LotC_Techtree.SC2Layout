@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Desc>
+    <Constant name="TechTreeHorizontalGap" val="5"/>
+    <Constant name="TechTreeHorizontalGapLarge" val="50"/>
+    <Frame type="TechTreePanel" name="GameUI/UIContainer/FullscreenUpperContainer/HelpMenuDialogGame/PanelFrame/TechTreePanel" file="GameUI">
+        <Frame type="Frame" name="CategoryFrame_UPLL">
+            <Anchor relative="$parent"/>
+            <Visible val="false"/>
+            <Frame type="TechTreeStructureFrame" name="UPLGenerator" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent" pos="Min" offset="10"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UPLHeadquarters" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLGenerator" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/UPLGenerator" pos="Max" offset="#TechTreeHorizontalGap"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UPLExhumer" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLHeadquarters" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/UPLHeadquarters" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="240"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UPLBillet" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLGenerator" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/UPLGenerator" pos="Min" offset="0"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UPLManufacturingFacility" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLBillet" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/UPLBillet" pos="Min" offset="0"/>
+                <Height val="240"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UPLForwardOperatingBase" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLManufacturingFacility" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/UPLManufacturingFacility" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+
+            <Frame type="TechTreeStructureFrame" name="UPLRnDFacility" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLForwardOperatingBase" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/UPLForwardOperatingBase" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UPLAirstrip" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLManufacturingFacility" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/UPLManufacturingFacility" pos="Min" offset="0"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UPLCommStation" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLAirstrip" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/UPLAirstrip" pos="Min" offset="0"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UPLElectrostaticDefenseTower" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLCommStation" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/UPLCommStation" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UPLSolitaire" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLElectrostaticDefenseTower" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/UPLElectrostaticDefenseTower" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UPLNightjar" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/UPLSolitaire" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/UPLSolitaire" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+
+            <Frame type="Frame" name="Arrow1" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/UPLGenerator/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/UPLBillet/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/UPLGenerator/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/UPLGenerator/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+
+            <Frame type="Image" name="LineH1">
+                <LayerColor val="##LineColor_Crimson"/>
+                <Anchor side="Top" relative="$parent/UPLManufacturingFacility" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/UPLManufacturingFacility/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/UPLForwardOperatingBase/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="LineV1">
+                <LayerColor val="##LineColor_Crimson"/>
+                <Anchor side="Top" relative="$parent/LineH1" pos="Max" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/UPLManufacturingFacility/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/UPLManufacturingFacility/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="LineV2">
+                <LayerColor val="##LineColor_Crimson"/>
+                <Anchor side="Top" relative="$parent/LineH1" pos="Min" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/UPLForwardOperatingBase/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/UPLForwardOperatingBase/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Frame" name="Arrow2" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/UPLBillet/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/LineH1" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/UPLBillet/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/UPLBillet/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+
+        </Frame>
+    </Frame>
+</Desc>

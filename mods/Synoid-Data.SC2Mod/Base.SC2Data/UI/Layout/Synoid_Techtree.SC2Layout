@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Desc>
+    <Constant name="TechTreeHorizontalGap" val="5"/>
+    <Constant name="TechTreeHorizontalGapLarge" val="50"/>
+    <Frame type="TechTreePanel" name="GameUI/UIContainer/FullscreenUpperContainer/HelpMenuDialogGame/PanelFrame/TechTreePanel" file="GameUI">
+
+        <Frame type="Frame" name="CategoryFrame_Synd" >
+            <Anchor relative="$parent"/>
+            <Visible val="false"/>
+
+            <!--Line1-->
+            <Frame type="TechTreeStructureFrame" name="MycoProcessor" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent" pos="Min" offset="10"/>
+                <Height val="130"/>
+                <Width val="300"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="MycoChoir" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/MycoProcessor" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/MycoProcessor" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="130"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="SynoidSyphon" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/MycoChoir" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/MycoChoir" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="90"/>
+            </Frame>
+
+
+            <!--Line2-->
+            <Frame type="TechTreeStructureFrame" name="Garrison" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/MycoProcessor" pos="Max" offset="10"/>
+                <Anchor side="Left" relative="$parent/MycoProcessor" pos="Min" offset="0"/>
+                <Height val="130"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="SateliteUplink" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/Garrison" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Garrison" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="130"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="SuperGarrison" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/Garrison" pos="Max" offset="-20"/>
+                <Anchor side="Left" relative="$parent/Garrison" pos="Min" offset="0"/>
+                <Height val="130"/>
+            </Frame>
+
+
+            <Frame type="TechTreeStructureFrame" name="HellstormTurret" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/SateliteUplink" pos="Max" offset="0"/>
+                <Anchor side="Left" relative="$parent/SateliteUplink" pos="Min" offset="0"/>
+                <Height val="90"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="SatComTower" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/HellstormTurret" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/HellstormTurret" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="90"/>
+            </Frame>
+
+            <Frame type="TechTreeStructureFrame" name="Assembly" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/SuperGarrison" pos="Max" offset="10"/>
+                <Anchor side="Left" relative="$parent/SuperGarrison" pos="Min" offset="0"/>
+                <Height val="130"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="SuperAssembly" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/Assembly" pos="Max" offset="-20"/>
+                <Anchor side="Left" relative="$parent/Assembly" pos="Min" offset="0"/>
+                <Height val="130"/>
+            </Frame>
+
+
+            <Frame type="TechTreeStructureFrame" name="Hangar" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/SuperAssembly" pos="Max" offset="10"/>
+                <Anchor side="Left" relative="$parent/SuperAssembly" pos="Min" offset="0"/>
+                <Height val="130"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="MunitionsDepot" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/Hangar" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Hangar" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="BioSynthFacility" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/MunitionsDepot" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/MunitionsDepot" pos="Max" offset="#TechTreeHorizontalGap"/>
+                <Height val="180"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="SuperHangar" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/Hangar" pos="Max" offset="-20"/>
+                <Anchor side="Left" relative="$parent/Hangar" pos="Min" offset="0"/>
+                <Height val="130"/>
+            </Frame>
+
+
+            <Frame type="TechTreeStructureFrame" name="PsiIndoctrinatorSynoid" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/MunitionsDepot" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/MunitionsDepot" pos="Min" offset="0"/>
+                <Height val="130"/>
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="SynoidMindControlTower" template="TechTreePanel/TechTreeStructureFrameTemplate_Terr">
+                <Anchor side="Top" relative="$parent/BioSynthFacility" pos="Max" offset="30"/>
+                <Anchor side="Left" relative="$parent/BioSynthFacility" pos="Min" offset="0"/>
+                <Height val="90"/>
+            </Frame>
+            <!--=====================================================================================================================
+
+            MycoProcessor    MycoChoir       SynoidSyphon
+               ↓
+               ├──────────────────┐
+            Garrison            SateliteUplink
+               │                  ├─────────────────┐
+               ↓                 HellstormTurret SatComTower
+               ├──────────────────────────────┐
+            Assembly                          │
+               ├───────────────┐              │
+            Hangar    MunitionsDepot     BioSynthFacility
+                               └──────┬──────┘         ↓
+                      PsiIndoctrinatorSynoid    SynoidMindControlTower
+            ========================================================================================================================-->
+
+
+            <Frame type="Image" name="LineH1">
+                <Anchor side="Top" relative="$parent/Garrison" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Garrison/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/SateliteUplink/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="LineV1">
+                <Anchor side="Top" relative="$parent/LineH1" pos="Max" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/Garrison/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/Garrison/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="LineV2">
+                <Anchor side="Top" relative="$parent/LineH1" pos="Min" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/SateliteUplink/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/SateliteUplink/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Frame" name="Arrow1" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/MycoProcessor/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/LineH1" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/MycoProcessor/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/MycoProcessor/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+
+
+            <Frame type="Image" name="LineH2">
+                <Anchor side="Top" relative="$parent/Assembly" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Assembly/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/BioSynthFacility/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="LineV3">
+                <Anchor side="Top" relative="$parent/LineH2" pos="Max" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/Assembly/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/Assembly/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="LineV4">
+                <Anchor side="Top" relative="$parent/LineH2" pos="Min" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/BioSynthFacility/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/BioSynthFacility/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Frame" name="Arrow2" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/SuperGarrison/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/LineH2" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/SuperGarrison/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/SuperGarrison/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+
+            <Frame type="Image" name="LineH3">
+                <Anchor side="Top" relative="$parent/Hangar" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/Hangar/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/MunitionsDepot/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Height val="2"/>
+            </Frame>
+            <Frame type="Image" name="LineV5">
+                <Anchor side="Top" relative="$parent/LineH3" pos="Max" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/Hangar/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/Hangar/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="LineV6">
+                <Anchor side="Top" relative="$parent/LineH3" pos="Min" offset="0"/>
+                <Anchor side="Bottom" relative="$parent/MunitionsDepot/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/MunitionsDepot/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Frame" name="Arrow3" template="TechTreePanel/VerticalArrow">
+                <Anchor side="Top" relative="$parent/SuperAssembly/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/LineH3" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent/SuperAssembly/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Anchor side="Right" relative="$parent/SuperAssembly/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+            </Frame>
+
+
+            <Frame type="Image" name="LineV01">
+                <Anchor side="Top" relative="$parent/Garrison/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/SuperGarrison/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/Garrison/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="LineV02">
+                <Anchor side="Top" relative="$parent/Assembly/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/SuperAssembly/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/Assembly/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+            <Frame type="Image" name="LineV03">
+                <Anchor side="Top" relative="$parent/Hangar/BuildingIconBackgroundImage" pos="Max" offset="-12"/>
+                <Anchor side="Bottom" relative="$parent/SuperHangar/BuildingIconBackgroundImage" pos="Min" offset="12"/>
+                <Anchor side="Left" relative="$parent/Hangar/BuildingIconBackgroundImage" pos="Mid" offset="0"/>
+                <Width val="2"/>
+            </Frame>
+        </Frame>
+        
+    </Frame>
+</Desc>

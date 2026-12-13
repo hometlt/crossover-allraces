@@ -1,0 +1,1912 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Desc>
+
+    <Constant name="HealthColor1" val="255,208,34,0" />
+    <Constant name="HealthColor2" val="255,229,129,0" />
+    <Constant name="HealthColor3" val="255,229,221,0" />
+    <Constant name="HealthColor4" val="255,22,229,0" />
+    <Constant name="ProtectionColor" val="FFFFFF" />
+    <Constant name="NetworkColor" val="255,0,255,191" />
+    <Constant name="EnergyColor" val="b548f8" />
+    <Constant name="ProgressColor" val="5ad7fd" />
+    <Constant name="BackgroundGrey" val="50,50,50" />
+    <Constant name="BackgroundBorder" val="50,50,50" /><!--92,92,92-->
+
+    <Constant name="UI/HotS_HeroUnit_Status_Bar" val="Assets\Textures\ui_ingame_hotscampaign_unitstatus_healthbar.dds"/>
+
+    <Constant name="UnitStatusBarHeight" val="5"/>
+    <Constant name="UnitStatusBarVerticalOffset" val="3"/>
+    <Constant name="TopLineOffset" val="2"/>
+    <Constant name="TopLineOffsetNegative" val="-2"/>
+    <Constant name="TopLineGap" val="-2"/>
+
+    <!-- Segmentator part-->
+
+    <Frame type="Image" name="UnitStatusSegmentTemplate">
+      <Anchor side="Top" relative="$parent" pos="Min" offset="-1"/>
+      <Anchor side="Bottom" relative="$parent" pos="Max" offset="1"/>
+      <Width val="2"/>
+      <Color val="0,0,0"/>
+      <SubpixelRendering val="True"/>
+      <SnapToDevicePixels val="True"/>
+    </Frame>
+
+    <Frame type="Frame" name="UnitStatusSegmentator2">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator3">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.33" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.66" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator4">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.25" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.75" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator5">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.2" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.4" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator6">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.1666" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.3333" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5000" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6666" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment5" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8333" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator7">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.1428" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.2856" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.4284" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5712" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment5" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.714" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment6" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8568" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator8">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.125" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.250" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.375" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.500" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment5" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6250" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment6" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.75" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment7" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.875" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator9">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.111" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.222" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.333" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.444" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment5" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.555" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment6" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.666" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment7" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.777" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment8" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.888" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator10">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.1" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.2" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.3" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.4" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment5" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment6" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment7" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.7" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment8" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment9" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.9" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator12">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.0833" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.1666" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.2500" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.3333" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment5" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.4166" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment6" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5000" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment7" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5833" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment8" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6666" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment9" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.7500" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment10" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8333" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment11" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.9163" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator14">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.0714" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.1428" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.2142" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.2857" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment5" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.3571" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment6" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.4285" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment7" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5000" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment8" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5714" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment9" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6428" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment10" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.7142" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment11" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.7857" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment12" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8571" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment13" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.9285" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator16">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.0625" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.1250" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.1875" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.2500" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment5" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.3125" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment6" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.3750" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment7" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.4375" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment8" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5000" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment9" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5625" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment10" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6250" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment11" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6875" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment12" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.7500" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment13" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8125" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment14" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8750" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment15" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.9375" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator18">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.0555" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.1111" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.1666" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.2222" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment5" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.2777" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment6" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.3333" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment7" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.3888" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment8" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.4444" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment9" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment10" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5555" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment11" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6111" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment12" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6666" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment13" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.7222" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment14" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.7777" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment15" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8333" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment16" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8888" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment17" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.9444" offset="0"/>
+      </Frame>
+    </Frame>
+    <Frame type="Frame" name="UnitStatusSegmentator20">
+      <Frame type="Image" name="Segment1" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.05" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment2" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.1" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment3" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.15" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment4" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.2" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment5" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.25" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment6" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.3" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment7" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.35" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment8" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.40" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment9" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.45" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment10" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.5" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment11" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.55" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment12" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.6" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment13" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.65" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment14" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.7" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment15" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.75" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment16" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.8" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment17" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.85" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment18" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.9" offset="0"/>
+      </Frame>
+      <Frame type="Image" name="Segment19" template="UnitStatus_ZCR/UnitStatusSegmentTemplate">
+        <Anchor side="Left" relative="$parent" pos="0.95" offset="0"/>
+      </Frame>
+    </Frame>
+
+    <Frame type="Image" name="TopLineTemplate">
+      <Anchor side="Top" relative="$parent" pos="Min" offset="#TopLineGap"/>
+      <Anchor side="Left" relative="$parent" pos="Min" offset="#TopLineOffsetNegative"/>
+      <Anchor side="Right" relative="$parent" pos="Max" offset="#TopLineOffset"/>
+      <RenderPriority val="515"/>
+      <Color val="FFFFFF"/>
+      <SubpixelRendering val="True"/>
+      <SnapToDevicePixels val="True"/>
+      <StateGroup name="ColorStateGroup">
+        <State name="Black">
+          <When type="StateGroup" frame="$ancestor[@type=UnitStatusFrame]/NetworkAnims" PowerState="NoState" operator="Equal" />
+          <Action type="SetProperty" frame="$this" Color="0,0,0"/>
+        </State>
+        <State name="Teal">
+          <When type="StateGroup" frame="$ancestor[@type=UnitStatusFrame]/NetworkAnims" PowerState="PermanentPower" operator="Equal" />
+          <Action type="SetProperty" frame="$this" Color="0,255,255"/>
+        </State>
+        <State name="White">
+          <When type="StateGroup" frame="$ancestor[@type=UnitStatusFrame]/NetworkAnims" PowerState="InPowerField" operator="Equal" />
+          <Action type="SetProperty" frame="$this" Color="FFFFFF"/>
+        </State>
+      </StateGroup>
+    </Frame>
+
+    <!-- Default Bar Template -->
+    <Frame type="UnitStatusBar" name="UnitStatusBarTemplate">
+      <Height val="#UnitStatusBarHeight"/>
+      <!--<Width val="80"/>-->
+      <BackgroundShown val="true"/>
+      <BackgroundColor val="#BackgroundBorder"/>
+      <BarInsetRect top="0" left="0" bottom="0" right="0"/>
+      <!--<BarInsetRect top="2" left="2" bottom="2" right="2"/>
+      <BackgroundInsetRect top="1" left="1" bottom="1" right="1"/>-->
+      <!--<RenderType val="LDR"/>-->
+      <CollapseLayout val="true"/>
+      <PreserveAnchorOffset val="True"/>
+    </Frame>
+
+    <!-- Health Bar Templates -->
+    <Frame type="UnitStatusBar" name="UnitStatusHealthBarTemplate" template="UnitStatus_ZCR/UnitStatusBarTemplate">
+      <Texture val="#UI/HotS_HeroUnit_Status_Bar"/>
+      <OwnerColor val="0,255,0" index="0"/>
+      <AllyColor val="11,105,1" index="0"/>
+      <EnemyColor val="150,15,50" index="0"/>
+      <ReductionColor val="255,0,0" index="0"/>
+      <ReductionShown val="true" index="0"/>
+      <IncreaseDuration val="0" index="0"/>
+      <DecreaseDuration val="1000" index="0"/>
+      <Frame type="UnitStatusHealthLabel" name="Label">
+        <Anchor relative="$parent"/>
+        <HideMax val="True"/>
+        <Frame type="Label" name="StatusLabel">
+          <Anchor relative="$parent"/>
+        </Frame>
+      </Frame>
+    </Frame>
+
+    <!-- Shield Bar -->
+    <Frame type="UnitStatusShieldedHealthBar" name="UnitStatusSegmentedHealthBarTemplate" template="UnitStatus_ZCR/UnitStatusHealthBarTemplate">
+        <BarCount val="2"/>
+        <Segmented val="true" index="0"/>
+        <SegmentValue val="25" index="0"/>
+        <OwnerColor val="FFFFFF" index="1"/>
+        <AllyColor val="FFFFFF" index="1"/>
+        <EnemyColor val="FFFFFF" index="1"/>
+        <ReductionShown val="False" index="1"/>
+        <IncreaseDuration val="0" index="1"/>
+        <DecreaseDuration val="1000" index="1"/>
+    </Frame>
+
+       <!-- Health Bar Templates -->
+       <Frame type="UnitStatusShieldsBar" name="UnitStatusShieldsBarNEWTemplate" template="UnitStatus_ZCR/UnitStatusBarTemplate">
+        <Texture val="#UI/HotS_HeroUnit_Status_Bar"/>
+        <Segmented val="true"/>
+        <SegmentValue val="25"/>
+        <OwnerColor val="FFFFFF"/>
+        <AllyColor val="FFFFFF"/>
+        <EnemyColor val="FFFFFF"/>
+        <ReductionShown val="False"/>
+        <IncreaseDuration val="0"/>
+        <DecreaseDuration val="1000"/>
+        <!--<Frame type="UnitStatusShieldsLabel" name="Label">
+          <Anchor relative="$parent"/>
+          <HideMax val="True"/>
+          <Frame type="Label" name="StatusLabel">
+            <Anchor relative="$parent"/>
+          </Frame>
+        </Frame>-->
+      </Frame>
+
+    <!-- Custom unit Status Shielded Health Bar-->
+
+    <Frame type="UnitStatusShieldedHealthBar" name="UnitStatusShieldedHealthBarCustomTemplate">
+        <Height val="14"/>
+        <BackgroundShown val="true"/>
+        <BackgroundColor val="0,0,0"/>
+        <BarInsetRect top="2" left="2" bottom="2" right="2"/>
+        <BackgroundInsetRect top="1" left="1" bottom="1" right="1"/>
+        <RenderType val="HDR"/>
+        <Texture val="#UI/HotS_HeroUnit_Status_Bar"/>
+        <OwnerColor val="0,255,0" index="0"/>
+        <AllyColor val="11,105,1" index="0"/>
+        <EnemyColor val="150,15,50" index="0"/>
+        <ReductionColor val="255,0,0" index="0"/>
+        <ReductionShown val="true" index="0"/>
+        <IncreaseDuration val="0" index="0"/>
+        <DecreaseDuration val="1000" index="0"/>
+        <BarCount val="2"/>
+        <Segmented val="true" index="0"/>
+        <SegmentValue val="25" index="0"/>
+        <OwnerColor val="FFFFFF" index="1"/>
+        <AllyColor val="FFFFFF" index="1"/>
+        <EnemyColor val="FFFFFF" index="1"/>
+        <ReductionShown val="False" index="1"/>
+        <IncreaseDuration val="0" index="1"/>
+        <DecreaseDuration val="1000" index="1"/>
+    </Frame>
+
+
+    <!-- Energy Bar Templates hacked in for now-->
+    <Frame type="UnitStatusEnergyBar" name="UnitStatusEnergyBarTemplate" template="UnitStatus_ZCR/UnitStatusBarTemplate">
+        <Texture val="#UI/HotS_HeroUnit_Status_Bar"/>
+        <Height val="10"/>
+        <OwnerColor val="#NetworkColor" index="0"/>
+        <AllyColor val="#NetworkColor" index="0"/>
+        <EnemyColor val="#NetworkColor" index="0"/>
+        <!--<BackgroundColor val="444444"/>-->
+        <SegmentValue val="10" index="0"/>
+        <Segmented val="True" index="0"/>
+        <!--<Frame type="UnitStatusEnergyLabel" name="Label">
+          <Anchor relative="$parent"/>
+          <HideMax val="True"/>
+          <Frame type="Label" name="StatusLabel">
+            <Anchor relative="$parent"/>
+          </Frame>
+        </Frame>-->
+    </Frame>
+
+    <Frame type="UnitStatusEnergyBar" name="UnitStatusSegmentedEnergyTemplate" template="UnitStatus_ZCR/UnitStatusEnergyBarTemplate">
+        <Segmented val="true" index="0"/>
+        <SegmentValue val="25" index="0"/>
+    </Frame>
+
+    <Frame type="UnitStatusEnergyBar" name="UnitStatusSegmentedEnergyTemplateWide" template="UnitStatus_ZCR/UnitStatusEnergyBarTemplate">
+        <Width val="200"/>
+        <Segmented val="true" index="0"/>
+        <SegmentValue val="25" index="0"/>
+    </Frame>
+
+    <!-- Progress Bar Templates -->
+    <Frame type="UnitStatusProgressBar" name="UnitStatusProgressBarTemplate" template="UnitStatus_ZCR/UnitStatusBarTemplate">
+        <OwnerColor val="#ProgressColor" index="0"/>
+        <AllyColor val="#ProgressColor" index="0"/>
+        <EnemyColor val="#ProgressColor" index="0"/>
+        <Texture val="#UI/HotS_HeroUnit_Status_Bar"/>
+        <VisibleToEnemy val="False"/>
+        <VisibleToAlly val="False"/>
+    </Frame>
+
+    <!-- Duration Bar Templates -->
+    <Frame type="UnitStatusDurationBar" name="UnitStatusDurationBarTemplate" template="UnitStatus_ZCR/UnitStatusBarTemplate">
+        <OwnerColor val="140,140,140" index="0"/>
+        <AllyColor val="140,140,140" index="0"/>
+        <EnemyColor val="140,140,140" index="0"/>
+        <Texture val="#UI/HotS_HeroUnit_Status_Bar"/>
+    </Frame>
+
+    <!-- Unit Name Templates -->
+    <Frame type="UnitStatusUnitName" name="UnitStatusUnitNameTemplate">
+        <Frame type="Label" name="Label">
+            <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+            <Anchor side="Left" relative="$parent" pos="Min" offset="0"/>
+            <Anchor side="Bottom" relative="$parent" pos="Max" offset="0"/>
+            <Anchor side="Right" relative="$parent" pos="Max" offset="0"/>
+            <Style val="HotS_UnitStatusNameLabel"/>
+            <RenderType val="HDR"/>
+        </Frame>
+    </Frame>
+
+    <!-- Unit Shields/Health/Energy Bar -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrameTemplate">
+        <Height val="50"/>
+        <Width val="224"/>
+        <OwnerRenderPriority val="812"/>
+        <AllyRenderPriority val="712"/>
+        <EnemyRenderPriority val="612"/>
+        <Frame type="Frame" name="AttachPointFrame">
+          <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+          <Anchor side="Left" relative="$parent" pos="Min" offset="78"/>
+          <Height val="0"/>
+          <Width val="0"/>
+        </Frame>
+
+        <Frame type="UnitStatusShieldedHealthBar" name="HealthBar" template="UnitStatus_ZCR/UnitStatusSegmentedHealthBarTemplate">
+          <Anchor side="Top" relative="$parent" pos="Min" offset="18"/>
+          <Anchor side="Left" relative="$parent" pos="Min" offset="39"/>
+          <Width val="50"/>
+          <CollapseLayout val="true"/>
+          <!--<Frame type="UnitStatusShieldedHealthLabel" name="Label">
+            <Anchor relative="$parent" offset="50"/>
+            <ShowPercent val="True"/>
+            <Frame type="Label" name="StatusLabel">
+              <Anchor relative="$parent"/>
+            </Frame>
+          </Frame>-->
+        </Frame>
+        <Frame type="UnitStatusHealthBar" name="HealthBarCustom" template="UnitStatus_ZCR/UnitStatusHealthBarTemplate">
+          <Anchor relative="$parent"/>
+          <Alpha val="0"/>
+        </Frame>
+
+        <Frame type="UnitStatusEnergyBar" name="EnergyBar" template="UnitStatus_ZCR/UnitStatusEnergyBarTemplate">
+          <Anchor side="Top" relative="$parent/HealthBar" pos="Max" offset="0"/>
+          <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="0"/>
+          <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="0"/>
+          <Width val="0"/>
+          <CollapseLayout val="True"/>
+        </Frame>
+
+        <Frame type="UnitStatusProgressBar" name="ProgressBar" template="UnitStatus_ZCR/UnitStatusProgressBarTemplate">
+          <Anchor side="Top" relative="$parent/HealthBar" pos="Max" offset="#UnitStatusBarVerticalOffset"/>
+          <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="0"/>
+          <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="0"/>
+          <!--<Width val="50"/>-->
+          <CollapseLayout val="true"/>
+        </Frame>
+
+        <Frame type="UnitStatusDurationBar" name="DurationBar" template="UnitStatus_ZCR/UnitStatusDurationBarTemplate">
+          <Anchor side="Top" relative="$parent/ProgressBar" pos="Max" offset="#UnitStatusBarVerticalOffset"/>
+          <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="0"/>
+          <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="0"/>
+          <!--<Width val="50"/>-->
+          <CollapseLayout val="true"/>
+        </Frame>
+    </Frame>
+
+    <Frame type="ProgressBar" name="CustomCargoBar">
+      <Height val="#UnitStatusBarHeight"/>
+      <CollapseLayout val="True"/>
+      <MinValue val="0"/>
+      <MaxValue val="8"/>
+      <Value val="0"/>
+      <Frame type="Image" name="TopLine" template="UnitStatus_ZCR/TopLineTemplate"/>
+      <Frame type="Frame" name="FillImageContainer">
+        <Anchor relative="$parent"/>
+        <Frame type="Image" name="FillImage">
+          <Texture val="#UI/HotS_HeroUnit_Status_Bar"/>
+          <Color val="FFFFFF"/>
+          <RenderPriority val="510" />
+          <SubpixelRendering val="True"/>
+          <SnapToDevicePixels val="True"/>
+        </Frame>
+      </Frame>
+      <Frame type="Frame" name="Segmentator" template="UnitStatus_ZCR/UnitStatusSegmentator8">
+        <Anchor relative="$parent"/>
+      </Frame>
+    </Frame>
+
+    <!-- Unit Shields/Health Bar -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrameCustomNoEnergyTemplate">
+      <Height val="50"/>
+      <Width val="224"/>
+      <Batch val="True"/>
+      <SnapToDevicePixels val="True"/>
+      <OwnerRenderPriority val="812"/>
+      <AllyRenderPriority val="712"/>
+      <EnemyRenderPriority val="612"/>
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="78"/>
+        <Height val="0"/>
+        <Width val="0"/>
+      </Frame>
+      
+      <Frame type="UnitFrame" name="UnitFrame">
+        <Anchor relative="$parent"/>
+        <AcceptsMouse val="False"/>
+        <UnitTag val="{$parent/@UnitTag}"/>
+      </Frame>
+
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Visible val="False"/>
+        <Text val="1"/>
+      </Frame>
+
+      <Frame type="UnitStatusHealthBar" name="HealthBar" template="UnitStatus_ZCR/UnitStatusHealthBarTemplate">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="18"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="39"/>
+        <!--<Width val="50"/>-->
+        <Width val="{$parent/HealthBarWidthFrame/@Text}"/>
+        <Height val="7"/>
+        <Alpha val="0"/>
+      </Frame>
+
+      <Frame type="UnitStatusShieldsBar" name="ShieldsBar" template="UnitStatus_ZCR/UnitStatusShieldsBarNEWTemplate">
+        <Anchor relative="$parent/HealthBar"/>
+        <Alpha val="0"/>
+      </Frame>
+
+      <Frame type="UnitStatusEnergyBar" name="EnergyBar" template="UnitStatus_ZCR/UnitStatusEnergyBarTemplate">
+        <Anchor side="Top" relative="$parent/HealthBar" pos="Max" offset="#UnitStatusBarVerticalOffset"/>
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="0"/>
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="0"/>
+        <CollapseLayout val="True"/>
+        <Alpha val="0"/>
+        <Height val="5"/>
+      </Frame>
+
+      <Frame type="UnitStatusProgressBar" name="ProgressBar" template="UnitStatus_ZCR/UnitStatusProgressBarTemplate">
+        <Anchor side="Top" relative="$parent/EnergyBar" pos="Max" offset="#UnitStatusBarVerticalOffset"/>
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="0"/>
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="0"/>
+        <CollapseLayout val="true"/>
+        <PreserveAnchorOffset val="True"/>
+        <Frame type="Image" name="TopLine" template="UnitStatus_ZCR/TopLineTemplate"/>
+        <!--<VisibleToEnemy val="False"/>-->
+      </Frame>
+
+      <Frame type="UnitStatusDurationBar" name="DurationBar" template="UnitStatus_ZCR/UnitStatusDurationBarTemplate">
+        <Anchor side="Top" relative="$parent/ProgressBar" pos="Max" offset="#UnitStatusBarVerticalOffset"/>
+        <Anchor side="Left" relative="$parent/ProgressBar" pos="Min" offset="0"/>
+        <Anchor side="Right" relative="$parent/ProgressBar" pos="Max" offset="0"/>
+        <CollapseLayout val="true"/>
+        <Frame type="Image" name="TopLine" template="UnitStatus_ZCR/TopLineTemplate"/>
+      </Frame>
+      
+
+      <Frame type="MathFrame" name="HealthPlusShieldMathFrame">
+        <A val="{$parent/UnitFrame/@MaxHealth}"/>
+        <B val="{$parent/UnitFrame/@MaxShields}"/>
+        <Operator val="Add"/>
+      </Frame>
+      <Frame type="MathFrame" name="HealthToVitalRatioFrame">
+        <A val="{$parent/UnitFrame/@MaxHealth}"/>
+        <B val="{$parent/HealthPlusShieldMathFrame/@Result}"/>
+        <Operator val="Divide"/>
+      </Frame>
+      <Frame type="MathFrame" name="ShieldToVitalRatioFrame">
+        <A val="{$parent/UnitFrame/@MaxShields}"/>
+        <B val="{$parent/HealthPlusShieldMathFrame/@Result}"/>
+        <Operator val="Divide"/>
+      </Frame>
+      <Frame type="MathFrame" name="CustomHealthBarWidth">
+        <A val="{$parent/HealthBarWidthFrame/@Text}"/>
+        <B val="{$parent/HealthToVitalRatioFrame/@Result}"/>
+        <Operator val="Multiply"/>
+      </Frame>
+      <Frame type="MathFrame" name="CustomShieldBarWidth">
+        <A val="{$parent/HealthBarWidthFrame/@Text}"/>
+        <B val="{$parent/ShieldToVitalRatioFrame/@Result}"/>
+        <Operator val="Multiply"/>
+      </Frame>
+
+      <Frame type="ProgressBar" name="CustomHealthBar">
+        <Anchor side="Top" relative="$parent/HealthBar" pos="Min" offset="0"/>
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="0"/>
+        <Anchor side="Bottom" relative="$parent/HealthBar" pos="Max" offset="0"/>
+        <MinValue val="0"/>
+        <Value val="{$parent/UnitFrame/@CurrentHealth}"/>
+        <MaxValue val="{$parent/UnitFrame/@MaxHealth}"/>
+        <AcceptsMouse val="False"/>
+        <!--<Width val="25"/>-->
+        <Width val="{$parent/CustomHealthBarWidth/@ResultRound}"/>
+        <Frame type="Frame" name="FillImageContainer">
+          <Anchor relative="$parent"/>
+          <Frame type="Image" name="FillImage">
+            <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+            <Anchor side="Left" relative="$parent" pos="Min" offset="0"/>
+            <Anchor side="Bottom" relative="$parent" pos="Max" offset="0"/>
+            <Texture val="#UI/HotS_HeroUnit_Status_Bar"/>
+            <Color val="2bff00"/>
+            <RenderPriority val="510" />
+            <SubpixelRendering val="True"/>
+            <SnapToDevicePixels val="True"/>
+          </Frame>
+        </Frame>
+      </Frame>
+      <Frame type="ProgressBar" name="CustomShieldsBar">
+        <Anchor side="Top" relative="$parent/HealthBar" pos="Min" offset="0"/>
+        <Anchor side="Bottom" relative="$parent/HealthBar" pos="Max" offset="0"/>
+        <Anchor side="Left" relative="$parent/CustomHealthBar/FillImageContainer/FillImage" pos="Max" offset="0"/>
+        <AcceptsMouse val="False"/>
+        <!--<Width val="25"/>-->
+        <Width val="{$parent/CustomShieldBarWidth/@ResultRound}"/>
+        <MinValue val="0"/>
+        <MaxValue val="{$parent/UnitFrame/@MaxShields}"/>
+        <Value val="{$parent/UnitFrame/@CurrentShields}"/>
+        <Frame type="Frame" name="FillImageContainer">
+          <Anchor relative="$parent"/>
+          <Frame type="Image" name="FillImage">
+            <Texture val="#UI/HotS_HeroUnit_Status_Bar"/>
+            <Color val="FFFFFF"/>
+            <RenderPriority val="510" />
+            <SubpixelRendering val="True"/>
+            <SnapToDevicePixels val="True"/>
+          </Frame>
+        </Frame>
+      </Frame>
+      
+      <Frame type="UnitStatusValidatorAnimElement" name="VoidShieldProgressBarAdjustment">
+        <Anchor relative="$parent" />
+        <Validator val="ZHBRVoidShield@UpgradeCompleted" />
+        <Validator val="ZHBRVoidShield@UpgradeNotCompleted" />
+        <Animation name="Upgrade">
+          <Event event="ZHBRVoidShield@UpgradeCompleted" action="Reset,Play" />
+          <Event event="ZHBRVoidShield@UpgradeNotCompleted" action="Reset,Play" />
+          <Controller type="Property" end="Pause" frame="$parent" property="Width">
+            <Key type="Property" time="0.0" value="223"/>
+            <Key type="Property" time="0.001" value="224"/>
+          </Controller>
+        </Animation>
+      </Frame>
+
+      <Frame type="UnitStatusValidatorAnimElement" name="LifeColor">
+        <Anchor relative="$parent" />
+        <Validator val="LifeGEThreeQuarter" /><!-- >3/4-->
+        <Validator val="LifeGEHalf" /><!-- >2/4-->
+        <Validator val="LifeGEOneQuarter" /><!-- >1/4-->
+        <Validator val="LifeLTOneQuarter" /><!-- <1/4-->
+        <Animation name="LifeGEThreeQuarter">
+          <Event event="LifeGEThreeQuarter" action="Reset,Play" />
+          <Controller type="Property" end="Pause" frame="$parent/CustomHealthBar/FillImageContainer/FillImage" property="Color">
+            <Key type="Property" time="0.0" value="#HealthColor4"/>
+          </Controller>
+        </Animation>
+        <Animation name="LifeGEHalf">
+          <Event event="LifeGEHalf" action="Reset,Play" />
+          <Controller type="Property" end="Pause" frame="$parent/CustomHealthBar/FillImageContainer/FillImage" property="Color">
+            <Key type="Property" time="0.0" value="#HealthColor3"/>
+          </Controller>
+        </Animation>
+        <Animation name="LifeGEOneQuarter">
+          <Event event="LifeGEOneQuarter" action="Reset,Play" />
+          <Controller type="Property" end="Pause" frame="$parent/CustomHealthBar/FillImageContainer/FillImage" property="Color">
+            <Key type="Property" time="0.0" value="#HealthColor2"/>
+          </Controller>
+        </Animation>
+        <Animation name="LifeLTOneQuarter">
+          <Event event="LifeLTOneQuarter" action="Reset,Play" />
+          <Controller type="Property" end="Pause" frame="$parent/CustomHealthBar/FillImageContainer/FillImage" property="Color">
+            <Key type="Property" time="0.0" value="#HealthColor1"/>
+          </Controller>
+        </Animation>
+      </Frame>
+      
+      <Frame type="Image" name="BackgroundBorder">
+        <Anchor side="Top" relative="$parent/HealthBar" pos="Min" offset="-7"/>
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7"/>
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7"/>
+        <Anchor side="Bottom" relative="$parent/DurationBar" pos="Max" offset="6"/>
+        <RenderPriority val="513"/>
+        <SubpixelRendering val="True"/>
+        <SnapToDevicePixels val="True"/>
+        <PreserveAnchorOffset val="True"/>
+        <Color val="255,255,255"/>
+        <Texture val="Assets\Textures\ui_battlenet_glues_subnavextendedbuttons_border_inner.dds"/>
+        <TextureType val="NineSlice"/>
+        <Frame type="Image" name="BackgroundBlack">
+          <Anchor relative="$parent" offset="-4"/>
+          <RenderPriority val="200"/>
+          <Color val="#BackgroundGrey"/>
+        </Frame>
+      </Frame>
+
+      <Frame type="UnitStatusValidatorAnimElement" name="NetworkAnims">
+        <Anchor relative="$parent" />
+        <Validator val="ZHBRVoid@TargetHasPowerUserBehaviorPermanent" />
+        <Validator val="ZHBRVoid@TargetPowerLevelGT0" />
+        <StateGroup name="PowerState">
+          <DefaultState val="NoState" />
+          <State name="NoState">
+            <When type="AnimationState" UnitStatusValidatorState="NoState" />
+            <Action type="SetProperty" frame="$parent/NetworkFlash" Visible="False"/>
+            <Action type="SetProperty" frame="$parent/BackgroundBorder" Color="0,0,0"/>
+            <!--<Action type="SetProperty" frame="$parent/CustomShieldsBar/FillImageContainer/FillImage" Alpha="50"/>-->
+          </State>
+          <State name="PermanentPower">
+            <When type="AnimationState" UnitStatusValidatorState="ZHBRVoid@TargetHasPowerUserBehaviorPermanent" />
+            <Action type="SetProperty" frame="$parent/NetworkFlash" Visible="True"/>
+            <Action type="SetProperty" frame="$parent/BackgroundBorder" Color="0,231,231"/>
+            <!--<Action type="SetProperty" frame="$parent/CustomShieldsBar/FillImageContainer/FillImage" Alpha="50"/>-->
+          </State>
+          <State name="InPowerField">
+            <When type="AnimationState" UnitStatusValidatorState="ZHBRVoid@TargetPowerLevelGT0" />
+            <Action type="SetProperty" frame="$parent/NetworkFlash" Visible="False"/>
+            <Action type="SetProperty" frame="$parent/BackgroundBorder" Color="255,255,255"/>
+            <!--<Action type="SetProperty" frame="$parent/CustomShieldsBar/FillImageContainer/FillImage" Alpha="255"/>-->
+          </State>
+        </StateGroup>
+      </Frame>
+
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Top" relative="$parent/CustomHealthBar" pos="Min" offset="-15" />
+        <Anchor side="Bottom" relative="$parent/CustomHealthBar" pos="Max" offset="15" />
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-4" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="4" />
+        <Texture val="Assets/UI/Hybrids/storm_ui_probius_bar_mana_frame.dds" />
+        <Color val="#NetworkColor"/>
+        <RenderPriority val="200" />
+        <RenderType val="HDR"/>
+        <Alpha val="175"/>
+        <Visible val="False"/>
+        <!--<Animation name="Pulse">
+          <Event event="OnShown" action="Reset,Play" />
+          <Controller type="Fade" end="PingPong">
+            <Key type="Curve" time="0.0" value="50" inout="Linear,Auto" />
+            <Key type="Curve" time="1.0" value="175" inout="Linear,Auto" />
+          </Controller>
+        </Animation>-->
+      </Frame>
+    </Frame>
+
+    <!-- Unit Shields/Health/Energy Bar -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrameCustomEnergyTemplate" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="ProgressBar" name="CustomEnergyBar">
+        <Anchor side="Top" relative="$parent/EnergyBar" pos="Min" offset="0"/>
+        <Anchor side="Bottom" relative="$parent/EnergyBar" pos="Max" offset="0"/>
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="0"/>
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="0"/>
+        <AcceptsMouse val="False"/>
+        <MinValue val="0"/>
+        <MaxValue val="{$parent/UnitFrame/@MaxEnergy}"/>
+        <Value val="{$parent/UnitFrame/@CurrentEnergy}"/>
+        <CollapseLayout val="True"/>
+        <Frame type="Image" name="TopLine" template="UnitStatus_ZCR/TopLineTemplate"/>
+        <Frame type="Frame" name="FillImageContainer">
+          <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+          <Anchor side="Left" relative="$parent" pos="Min" offset="0"/>
+          <Anchor side="Right" relative="$parent" pos="Max" offset="0"/>
+          <Anchor side="Bottom" relative="$parent" pos="Max" offset="0"/>
+          <Frame type="Image" name="FillImage">
+            <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+            <Anchor side="Left" relative="$parent" pos="Min" offset="0"/>
+            <Anchor side="Right" relative="$parent" pos="Max" offset="0"/>
+            <Anchor side="Bottom" relative="$parent" pos="Max" offset="0"/>
+            <Texture val="#UI/HotS_HeroUnit_Status_Bar"/>
+            <Color val="#NetworkColor"/>
+            <RenderPriority val="510" />
+            <SubpixelRendering val="True"/>
+            <SnapToDevicePixels val="True"/>
+          </Frame>
+        </Frame>
+      </Frame>
+
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Top" relative="$parent/CustomHealthBar" pos="Min" offset="-20" />
+        <Anchor side="Bottom" relative="$parent/CustomEnergyBar" pos="Max" offset="20" />
+      </Frame>
+    </Frame>
+
+
+
+    <!---                        -->
+    <!---      ZHBR UNITS      -->
+    <!---                        -->
+
+    <!-- Minion -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_ZHBRMinion" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="50"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-60"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator3">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+    </Frame>
+
+    <!-- Spirit -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridSpirit" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="50"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-60"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator3">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+    </Frame>
+
+    <!-- Phantasm -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridPhantasm" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+
+      <Frame type="ProgressBar" name="CustomHealthBar">
+        <Alpha val="0"/>
+        <Visible val="False"/>
+      </Frame>
+      <Frame type="ProgressBar" name="CustomShieldsBar">
+        <Alpha val="0"/>
+        <Visible val="False"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator">
+        <Alpha val="0"/>
+      </Frame>
+      <Frame type="UnitStatusDurationBar" name="DurationBar" template="UnitStatus_ZCR/UnitStatusDurationBarTemplate">
+        <Anchor side="Top" relative="$parent/HealthBar" pos="Min" offset="0"/>
+        <Anchor side="Bottom" relative="$parent/HealthBar" pos="Min" offset="5"/>
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Min" offset="42"/>
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="34"/>
+        <Height val="4"/>
+        <Frame type="Image" name="TopLine">
+          <Alpha val="0"/>
+        </Frame>
+        <Width val="45"/>
+      </Frame>
+      <Frame type="Image" name="BackgroundBorder">
+        <Anchor side="Top" relative="$parent/DurationBar" pos="Min" offset="-5"/>
+        <Anchor side="Left" relative="$parent/DurationBar" pos="Min" offset="-5"/>
+        <Anchor side="Right" relative="$parent/DurationBar" pos="Max" offset="5"/>
+        <Anchor side="Bottom" relative="$parent/DurationBar" pos="Max" offset="4"/>
+      </Frame>
+    </Frame>
+
+    <!-- Chimera -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridChimera" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="67"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-71"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator4">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+    </Frame>
+
+    <!-- Warrior -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridWarrior" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="50"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-60"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator3">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+    </Frame>
+
+    <!-- Flayer -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridFlayer" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="67"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-70"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator4">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+    </Frame>
+
+    <!-- Warbringer -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridWarbringer" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="65"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-55"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator4">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator2">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+    </Frame>
+    
+    <!-- Sentinel -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridSentinel" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="60"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="74"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-90"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator5">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+
+    <!-- Proteus -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridProteus" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="103"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-78"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator7">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <!--<Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus/UnitStatusSegmentator2">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>-->
+    </Frame>
+    
+    <!-- Strider -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridStrider" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="88"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-72"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator7">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+    </Frame>
+    
+    <!-- StriderCrawler -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridStriderCrawler" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="66"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-55"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator3">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator7">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+    </Frame>
+    
+    <!-- Dreadnok -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridDreadnok" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="88"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-71"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator2">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+    </Frame>
+    
+    <!-- Behemoth -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridBehemoth" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="105"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="150"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-80"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator9">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <!-- <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus/UnitStatusSegmentator1">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame> -->
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+
+    <!-- Behemoth Advanced -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridBehemothAdvanced" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="105"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="150"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-80"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator12">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator2">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+    
+    <!-- Dominator -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridDominator" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="105"/>
+        <Anchor side="Top" relative="$parent" pos="Min" offset="25"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="100"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-60"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+
+      <Frame type="Frame" name="EnergyBarSegmentator">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+
+      <!-- <Frame type="UnitStatusValidatorAnimElement" name="DominatorAdvancedOrNot">
+        <Anchor relative="$parent"/>
+        <Validator val="ZHBRUpgradeToAdvancedDominator@HasUpgrade"/>
+        <StateGroup name="DominatorAdvancedOrNot">
+         <State name="DominatorAdvanced">
+           <When type="AnimationState" UnitStatusValidatorState="ZHBRUpgradeToAdvancedDominator@HasUpgrade"/>
+           <Action type="PlaySound" sound="Assets\Music\ProtossSC2-Victory.ogg"/>
+           <Action type="ApplyTemplate" frame="$parent/EnergyBarSegmentator" template="UnitStatus/UnitStatusSegmentator2"/>
+         </State>
+       </StateGroup>
+      </Frame> -->
+
+      <!-- <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus/UnitStatusSegmentator1">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame> -->
+      
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+    
+    <!-- Dominator Advanced -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridDominatorAdvanced" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="105"/>
+        <Anchor side="Top" relative="$parent" pos="Min" offset="25"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="120"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-70"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator8">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator2">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+    
+    <!-- Screamer -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridScreamer" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="74"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-75"/>
+      </Frame>
+      <Frame type="ProgressBar" name="CustomEnergyBar">
+        <Frame type="Frame" name="FillImageContainer">
+          <Frame type="Image" name="FillImage">
+            <Color val="#EnergyColor"/>
+          </Frame>
+        </Frame>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator5">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <!-- <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus/UnitStatusSegmentator4">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame> -->
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+    
+    
+    <!-- Pollinator -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridPollinator" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="74"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-75"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator5">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <!-- <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus/UnitStatusSegmentator1">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame> -->
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+
+    <!-- Psyon -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridPsyon" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="88"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-80"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+    
+    <!-- Navigator -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridNavigator" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="95"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="100"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-70"/>
+      </Frame>
+      <Frame type="ProgressBar" name="CustomCargoBar" template="UnitStatus_ZCR/CustomCargoBar">
+        <Anchor side="Top" relative="$parent/CustomHealthBar" pos="Max" offset="#UnitStatusBarVerticalOffset"/>
+        <Anchor side="Left" relative="$parent/CustomHealthBar" pos="Min" offset="0"/>
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="0"/>
+      </Frame>
+      <Frame type="UnitStatusProgressBar" name="ProgressBar" template="UnitStatus_ZCR/UnitStatusProgressBarTemplate">
+        <Anchor side="Top" relative="$parent/CustomCargoBar" pos="Max" offset="#UnitStatusBarVerticalOffset"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+    </Frame>
+
+    <!-- Conductor -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridConductor" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="100"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-85"/>
+      </Frame>
+      <Frame type="ProgressBar" name="CustomEnergyBar">
+        <Frame type="Frame" name="FillImageContainer">
+          <Frame type="Image" name="FillImage">
+            <Color val="#EnergyColor"/>
+          </Frame>
+        </Frame>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator4">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator8">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+    
+    <!-- Horror -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridHorror" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="35"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="104"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-85"/>
+      </Frame>
+      <Frame type="UnitStatusEnergyBar" name="EnergyBar">
+        <SegmentValue val="20"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator7">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator5">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+    </Frame>
+    
+    <!-- Nemesis -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridNemesis" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="150"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator12">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator10">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+
+    <!-- Nemesis Advanced -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridNemesisAdvanced" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="150"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator16">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator20">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+ 
+
+    <!---                            -->
+    <!---       ZHBR STRUCTURES      -->
+    <!---                            -->
+
+    <!-- Temple -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridTemple" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="250"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="112"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="220"/>
+      </Frame>
+      <Frame type="ProgressBar" name="CustomEnergyBar">
+        <Frame type="Frame" name="FillImageContainer">
+          <Frame type="Image" name="FillImage">
+            <Color val="#EnergyColor"/>
+          </Frame>
+        </Frame>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-110"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator18">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator8">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-12" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="12" />
+      </Frame>
+    </Frame>
+
+    <!-- Ionic Crystal -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridIonicCrystal" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-20"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="80"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-60"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+    
+    <!-- Harvester -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridHarvester" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-40"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="70"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="125"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator8">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+    
+    <!-- Void Rift -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridVoidRift" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-70"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="150"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator12">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <!--<Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>-->
+    </Frame>
+
+    <!-- Holding Cell -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridHoldingCell" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-70"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="150"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator12">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+    </Frame>
+    
+    <!-- Stasis Cell -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridStasisCell" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="100"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="74"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-60"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+    </Frame>
+
+    <!-- Keystone -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridKeystone" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="100"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="74"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-60"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+    </Frame>
+
+    <!-- Amplifier -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridAmplifier" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="100"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="74"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-60"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+    </Frame>
+
+    <!-- Vespene Concentrator -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridVespeneConcentrator" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-70"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="150"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator9">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+    
+    <!-- Construct -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridConstruct" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-150"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="75"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="120"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator8">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+
+    <!-- Deformer -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridDeformer" template="UnitStatus_ZCR/UnitStatusFrameCustomEnergyTemplate">
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="100"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-75"/>
+      </Frame>
+      <Frame type="ProgressBar" name="CustomEnergyBar">
+        <Frame type="Frame" name="FillImageContainer">
+          <Frame type="Image" name="FillImage">
+            <Color val="#EnergyColor"/>
+          </Frame>
+        </Frame>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <!-- <Frame type="Frame" name="EnergyBarSegmentator" template="UnitStatus/UnitStatusSegmentator6">
+        <Anchor relative="$parent/EnergyBar"/>
+      </Frame> -->
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+    
+    <!-- Engine -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridEngine" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-70"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="170"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator16">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+    
+    <!-- Capsule -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridCapsule" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-70"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="150"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-90"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator12">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+    
+    <!-- Tomb -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridTomb" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-70"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="150"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator12">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+
+    <!-- Crypt -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridCrypt" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-70"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="150"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator12">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+
+    <!-- Void Portal -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridVoidPortal" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-70"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="170"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator16">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+    
+    <!-- Processing Core -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridProcessingCore" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="74"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-60"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator8">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+    
+    <!-- Crystallic Shrine -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridCrystallicShrine" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="90"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="74"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-60"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator6">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-7" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="7" />
+      </Frame>
+    </Frame>
+    
+    <!-- Processor -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridProcessor" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-70"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="170"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator16">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+    
+    <!-- Nemesis Catacomb -->
+    <Frame type="UnitStatusFrame" name="UnitStatusFrame_HybridNemesisCatacomb" template="UnitStatus_ZCR/UnitStatusFrameCustomNoEnergyTemplate">
+      <Frame type="Frame" name="AttachPointFrame">
+        <Anchor side="Top" relative="$parent" pos="Min" offset="-70"/>
+        <Anchor side="Left" relative="$parent" pos="Min" offset="100"/>
+      </Frame>
+      <Frame type="Label" name="HealthBarWidthFrame">
+        <Text val="170"/>
+      </Frame>
+      <Frame type="UnitStatusHealthBar" name="HealthBar">
+        <Anchor side="Left" relative="$parent" pos="Mid" offset="-100"/>
+      </Frame>
+      <Frame type="Frame" name="HealthBarSegmentator" template="UnitStatus_ZCR/UnitStatusSegmentator16">
+        <Anchor relative="$parent/HealthBar"/>
+      </Frame>
+      <Frame type="Image" name="NetworkFlash">
+        <Anchor side="Left" relative="$parent/HealthBar" pos="Min" offset="-10" />
+        <Anchor side="Right" relative="$parent/HealthBar" pos="Max" offset="10" />
+      </Frame>
+    </Frame>
+</Desc>

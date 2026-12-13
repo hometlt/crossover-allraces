@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="ARDragonsDataDragonButtonBase"/>
+    <CButton default="1" id="ARDragonsDataDragonCommandButton" parent="ARDragonsDataDragonButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARDragonsDataDragonsButtonBase"/>
+    <CButton default="1" id="ARDragonsDataDragonsButton" parent="ARDragonsDataDragonsButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Dragons\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Dragons\##icon##.dds"/>
+    </CButton>
+</Catalog>

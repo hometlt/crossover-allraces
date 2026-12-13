@@ -1,0 +1,13 @@
+# Paths are relative to crossover-allraces, with forward slashes.
+# Git ignore syntax supports *, **, directories, comments and ! exceptions.
+# Exclude UED placement models from asset archives.
+assets/UED-Assets.SC2Mod/**/*[Pp]lacement*.m3
+assets/UED-Assets.SC2Mod/**/*[Pp]lacement*.m3a
+
+# Exclude UPL structure placement models.
+assets/UPL-Assets.SC2Mod/Assets/Buildings/**/*[Pp]lacement*.m3
+assets/UPL-Assets.SC2Mod/Assets/Buildings/**/*[Pp]lacement*.m3a
+
+assets/Synoid-Assets.SC2Mod/Assets/Models/PsiIndoctrinatorPlacement.m3
+assets/UPL-Assets.SC2Mod/Assets/Pickups/flamegrenadepickup.m3
+assets/UPL-Assets.SC2Mod/Assets/Pickups/flashbanggrenadepickup.m3

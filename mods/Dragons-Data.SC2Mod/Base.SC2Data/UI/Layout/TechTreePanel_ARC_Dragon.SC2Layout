@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Desc>
+    <Frame type="TechTreePanel" name="GameUI/UIContainer/FullscreenUpperContainer/HelpMenuDialogGame/PanelFrame/TechTreePanel" file="GameUI">
+        <Frame type="Frame" name="CategoryFrame_Dragon">
+            <Anchor relative="$parent" />
+            <Visible val="false" />
+            <!--Line1-->
+            <Frame type="TechTreeStructureFrame" name="FrontierDeepOne" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent" pos="Min" offset="10" />
+                <Height val="180" />
+                <Width val="300" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="DenizenoftheDeep" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/FrontierDeepOne" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/FrontierDeepOne" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="Razorback" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/DenizenoftheDeep" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/DenizenoftheDeep" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="90" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="Coagulator" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/DenizenoftheDeep" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/DenizenoftheDeep" pos="Min" offset="0" />
+                <Height val="130" />
+            </Frame>
+            <Frame type="Frame" name="Arrow5" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/DenizenoftheDeep/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/Coagulator" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/DenizenoftheDeep/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/DenizenoftheDeep/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <Frame type="Image" name="LineH1">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LesserDeepOne" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/LesserDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/PhlogistonGuardian/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Height val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV1">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH1" pos="Max" offset="0" />
+                <Anchor side="Bottom" relative="$parent/LesserDeepOne/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/LesserDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV2">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH1" pos="Min" offset="0" />
+                <Anchor side="Bottom" relative="$parent/AugmentationPitFrontier/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/AugmentationPitFrontier/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV3">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH1" pos="Min" offset="0" />
+                <Anchor side="Bottom" relative="$parent/SunkenGuardian/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/SunkenGuardian/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV4">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH1" pos="Min" offset="0" />
+                <Anchor side="Bottom" relative="$parent/PhlogistonGuardian/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/PhlogistonGuardian/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Frame" name="Arrow1" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/FrontierDeepOne/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/LineH1" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/FrontierDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/FrontierDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <!--Line2-->
+            <Frame type="TechTreeStructureFrame" name="LesserDeepOne" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/Coagulator" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/FrontierDeepOne" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="AugmentationPitFrontier" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/LesserDeepOne" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/LesserDeepOne" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="SunkenGuardian" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/AugmentationPitFrontier" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/AugmentationPitFrontier" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Width val="300" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="PhlogistonGuardian" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/SunkenGuardian" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/SunkenGuardian" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Width val="300" />
+            </Frame>
+            <Frame type="Image" name="LineH2">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/GreaterDeepOne" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/GreaterDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/GenesisPitLesser/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Height val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV5">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH2" pos="Max" offset="0" />
+                <Anchor side="Bottom" relative="$parent/GreaterDeepOne/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/GreaterDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV6">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH2" pos="Min" offset="0" />
+                <Anchor side="Bottom" relative="$parent/AugmentationPitLesser/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/AugmentationPitLesser/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV7">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH2" pos="Min" offset="0" />
+                <Anchor side="Bottom" relative="$parent/GenesisPitLesser/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/GenesisPitLesser/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Frame" name="Arrow2" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/LesserDeepOne/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/LineH2" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/LesserDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/LesserDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <!--Line3-->
+            <Frame type="TechTreeStructureFrame" name="GreaterDeepOne" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/LesserDeepOne" pos="Max" offset="0" />
+                <Anchor side="Left" relative="$parent/LesserDeepOne" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="AugmentationPitLesser" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/GreaterDeepOne" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/GreaterDeepOne" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="GenesisPitLesser" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/AugmentationPitLesser" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/AugmentationPitLesser" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+            <Frame type="Image" name="LineH3">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/ToweringDeepOne" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/ToweringDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/GenesisPitGreater/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Height val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV8">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH3" pos="Max" offset="0" />
+                <Anchor side="Bottom" relative="$parent/ToweringDeepOne/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/ToweringDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV9">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH3" pos="Min" offset="0" />
+                <Anchor side="Bottom" relative="$parent/AugmentationPitGreater/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/AugmentationPitGreater/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV10">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH3" pos="Min" offset="0" />
+                <Anchor side="Bottom" relative="$parent/GenesisPitGreater/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/GenesisPitGreater/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Frame" name="Arrow3" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/GreaterDeepOne/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/LineH3" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/GreaterDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/GreaterDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <!--Line4-->
+            <Frame type="TechTreeStructureFrame" name="ToweringDeepOne" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/GreaterDeepOne" pos="Max" offset="0" />
+                <Anchor side="Left" relative="$parent/GreaterDeepOne" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="AugmentationPitGreater" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/ToweringDeepOne" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/ToweringDeepOne" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="GenesisPitGreater" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/AugmentationPitGreater" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/AugmentationPitGreater" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+            <Frame type="Image" name="LineH4">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/AugmentationPitTowering" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/ToweringDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/GenesisPitTowering/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Height val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV11">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH4" pos="Max" offset="0" />
+                <Anchor side="Bottom" relative="$parent/AugmentationPitTowering/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/AugmentationPitTowering/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV12">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH4" pos="Min" offset="0" />
+                <Anchor side="Bottom" relative="$parent/GenesisPitTowering/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/GenesisPitTowering/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Frame" name="Arrow4" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/ToweringDeepOne/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/LineH4" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/ToweringDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/ToweringDeepOne/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <!--Line5-->
+            <Frame type="TechTreeStructureFrame" name="AugmentationPitTowering" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/AugmentationPitGreater" pos="Max" offset="0" />
+                <Anchor side="Left" relative="$parent/AugmentationPitGreater" pos="Min" offset="0" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="GenesisPitTowering" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/AugmentationPitTowering" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/AugmentationPitTowering" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+        </Frame>
+    </Frame>
+</Desc>

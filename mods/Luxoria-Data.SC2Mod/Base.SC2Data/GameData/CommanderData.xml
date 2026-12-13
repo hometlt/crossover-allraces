@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Catalog>
+  <CCommander id="Luxoria">
+    <AttributeId value="Lux"/>
+    <Race value="Luxoria"/>
+    <UserReference value="PlayerCommanders;Luxoria"/>
+    <ProductId value="0"/>
+    <StoreName value="Commander/StoreName/Luxoria"/>
+    <Description value="Commander/Description/Luxoria"/>
+    <Color value="255,235,190,45"/>
+    <MasteryTalentArray>
+      <Talent value="MasteryLuxoriaBlessingDuration"/>
+      <ValuePerRank value="1"/>
+      <MaxRank value="30"/>
+      <Type value="Seconds"/>
+    </MasteryTalentArray>
+    <MasteryTalentArray>
+      <Talent value="MasteryLuxoriaProjectionCooldown"/>
+      <ValuePerRank value="0.5"/>
+      <MaxRank value="30"/>
+      <Type value="Percent"/>
+    </MasteryTalentArray>
+    <MasteryTalentArray>
+      <Talent value="MasteryLuxoriaEnergyMax"/>
+      <ValuePerRank value="2"/>
+      <MaxRank value="30"/>
+      <Type value="None"/>
+      <Bucket value="1"/>
+    </MasteryTalentArray>
+    <MasteryTalentArray>
+      <Talent value="MasteryLuxoriaMusterPotency"/>
+      <ValuePerRank value="1"/>
+      <MaxRank value="30"/>
+      <Type value="Percent"/>
+      <Bucket value="1"/>
+    </MasteryTalentArray>
+    <MasteryTalentArray>
+      <Talent value="MasteryLuxoriaAcolyteConstruction"/>
+      <ValuePerRank value="1"/>
+      <MaxRank value="30"/>
+      <Type value="Percent"/>
+      <Bucket value="2"/>
+    </MasteryTalentArray>
+    <MasteryTalentArray>
+      <Talent value="MasteryLuxoriaConfluenceDuration"/>
+      <ValuePerRank value="0.5"/>
+      <MaxRank value="30"/>
+      <Type value="Seconds"/>
+      <Bucket value="2"/>
+    </MasteryTalentArray>
+    <PrestigeArray value="LuxoriaPrestigeSolarHegemon"/>
+    <PrestigeArray value="LuxoriaPrestigeRitualConclave" index="1"/>
+    <PrestigeArray value="LuxoriaPrestigeLivingNetwork" index="2"/>
+    <PrestigeArray value="LuxoriaPrestigeOasisHierophant" index="3"/>
+  </CCommander>
+</Catalog>

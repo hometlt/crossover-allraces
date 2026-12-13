@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="ARLuxoriaDataLuxoriaButtonBase"/>
+    <CButton default="1" id="ARLuxoriaDataLuxoriaCommandButton" parent="ARLuxoriaDataLuxoriaButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARLuxoriaDataNeutralButtonBase"/>
+    <CButton default="1" id="ARLuxoriaDataNeutralCommandButton" parent="ARLuxoriaDataNeutralButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARLuxoriaDataLuxoriaButton" parent="ARLuxoriaDataLuxoriaButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Luxoria\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Luxoria\##icon##.dds"/>
+    </CButton>
+    <CButton default="1" id="ARLuxoriaDataProtossButtonBase"/>
+    <CButton default="1" id="ARLuxoriaDataProtossCommandButton" parent="ARLuxoriaDataProtossButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARLuxoriaDataTerranButtonBase"/>
+    <CButton default="1" id="ARLuxoriaDataTerranCommandButton" parent="ARLuxoriaDataTerranButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARLuxoriaDataZergButtonBase"/>
+    <CButton default="1" id="ARLuxoriaDataZergCommandButton" parent="ARLuxoriaDataZergButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+</Catalog>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="ARTalDarimDataPrTDButtonBase"/>
+    <CButton default="1" id="ARTalDarimDataPrTDCommandButton" parent="ARTalDarimDataPrTDButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARTalDarimDataTalDarimButtonBase"/>
+    <CButton default="1" id="ARTalDarimDataTalDarimButton" parent="ARTalDarimDataTalDarimButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\TalDarim\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\TalDarim\##icon##.dds"/>
+    </CButton>
+</Catalog>

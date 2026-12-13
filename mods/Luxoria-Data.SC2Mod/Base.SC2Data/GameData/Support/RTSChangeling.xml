@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUnit id="RTSChangelingJackalGuardianLU" parent="ChangelingMarine">
+        <Name value="Unit/Name/JackalGuardianLU"/>
+    </CUnit>
+    <CActorUnit id="RTSChangelingJackalGuardianLU" parent="GenericUnitMorph" unitName="RTSChangelingJackalGuardianLU">
+        <Model value="JackalGuardianLU"/>
+        <PortraitModel value="LuxoriaPortrait"/>
+        <UnitIcon value="Icons\LU_JackalGuardian.dds"/>
+        <DeathArray index="Normal" ModelLink="ChangelingDeath" SoundLink="Changling_Explode"/>
+    </CActorUnit>
+    <CEffectCreateUnit id="RTSChangelingJackalGuardianLUCU" parent="RTSChangelingCreateDisguise">
+        <SpawnUnit value="RTSChangelingJackalGuardianLU"/>
+    </CEffectCreateUnit>
+    <CValidatorUnitCompareField id="RTSChangelingTargetLuxoriaLuxoria">
+        <Field value="Race"/>
+        <Value value="Luxoria"/>
+    </CValidatorUnitCompareField>
+    <CValidatorUnitCompareField id="RTSChangelingTargetLuxoriaLuxoriaCoop">
+        <Field value="Race"/>
+        <Value value="LuxoriaCoop"/>
+    </CValidatorUnitCompareField>
+    <CValidatorCombine id="RTSChangelingTargetLuxoria">
+        <CombineArray value="RTSChangelingTargetLuxoriaLuxoria"/>
+        <CombineArray value="RTSChangelingTargetLuxoriaLuxoriaCoop"/>
+    </CValidatorCombine>
+    <CValidatorCombine id="RTSChangelingHasCustomDisguise">
+        <CombineArray value="RTSChangelingTargetLuxoria"/>
+    </CValidatorCombine>
+    <CEffectSwitch id="RTSChangelingCustomDisguise">
+        <CaseArray Validator="RTSChangelingTargetLuxoria" Effect="RTSChangelingJackalGuardianLUCU"/>
+    </CEffectSwitch>
+</Catalog>

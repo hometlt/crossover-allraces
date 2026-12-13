@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <CTargetFindSet id="LuxoriaSandstormTargetLU">
+    <Type value="Sequential"/>
+    <Array value="LuxoriaSandstormSearchLU"/>
+    <Array value="LuxoriaSandstormBestPointLU"/>
+  </CTargetFindSet>
+  <CTargetFindEffect id="LuxoriaSandstormSearchLU">
+    <Effect value="LuxoriaSandstormAITargetSearchLU"/>
+  </CTargetFindEffect>
+  <CTargetFindBestPoint id="LuxoriaSandstormBestPointLU">
+    <Flags index="EvaluateCmd" value="1"/>
+    <DamageBase value="20"/>
+    <MinCount value="3"/>
+    <MinScore value="2.0"/>
+    <Effect value="LuxoriaSandstormAITargetSearchLU"/>
+  </CTargetFindBestPoint>
+  <CTargetFindSet id="LuxoriaSandfallTargetLU">
+    <Type value="Sequential"/>
+    <Array value="LuxoriaSandfallSearchLU"/>
+    <Array value="LuxoriaSandfallBestPointLU"/>
+  </CTargetFindSet>
+  <CTargetFindEffect id="LuxoriaSandfallSearchLU">
+    <Effect value="LuxoriaSandfallAITargetSearchLU"/>
+  </CTargetFindEffect>
+  <CTargetFindBestPoint id="LuxoriaSandfallBestPointLU">
+    <Flags index="EvaluateCmd" value="1"/>
+    <DamageBase value="40"/>
+    <MinCount value="2"/>
+    <MinScore value="1.5"/>
+    <Effect value="LuxoriaSandfallAITargetSearchLU"/>
+  </CTargetFindBestPoint>
+  <CTargetFindSet id="LuxoriaPhoenixDuskTargetLU">
+    <Type value="Sequential"/>
+    <Array value="LuxoriaPhoenixDuskSearchLU"/>
+    <Array value="LuxoriaPhoenixDuskBestPointLU"/>
+  </CTargetFindSet>
+  <CTargetFindEffect id="LuxoriaPhoenixDuskSearchLU">
+    <Effect value="LuxoriaPhoenixDuskAITargetSearchLU"/>
+  </CTargetFindEffect>
+  <CTargetFindBestPoint id="LuxoriaPhoenixDuskBestPointLU">
+    <Flags index="EvaluateCmd" value="1"/>
+    <DamageBase value="35"/>
+    <MinCount value="3"/>
+    <MinScore value="2.0"/>
+    <Effect value="LuxoriaPhoenixDuskAITargetSearchLU"/>
+  </CTargetFindBestPoint>
+</Catalog>

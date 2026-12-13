@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="ARUPLDataUPLButtonBase"/>
+    <CButton default="1" id="ARUPLDataUPLButton" parent="ARUPLDataUPLButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\UPL\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\UPL\##icon##.dds"/>
+    </CButton>
+    <CButton default="1" id="ARUPLDataUPLCommandButton" parent="ARUPLDataUPLButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARUPLDataUPLAPCButton" parent="ARUPLDataUPLButtonBase">
+        <?token id="icon" value="Assets\Textures\btn-building-terran-bunker.dds"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="Assets\Textures\btn-building-terran-bunker.dds"/>
+        <EditorCategories value="Race:Terran"/>
+    </CButton>
+    <CButton default="1" id="ARUPLDataUPLAPCLoadButton" parent="ARUPLDataUPLButtonBase">
+        <?token id="icon" value="Assets\Textures\btn-ability-terran-load.dds"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="Assets\Textures\btn-ability-terran-load.dds"/>
+        <EditorCategories value="Race:Terran"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton default="1" id="ARUPLDataUPLAPCUnloadAllButton" parent="ARUPLDataUPLButtonBase">
+        <?token id="icon" value="Assets\Textures\btn-ability-terran-unloadall.dds"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="Assets\Textures\btn-ability-terran-unloadall.dds"/>
+        <EditorCategories value="Race:Terran"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+</Catalog>

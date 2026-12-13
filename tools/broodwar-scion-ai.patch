@@ -1,0 +1,1124 @@
+--- a/baseai.galaxy
++++ b/baseai.galaxy
+@@ -68,17 +68,17 @@
+         AICombatDiffFlagTieBreakRange          (player, AIDiffThreshold(player, c_combatFlagDisable, c_skirMedium,   c_combatFlagEnable));
+     }
+     else {
+-        AICombatDiffFlagCatSpecialHighPrio     (player, AIDiffThreshold(player, c_combatFlagDisable, c_campExpert,   c_combatFlagEnable));
+-        AICombatDiffFlagCatSplashHighPrio      (player, AIDiffThreshold(player, c_combatFlagDisable, c_campExpert,   c_combatFlagEnable));
+-        AICombatDiffFlagCatTimedLowPrio        (player, AIDiffThreshold(player, c_combatFlagDisable, c_campExpert,   c_combatFlagEnable));
+-        AICombatDiffFlagCatWorkersNormalPrio   (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced, c_combatFlagEnable));
+-        AICombatDiffFlagCatSortBuildingsPrio   (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced, c_combatFlagEnable));
+-        AICombatDiffFlagTieBreakHealers        (player, AIDiffThreshold(player, c_combatFlagDisable, c_campExpert,   c_combatFlagEnable));
+-        AICombatDiffFlagTieBreakLowHP          (player, AIDiffThreshold(player, c_combatFlagDisable, c_campExpert,   c_combatFlagEnable));
+-        AICombatDiffFlagTieBreakBonusDamage    (player, AIDiffThreshold(player, c_combatFlagDisable, c_campExpert,   c_combatFlagEnable));
+-        AICombatDiffFlagTieBreakInjured        (player, AIDiffThreshold(player, c_combatFlagDisable, c_campExpert,   c_combatFlagEnable));
+-        AICombatDiffFlagTieBreakDetector       (player, AIDiffThreshold(player, c_combatFlagDisable, c_campExpert,   c_combatFlagEnable));
+-        AICombatDiffFlagTieBreakRange          (player, AIDiffThreshold(player, c_combatFlagDisable, c_campExpert,   c_combatFlagEnable));
++        AICombatDiffFlagCatSpecialHighPrio     (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced,   c_combatFlagEnable));
++        AICombatDiffFlagCatSplashHighPrio      (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced,   c_combatFlagEnable));
++        AICombatDiffFlagCatTimedLowPrio        (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced,   c_combatFlagEnable));
++        AICombatDiffFlagCatWorkersNormalPrio   (player, AIDiffThreshold(player, c_combatFlagDisable, c_campNormal  ,   c_combatFlagEnable));
++        AICombatDiffFlagCatSortBuildingsPrio   (player, AIDiffThreshold(player, c_combatFlagDisable, c_campNormal  ,   c_combatFlagEnable));
++        AICombatDiffFlagTieBreakHealers        (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced,   c_combatFlagEnable));
++        AICombatDiffFlagTieBreakLowHP          (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced,   c_combatFlagEnable));
++        AICombatDiffFlagTieBreakBonusDamage    (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced,   c_combatFlagEnable));
++        AICombatDiffFlagTieBreakInjured        (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced,   c_combatFlagEnable));
++        AICombatDiffFlagTieBreakDetector       (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced,   c_combatFlagEnable));
++        AICombatDiffFlagTieBreakRange          (player, AIDiffThreshold(player, c_combatFlagDisable, c_campAdvanced,   c_combatFlagEnable));
+     }
+ }
+ 
+@@ -92,6 +92,8 @@
+     AIAddHealer(player, "Medivac", "MedivacHeal", 0);
+     AIAddHealer(player, "Medic", "heal", 0);
+     AIAddHealer(player, "ScienceVessel", "NanoRepair", 0);
++    AIAddHealer(player, "SCVSCBW", "SCVSCBW@Repair", 0);
++    AIAddHealer(player, "MedicSCBW", "MedicSCBWHeal", 0);
+ }
+ 
+ //--------------------------------------------------------------------------------------------------
+@@ -150,14 +152,14 @@
+ 
+     AISetDifficulty(player, c_diffDelayAdvTargetting,(diff <= c_skirMedium));       // deliberately target interceptors/locusts on medium and below
+ 
+-    AISetDifficulty(player, c_diffAutoLoadBunkers, false);
+-    AISetDifficulty(player, c_diffEarlyGameRepair, false);
+-
+-    AISetFlag(player, e_flagsAllowRetreat, (diff >= c_skirMed_Hard));
+-    AISetFlag(player, e_flagsAllowDropAttack, (diff >= c_skirChMoney));     // only going to allow resource cheating AIs to drop, it's rarely successful and often costs resources
++    AISetDifficulty(player, c_diffAutoLoadBunkers, (diff >= c_skirHard));
++    AISetDifficulty(player, c_diffEarlyGameRepair, (diff >= c_skirHard));
++
++    AISetFlag(player, e_flagsAllowRetreat, (diff <= c_skirMed_Hard));
++    AISetFlag(player, e_flagsAllowDropAttack, (diff >= c_skirVeryHard));
+     AISetFlag(player, e_flagsRunScared, false);
+-    AISetFlag(player, e_flagsLateScout, false);
+-    AISetFlag(player, e_flagsClearObs, false);
++    AISetFlag(player, e_flagsLateScout, (diff >= c_skirMedium));
++    AISetFlag(player, e_flagsClearObs, (diff >= c_skirMedium));
+ 
+     AIDeclareTown(player, c_townOne, PlayerStartLocation(player));
+     AISetMainTown(player, c_townOne);
+@@ -189,6 +191,7 @@
+     AISetMaxBestAttackersLimit(player, attackersLimit);
+ 
+     AITransportIgnore(player, "VikingAssault");
++    AITransportIgnore(player, "BroodlingSCBW");
+     AITransportSetPanic(player, 0.6);
+     AITransportSetReturn(player, targDPoint);
+ 
+@@ -299,6 +302,8 @@
+     AITransportIgnore(player, "InfestedTerranCampaign");
+     AITransportIgnore(player, "InfestedAbomination");
+     AITransportIgnore(player, "VikingAssault");
++    //BW
++    AITransportIgnore(player, "BroodlingSCBW");
+     AITransportSetPanic(player, 0.6);
+     AITransportSetReturn(player, PlayerStartLocation(player));
+ 
+@@ -316,6 +321,24 @@
+     AIReqAddSpecialMaker("CreepTumorBurrowed", "CreepTumor", "BurrowCreepTumorDown", 0);
+     AIReqAddSpecialMaker("CreepTumorBurrowed", "Queen", "QueenBuild", 0);
+ 	AIReqAddSpecialMaker("CreepTumorBurrowed", "QueenClassic", "QueenBuild", 0);
++    //BW
++    AIReqCountAsBuiltObject(player, "LarvaSCBW");
++    AITechCountFixupSingle(player, "SpireSCBW", "GreaterSpireSCBW");
++    AITechCountFixupInOrder(player, "HatcherySCBW", "LairSCBW", "HiveSCBW");
++    //AITechCountFixupSingle(player, "CreepColonySCBW", "SporeColonySCBW");
++    //AITechCountFixupSingle(player, "CreepColonySCBW", "SunkenColonySCBW");
++    AITechCountFixupSingle(player, "MutaliskSCBW", "DevourerSCBW");
++    AITechCountFixupSingle(player, "MutaliskSCBW@AirStack", "DevourerSCBW");
++    AITechCountFixupSingle(player, "MutaliskSCBW", "GuardianSCBW");
++    AITechCountFixupSingle(player, "MutaliskSCBW@AirStack", "GuardianSCBW");
++    AITechCountFixupSingle(player, "HydraliskSCBW", "LurkerSCBW");
++    AITechCountFixupEither(player, "CreepColonySCBW", "SporeColonySCBW", "SunkenColonySCBW");
++    AIReqAddSpecialMaker("NukeSCBW", "NuclearSiloSCBW", "NukeSCBWArm", 0);
++    AIReqAddSpecialMaker("ComsatStationSCBW", "CommandCenterSCBW", "CommandCenterSCBW@AddOns", 0);
++    AIReqAddSpecialMaker("NuclearSiloSCBW", "CommandCenterSCBW", "CommandCenterSCBW@AddOns", 1);
++    //AIReqAddSpecialMaker("SunkenColonySCBW", "CreepColonySCBW", "SunkenColonySCBW@Morph", 0);
++    //AIReqAddSpecialMaker("SporeColonySCBW", "CreepColonySCBW", "SporeColonySCBW@Morph", 0);
++    AITechCountFixupEither(player, "CommandCenterSCBW", "ComsatStationSCBW", "NuclearSiloSCBW");
+ 
+     AISetSpawnerTargettingDelay(player, "SpawnerActive", AICampaignDiffSelect(player, 8, 6, 4, 2));
+ 
+--- a/buildai.galaxy
++++ b/buildai.galaxy
+@@ -198,6 +198,66 @@
+         return c_makeCollector;
+     }
+     
++	// special broodwar protoss units
++    if (objType == c_BWPB_Nexus) {
++        return c_makeCenter;
++    }
++    if (objType == c_BWPB_Pylon) {
++        return c_makePower;
++    }
++    if (objType == c_BWPB_PhotonCannon) {
++        return c_makeDefense;
++    }
++    if (objType == c_BWPB_ShieldBattery) {
++        return c_nearDefense;
++    }
++    if (objType == c_BWPB_Assimilator) {
++        return c_makeCollector;
++    }
++
++    // special broodwar terran units
++    if (objType == c_BWTB_CommandCenter) {
++        return c_makeCenter;
++    }
++    if (objType == c_BWTB_Bunker) {
++        return c_makeDefense;
++    }
++    if (objType == c_BWTB_MissileTurret) {
++        return c_makeResourceDefense;
++    }
++    if (objType == c_BWTB_Refinery) {
++        return c_makeCollector;
++    }
++
++    // special broodwar zerg units
++    if (objType == c_BWZB_Hatchery_Alias) {
++        return c_makeCenter;
++    }
++    if (objType == c_BWZB_Hatchery) {
++        return c_makeCenter;
++    }
++    if (objType == c_BWZB_Lair) {
++        return c_makeCenter;
++    }
++    if (objType == c_BWZB_Hive) {
++        return c_makeCenter;
++    }
++    if (objType == c_BWZB_CreepColony) {
++        return c_makeCreep;
++    }
++    if (objType == c_BWZB_CreepColony_Alias) {
++        return c_makeCreep;
++    }
++    if (objType == c_BWZB_SunkenColony) {
++        return c_makeDefense;
++    }
++    if (objType == c_BWZB_SporeColony) {
++        return c_makeResourceDefense;
++    }
++    if (objType == c_BWZB_Extractor) {
++        return c_makeCollector;
++    }
++
+     // default
+     return c_makeStandard;
+ }
+--- a/meleeai.galaxy
++++ b/meleeai.galaxy
+@@ -363,6 +363,25 @@
+ //  AIAddDetectionDangerUnits
+ //--------------------------------------------------------------------------------------------------
+ void AIAddDetectionDangerUnits (int player) {
++    //BWTerran
++    AIAddDetectionDanger(player, c_BWTU_Wraith);
++    AIAddDetectionDanger(player, c_BWTU_Ghost);
++    AIAddDetectionDanger(player, c_BWTU_SpiderMine);
++    AIAddDetectionDanger(player, c_BWTU_Vulture);
++    AIAddDetectionDanger(player, c_BWTB_ControlTower);
++    AIAddDetectionDanger(player, c_BWTB_CovertOps);
++    //BWProtoss
++    AIAddDetectionDanger(player, c_BWPU_DarkTemplar);
++    AIAddDetectionDanger(player, c_BWPU_DarkArchon);
++    AIAddDetectionDanger(player, c_BWPU_Observer);
++    AIAddDetectionDanger(player, c_BWPU_Arbiter);
++    AIAddDetectionDanger(player, c_BWPB_TemplarArchive);
++    AIAddDetectionDanger(player, c_BWPB_Observatory);
++    AIAddDetectionDanger(player, c_BWPB_ArbiterTribunal);
++    //BWZerg
++    AIAddDetectionDanger(player, c_BWZU_Lurker);
++    AIAddDetectionDanger(player, c_BWZB_HydraliskDen);
++    //Standard
+     AIAddDetectionDanger(player, c_GU_Courier);
+     AIAddDetectionDanger(player, c_GU_Tesla);
+     //AIAddDetectionDanger(player, c_XU_Casnolisk);
+@@ -383,6 +402,30 @@
+ //  AIAddAirDangerUnits
+ //--------------------------------------------------------------------------------------------------
+ void AIAddAirDangerUnits (int player) {
++    //BWTerran
++    AIAddAirDanger(player, c_BWTU_Wraith);
++    AIAddAirDanger(player, c_BWTU_Valkyrie);
++    AIAddAirDanger(player, c_BWTU_Battlecruiser);
++    AIAddAirDanger(player, c_BWTB_Starport);
++    AIAddAirDanger(player, c_BWTB_PhysicsLab);
++    AIAddAirDanger(player, c_BWTB_ControlTower);
++    //BWProtoss
++    AIAddAirDanger(player, c_BWPU_Scout);
++    AIAddAirDanger(player, c_BWPU_Carrier);
++    AIAddAirDanger(player, c_BWPU_Corsair);
++    AIAddAirDanger(player, c_BWPU_Arbiter);
++    AIAddAirDanger(player, c_BWPB_Stargate);
++    AIAddAirDanger(player, c_BWPB_FleetBeacon);
++    AIAddAirDanger(player, c_BWPB_ArbiterTribunal);
++    //BWZerg
++    AIAddAirDanger(player, c_BWZU_Mutalisk);
++    AIAddAirDanger(player, c_BWZU_Guardian);
++    AIAddAirDanger(player, c_BWZU_Scourge);
++    AIAddAirDanger(player, c_BWZU_Devourer);
++    AIAddAirDanger(player, c_BWZB_Spire);
++    AIAddAirDanger(player, c_BWZB_GreaterSpire);
++    AIAddAirDanger(player, c_BWZB_QueensNest);
++    //Standard
+     AIAddAirDanger(player, c_GU_Hornet);
+     AIAddAirDanger(player, c_GU_Boar);
+     AIAddAirDanger(player, c_GU_Jupiter);
+@@ -600,6 +643,52 @@
+ void AIMeleeXayi(int player);
+ 
+ 
++void BWTerranBasicDefenseStock (int player) {
++    if (!AINeedsDefending(player)) {
++        return;
++    }
++
++    AISetStockFarms( player, c_BWTB_SupplyDepot, c_stockNormalFarms);
++    AIAddEmergencyDefenseStock(player, 12, c_BWTU_Marine, false);
++    AISetStock( player, 1, c_BWTB_Refinery );
++    AIAddEmergencyDefenseStock(player, 4, c_BWTU_Wraith, true);
++    AIAddEmergencyDefenseStock(player, 4, c_BWTU_Vulture, true);
++    AIAddEmergencyDefenseStock(player, 4, c_BWTU_Medic, true);
++    AIAddEmergencyDefenseStock(player, 4, c_BWTU_Firebat, true);
++    AIAddEmergencyDefenseStock(player, 20, c_BWTU_SCV, true);
++}
++
++void BWZergBasicDefenseStock (int player) {
++    if (!AINeedsDefending(player)) {
++        return;
++    }
++
++    AISetStockFarms( player, c_BWZU_Overlord, c_stockNormalFarms);
++    AIAddEmergencyDefenseStock(player, 18, c_BWZU_Hydralisk, true);
++    AIAddEmergencyDefenseStock(player, 20, c_BWZU_Zergling, false);
++    AISetStock( player, 1, c_BWZB_Extractor );
++    AIAddEmergencyDefenseStock(player, 9, c_BWZU_Mutalisk, true);
++    AIAddEmergencyDefenseStock(player, 20, c_BWZU_Drone, true);
++}
++
++void BWProtossBasicDefenseStock (int player) {
++    if (!AINeedsDefending(player)) {
++        return;
++    }
++
++    AISetStockFarms( player, c_BWPB_Pylon, c_stockNormalFarms);
++    AIAddEmergencyDefenseStock(player, 8, c_BWPU_Dragoon, false);
++    AIAddEmergencyDefenseStock(player, 8, c_BWPU_Zealot, false);
++    if (AIPlayerDifficulty(player) >= c_skirHard) {
++        AISetStock( player, 1, c_BWPU_Arbiter );
++    }
++    AISetStock( player, 1, c_BWPB_Assimilator );
++    AIAddEmergencyDefenseStock(player, 4, c_BWPU_Scout, true);
++    AIAddEmergencyDefenseStock(player, 3, c_BWPU_Corsair, true);
++    AIAddEmergencyDefenseStock(player, 4, c_BWPU_Reaver, true);
++    AIAddEmergencyDefenseStock(player, 20, c_BWPU_Probe, true);
++}
++
+ include "TriggerLibs/MeleeBuildAI"
+ include "TriggerLibs/MeleeWaveAI"
+ include "TriggerLibs/MeleeHighAI"
+@@ -607,6 +696,11 @@
+ include "TriggerLibs/Genetron/Genetron"
+ include "TriggerLibs/Xayid/Xayid"
+ include "TriggerLibs/Keiron/Keiron"
++//BW AI Libs
++include "TriggerLibs/BWTerran/BWTerran"
++include "TriggerLibs/BWProtoss/BWProtoss"
++include "TriggerLibs/BWZerg/BWZerg"
++//Vanilla AI Libs
+ include "TriggerLibs/Terran/Terran"
+ include "TriggerLibs/Protoss/Protoss"
+ include "TriggerLibs/Zerg/Zerg"
+--- a/meleebuildai.galaxy
++++ b/meleebuildai.galaxy
+@@ -64,6 +64,8 @@
+ const int e_buildType_pm_MacroGateImm       = 130;
+ const int e_buildType_pm_MacroColossi       = 131;
+ const int e_buildType_pm_MacroGateAir       = 132;
++// AI builds use the same indexes as the standard Races
++
+ 
+ //--------------------------------------------------------------------------------------------------
+ //  AISetupGenericCustomBuildMenusAll
+--- a/meleehighai.galaxy
++++ b/meleehighai.galaxy
+@@ -317,6 +317,117 @@
+ }
+ 
+ //--------------------------------------------------------------------------------------------------
++//  BWZergHDFastExpand
++//--------------------------------------------------------------------------------------------------
++bool BWZergHDFastExpand (int player) {
++    fixed defenseEval = 0;
++
++    if (AITechCount(player, c_BWZB_Hatchery_Alias, c_techCountQueuedOrBetter) >= 2) {
++        return false;
++    }
++
++    defenseEval = AISelfDefenseThreatEval(c_dtRealSelfThreat, player);
++    if (defenseEval >= 120) {
++        // don't expand if currently under attack
++        return false;
++    }
++
++    if (!AIIsExpandingOrHasExpanded(player)) {
++        if (!AIHasNearbyOpenExpansion(player)) {
++            return false;
++        }
++        if (!AIHasRes(player,200,0)) {
++            AIEnableStock(player);
++            return true;
++        }
++
++        // we should try to expand
++        AIExpand(player, AIGetTownLocation(player, c_townMain), c_BWZB_Hatchery);
++    }
++
++    // currently expanding see if we need to save minerals
++    if (!AIHasRes(player,400,0)) {
++        AIEnableStock(player);
++        return true;
++    }
++    return false; // already saved enough, we're allowed to continure the stock
++}
++
++//--------------------------------------------------------------------------------------------------
++//  BWProtossHDFastExpand
++//--------------------------------------------------------------------------------------------------
++bool BWProtossHDFastExpand (int player) {
++    fixed defenseEval = 0;
++
++    if (AITechCount(player, c_BWPB_Nexus, c_techCountQueuedOrBetter) >= 2) {
++        return false;
++    }
++
++    defenseEval = AISelfDefenseThreatEval(c_dtRealSelfThreat, player);
++    if (defenseEval >= 120) {
++        // don't expand if currently under attack
++        return false;
++    }
++
++    if (!AIIsExpandingOrHasExpanded(player)) {
++        if (!AIHasNearbyOpenExpansion(player)) {
++            return false;
++        }
++        if (!AIHasRes(player,300,0)) {
++            AIEnableStock(player);
++            return true;
++        }
++
++        // we should try to expand
++        AIExpand(player, AIGetTownLocation(player, c_townMain), c_BWPB_Nexus);
++    }
++
++    // currently expanding see if we need to save minerals
++    if (!AIHasRes(player,500,0)) {
++        AIEnableStock(player);
++        return true;
++    }
++    return false; // already saved enough, we're allowed to continure the stock
++}
++
++//--------------------------------------------------------------------------------------------------
++//  BWTerranHDFastExpand
++//--------------------------------------------------------------------------------------------------
++bool BWTerranHDFastExpand (int player) {
++    fixed defenseEval = 0;
++
++    if (AITechCount(player, c_BWTB_CommandCenter, c_techCountQueuedOrBetter) >= 2) {
++        return false;
++    }
++
++    defenseEval = AISelfDefenseThreatEval(c_dtRealSelfThreat, player);
++    if (defenseEval >= 120) {
++        // don't expand if currently under attack
++        return false;
++    }
++
++    if (!AIIsExpandingOrHasExpanded(player)) {
++        if (!AIHasNearbyOpenExpansion(player)) {
++            return false;
++        }
++        if (!AIHasRes(player,300,0)) {
++            AIEnableStock(player);
++            return true;
++        }
++
++        // we should try to expand
++        AIExpand(player, AIGetTownLocation(player, c_townMain), c_BWTB_CommandCenter);
++    }
++
++    // currently expanding see if we need to save minerals
++    if (!AIHasRes(player,500,0)) {
++        AIEnableStock(player);
++        return true;
++    }
++    return false; // already saved enough, we're allowed to continure the stock
++}
++
++//--------------------------------------------------------------------------------------------------
+ //  ZergHDFastExpand
+ //--------------------------------------------------------------------------------------------------
+ bool ZergHDFastExpand (int player) {
+@@ -527,20 +638,27 @@
+         if (AIKnownUnitCount(player, c_maxPlayers, c_ZB_RoachWarren) > 0 ||
+             AIKnownUnitCount(player, c_maxPlayers, c_ZB_BanelingNest) > 0 ||            
+             AIKnownUnitCount(player, c_maxPlayers, c_PB_Gateway) >= 3 ||
+-            AIKnownUnitCount(player, c_maxPlayers, c_TB_Barracks) >= 3) {
++            AIKnownUnitCount(player, c_maxPlayers, c_TB_Barracks) >= 3 ||
++            AIKnownUnitCount(player, c_maxPlayers, c_BWZB_HydraliskDen) > 0 ||
++            AIKnownUnitCount(player, c_maxPlayers, c_BWZB_Lair) > 0 ||
++            AIKnownUnitCount(player, c_maxPlayers, c_BWPB_Gateway) >= 3 ||
++            AIKnownUnitCount(player, c_maxPlayers, c_BWTB_Barracks) >= 3) {
+             return true;
+         }
+ 
+         if (time < 105) {
+             if (AIKnownUnitCount(player, c_maxPlayers, c_PB_Gateway) >= 2 ||
+-                AIKnownUnitCount(player, c_maxPlayers, c_TB_Barracks) >= 2) {
++                AIKnownUnitCount(player, c_maxPlayers, c_TB_Barracks) >= 2 ||
++                AIKnownUnitCount(player, c_maxPlayers, c_BWPB_Gateway) >= 2 ||
++                AIKnownUnitCount(player, c_maxPlayers, c_BWTB_Barracks) >= 2) {
+                 return true;
+             }
+ 
+             if (time < 75) {
+-                if (AIKnownUnitCount(player, c_maxPlayers, c_ZB_SpawningPool) > 0) {
+-                    return true;
+-                }
++                if (AIKnownUnitCount(player, c_maxPlayers, c_ZB_SpawningPool) > 0 ||
++                AIKnownUnitCount(player, c_maxPlayers, c_BWZB_SpawningPool) > 0) {
++                return true;
++            }
+             }
+         }
+     }
+@@ -588,19 +706,29 @@
+ 
+     if (AIKnownUnitCount(player, c_maxPlayers, c_TB_Bunker) > 0 ||
+         AIKnownUnitCount(player, c_maxPlayers, c_PB_PhotonCannon) > 0 ||
+-        AIKnownUnitCount(player, c_maxPlayers, c_ZB_SpineCrawler) > 0)
++        AIKnownUnitCount(player, c_maxPlayers, c_ZB_SpineCrawler) > 0 ||
++        AIKnownUnitCount(player, c_maxPlayers, c_BWTB_Bunker) > 0 ||
++        AIKnownUnitCount(player, c_maxPlayers, c_BWPB_PhotonCannon) > 0 ||
++        AIKnownUnitCount(player, c_maxPlayers, c_BWZB_SunkenColony) > 0)
+     {
+         return true;
+     }
+     if (AIKnownUnitCount(player, c_maxPlayers, c_PB_Gateway) >= 3 ||
+-        AIKnownUnitCount(player, c_maxPlayers, c_TB_Barracks) >= 3)
++        AIKnownUnitCount(player, c_maxPlayers, c_TB_Barracks) >= 3 ||
++        AIKnownUnitCount(player, c_maxPlayers, c_BWPB_Gateway) >= 3 ||
++        AIKnownUnitCount(player, c_maxPlayers, c_BWTB_Barracks) >= 3)
+     {
+         return true;
+     }
+     if (AIKnownUnitCount(player, c_maxPlayers, c_PU_Zealot) >= 3 ||
+         AIKnownUnitCount(player, c_maxPlayers, c_PU_Stalker) >= 3 ||
+         AIKnownUnitCount(player, c_maxPlayers, c_TU_Marine) >= 6 ||
+-        AIKnownUnitCount(player, c_maxPlayers, c_ZU_Zergling) >= 11)
++        AIKnownUnitCount(player, c_maxPlayers, c_ZU_Zergling) >= 11 ||
++        AIKnownUnitCount(player, c_maxPlayers, c_BWPU_Zealot) >= 3 ||
++        AIKnownUnitCount(player, c_maxPlayers, c_BWPU_Dragoon) >= 3 ||
++        AIKnownUnitCount(player, c_maxPlayers, c_BWTU_Marine) >= 6 ||
++        AIKnownUnitCount(player, c_maxPlayers, c_BWTU_Firebat) >= 6 ||
++        AIKnownUnitCount(player, c_maxPlayers, c_BWZU_Zergling) >= 11)
+     {
+         return true;
+     }
+@@ -653,6 +781,9 @@
+     return false;
+ }
+ 
++include "TriggerLibs/BWProtoss/BWProtossHigh"
++include "TriggerLibs/BWTerran/BWTerranHigh"
++include "TriggerLibs/BWZerg/BWZergHigh"
+ include "TriggerLibs/Protoss/ProtossHigh"
+ include "TriggerLibs/Terran/TerranHigh"
+ include "TriggerLibs/Zerg/ZergHigh"
+--- a/meleelowai.galaxy
++++ b/meleelowai.galaxy
+@@ -1209,4 +1209,386 @@
+             AISetStock( player, 2, c_PB_Stargate );
+         }
+     }
+ }
++
++void BWTerranBasicEconomy (int player, int tier, int minWorkers) {
++    int econMin = AIGetMinPeonCount(player, c_townMax);
++    if (minWorkers > econMin) {
++        minWorkers = econMin;
++    }
++
++    AIDefaultEconomy(player, c_BWTB_CommandCenter, c_BWTB_Refinery, c_BWTB_SupplyDepot, c_BWTU_SCV, minWorkers, c_stockAlways);
++}
++
++void BWTerranBasicExpansion (int player, int tier, int minerals, int gas) {
++    AIDefaultExpansion(player, c_BWTB_CommandCenter, minerals, gas, c_expandDefault);
++}
++
++void BWTerranGeneralBuild (int player, int tier) {
++    if (tier >= c_ldPhaseMid) {
++        if (PlayerBeaconIsSet(player, c_beaconDetect)) {
++            AISetStock( player, 1, c_BWTU_ScienceVessel );
++        }
++    }
++}
++
++bool BWTerranMacroExpand (int player) {
++    fixed defenseEval = 0;
++
++    if (AITechCount(player, c_BWTU_SCV, c_techCountQueuedOrBetter) < 10) {
++        return false;
++    }
++    if (AITechCount(player, c_BWTB_CommandCenter, c_techCountQueuedOrBetter) >= 2) {
++        return false;
++    }
++
++    defenseEval = AISelfDefenseThreatEval(c_dtRealSelfThreat, player);
++    if (defenseEval >= 120) {
++        // don't expand if currently under attack
++        return false;
++    }
++
++    if (!AIIsExpandingOrHasExpanded(player)) {
++        if (!AIHasNearbyOpenExpansion(player)) {
++            return false;
++        }
++        if (!AIHasRes(player,300,0)) {
++            AIEnableStock(player);
++            return true;
++        }
++
++        // we should try to expand
++        AIExpand(player, AIGetTownLocation(player, c_townMain), c_BWTB_CommandCenter);
++    }
++
++    // currently expanding see if we need to save minerals
++    if (!AIHasRes(player,350,0)) {
++        AIEnableStock(player);
++        return true;
++    }
++    return false; // already saved enough, we're allowed to continure the stock
++}
++
++void BWTerranAtEachTown (int player, int tier) {
++    int i = 0;
++    int town;
++
++    while (i < c_townMax) {
++        town = i;
++        i = i + 1;
++
++        if (AIGetTownState(player, town) != c_townStateEstablished) {
++            continue;
++        }
++
++        if (AIGetBuildingCountInTown(player, town, c_BWTB_CommandCenter, c_techCountCompleteOnly) < 1) {
++            continue;
++        }
++
++        if (AIGetBuildingCountInTown(player, town, c_BWTB_MissileTurret, c_techCountCompleteOnly) < 2) {
++            AISetStockEx(player, town, 2, c_BWTB_MissileTurret, c_makeResourceDefense | c_nearDropoff, 0);
++            continue;
++        }
++        if (AIGetBuildingCountInTown(player, town, c_BWTB_Bunker, c_techCountCompleteOnly) < 1) {
++            AISetStockEx(player, town, 1, c_BWTB_Bunker, c_makeResourceDefense | c_nearDropoff, 0);
++            continue;
++        }
++    }
++}
++
++void BWTerranTechUp (int player, int tier) {
++    int diff = AIPlayerDifficulty(player);
++
++    if (diff < c_skirMedium) {
++        // don't build extra buildings below medium
++        return;
++    }
++
++    AISetStock( player, 1, c_BWTB_Refinery );
++    AISetStock( player, 1, c_BWTB_Barracks );
++    AISetStock( player, 1, c_BWTB_Academy );
++    AISetStock( player, 1, c_BWTB_EngineeringBay );
++
++    if (tier >= c_ldPhaseMid) {
++        BWTerranAtEachTown(player, tier);
++        AISetStock( player, 1, c_BWTB_Factory );
++        AISetStock( player, 1, c_BWTB_MachineShop );
++        AISetStock( player, 1, c_BWTB_Armory );
++        AISetStock( player, 1, c_BWTB_Starport );
++        AISetStock( player, 1, c_BWTB_ControlTower );
++        AISetStock( player, 3, c_BWTB_Barracks );
++        AISetStock( player, 1, c_BWTB_ScienceFacility );
++
++        if (tier >= c_ldPhaseLate) {
++            AISetStock( player, 1, c_BWTB_CovertOps );
++            AISetStock( player, 2, c_BWTB_ScienceFacility );
++            AISetStock( player, 1, c_BWTB_NuclearSilo );
++            AISetStock( player, 1, c_BWTB_PhysicsLab );
++            AISetStock( player, 2, c_BWTB_EngineeringBay );
++            AISetStock( player, 2, c_BWTB_Armory );
++            AISetStock( player, 3, c_BWTB_Factory );
++            AISetStock( player, 3, c_BWTB_Starport );
++        }
++    }
++}
++
++void BWZergBasicEconomy (int player, int tier, int minWorkers) {
++    int econMin = AIGetMinPeonCount(player, c_townMax);
++    if (minWorkers > econMin) {
++        minWorkers = econMin;
++    }
++
++    AIDefaultEconomy(player, c_BWZB_Hatchery_Alias, c_BWZB_Extractor, c_BWZU_Overlord, c_BWZU_Drone, minWorkers, c_stockAlways);
++    //AISetStock( player, 1, c_ZU_Queen );
++}
++
++void BWZergBasicExpansion (int player, int tier, int minerals, int gas) {
++    AIDefaultExpansion(player, c_BWZB_Hatchery, minerals, gas, c_expandDefault);
++}
++
++void BWZergGeneralBuild (int player, int tier) {
++    if (tier >= c_ldPhaseMid) {
++        if (PlayerBeaconIsSet(player, c_beaconDetect)) {
++            //AIAddToStockArmy( player, c_BWZU_Overlord, 1);
++        }
++    }
++}
++
++bool BWZergMacroExpand (int player) {
++    fixed defenseEval = 0;
++
++    if (AITechCount(player, c_BWZU_Drone, c_techCountQueuedOrBetter) < 10) {
++        return false;
++    }
++    if (AITechCount(player, c_BWZB_Hatchery_Alias, c_techCountQueuedOrBetter) >= 3) {
++        return false;
++    }
++
++    defenseEval = AISelfDefenseThreatEval(c_dtRealSelfThreat, player);
++    if (defenseEval >= 120) {
++        // don't expand if currently under attack
++        return false;
++    }
++
++    if (!AIIsExpandingOrHasExpanded(player)) {
++        if (!AIHasNearbyOpenExpansion(player)) {
++            return false;
++        }
++        if (!AIHasRes(player,200,0)) {
++            AIEnableStock(player);
++            return true;
++        }
++
++        // we should try to expand
++        AIExpand(player, AIGetTownLocation(player, c_townMain), c_BWZB_Hatchery);
++    }
++
++    // currently expanding see if we need to save minerals
++    if (!AIHasRes(player,250,0)) {
++        AIEnableStock(player);
++        return true;
++    }
++    return false; // already saved enough, we're allowed to continure the stock
++}
++
++void BWZergAtEachTown (int player, int tier) {
++    int i = 0;
++    int town;
++    int numTowns = 0;
++
++    while (i < c_townMax) {
++        town = i;
++        i = i + 1;
++
++        if (AIGetTownState(player, town) != c_townStateEstablished) {
++            continue;
++        }
++
++        if (AIGetBuildingCountInTown(player, town, c_BWZB_Hatchery_Alias, c_techCountCompleteOnly) < 1) {
++            continue;
++        }
++
++        numTowns += 1;
++
++            //if (AIGetBuildingCountInTown(player, town, c_BWZB_CreepColony_Alias, c_techCountCompleteOnly) < 2) {
++            //    AISetStockEx(player, town, 4, c_BWZB_CreepColony, c_makeDefense | c_nearChokePoint, 0);
++            //    continue;
++            //}
++
++            if (AIGetBuildingCountInTown(player, town, c_BWZB_SunkenColony, c_techCountCompleteOnly) < 2) {
++                AISetStockEx(player, town, 2, c_BWZB_SunkenColony, c_makeDefense | c_nearChokePoint, 0);
++                continue;
++            }
++
++            //if (AIGetBuildingCountInTown(player, town, c_BWZB_CreepColony_Alias, c_techCountCompleteOnly) < 4) {
++            //    AISetStockEx(player, town, 4, c_BWZB_CreepColony, c_makeResourceDefense | c_nearDropoff, 0);
++            //    continue;
++            //}
++
++            if (AIGetBuildingCountInTown(player, town, c_BWZB_SporeColony, c_techCountCompleteOnly) < 2) {
++                AISetStockEx(player, town, 2, c_BWZB_SporeColony, c_makeResourceDefense | c_nearDropoff, 0);
++                continue;
++            }
++    }
++}
++
++void BWZergTechUp (int player, int tier) {
++    int diff = AIPlayerDifficulty(player);
++
++    if (diff < c_skirMedium) {
++        // don't build extra buildings below medium
++        return;
++    }
++
++    AISetStock( player, 1, c_BWZB_Extractor );
++    AISetStock( player, 1, c_BWZB_SpawningPool );
++    AISetStock( player, 1, c_BWZB_HydraliskDen );
++    AISetStock( player, 1, c_BWZB_EvolutionChamber );
++
++    if (tier >= c_ldPhaseMid) {
++        BWZergAtEachTown(player, tier);
++        AISetStock( player, 1, c_BWZB_QueensNest );
++        AISetStock( player, 1, c_BWZB_Spire_Alias );
++        AISetStock( player, 2, c_BWZB_EvolutionChamber );
++
++        if (diff > c_skirMedium) {
++            // only make a macro hatch above medium
++            AISetStock( player, 3, c_BWZB_Hatchery_Alias );
++        }
++
++        if (tier >= c_ldPhaseLate) {
++            AISetStock( player, 1, c_BWZB_UltraliskCavern );
++            AISetStock( player, 1, c_BWZB_DefilerMound );
++            AISetStock( player, 1, c_BWZB_GreaterSpire );
++            AISetStock( player, 2, c_BWZB_Spire_Alias );
++            //AISetStock( player, 1, c_BWZB_NydusCanal ); //Nydus Canal are unused by AI
++
++            if (diff > c_skirMedium) {
++                // only make a macro hatch above medium
++                AISetStock( player, 3, c_BWZB_Hatchery_Alias );
++            }
++        }
++    }
++}
++
++void BWProtossBasicEconomy (int player, int tier, int minWorkers) {
++    int econMin = AIGetMinPeonCount(player, c_townMax);
++    if (minWorkers > econMin) {
++        minWorkers = econMin;
++    }
++
++    AIDefaultEconomy(player, c_BWPB_Nexus, c_BWPB_Assimilator, c_BWPB_Pylon, c_BWPU_Probe, minWorkers, c_stockAlways);
++}
++
++void BWProtossBasicExpansion (int player, int tier, int minerals, int gas) {
++    AIDefaultExpansion(player, c_BWPB_Nexus, minerals, gas, c_expandDefault);
++}
++
++void BWProtossGeneralBuild (int player, int tier) {
++    if (tier >= c_ldPhaseMid) {
++        if (PlayerBeaconIsSet(player, c_beaconDetect)) {
++            AISetStock( player, 1, c_BWPU_Observer );
++        }
++    }
++}
++
++bool BWProtossMacroExpand (int player) {
++    fixed defenseEval = 0;
++
++    if (AITechCount(player, c_BWPU_Probe, c_techCountQueuedOrBetter) < 10) {
++        return false;
++    }
++    if (AITechCount(player, c_BWPB_Nexus, c_techCountQueuedOrBetter) >= 2) {
++        return false;
++    }
++
++    defenseEval = AISelfDefenseThreatEval(c_dtRealSelfThreat, player);
++    if (defenseEval >= 120) {
++        // don't expand if currently under attack
++        return false;
++    }
++
++    if (!AIIsExpandingOrHasExpanded(player)) {
++        if (!AIHasNearbyOpenExpansion(player)) {
++            return false;
++        }
++        if (!AIHasRes(player,300,0)) {
++            AIEnableStock(player);
++            return true;
++        }
++
++        // we should try to expand
++        AIExpand(player, AIGetTownLocation(player, c_townMain), c_BWPB_Nexus);
++    }
++
++    // currently expanding see if we need to save minerals
++    if (!AIHasRes(player,350,0)) {
++        AIEnableStock(player);
++        return true;
++    }
++    return false; // already saved enough, we're allowed to continure the stock
++}
++
++void BWProtossAtEachTown (int player, int tier) {
++    int i = 0;
++    int town;
++
++    while (i < c_townMax) {
++        town = i;
++        i = i + 1;
++
++        if (AIGetTownState(player, town) != c_townStateEstablished) {
++            continue;
++        }
++
++        if (AIGetBuildingCountInTown(player, town, c_BWPB_Nexus, c_techCountCompleteOnly) < 1) {
++            continue;
++        }
++
++        // make 2 pylons in each town
++        if (AIGetBuildingCountInTown(player, town, c_BWPB_Pylon, c_techCountCompleteOnly) < 2) {
++            AISetStockEx(player, town, 1, c_BWPB_Pylon, c_makeExpanPower, 0);
++            AISetStockEx(player, town, 2, c_BWPB_Pylon, c_makeResourceDefense | c_nearDropoff, 0);
++            continue;
++        }
++
++        if (AIGetBuildingCountInTown(player, town, c_BWPB_PhotonCannon, c_techCountCompleteOnly) < 2) {
++            AISetStockEx(player, town, 2, c_BWPB_PhotonCannon, c_makeResourceDefense | c_nearDropoff, 0);
++            continue;
++        }
++    }
++}
++
++void BWProtossTechUp (int player, int tier) {
++    int diff = AIPlayerDifficulty(player);
++
++    if (diff < c_skirMedium) {
++        // don't build extra buildings below medium
++        return;
++    }
++
++    AISetStock( player, 2, c_BWPB_Assimilator );
++    AISetStock( player, 1, c_BWPB_Gateway );
++    AISetStock( player, 1, c_BWPB_CyberneticsCore );
++    AISetStock( player, 1, c_BWPB_Forge );
++    AISetStock( player, 1, c_BWPB_CitadelofAdun );
++
++    if (tier >= c_ldPhaseMid) {
++        BWProtossAtEachTown(player, tier);
++        AISetStock( player, 1, c_BWPB_RoboticsFacility );
++        AISetStock( player, 1, c_BWPB_Stargate );
++        AISetStock( player, 3, c_BWPB_Gateway );
++        AISetStock( player, 2, c_BWPB_Forge );
++
++        if (tier >= c_ldPhaseLate) {
++            AISetStock( player, 1, c_BWPB_TemplarArchive );
++            AISetStock( player, 1, c_BWPB_Observatory );
++            AISetStock( player, 1, c_BWPB_RoboticsSupportBay );
++            AISetStock( player, 1, c_BWPB_FleetBeacon );
++            AISetStock( player, 1, c_BWPB_ArbiterTribunal );
++            AISetStock( player, 2, c_BWPB_RoboticsFacility );
++            AISetStock( player, 2, c_BWPB_Stargate );
++        }
++    }
++}
++
+--- a/protoss/protoss.galaxy
++++ b/protoss/protoss.galaxy
+@@ -98,6 +98,17 @@
+ void AINewUnitProt (int player, unit u) {
+     string type = UnitGetType(u);
+ 
++    if (PlayerRace(player) == "BWTe") {
++        AINewUnitBWTe(player, u);
++        return;
++    }
++    if (PlayerRace(player) == "BWZe") {
++        AINewUnitBWZe(player, u);
++        return;
++    }
++    if (PlayerRace(player) == "BWPr") {
++        AINewUnitBWPr(player, u);
++        return;
+     if (PlayerRace(player) != "Prot") {
+ 
+         if (PlayerRace(player) == "Terr") {
+@@ -170,6 +181,15 @@
+ unit AIGetScoutProt (int player, int index, unit prev, bool allowWorkers) {
+     unit obs;
+     string prevType = UnitGetType(prev);
++
++    if (PlayerRace(player) == "BWTe") {
++        return AIGetScoutBWTe(player, index, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWZe") {
++        return AIGetScoutBWZe(player, index, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWPr") {
++        return AIGetScoutBWPr(player, index, prev, allowWorkers);
+ 
+     if (PlayerRace(player) != "Prot") {
+ 
+@@ -238,6 +258,17 @@
+ unit AIEarlyDefScoutProt (int player, unit prev, bool allowWorkers) {
+     unit obs;
+     string prevType;
++
++    if (PlayerRace(player) == "BWTe") {
++        return AIEarlyDefScoutBWTe(player, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWZe") {
++        return AIEarlyDefScoutBWZe(player, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWPr") {
++        return AIEarlyDefScoutBWPr(player, prev, allowWorkers);
++    }
++
+ 
+     if (PlayerRace(player) != "Prot") {
+ 
+@@ -325,6 +356,19 @@
+ void AIMeleeProt (int player) {
+     int mainState = AIState(player, e_mainState);
+ 
++    if (PlayerRace(player) == "BWTe") {
++        AIMeleeBWTe(player);
++        return;
++    }
++    if (PlayerRace(player) == "BWZe") {
++        AIMeleeBWZe(player);
++        return;
++    }
++    if (PlayerRace(player) == "BWPr") {
++        AIMeleeBWPr(player);
++        return;
++    }
++
+     if (PlayerRace(player) != "Prot") {
+ 
+         if (PlayerRace(player) == "Terr") {
+--- a/requirementsai.galaxy
++++ b/requirementsai.galaxy
+@@ -159,6 +159,10 @@
+ const string c_KR_Shields3              = "KeironShieldsLevel3";
+ const string c_KR_ShieldCompulsion      = "ShieldCompulsion";
+ const string c_KR_WraithChamber         = "WraithChamber";                //Obsolete
++
++//--------------------------------------------------------------------------------------------------
++// Unit Attributes
++//--------------------------------------------------------------------------------------------------
+ 
+ //--------------------------------------------------------------------------------------------------
+ //  Protoss Units
+--- a/terran/terran.galaxy
++++ b/terran/terran.galaxy
+@@ -99,6 +99,17 @@
+     wave w;
+     string type = UnitGetType(u);
+ 
++    if (PlayerRace(player) == "BWTe") {
++        AINewUnitBWTe(player, u);
++        return;
++    }
++    if (PlayerRace(player) == "BWZe") {
++        AINewUnitBWZe(player, u);
++        return;
++    }
++    if (PlayerRace(player) == "BWPr") {
++        AINewUnitBWPr(player, u);
++        return;
+     if (PlayerRace(player) != "Terr") {
+ 
+         if (PlayerRace(player) == "Prot") {
+@@ -190,6 +201,16 @@
+     unit medivac;
+     string prevType = UnitGetType(prev);
+ 
++    if (PlayerRace(player) == "BWTe") {
++        return AIGetScoutBWTe(player, index, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWZe") {
++        return AIGetScoutBWZe(player, index, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWPr") {
++        return AIGetScoutBWPr(player, index, prev, allowWorkers);
++    }
++
+     if (PlayerRace(player) != "Terr") {
+ 
+         if (PlayerRace(player) == "Prot") {
+@@ -260,6 +281,16 @@
+     unit obs;
+     string prevType;
+ 
++    if (PlayerRace(player) == "BWTe") {
++        return AIEarlyDefScoutBWTe(player, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWZe") {
++        return AIEarlyDefScoutBWZe(player, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWPr") {
++        return AIEarlyDefScoutBWPr(player, prev, allowWorkers);
++    }
++
+     if (PlayerRace(player) != "Terr") {
+ 
+         if (PlayerRace(player) == "Prot") {
+@@ -346,6 +377,17 @@
+ void AIMeleeTerr (int player) {
+     int mainState = AIState(player, e_mainState);
+ 
++    if (PlayerRace(player) == "BWTe") {
++        AIMeleeBWTe(player);
++        return;
++    }
++    if (PlayerRace(player) == "BWZe") {
++        AIMeleeBWZe(player);
++        return;
++    }
++    if (PlayerRace(player) == "BWPr") {
++        AIMeleeBWPr(player);
++        return;
+     if (PlayerRace(player) != "Terr") {
+ 
+         if (PlayerRace(player) == "Prot") {
+--- a/zerg/zerg.galaxy
++++ b/zerg/zerg.galaxy
+@@ -100,6 +100,17 @@
+     unit drop;
+     string type = UnitGetType(u);
+ 
++    if (PlayerRace(player) == "BWTe") {
++        AINewUnitBWTe(player, u);
++        return;
++    }
++    if (PlayerRace(player) == "BWZe") {
++        AINewUnitBWZe(player, u);
++        return;
++    }
++    if (PlayerRace(player) == "BWPr") {
++        AINewUnitBWPr(player, u);
++        return;
+     if (PlayerRace(player) != "Zerg") {
+ 
+         if (PlayerRace(player) == "Prot") {
+@@ -199,6 +210,14 @@
+     unit scout;
+     string prevType = UnitGetType(prev);
+ 
++    if (PlayerRace(player) == "BWTe") {
++        return AIGetScoutBWTe(player, index, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWZe") {
++        return AIGetScoutBWZe(player, index, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWPr") {
++        return AIGetScoutBWPr(player, index, prev, allowWorkers);
+     if (PlayerRace(player) != "Zerg") {
+ 
+         if (PlayerRace(player) == "Prot") {
+@@ -274,6 +293,16 @@
+     unit obs;
+     string prevType;
+ 
++    if (PlayerRace(player) == "BWTe") {
++        return AIEarlyDefScoutBWTe(player, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWZe") {
++        return AIEarlyDefScoutBWZe(player, prev, allowWorkers);
++    }
++    if (PlayerRace(player) == "BWPr") {
++        return AIEarlyDefScoutBWPr(player, prev, allowWorkers);
++    }
++
+     if (PlayerRace(player) != "Zerg") {
+ 
+         if (PlayerRace(player) == "Prot") {
+@@ -363,6 +392,19 @@
+ void AIMeleeZerg (int player) {
+     int mainState = AIState(player, e_mainState);
+ 
++    if (PlayerRace(player) == "BWTe") {
++        AIMeleeBWTe(player);
++        return;
++    }
++    if (PlayerRace(player) == "BWZe") {
++        AIMeleeBWZe(player);
++        return;
++    }
++    if (PlayerRace(player) == "BWPr") {
++        AIMeleeBWPr(player);
++        return;
++    }
++
+     if (PlayerRace(player) != "Zerg") {
+ 
+         if (PlayerRace(player) == "Prot") {

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="ARHybridsDataZHBRButtonBase"/>
+    <CButton default="1" id="ARHybridsDataZHBRCommandButton" parent="ARHybridsDataZHBRButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARHybridsDataHybridsButtonBase"/>
+    <CButton default="1" id="ARHybridsDataHybridsButton" parent="ARHybridsDataHybridsButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Hybrids\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Hybrids\##icon##.dds"/>
+    </CButton>
+</Catalog>

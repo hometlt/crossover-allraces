@@ -1,0 +1,937 @@
+﻿Abil/Name/BuildAcolyteLU=建造 (侍僧)
+Abil/Name/BuildInProgressLU=正在进行的建造 
+Abil/Name/CatacombsTrainLU=CatacombsTrain
+Abil/Name/CatapultRefuelLU=CatapultRefuelLU
+Abil/Name/ChannelAttunementLU=引导调谐
+Abil/Name/GatherDesertMonkey=采集 (沙漠猴)
+Abil/Name/LUAdvancedConstructionAuto=AdvancedConstructionAuto
+Abil/Name/MonkeySensesResearchlu=研究猴类感知
+Abil/Name/MysticWellResearch=秘法之井 — 研发
+Abil/Name/PreservingRiteLU=保全仪式
+Abil/Name/RekindlePowerLU=重燃力量
+Abil/Name/SerpentBrazierResearch=阿沙尔火盆 — 研发
+Abil/Name/SerpentCoreRally=蛇之核心 - 设定集结点
+Abil/Name/TrainSerpentCore=训练 (蛇之核心)
+Abil/Name/TrainSunholdlu=训练 (日耀要塞)
+Abil/Name/que5PassiveCancelToSelection2=队列(5)被动(取消选择) 
+Attune Fire=火焰调谐
+Attune Water=水系调谐
+Attune Water Tower lu=WaterAttunement
+Attune Water cata=水系调谐
+Attune Water ele=水系调谐状态
+Behavior/Name/ArcaneSigilsLU=奥术符印
+Behavior/Name/BlessingOfFireLUUnit=火焰祝福
+Behavior/Name/BlessingofFireLUStructure=火焰祝福
+Behavior/Name/BlessingofWaterLU=水系祝福
+Behavior/Name/BlindingSands=致盲沙尘
+Behavior/Name/BraceLU=架稳
+Behavior/Name/BrazierGlobePowerSourceLU=BrazierGlobePowerSource
+Behavior/Name/CatapultFireModeLU=火焰调谐
+Behavior/Name/CatapultWaterModeLU=水系调谐
+Behavior/Name/DuneMawAntiAirModeLU=空中猎物
+Behavior/Name/DuneMawGroundModeLU=地面猎物
+Behavior/Name/DuneMawStickySnaredLU=黏性诱捕
+Behavior/Name/DuneSovereignChargingLU=突进
+Behavior/Name/DuneSovereignLungeSlowLU=突进减速
+Behavior/Name/FlameLobberBurningLU=燃烧
+Behavior/Name/GlobeFireModeLU=火焰调谐
+Behavior/Name/GlobeNearBrazierLU=GlobeNearBrazier
+Behavior/Name/GlobeNearMysticWellLU=GlobeNearMysticWell
+Behavior/Name/GlobeWaterModeLU=水系调谐
+Behavior/Name/GuardianJackalAfterProtectionLU=不屈审判
+Behavior/Name/GuardianJackalRelentlessPursuitLU=无情追击
+Behavior/Name/IntimidatedSaber=受威慑
+Behavior/Name/IntimidatingAuraSaber=威慑光环
+Behavior/Name/KeepFireModeLU=火焰调谐
+Behavior/Name/KeepWaterModeLU=水系调谐
+Behavior/Name/KineticFeedbackLU=动能反馈
+Behavior/Name/LuxoriaConstructorDummy=LuxoriaConstructorDummy
+Behavior/Name/LuxoriaGrandConfluenceCombatBonus=帝国进军
+Behavior/Name/LuxoriaOasisImprint1LU=绿洲印记 1
+Behavior/Name/LuxoriaOasisImprint2LU=绿洲印记 2
+Behavior/Name/LuxoriaOasisImprint3LU=绿洲印记 3
+Behavior/Name/LuxoriaOasisImprint4LU=绿洲印记 4
+Behavior/Name/LuxoriaOasisImprint5LU=绿洲印记 5
+Behavior/Name/LuxoriaSolarImprint1LU=太阳印记 1
+Behavior/Name/LuxoriaSolarImprint2LU=太阳印记 2
+Behavior/Name/LuxoriaSolarImprint3LU=太阳印记 3
+Behavior/Name/LuxoriaSolarImprint4LU=太阳印记 4
+Behavior/Name/LuxoriaSolarImprint5LU=太阳印记 5
+Behavior/Name/MysticWater=秘法之水
+Behavior/Name/MysticWaterAllied=秘法之水
+Behavior/Name/MysticWellGlobePowerSourceLU=MysticWellGlobePowerSource
+Behavior/Name/PhoenixDawnCooldownLU=黎明充能中
+Behavior/Name/PhoenixDawnReadyLU=黎明就绪
+Behavior/Name/PhoenixEggHatchTimerLU=重塑
+Behavior/Name/PreservingRitesImmortalLU=不朽仪式
+Behavior/Name/PreservingRitesLU=保全仪式
+Behavior/Name/PreservingRiteslu2=保全仪式
+Behavior/Name/RekindlePowerLU=点燃力量
+Behavior/Name/SandSharkBurrowedProtectionLU=潜地保护
+Behavior/Name/SandstoneGiantBombardmentDisabledLU=轰击已禁用
+Behavior/Name/SandstoneGiantMeleeDisabledLU=近战已禁用
+Behavior/Name/SandstormStackLU=沙暴
+Behavior/Name/ScornedLU=受蔑视
+Behavior/Name/SearingSands=灼热沙砾
+Behavior/Name/ShieldwallPeriodicSearchLU=盾墙周期搜索
+Behavior/Name/SobekPredatorRegenerationLU=河流掠食者
+Behavior/Name/SobekRiverChillBuffLU=河流寒意
+Behavior/Name/SolarBenedictionBuffLU=太阳赐福
+Behavior/Name/SunforgedStoneGuardBuffLU=磐石守护
+Behavior/Name/TombshellPowerballLU=动力滚动
+Behavior/Name/TombshellPowerballSlowLU=动力滚动减速
+Behavior/Name/TowerFireModeLU=火焰调谐
+Behavior/Name/TowerOasisSlowChargedLU=绿洲长枪减速
+Behavior/Name/TowerOasisSlowEmpoweredLU=绿洲长枪减速
+Behavior/Name/TowerOasisSlowFaintLU=绿洲长枪减速
+Behavior/Name/TowerOasisSlowOverchargedLU=绿洲长枪减速
+Behavior/Name/TowerWaterModeLU=水系调谐
+Behavior/Name/WaterCannonBehaviourlu=水炮行为
+Behavior/Name/WaterCannonSplashSlowLU=麻痹之水
+Behavior/Tooltip/BlessingofFireLUStructure=附近每个火焰调谐法球使时间倍率提高5%，最多叠加5层。
+Behavior/Tooltip/BlindedLU=每层使武器射程降低1，最多叠加4层。
+Behavior/Tooltip/BraceLU=移动速度降至25%，但每次受到的伤害不超过15点。
+Behavior/Tooltip/CatapultFireModeLU=使用火焰投射器，并从火焰调谐法球获得能量。
+Behavior/Tooltip/CatapultWaterModeLU=使用水流投射器，并从水系调谐法球获得能量。
+Behavior/Tooltip/DuneMawAntiAirModeLU=启用防空武器，禁用对地武器。
+Behavior/Tooltip/DuneMawGroundModeLU=启用对地武器，禁用防空武器。
+Behavior/Tooltip/DuneMawStickySnaredLU=被拉至地面且无法移动，仍可转向、攻击和使用技能。
+Behavior/Tooltip/DuneSovereignChargingLU=以大幅提高的移动速度冲锋。
+Behavior/Tooltip/DuneSovereignLungeSlowLU=移动速度降低35%。
+Behavior/Tooltip/FlameLobberBurningLU=每层造成1点伤害，每0.5秒一次，持续3秒。
+Behavior/Tooltip/GlobeFireModeLU=每秒恢复1点能量，并向附近单位和建筑投射火焰调谐。
+Behavior/Tooltip/GlobeWaterModeLU=每秒恢复1点能量，并向附近单位和建筑投射水系调谐。
+Behavior/Tooltip/GuardianJackalAfterProtectionLU=守卫斥责命中后，受到的伤害降低35%。
+Behavior/Tooltip/GuardianJackalRelentlessPursuitLU=守卫斥责命中后，移动速度提高35%。
+Behavior/Tooltip/IntimidatedSaber=每层使攻击速度降低10%，最多叠加3层。
+Behavior/Tooltip/KeepFireModeLU=使用火焰武器，并从火焰调谐法球获得能量。
+Behavior/Tooltip/KeepWaterModeLU=使用水系武器，并从水系调谐法球获得能量。
+Behavior/Tooltip/KineticFeedbackLU=攻击后移动速度提高25%。
+Behavior/Tooltip/LuxoriaGrandConfluenceCombatBonus=阿蒙下令进军。攻击速度提高30%，移动速度提高20%，护甲提高2，每秒生命恢复提高2。
+Behavior/Tooltip/LuxoriaOasisImprint1LU=招募时受到附近1个水法球的永久印记：每秒生命恢复+0.5。
+Behavior/Tooltip/LuxoriaOasisImprint2LU=招募时受到附近2个水法球的永久印记：每秒生命恢复+1。
+Behavior/Tooltip/LuxoriaOasisImprint3LU=招募时受到附近3个水法球的永久印记：每秒生命恢复+1.5，护甲+1。
+Behavior/Tooltip/LuxoriaOasisImprint4LU=招募时受到附近4个水法球的永久印记：每秒生命恢复+2，护甲+1。
+Behavior/Tooltip/LuxoriaOasisImprint5LU=招募时受到附近5个水法球的永久印记：每秒生命恢复+2.5，护甲+2。
+Behavior/Tooltip/LuxoriaSolarImprint1LU=招募时受到附近1个火法球的永久印记：攻击速度+4%，移动速度+2%。
+Behavior/Tooltip/LuxoriaSolarImprint2LU=招募时受到附近2个火法球的永久印记：攻击速度+8%，移动速度+4%。
+Behavior/Tooltip/LuxoriaSolarImprint3LU=招募时受到附近3个火法球的永久印记：攻击速度+12%，移动速度+6%。
+Behavior/Tooltip/LuxoriaSolarImprint4LU=招募时受到附近4个火法球的永久印记：攻击速度+16%，移动速度+8%。
+Behavior/Tooltip/LuxoriaSolarImprint5LU=招募时受到附近5个火法球的永久印记：攻击速度+20%，移动速度+10%。
+Behavior/Tooltip/MysticWater=每层每秒恢复2.5点生命值，最多叠加3层。
+Behavior/Tooltip/MysticWaterAllied=每层每秒恢复2.5点生命值，最多叠加3层。
+Behavior/Tooltip/OasisBlessingLU=受到秘法之井祝福时，每秒恢复2.5点生命值。
+Behavior/Tooltip/OasisConduitlu=附近每个水系调谐法球提供+1武器射程和+15%攻击速度。
+Behavior/Tooltip/PhoenixDawnCooldownLU=此效果持续期间无法触发黎明。攻击速度提高20%。
+Behavior/Tooltip/PhoenixDawnReadyLU=黎明已就绪，可以使用黄昏，致命伤害可触发重生。
+Behavior/Tooltip/PhoenixEggHatchTimerLU=此计时结束时重塑为火凤凰。
+Behavior/Tooltip/PreservingRitesImmortalLU=此效果持续期间免受致命伤害。
+Behavior/Tooltip/PreservingRitesLU=此效果持续期间抵挡下一次致命打击，最多保护100点生命值。
+Behavior/Tooltip/RekindlePowerLU=每秒恢复3点能量。
+Behavior/Tooltip/SandSharkBurrowedProtectionLU=潜地且未攻击时，受到的伤害降低50%。
+Behavior/Tooltip/SandstoneGiantBombardmentDisabledLU=禁用投掷巨石。
+Behavior/Tooltip/SandstoneGiantMeleeDisabledLU=禁用石拳。
+Behavior/Tooltip/SandstormStackLU=每层使移动速度降低15%、视野降低1、武器射程降低0.5，最多叠加6层。
+Behavior/Tooltip/ScornedLU=针对该单位的大多数直接攻击额外造成+2点伤害。
+Behavior/Tooltip/SunBlessingLU=携带阿沙尔的太阳祝福时，移动速度和攻击速度提高15%。
+Behavior/Tooltip/TombshellPowerballLU=以更高速度滚动，无法攻击并忽略单位碰撞。
+Behavior/Tooltip/TombshellPowerballSlowLU=移动速度降低40%。
+Behavior/Tooltip/TowerFireModeLU=使用日耀尖刺，并从火焰调谐法球获得能量。
+Behavior/Tooltip/TowerOasisSlowChargedLU=移动速度降低20%。
+Behavior/Tooltip/TowerOasisSlowEmpoweredLU=移动速度降低30%。
+Behavior/Tooltip/TowerOasisSlowFaintLU=移动速度降低10%。
+Behavior/Tooltip/TowerOasisSlowOverchargedLU=移动速度降低40%。
+Behavior/Tooltip/TowerWaterModeLU=使用绿洲长枪，并从水系调谐法球获得能量。
+Behavior/Tooltip/WaterCannonBehaviourlu=目标在短时间内的移动速度降低。 
+Behavior/Tooltip/WaterCannonSplashSlowLU=移动速度降低50%。
+Button/Name/AcolyteArmyExcludeLU=退出全军选择
+Button/Name/AcolyteArmyIncludeLU=加入全军选择
+Button/Name/AcolyteLU=侍僧
+Button/Name/AerialRefractionLU=空中折射
+Button/Name/ArcaneSigils=奥术符印
+Button/Name/ArcaneSigils2=致盲飞矢
+Button/Name/AtEasy=解除架稳
+Button/Name/BlindingBeamLU=致盲光束
+Button/Name/BlindingSands=致盲沙尘
+Button/Name/CatacombsLU=地下陵墓
+Button/Name/CatapultRefuelButtonLU=补充能量
+Button/Name/ChannelAttunement=引导调谐
+Button/Name/ChanneledSunlight=引导日光
+Button/Name/CleavingStrikeLU=横扫打击
+Button/Name/ClosedCircuitLU=闭合回路
+Button/Name/CommanderPrestigeLuxoriaOasisHierophant=绿洲大祭司
+Button/Name/ConjurefromtheSandsLU=沙中召唤
+Button/Name/DawnPhoenixLU=黎明
+Button/Name/DesertMonkeyLU=沙漠猴
+Button/Name/DuneMawLU=沙丘巨口
+Button/Name/DuneMawStickySnareLU=黏性诱捕
+Button/Name/DuneSovereignCrownfireLU=冠冕之火
+Button/Name/DuneSovereignLU=沙丘君王
+Button/Name/DuneSovereignLungeLU=突进
+Button/Name/DuskPhoenixLu=黄昏
+Button/Name/ErodingBoltsLU=侵蚀飞矢
+Button/Name/FeralSenseslu=野性感知
+Button/Name/FocusedBeamLU=聚焦透镜
+Button/Name/FocussedSunlightLU=引导日光
+Button/Name/GatherZerg2=采集 
+Button/Name/GlobeAttuneFireButtonCataputl=火焰调谐
+Button/Name/GlobeAttuneFireButtonKeep=火焰调谐
+Button/Name/GlobeAttuneFireButtonKeep2=火焰调谐
+Button/Name/GlobeAttuneFireButtonLU=火焰调谐
+Button/Name/GlobeAttuneWaterButtonCatapult=水系调谐
+Button/Name/GlobeAttuneWaterButtonLU=水系调谐
+Button/Name/GlobeAttuneWaterButtonLU2=水系调谐状态
+Button/Name/GlobeAttuneWaterkeepButton=水系调谐
+Button/Name/GlobeLU=法球
+Button/Name/GuardiansRebukeLU=守卫斥责
+Button/Name/ImmortalizationRitesLU=不朽仪式
+Button/Name/IntimidatingAuraLU=威慑光环
+Button/Name/JackalGuardianLU=胡狼守卫
+Button/Name/KeepLU=日耀要塞
+Button/Name/KindlePower=点燃力量
+Button/Name/KineticFeedbacklu=动能反馈
+Button/Name/LUBraceON=架稳
+Button/Name/LuxoriaCommanderEconomyPerk=双重统筹
+Button/Name/LuxoriaCommanderFieldTestPerk=卢克索里亚实地测试套件
+Button/Name/LuxoriaCommanderLevel02Perk=太阳与绿洲敕令
+Button/Name/LuxoriaCommanderLevel03Perk=深层导管
+Button/Name/LuxoriaCommanderLevel04Perk=灼烧教义
+Button/Name/LuxoriaCommanderLevel05Perk=深邃绿洲
+Button/Name/LuxoriaCommanderLevel06Perk=沙丘风暴
+Button/Name/LuxoriaCommanderLevel07Perk=崇高祝福
+Button/Name/LuxoriaCommanderLevel08Perk=调谐集结
+Button/Name/LuxoriaCommanderLevel09Perk=沙漠工业
+Button/Name/LuxoriaCommanderLevel10Perk=大汇流
+Button/Name/LuxoriaCommanderLevel11Perk=仪式超载
+Button/Name/LuxoriaCommanderLevel12Perk=保全大师
+Button/Name/LuxoriaCommanderLevel13Perk=堡垒教义
+Button/Name/LuxoriaCommanderLevel14Perk=远伸导管
+Button/Name/LuxoriaCommanderLevel15Perk=完美集结
+Button/Name/LuxoriaDuneTempest=沙丘风暴
+Button/Name/LuxoriaGrandConfluence=大汇流
+Button/Name/LuxoriaMagicalArmorLevel1=魔法护甲 — 等级 1
+Button/Name/LuxoriaMagicalArmorLevel2=魔法护甲 — 等级 2
+Button/Name/LuxoriaMagicalArmorLevel3=魔法护甲 — 等级 3
+Button/Name/LuxoriaMagicalWeaponsLevel1=魔法武器 — 等级 1
+Button/Name/LuxoriaMagicalWeaponsLevel2=魔法武器 — 等级 2
+Button/Name/LuxoriaMagicalWeaponsLevel3=魔法武器 — 等级 3
+Button/Name/LuxoriaOasisManifestation=绿洲显现
+Button/Name/LuxoriaPhysicalArmorLevel1=物理护甲 — 等级 1
+Button/Name/LuxoriaPhysicalArmorLevel2=物理护甲 — 等级 2
+Button/Name/LuxoriaPhysicalArmorLevel3=物理护甲 — 等级 3
+Button/Name/LuxoriaPhysicalWeaponsLevel1=物理武器 — 等级 1
+Button/Name/LuxoriaPhysicalWeaponsLevel2=物理武器 — 等级 2
+Button/Name/LuxoriaPhysicalWeaponsLevel3=物理武器 — 等级 3
+Button/Name/LuxoriaPrestigeLivingNetwork=活体网络
+Button/Name/LuxoriaPrestigeOasisHierophant=绿洲大祭司
+Button/Name/LuxoriaPrestigeOasisHierophantLU=绿洲大祭司
+Button/Name/LuxoriaPrestigeRitualConclave=仪式议会
+Button/Name/LuxoriaPrestigeSolarHegemon=太阳霸主
+Button/Name/LuxoriaSolarDecree=太阳敕令
+Button/Name/Marine2=沙矛兵
+Button/Name/MasteryLuxoriaAcolyteConstruction=侍僧效率
+Button/Name/MasteryLuxoriaBlessingDuration=绵延祝福
+Button/Name/MasteryLuxoriaConfluenceDuration=大汇流持续时间
+Button/Name/MasteryLuxoriaEnergyMax=导管储备
+Button/Name/MasteryLuxoriaMusterPotency=完美集结效能
+Button/Name/MasteryLuxoriaProjectionCooldown=调谐权能
+Button/Name/MeditateOffLU=结束冥想
+Button/Name/MeditateOnLU=冥想
+Button/Name/MonkeySensesLU=野性感知
+Button/Name/MovementUnlockUpgradeLU=移动冥想
+Button/Name/MysticWellLU=秘法之井
+Button/Name/NumbingWaterslu=麻痹之水
+Button/Name/OasisBlessingLU=绿洲祝福
+Button/Name/OasisBlessingLU2=太阳祝福
+Button/Name/OasisConduitLU=绿洲导管
+Button/Name/PhoenixLU=火凤凰
+Button/Name/PreservingRitesLU=保全仪式
+Button/Name/PressurizedCannonsLUUpgrade=加压火炮
+Button/Name/PressurizedCannonsLUUpgrade2=加压火炮
+Button/Name/ProtossShieldsLevel12=致盲飞矢
+Button/Name/PyramidLU=金字塔
+Button/Name/RelentlessPursuitlu=无情追击
+Button/Name/SaberLU=弯刀
+Button/Name/Saberlu=弯刀
+Button/Name/SandSharkDeepTunnelButtonLU=深槽虫道 
+Button/Name/SandSharkluunit=沙鲨
+Button/Name/SandSharkluunit2=沙鲨
+Button/Name/SandSpearsLU=沙矛兵
+Button/Name/SandfallLU=落沙
+Button/Name/SandstoneGiantCeaseBombardmentButtonLU=停止轰击
+Button/Name/SandstoneGiantHoldMeleeButtonLU=停止近战攻击
+Button/Name/SandstoneGiantToweringConstructButtonLU=巍峨构装体
+Button/Name/SandstoneGiantlu=砂岩巨人
+Button/Name/SandstormLU=沙暴
+Button/Name/ScouringSandLU=磨蚀沙砾
+Button/Name/SearingEdgeLU=灼热锋刃
+Button/Name/SearingSandsLU=灼热沙砾
+Button/Name/SerpentBrazierLU=阿沙尔火盆
+Button/Name/SerpentBrazierLU2=秘法之井
+Button/Name/SerpentCoreLU=蛇之核心
+Button/Name/ShieldBearerLU=持盾卫士
+Button/Name/Shrinelu=神祠
+Button/Name/SobekHealingWatersLU=治愈之水
+Button/Name/SobekMarshCrocodileLU=沼泽鳄
+Button/Name/SobekNileCrocodileLU=尼罗鳄
+Button/Name/SobekPetsuchosAscendantLU=升格圣鳄
+Button/Name/SobekPetsuchosLU=圣鳄
+Button/Name/SobekRiverOracleLU=河流先知
+Button/Name/SobekScaledSentinelLU=鳞甲哨卫
+Button/Name/SobekTempleGuardLU=鳄神殿守卫
+Button/Name/SolarBeamLU=太阳光束
+Button/Name/SolarBenedictionLU=太阳赐福
+Button/Name/SolarHierophantLU=太阳大祭司
+Button/Name/SolarPrismLU=太阳棱镜
+Button/Name/SorcererLU=术士
+Button/Name/SunforgedStoneGuardLU=磐石守护
+Button/Name/SunforgedUshabtiLU=日铸乌沙布提
+Button/Name/SunsBlessingLU=太阳祝福
+Button/Name/SwitchPreyLU=切换猎物
+Button/Name/TempleGuardChainLightningLU=闪电链
+Button/Name/TempleGuardLU=神殿卫士
+Button/Name/TombshellLU=墓甲兽
+Button/Name/TombshellPowerballLU=动力滚动
+Button/Name/TombshellSiegebreakerShellLU=破城球
+Button/Name/TombshellSpikedShellLU=尖刺甲壳
+Button/Name/TowerLU=高塔
+Button/Name/UnnaturalPhysiqueLU=超凡体魄
+Button/Name/UnyieldingJudgmentLU=不屈审判
+Button/Name/WaterAttunementTowerlu=水系调谐
+Button/Name/WaterAttunementTowerlu2=水系调谐
+Button/Name/WaterElementalLU=水元素
+Button/Tooltip/AcolyteArmyExcludeLU=<c val="80c0ff">技能</c><n/>将此侍僧排除在选择全部部队之外。侍僧仍可完全控制、正常选中并编入控制组。
+Button/Tooltip/AcolyteArmyIncludeLU=<c val="80c0ff">技能</c><n/>将此侍僧重新纳入选择全部部队。
+Button/Tooltip/AcolyteLU=<c val="FFD966">单位 - 远程支援 / 建造者</c><n/>建造卢克索里亚建筑，并以仪式支援军队。攻击施加<c val="80c0ff">蔑视</c>，持续<c val="ffff8a">5秒</c>，使目标受到的大多数直接攻击伤害<c val="ff8040">+2</c>。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c><n/>可以穿越水面。
+Button/Tooltip/AerialRefractionLU=<c val="80c0ff">研发升级</c><n/>为太阳棱镜升级<c val="80ff80">防空太阳透镜</c>。保留正常对地攻击，并可攻击飞行单位。
+Button/Tooltip/Arachnatidlu=重型攻击猛兽，可造成范围伤害。<n/><n/><c val="ffff8a">可以对地。</c> 
+Button/Tooltip/ArcaneHorror=强大的近战战士。<n/><n/><c val="ffff8a">可以对地。</c> 
+Button/Tooltip/ArcaneSigils=<c val="80c0ff">被动。</c>每次受到的伤害降低<c val="80ff80">3</c>。
+Button/Tooltip/ArcaneSigils2=该单位攻击使敌人视野和攻击射程降低1，持续3秒。（叠加3x）
+Button/Tooltip/AtEasy=<c val="80c0ff">技能</c><n/>结束架稳，恢复正常移动。
+Button/Tooltip/BlindingBeamLU=<c val="80c0ff">被动。</c>聚焦透镜命中会降低目标的攻击射程。
+Button/Tooltip/BlindingSands=持盾卫士受到的伤害-3。
+Button/Tooltip/CatacombsLU=<c val="FFD966">建筑</c><n/>战兽生产建筑。<n/><n/><c val="ffff8a">训练：</c>沙丘巨口、沙鲨、墓甲兽及沙丘君王。
+Button/Tooltip/CatapultLU=通用型步兵。<n/><n/><c val="#ColorAttackInfo">可以对地和对空。</c> 
+Button/Tooltip/CatapultRefuelButtonLU=<c val="80c0ff">技能</c><n/>从附近与投石车调谐相同的法球吸取<c val="ffff8a">10点能量</c>。
+Button/Tooltip/ChannelAttunement=<c val="80c0ff">技能</c><n/>将此法球的能量传输给附近<c val="80c0ff">调谐相同</c>的建筑。
+Button/Tooltip/ChanneledSunlight=该单位通过附魔冰球聚焦并增强阳光攻击敌人，持续施加燃烧。
+Button/Tooltip/CleavingStrikeLU=<c val="80c0ff">被动。</c>攻击劈击附近敌人，造成<c val="ff8040">33%伤害</c>。
+Button/Tooltip/ClosedCircuitLU=<c val="80c0ff">研发升级</c><n/>升级神殿卫士。闪电链剩余弹跳找不到尚未命中的敌人时，可<c val="80ff80">弹回之前命中过的目标</c>。
+Button/Tooltip/CommanderPrestigeLuxoriaOasisHierophant=<c val="FFD966">绿洲大祭司</c><n/><n/>卢克索里亚提升水之教派，使所有水系导体更高效，并让水元素成为持久作战军队的核心。<n/><n/><c val="80FF80">优势:</c><n/>- 绿洲显现的充能时间<c val="ffff8a">缩短30秒</c>。<n/>- 绿洲祝福额外获得<c val="80ff80">每秒生命恢复+2</c>和<c val="80ff80">护甲+1</c>。此改动作用于共享祝福，因此也适用于秘法之井、水元素、绿洲显现及水法球投射提供的祝福。<n/>- 每个水系调谐法球在计算绿洲印记等级时视为<c val="80c0ff">两个法球</c>，并为水元素提供双倍的绿洲导体加成。<n/>- 附近<c val="80c0ff">一个</c>水系调谐法球即可满足水元素正常需要两个法球的招募条件。<n/>- 水元素消耗的晶体矿和高能瓦斯<c val="80ff80">减少20%</c>，训练速度<c val="80ff80">提高25%</c>。<n/><n/><c val="FF8080">劣势:</c><n/>- 无法使用太阳敕令。
+Button/Tooltip/ConjurefromtheSandsLU=从沙中召出卢克索里亚建筑。
+Button/Tooltip/DawnPhoenixLU=<c val="80c0ff">被动。</c>致命伤害会生成无敌的凤凰蛋。<c val="ffff8a"><d ref="Behavior,PhoenixEggHatchTimerLU,Duration[0]"/>秒</c>后火凤凰重塑。<n/><n/>黎明在<c val="ffff8a"><d ref="Behavior,PhoenixDawnCooldownLU,Duration[0]"/>秒</c>后重新就绪。
+Button/Tooltip/DesertMonkey=基础工作单位。用于采集晶体矿和高能瓦斯。可以变异为建筑。<n/><n/><c val="#ColorAttackInfo">可以对地。</c> 
+Button/Tooltip/DesertMonkeyLU=<c val="FFD966">单位</c><n/>基础工人兼侦察单位，可采集资源，具有较广视野，并可跃过悬崖。<n/><n/><c val="80c0ff">野性感知</c>提供侦测能力。
+Button/Tooltip/DuneMawLU=<c val="FFD966">单位</c><n/>灵活的远程战兽。地面模式攻击地面目标；<c val="80c0ff">防空模式</c>放弃对地攻击，换取极远的对空射程。
+Button/Tooltip/DuneMawStickySnareLU=<c val="80c0ff">研发升级</c><n/>将目标敌方空中单位拉至地面，持续<c val="ffff8a"><d ref="Behavior,DuneMawStickySnaredLU,Duration[0]"/>秒</c>。目标降至地面高度并无法移动，但仍可转向、攻击、使用技能和接收命令。<n/><n/><c val="ffff8a">自动施法在发射前预占目标，避开已被预占或受到黏性诱捕影响的飞行单位。</c>
+Button/Tooltip/DuneSovereignCrownfireLU=<c val="80c0ff">技能</c><n/><c val="ffff8a">当前已禁用。</c>
+Button/Tooltip/DuneSovereignLU=<c val="FFD966">单位 - 顶级飞行掠食者</c><n/>物理防空攻击撕碎飞行单位，魔法轰击压制地面部队。<n/><n/><c val="ff8040">需要附近有2个火焰调谐法球。</c><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Button/Tooltip/DuneSovereignLungeLU=<c val="80c0ff">技能</c><n/>冲向目标敌方飞行单位，命中并施加减速。<n/><n/><c val="ffff8a">仅限空中目标。</c>
+Button/Tooltip/DuskPhoenixLu=<c val="80c0ff">技能</c><n/>火凤凰冲向目标地点并爆炸，造成<c val="ff8040"><d ref="Effect,PhoenixDawnExplosionDamageLU,Amount[0]"/>点伤害</c>，范围为<c val="80c0ff"><d ref="Effect,PhoenixDuskCursorSearchLU,AreaArray[0].Radius[0]"/>半径</c>。<n/><n/><c val="ffff8a">射程：<d ref="Abil,PhoenixDuskLU,Range[0]"/>。需要黎明就绪。</c>
+Button/Tooltip/ErodingBoltsLU=<c val="80c0ff">被动。</c>攻击使敌人护甲降低<c val="80ff80">1</c>，持续<c val="ffff8a">3秒</c>，最多叠加5层。
+Button/Tooltip/FeralSenseslu=<c val="80c0ff">被动。</c>该沙漠猴视野更广。研究野性感知后，还能侦测隐形和潜地敌人。
+Button/Tooltip/FocusedBeamLU=<c val="80c0ff">研发升级</c><n/>太阳棱镜的太阳透镜对地及对空武器射程提高2。
+Button/Tooltip/GatherZerg2=<c val="80c0ff">技能</c><n/>命令工蜂从选定的晶体矿或高能瓦斯气泉采集资源。
+Button/Tooltip/GlobeAttuneFireButtonCataputl=<c val="80c0ff">技能</c><n/>将投石车调谐为<c val="ff8040">火焰</c>。附近需要火焰调谐法球。切换调谐会清空储存的能量。
+Button/Tooltip/GlobeAttuneFireButtonKeep=<c val="80c0ff">技能</c><n/>将日耀要塞调谐为<c val="ff8040">火焰</c>。附近需要火焰调谐法球。切换调谐会清空储存的能量。
+Button/Tooltip/GlobeAttuneFireButtonKeep2=<c val="80c0ff">技能</c><n/>将高塔调谐为<c val="ff8040">火焰</c>。附近需要火焰调谐法球。切换调谐会清空储存的能量。
+Button/Tooltip/GlobeAttuneFireButtonLU=<c val="80c0ff">技能</c><n/>在阿沙尔火盆附近将此法球调谐为<c val="ff8040">火焰</c>。切换调谐会清空储存的能量。
+Button/Tooltip/GlobeAttuneFireKeepButtonLU2=将日耀要塞调谐为火焰。攻击消耗10点能量，造成范围伤害并点燃地面，命中的敌人受到持续伤害。
+Button/Tooltip/GlobeAttuneFireKeepButtonLU3=需要6范围内的火焰调谐法球。启用日耀尖刺并禁用绿洲长枪，切换调谐会清空所有储存的能量。<n/><n/>日耀尖刺：攻击地面和空中单位。每次射击消耗5点能量。能量为5-24时造成12点伤害并施加1层燃烧；25-49时造成16点伤害、2层燃烧；50-74时造成20点伤害、3层燃烧；75-100时造成24点伤害、4层燃烧。
+Button/Tooltip/GlobeAttuneWaterButtonCatapult=<c val="80c0ff">技能</c><n/>将投石车调谐为<c val="80c0ff">水系</c>。附近需要水系调谐法球。切换调谐会清空储存的能量。
+Button/Tooltip/GlobeAttuneWaterButtonLU=<c val="80c0ff">技能</c><n/>在秘法之井附近将此法球调谐为<c val="80c0ff">水系</c>。切换调谐会清空储存的能量。
+Button/Tooltip/GlobeAttuneWaterButtonLU2=<c val="80c0ff">水系调谐。</c>附近友方单位<c val="80ff80">每秒恢复2.5点生命值</c>，相应建筑可使用水系调谐。
+Button/Tooltip/GlobeAttuneWaterkeepButton=<c val="80c0ff">技能</c><n/>将日耀要塞调谐为<c val="80c0ff">水系</c>。附近需要水系调谐法球。切换调谐会清空储存的能量。
+Button/Tooltip/GlobeAttuneWaterkeepButton2LU2=需要6范围内的水系调谐法球。启用绿洲长枪并禁用日耀尖刺，切换调谐会清空所有储存的能量。<n/>攻击地面和空中单位。每次射击消耗5点能量，使目标减速2.5秒。能量为5-24时造成10点伤害并减速10%；25-49时造成12点伤害并减速20%；50-74时造成14点伤害并减速30%；75-100时造成16点伤害并减速40%。
+Button/Tooltip/GlobeAttuneWaterkeepButtonLU2=将日耀要塞调谐为水系。攻击消耗10点能量，为范围内友军提供2.5点生命恢复，并使敌人减速10%，持续3秒。（叠加3x）
+Button/Tooltip/GlobeLU=<c val="FFD966">建筑</c><n/>提供补给并储存能量。在阿沙尔火盆或秘法之井附近，可调谐为<c val="ff8040">火焰</c>或<c val="80c0ff">水系</c>，支援附近调谐相同的建筑。
+Button/Tooltip/GuardianJackalRelentlessPursuitLU=升级胡狼守卫。<n/><n/>胡狼守卫受到的伤害<c val="80ff80">降低35%</c>，在准备<c val="80c0ff">守卫斥责</c>期间及攻击命中后<d ref="Behavior,GuardianJackalAfterProtectionLU,Duration[0]"/>秒内生效。<n/><n/>守卫斥责在命中前被打断时，失去此保护。
+Button/Tooltip/GuardiansRebukeLU=<c val="80c0ff">技能</c><n/><c val="ffff8a">蓄力<d ref="Effect,GuardianJackalRebukePersistentLU,PeriodicPeriodArray[0]"/>秒</c>后，攻击锥形区域内的敌人，造成<c val="ff8040"><d ref="Effect,GuardianJackalRebukeDamageLU,Amount[0]"/>点伤害</c>并击退地面敌人。<n/><n/><c val="ffff8a">可以自动施放。</c>
+Button/Tooltip/ImmortalizationRitesLU=<c val="80c0ff">研发升级</c><n/>升级保全仪式。不再提供屏障，而是在整个持续期间<c val="80ff80">阻止</c>致命伤害；非致命伤害正常承受。
+Button/Tooltip/IntimidatingAuraLU=<c val="80c0ff">被动。</c>附近敌人的攻击速度<c val="80ff80">降低10%</c>。
+Button/Tooltip/JackalGuardianLU=<c val="FFD966">单位</c><n/>重型近战神殿守卫，对重甲目标造成额外伤害。<n/><n/><c val="80c0ff">守卫斥责</c>伤害并击退锥形区域内的敌人。<n/><n/><c val="#ColorAttackInfo">可以攻击地面单位。</c>
+Button/Tooltip/KeepLU=<c val="FFD966">建筑</c><n/>主要军事生产建筑。<n/><n/><c val="ffff8a">训练：</c>持盾卫士、沙矛兵、弯刀和术士。
+Button/Tooltip/KindlePower=<c val="80c0ff">研发升级</c><n/>升级侍僧，解锁点燃力量。目标<c val="80ff80">每秒获得3点能量</c>，持续<c val="ffff8a"><d ref="Behavior,RekindlePowerLU,Duration[0]"/>秒</c>。<n/><n/><c val="ffff8a">仅限合作模式，可自动施法。</c>
+Button/Tooltip/KineticFeedbacklu=<c val="80c0ff">研发升级</c><n/>升级沙矛兵。攻击后<c val="80ff80">移动速度提高25%</c>，持续<c val="ffff8a">1.5秒</c>。
+Button/Tooltip/LUBraceON=<c val="80c0ff">技能</c><n/>架稳，移动速度降至25%，但受到的伤害限制为<c val="80ff80">每次最多15点</c>。
+Button/Tooltip/LuxoriaCommanderEconomyPerk=<c val="FFD966">双重统筹</c><n/><n/>沙漠猴采集晶体矿和高能瓦斯的速度<c val="80ff80">提高25%</c>。蛇之核心获得第二条生产队列，可同时训练两只沙漠猴或侍僧。
+Button/Tooltip/LuxoriaCommanderFieldTestPerk=部署标准卢克索里亚阵营，拥有合作模式研究和加速的经济。
+Button/Tooltip/LuxoriaCommanderLevel02Perk=<c val="FFD966">太阳与绿洲敕令</c><n/><n/>解锁太阳敕令与绿洲显现。太阳敕令造成<c val="ff8040">90点伤害</c>；绿洲显现立即恢复<c val="80ff80">60点生命值</c>。两者均投射阵营祝福，持续20秒。
+Button/Tooltip/LuxoriaCommanderLevel03Perk=<c val="FFD966">深层导管</c><n/><n/>法球和高塔的最大能量提高至<c val="80ff80">200</c>；日耀要塞提高至<c val="80ff80">400</c>。调谐法球<c val="80ff80">每秒恢复3点能量</c>，能量传输更快。高塔每次射击仅消耗<c val="80ff80">4点能量</c>，解锁<c val="ff8040">升格</c>射击，需要140+能量；日耀要塞在280+能量时获得饱和。
+Button/Tooltip/LuxoriaCommanderLevel04Perk=<c val="FFD966">灼烧教义</c><n/><n/>卢克索里亚所有燃烧伤害提高<c val="ff8040">50%</c>，每次周期伤害从1提高至<c val="ff8040">1.5</c>，包括太阳敕令施加的燃烧。
+Button/Tooltip/LuxoriaCommanderLevel05Perk=<c val="FFD966">深邃绿洲</c><n/><n/>主要绿洲治疗效果获得<c val="80ff80">每秒生命恢复+1.5</c>，共享绿洲祝福从每秒2.5点提高至<c val="80ff80">4点生命值</c>。这些绿洲效果也可治疗友方建筑。
+Button/Tooltip/LuxoriaCommanderLevel06Perk=<c val="FFD966">沙丘风暴</c><n/><n/>解锁沙丘风暴：半径12的沙暴持续20秒，<c val="ff8040">每秒造成8点伤害</c>，并对敌方单位和建筑施加2层沙暴，每0.5秒一次。冷却时间：120秒。
+Button/Tooltip/LuxoriaCommanderLevel07Perk=<c val="FFD966">崇高祝福</c><n/><n/><c val="ff8040">太阳祝福</c>提供<c val="80ff80">攻击和移动速度+25%</c>。<c val="80c0ff">绿洲祝福</c>还额外提供<c val="80ff80">护甲+1</c>。
+Button/Tooltip/LuxoriaCommanderLevel08Perk=<c val="FFD966">调谐集结</c><n/><n/>从调谐日耀要塞训练完成的单位永久继承附近法球网络。火焰日耀要塞最多提供<c val="ff8040">5级太阳印记</c>；水系日耀要塞最多提供<c val="80c0ff">5级绿洲印记</c>。
+Button/Tooltip/LuxoriaCommanderLevel09Perk=<c val="FFD966">沙漠工业</c><n/><n/>侍僧建造的所有建筑，建造速度<c val="80ff80">提高50%</c>。法球的晶体矿费用<c val="80ff80">减少25</c>。
+Button/Tooltip/LuxoriaCommanderLevel10Perk=<c val="FFD966">大汇流</c><n/><n/>解锁大汇流。战场上所有战斗部队获得<c val="80ff80">攻击速度+30%、移动速度+20%、护甲+2、每秒生命恢复+2</c>，持续20秒。补满并过载调谐网络，法球投射两种祝福。
+Button/Tooltip/LuxoriaCommanderLevel11Perk=<c val="FFD966">仪式超载</c><n/><n/>术士在地面时<c val="80ff80">每秒恢复1点能量</c>。大汇流立即补满术士能量，并将术士和侍僧的时间倍率提升至<c val="80ff80">150%</c>；效果期间术士还获得额外能量恢复。
+Button/Tooltip/LuxoriaCommanderLevel12Perk=<c val="FFD966">保全大师</c><n/><n/>立即解锁保全仪式。冷却时间变为<c val="ffff8a">20秒</c>，保护持续<c val="ffff8a">4秒</c>。不朽仪式照常升级同一技能。
+Button/Tooltip/LuxoriaCommanderLevel13Perk=<c val="FFD966">堡垒教义</c><n/><n/>高塔及日耀要塞武器获得<c val="80ff80">射程+2</c>，攻击速度<c val="80ff80">提高25%</c>。
+Button/Tooltip/LuxoriaCommanderLevel14Perk=<c val="FFD966">远伸导管</c><n/><n/>井、火盆、法球和投射祝福的半径从6提高至<c val="80ff80">8</c>。沙丘风暴半径从12提高至<c val="80c0ff">14</c>。太阳敕令与绿洲显现在<c val="ffff8a">60秒</c>内重新充能。
+Button/Tooltip/LuxoriaCommanderLevel15Perk=<c val="FFD966">完美集结</c><n/><n/>蛇之核心、日耀要塞、神祠和地下陵墓训练的所有单位，都会从附近相应法球获得<c val="ff8040">太阳</c>及<c val="80c0ff">绿洲</c>印记，无视生产建筑自身调谐。
+Button/Tooltip/LuxoriaDuneTempest=<c val="c9b58a">沙丘风暴</c><n/>覆盖<c val="80c0ff">半径12</c>的区域，持续<c val="ffff8a">20秒</c>。敌人<c val="ff8040">每秒受到8点伤害</c>，并获得2层沙暴，每0.5秒一次，降低移动速度、视野和武器射程。半径提高至14，在指挥官等级14时生效。<n/><n/><c val="ffff8a">冷却时间：120秒。</c>
+Button/Tooltip/LuxoriaGrandConfluence=<c val="FFD966">大汇流</c><n/>强化战场上所有战斗部队，持续<c val="ffff8a">20秒</c>：<c val="80ff80">攻击速度+30%、移动速度+20%、护甲+2、每秒生命恢复+2</c>。补满所有法球、高塔和日耀要塞。法球投射两种祝福，高塔和日耀要塞过载。工人不获得军队加成。<n/><n/><c val="ffff8a">冷却时间：180秒。</c>
+Button/Tooltip/LuxoriaMagicalArmorLevel1=<c val="80c0ff">研发升级</c><n/><c val="80ff80">生命护甲提高1</c>，适用于火凤凰、太阳棱镜、水元素、神殿卫士、侍僧、术士、高塔及日耀要塞。
+Button/Tooltip/LuxoriaMagicalArmorLevel2=<c val="80c0ff">研发升级</c><n/><c val="80ff80">生命护甲提高1</c>，适用于火凤凰、太阳棱镜、水元素、神殿卫士、侍僧、术士、高塔及日耀要塞。
+Button/Tooltip/LuxoriaMagicalArmorLevel3=<c val="80c0ff">研发升级</c><n/><c val="80ff80">生命护甲提高1</c>，适用于火凤凰、太阳棱镜、水元素、神殿卫士、侍僧、术士、高塔及日耀要塞。
+Button/Tooltip/LuxoriaMagicalWeaponsLevel1=<c val="80c0ff">研发升级</c><n/>提高卢克索里亚的<c val="80ff80">魔法武器伤害</c>。影响火凤凰、太阳棱镜、水元素、神殿卫士、侍僧、术士、高塔、日耀要塞及沙丘君王的轰击。
+Button/Tooltip/LuxoriaMagicalWeaponsLevel2=<c val="80c0ff">研发升级</c><n/>提高卢克索里亚的<c val="80ff80">魔法武器伤害</c>。影响火凤凰、太阳棱镜、水元素、神殿卫士、侍僧、术士、高塔、日耀要塞及沙丘君王的轰击。
+Button/Tooltip/LuxoriaMagicalWeaponsLevel3=<c val="80c0ff">研发升级</c><n/>提高卢克索里亚的<c val="80ff80">魔法武器伤害</c>。影响火凤凰、太阳棱镜、水元素、神殿卫士、侍僧、术士、高塔、日耀要塞及沙丘君王的轰击。
+Button/Tooltip/LuxoriaOasisManifestation=<c val="80c0ff">绿洲投射</c><n/>立即为友方单位及建筑恢复<c val="80ff80">60点生命值</c>，随后显现秘法之井的权威，持续<c val="ffff8a">20秒</c>。友军获得绿洲祝福，敌人被减速。<n/><n/><c val="ffff8a">冷却时间：75秒（60秒，对应等级14）。</c>
+Button/Tooltip/LuxoriaPhysicalArmorLevel1=<c val="80c0ff">研发升级</c><n/><c val="80ff80">生命护甲提高1</c>，适用于沙丘君王、持盾卫士、胡狼守卫、弯刀、砂岩巨人、沙鲨、沙丘巨口及墓甲兽。
+Button/Tooltip/LuxoriaPhysicalArmorLevel2=<c val="80c0ff">研发升级</c><n/><c val="80ff80">生命护甲提高1</c>，适用于沙丘君王、持盾卫士、胡狼守卫、弯刀、砂岩巨人、沙鲨、沙丘巨口及墓甲兽。
+Button/Tooltip/LuxoriaPhysicalArmorLevel3=<c val="80c0ff">研发升级</c><n/><c val="80ff80">生命护甲提高1</c>，适用于沙丘君王、持盾卫士、胡狼守卫、弯刀、砂岩巨人、沙鲨、沙丘巨口及墓甲兽。
+Button/Tooltip/LuxoriaPhysicalWeaponsLevel1=<c val="80c0ff">研发升级</c><n/>提高卢克索里亚的<c val="80ff80">物理武器伤害</c>。影响持盾卫士、胡狼守卫、弯刀、砂岩巨人、沙鲨、沙丘巨口、墓甲兽及沙丘君王的对空攻击。<n/><n/><c val="ffff8a">不影响沙矛。</c>
+Button/Tooltip/LuxoriaPhysicalWeaponsLevel2=<c val="80c0ff">研发升级</c><n/>提高卢克索里亚的<c val="80ff80">物理武器伤害</c>。影响持盾卫士、胡狼守卫、弯刀、砂岩巨人、沙鲨、沙丘巨口、墓甲兽及沙丘君王的对空攻击。<n/><n/><c val="ffff8a">不影响沙矛。</c>
+Button/Tooltip/LuxoriaPhysicalWeaponsLevel3=<c val="80c0ff">研发升级</c><n/>提高卢克索里亚的<c val="80ff80">物理武器伤害</c>。影响持盾卫士、胡狼守卫、弯刀、砂岩巨人、沙鲨、沙丘巨口、墓甲兽及沙丘君王的对空攻击。<n/><n/><c val="ffff8a">不影响沙矛。</c>
+Button/Tooltip/LuxoriaPrestigeLivingNetwork=<c val="FFD966">活体网络</c><n/><n/>卢克索里亚放弃短暂投射，将每个法球化为永久的领地导体。<n/><n/><c val="80FF80">优势:</c><n/>- 法球可在<c val="80ff80">任何地点</c>调谐为火焰或水系，无需附近的火盆或秘法之井。<n/>- 火法球永久投射太阳祝福，水法球永久投射绿洲祝福。<n/>- 生产印记最多计入<c val="80ff80">8个火</c>法球和<c val="80c0ff">8个水</c>法球。<n/><n/><c val="FF8080">劣势:</c><n/>- 无法使用太阳敕令和绿洲显现。
+Button/Tooltip/LuxoriaPrestigeOasisHierophant=<c val="FFD966">绿洲大祭司</c><n/><n/>卢克索里亚提升水之教派，使所有水系导体更高效，并让水元素成为持久作战军队的核心。<n/><n/><c val="80FF80">优势:</c><n/>- 绿洲显现的充能时间<c val="ffff8a">缩短30秒</c>。<n/>- 绿洲祝福额外获得<c val="80ff80">每秒生命恢复+2</c>和<c val="80ff80">护甲+1</c>。此改动作用于共享祝福，因此也适用于秘法之井、水元素、绿洲显现及水法球投射提供的祝福。<n/>- 每个水系调谐法球在计算绿洲印记等级时视为<c val="80c0ff">两个法球</c>，并为水元素提供双倍的绿洲导体加成。<n/>- 附近<c val="80c0ff">一个</c>水系调谐法球即可满足水元素正常需要两个法球的招募条件。<n/>- 水元素消耗的晶体矿和高能瓦斯<c val="80ff80">减少20%</c>，训练速度<c val="80ff80">提高25%</c>。<n/><n/><c val="FF8080">劣势:</c><n/>- 无法使用太阳敕令。
+Button/Tooltip/LuxoriaPrestigeOasisHierophantLU=<c val="FFD966">绿洲大祭司</c><n/><n/>卢克索里亚提升水之教派，使所有水系导体更高效，并让水元素成为持久作战军队的核心。<n/><n/><c val="80FF80">优势:</c><n/>- 绿洲显现的充能时间<c val="ffff8a">缩短30秒</c>。<n/>- 绿洲祝福额外获得<c val="80ff80">每秒生命恢复+2</c>和<c val="80ff80">护甲+1</c>。此改动作用于共享祝福，因此也适用于秘法之井、水元素、绿洲显现及水法球投射提供的祝福。<n/>- 每个水系调谐法球在计算绿洲印记等级时视为<c val="80c0ff">两个法球</c>，并为水元素提供双倍的绿洲导体加成。<n/>- 附近<c val="80c0ff">一个</c>水系调谐法球即可满足水元素正常需要两个法球的招募条件。<n/>- 水元素消耗的晶体矿和高能瓦斯<c val="80ff80">减少20%</c>，训练速度<c val="80ff80">提高25%</c>。<n/><n/><c val="FF8080">劣势:</c><n/>- 无法使用太阳敕令。
+Button/Tooltip/LuxoriaPrestigeRitualConclave=<c val="FFD966">仪式议会</c><n/><n/>卢克索里亚将战斗托付给祭司团。侍僧与术士成为军队的主要增幅力量，代价是失去永久集结强化。<n/><n/><c val="80FF80">优势:</c><n/>- 侍僧训练速度<c val="80ff80">提高50%</c>。<n/>- 蔑视最多叠加<c val="80ff80">5层</c>，使符合条件的直接攻击每次最多额外造成<c val="ff8040">+10点伤害</c>。<n/>- 术士获得<c val="80ff80">最大能量+100</c>，地面及冥想时能量恢复增强，落沙/沙暴的能量消耗<c val="80ff80">降低25%</c>。<n/>- 保全仪式影响<c val="80c0ff">半径3的区域</c>内的友军；研究不朽仪式会升级同一范围效果。<n/><n/><c val="FF8080">劣势:</c><n/>- 完全禁用调谐集结和完美集结。
+Button/Tooltip/LuxoriaPrestigeSolarHegemon=<c val="FFD966">太阳霸主</c><n/><n/>卢克索里亚将网络奉献给太阳的无情权威，加速火焰调谐集结，并以更少导体将沙丘君王投入战场。<n/><n/><c val="80FF80">优势:</c><n/>- 太阳敕令的充能时间<c val="ffff8a">缩短30秒</c>，施加<c val="ff8040">双倍燃烧层数</c>。<n/>- 太阳祝福进一步增强。<n/>- 每个火焰调谐法球在计算太阳印记等级时视为<c val="80ff80">两个法球</c>。<n/>- 附近<c val="80ff80">一个</c>火焰调谐法球即可满足沙丘君王正常需要两个法球的招募条件。<n/><n/><c val="FF8080">劣势:</c><n/>- 无法使用绿洲显现。
+Button/Tooltip/LuxoriaSolarDecree=<c val="ff8040">太阳投射</c><n/>对目标区域敌人造成<c val="ff8040">90点伤害</c>，随后投射阿沙尔的权威，持续<c val="ffff8a">20秒</c>。友军获得太阳祝福，敌人累积燃烧。<n/><n/><c val="ffff8a">冷却时间：75秒（60秒，对应等级14）。</c>
+Button/Tooltip/Marine=通用型步兵。<n/><n/><c val="#ColorAttackInfo">可以对地和对空。</c> 
+Button/Tooltip/MasteryLuxoriaAcolyteConstruction=<c val="80c0ff">精通</c><n/>提高侍僧的建造速度。
+Button/Tooltip/MasteryLuxoriaBlessingDuration=<c val="80c0ff">精通</c><n/>延长卢克索里亚太阳、绿洲、火焰及水系祝福的持续时间。
+Button/Tooltip/MasteryLuxoriaConfluenceDuration=<c val="80c0ff">精通</c><n/>延长大汇流及其网络过载效果的持续时间。
+Button/Tooltip/MasteryLuxoriaEnergyMax=<c val="80c0ff">精通</c><n/>提高法球、高塔及日耀要塞的最大能量。
+Button/Tooltip/MasteryLuxoriaMusterPotency=<c val="80c0ff">精通</c><n/>提高新训练单位获得的永久太阳及绿洲印记强度。
+Button/Tooltip/MasteryLuxoriaProjectionCooldown=<c val="80c0ff">精通</c><n/>缩短太阳敕令、绿洲显现及沙丘风暴的冷却时间。
+Button/Tooltip/MeditateOffLU=<c val="80c0ff">技能</c><n/>结束冥想并返回地面。<n/><n/><c val="ffff8a">下方需要有效地面。变形时间：0.5秒。</c>
+Button/Tooltip/MeditateOnLU=<c val="80c0ff">技能</c><n/>进入冥想，升空并可跨越悬崖，<c val="80ff80">每秒恢复3点能量</c>。术士无法攻击或施放落沙、沙暴。<n/><n/><c val="ffff8a">变形时间：0.5秒。</c>
+Button/Tooltip/MonkeySensesLU=<c val="80c0ff">研发升级</c><n/>为沙漠猴升级<c val="80c0ff">侦测</c>能力，使其揭示隐形和潜地敌人。
+Button/Tooltip/MonkeySensesLU2=沙漠猴成为侦测单位。
+Button/Tooltip/MovementUnlockUpgradeLU=<c val="80c0ff">研发升级</c><n/>升级术士，<c val="80ff80">允许冥想时移动</c>，不移除冥想的其他限制。<n/><n/><c val="ffff8a">仅限合作模式。</c>
+Button/Tooltip/MysticWellLU=<c val="FFD966">建筑</c><n/>水系调谐研究建筑，使附近法球可调谐为<c val="80c0ff">水系</c>，提供卢克索里亚的防御和支援升级。
+Button/Tooltip/NumbingWaterslu=<c val="80c0ff">研发升级</c><n/>升级水元素。其攻击使2半径内的敌人减速<c val="80c0ff">25%</c>，持续<c val="ffff8a">3秒</c>。
+Button/Tooltip/OasisBlessingLU=受影响单位每秒恢复2,5点生命值，持续30秒。
+Button/Tooltip/OasisBlessingLU2=受影响单位的攻击和移动速度提高15%，持续30秒。
+Button/Tooltip/OasisConduitLU=<c val="80c0ff">研发升级</c><n/>13范围内每个水系调谐法球，使水元素获得<c val="80ff80">攻击射程+1</c>和<c val="80ff80">攻击速度+15%</c>。
+Button/Tooltip/PhoenixLU=<c val="FFD966">单位</c><n/>快速飞行攻击单位，可通过黄昏牺牲自身，随后借黎明重塑。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Button/Tooltip/PreservingRitesLU=<c val="80c0ff">研发升级</c><n/>用临时屏障保护目标，持续<c val="ffff8a"><d ref="Behavior,PreservingRitesLU,Duration[0]"/>秒</c>。<n/><n/><c val="ffff8a">可自动施法。冷却时间：<d ref="Abil,PreservingRiteLU,Cost[0].Cooldown[0].TimeUse[0]"/>秒。</c>
+Button/Tooltip/PressurizedCannonsLUUpgrade=<c val="80c0ff">研发升级</c><n/>升级水元素，使其攻击击退持续时间提高<c val="80ff80">50%</c>。
+Button/Tooltip/PressurizedCannonsLUUpgrade2=<c val="80c0ff">被动。</c>水元素攻击击退敌人。
+Button/Tooltip/ProtossShieldsLevel12=该单位攻击使敌人视野和攻击射程降低1，持续3秒。（叠加3x）
+Button/Tooltip/PyramidLU=<c val="FFD966">建筑</c><n/>建造在高能瓦斯气泉上，以采集高能瓦斯。
+Button/Tooltip/RelentlessPursuitlu=<c val="80c0ff">研发升级</c><n/>升级胡狼守卫。守卫斥责命中后，胡狼获得<c val="80ff80">移动速度提高35%</c>，持续<c val="ffff8a"><d ref="Behavior,GuardianJackalRelentlessPursuitLU,Duration[0]"/>秒</c>。
+Button/Tooltip/Revenantda=强大的近战战士。<n/><n/><c val="ffff8a">可以对地。</c> 
+Button/Tooltip/SaberLU=<c val="FFD966">单位</c><n/>快速近战步兵，使用横扫攻击，光环可降低附近敌人的攻击速度。<n/><n/><c val="#ColorAttackInfo">可以攻击地面单位。</c>
+Button/Tooltip/Saberlu=重型近战步兵，降低附近敌方单位的攻击速度，并以大范围横扫劈击敌人。<n/><n/><c val="FFFF8A">可以攻击地面单位。</c>
+Button/Tooltip/SandSharkDeepTunnelButtonLU=<c val="80c0ff">技能</c><n/>通过深层隧道前往目标地面位置。<n/><n/><c val="ffff8a">射程：<d ref="Abil,SandSharkDeepTunnelLU,Range[0]"/> | 冷却时间：<d ref="Abil,SandSharkDeepTunnelLU,Cost[0].Cooldown[0].TimeUse[0]"/>秒 | 穿隧时间：1.5秒</c>
+Button/Tooltip/SandSharklu=重型攻击猛兽，可造成范围伤害。<n/><n/><c val="ffff8a">可以对地。</c> 
+Button/Tooltip/SandSharkluunit=<c val="80c0ff">技能</c><n/>重型近战掠食者，可潜地并在地下移动。<n/><n/><c val="#ColorAttackInfo">可以攻击地面单位。</c>
+Button/Tooltip/SandSharkluunit2=<c val="80c0ff">潜地。</c>处于隐形状态，未被侦测时无法成为普通直接攻击的目标。未攻击时受到的伤害<c val="80ff80">降低50%</c>。潜地突袭会短暂揭示沙鲨并暂停此保护。
+Button/Tooltip/SandSpearsLU=<c val="FFD966">单位</c><n/>攻击<c val="80c0ff">忽略护甲</c>的远程步兵。武器升级不会提高沙矛兵伤害。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Button/Tooltip/SandfallLU=<c val="80c0ff">技能</c><n/><c val="ffff8a"><d ref="Effect,SandfallDelayLU,ExpireDelay[0]"/>秒</c>后降下沙柱，对地面敌人造成<c val="ff8040"><d ref="Effect,SandfallDamageLU,Amount[0]"/>点伤害</c>，作用于<c val="80c0ff">半径<d ref="Effect,SandfallDamageLU,AreaArray[0].Radius[0]"/>的区域</c>。<n/><n/><c val="ffff8a">射程：<d ref="Abil,SandfallLU,Range[0]"/> | 能量：75</c>
+Button/Tooltip/Sandspearlu=远程步兵，攻击忽略护甲并施加多种减益。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Button/Tooltip/SandstoneGiantCeaseBombardmentButtonLU=<c val="80c0ff">技能</c><n/>切换投掷巨石。禁用后，砂岩巨人不使用远程轰击。
+Button/Tooltip/SandstoneGiantHoldMeleeButtonLU=<c val="80c0ff">技能</c><n/>切换石拳。禁用后，砂岩巨人不使用近战武器。
+Button/Tooltip/SandstoneGiantToweringConstructButtonLU=<c val="80c0ff">被动。</c>砂岩巨人体型巨大，可成为对地和对空攻击的目标。
+Button/Tooltip/SandstoneGiantlu=<c val="80c0ff">技能</c><n/>重型攻城构造体，拥有远程投石攻击与强力近战石拳。<n/><n/><c val="#ColorAttackInfo">可攻击地面单位，也可成为对空攻击的目标。</c>
+Button/Tooltip/SandstormLU=<c val="80c0ff">研发升级</c><n/>制造沙暴，持续<c val="ffff8a">6秒</c>。内部敌人反复降低移动速度、视野和武器射程，最多叠加<c val="80c0ff"><d ref="Behavior,SandstormStackLU,MaxStackCount[0]"/></c>层。<n/><n/><c val="ffff8a">射程：<d ref="Abil,SandstormLU,Range[0]"/> | 能量：100</c>
+Button/Tooltip/ScouringSandLU=<c val="80c0ff">被动。</c>沙矛兵攻击忽略护甲。
+Button/Tooltip/SearingEdgeLU=<c val="80c0ff">研发升级</c><n/>升级持盾卫士，对轻甲单位的伤害提高<c val="ff8040">6</c>。
+Button/Tooltip/SearingSandsLU=<c val="80c0ff">研发升级</c><n/>升级沙矛兵。攻击施加可叠加燃烧，<c val="ff8040">每秒造成1点伤害</c>，持续<c val="ffff8a">3秒</c>。
+Button/Tooltip/SerpentBrazierLU=<c val="FFD966">阿沙尔火盆</c><n/>献给<c val="ff8040">蛇神阿沙尔</c>的神圣火焰调谐研究建筑，使附近法球可调谐为<c val="ff8040">火焰</c>，提供卢克索里亚的进攻升级。
+Button/Tooltip/SerpentBrazierLU2=提供单位和建筑升级，并为附近单位施加绿洲祝福。<n/><n/><n/><n/><c val="ffff8a">解锁:</c><n/><n/>- 由附近法球提供水系调谐<n/><n/>- 水元素 — 来源：神殿
+Button/Tooltip/SerpentCore=坚固的防御要塞。<n/>用于接收采集到的资源。<n/><n/><c val="ffff8a">可以对地。</c> 
+Button/Tooltip/SerpentCoreLU=<c val="FFD966">建筑</c><n/>卢克索里亚主要建筑，接收采集的资源、训练沙漠猴和侍僧，并研究<c val="80c0ff">野性感知</c>。
+Button/Tooltip/ShieldBearerLU=<c val="FFD966">单位</c><n/>坚韧的1阶近战步兵。奥术符印降低受到的伤害，架稳可牺牲机动性换取更强保护。<n/><n/><c val="#ColorAttackInfo">可以攻击地面单位。</c>
+Button/Tooltip/Shrinelu=<c val="FFD966">建筑</c><n/>特种单位生产建筑，通过附近的<c val="80c0ff">火焰及水系调谐法球</c>解锁生产名单。
+Button/Tooltip/SkirmisherLU=通用型步兵。<n/><n/><c val="#ColorAttackInfo">可以对地和对空。</c> 
+Button/Tooltip/SobekHealingWatersLU=为友方战斗单位恢复60点生命值，作用半径为3。
+Button/Tooltip/SobekMarshCrocodileLU=鳄鱼近战战士。
+Button/Tooltip/SobekNileCrocodileLU=鳄鱼近战战士。
+Button/Tooltip/SobekPetsuchosAscendantLU=圣河炮击单位。
+Button/Tooltip/SobekPetsuchosLU=圣河炮击单位。
+Button/Tooltip/SobekRiverOracleLU=远程支援施法单位。
+Button/Tooltip/SobekScaledSentinelLU=重甲长矛步兵。
+Button/Tooltip/SobekTempleGuardLU=重型前线守卫，每秒恢复1点生命值。
+Button/Tooltip/SolarBeamLU=<c val="80c0ff">被动。</c>光束反复命中会叠加燃烧效果，持续造成伤害。
+Button/Tooltip/SolarBenedictionLU=祝福一个友方战斗单位，使其护甲提高+2，攻击速度提高+25%，持续8秒。
+Button/Tooltip/SolarHierophantLU=远程支援施法单位。
+Button/Tooltip/SolarPrismLU=<c val="FFD966">单位</c><n/>飞行支援攻击单位，光束施加燃烧效果并缩短敌人的攻击射程。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Button/Tooltip/SorcererLU=<c val="FFD966">单位 - 灵能施法者 / 侦测单位</c><n/>使用落沙与沙暴控制敌军阵形。冥想大幅加快能量恢复，并使其能够跨越悬崖。<n/><n/><c val="80c0ff">侦测单位。</c> <c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Button/Tooltip/SunOrb=飞行施法单位，可以使用启示、静滞结界和脉冲光束。
+Button/Tooltip/SunforgedStoneGuardLU=护甲提高+4，持续5秒。防御期间移动速度降低25%。
+Button/Tooltip/SunforgedUshabtiLU=重型前线守卫。
+Button/Tooltip/SunsBlessingLU=受影响单位每秒恢复2,5点生命值。
+Button/Tooltip/SunstoneBastion=攻击型步战机甲。可以使用屏障吸收伤害。<n/><n/><c val="ffff8a">可以对地。</c> 
+Button/Tooltip/SwitchPreyLU=<c val="80c0ff">技能</c><n/>使沙丘巨口在地面模式与对空模式间切换。<n/><n/><c val="ffff8a">模式切换冷却时间：0.5秒。</c>
+Button/Tooltip/TempleGuardChainLightningLU=<c val="80c0ff">被动。</c>雷霆法杖命中主要目标后，最多额外弹跳3次，弹跳伤害降低。
+Button/Tooltip/TempleGuardLU=<c val="FFD966">单位</c><n/>精锐远程神殿守卫，雷霆法杖的攻击在附近敌人间弹跳。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Button/Tooltip/TombshellLU=<c val="FFD966">单位</c><n/>耐久的近战战兽。尖刺甲壳反伤近战攻击者，动力滚动使墓甲兽成为移动干扰武器。<n/><n/><c val="#ColorAttackInfo">可以攻击地面单位。</c>
+Button/Tooltip/TombshellPowerballLU=<c val="80c0ff">技能</c><n/>加速<c val="ffff8a"><d ref="Behavior,TombshellPowerballLU,Duration[0]"/>秒</c>。撞上敌方地面单位时造成<c val="ff8040"><d ref="Effect,TombshellPowerballDamageLU,Amount[0]"/>点伤害</c>，使其短暂昏迷、被击退并减速。<n/><n/><c val="ffff8a">冷却时间：<d ref="Abil,TombshellPowerballLU,Cost[0].Cooldown[0].TimeUse[0]"/>秒。</c>
+Button/Tooltip/TombshellSiegebreakerShellLU=<c val="80c0ff">研发升级</c><n/>升级墓甲兽。动力滚动对建筑造成<c val="ff8040"><d ref="Effect,TombshellPowerballStructureDamageLU,Amount[0]"/>点伤害</c>。
+Button/Tooltip/TombshellSpikedShellLU=<c val="80c0ff">被动。</c>近战攻击者攻击墓甲兽时受到<c val="ff8040">10点伤害</c>。
+Button/Tooltip/TowerLU=<c val="FFD966">建筑</c><n/>可调谐的固定防御兼侦测建筑，由相同属性的法球供能。<n/><n/>火焰强化伤害与燃烧，水系强化射程与减速。
+Button/Tooltip/UnnaturalPhysiqueLU=<c val="80c0ff">被动。</c><c val="80ff80">每秒恢复2点生命值</c>。
+Button/Tooltip/UnyieldingJudgmentLU=<c val="80c0ff">研发升级</c><n/>升级胡狼守卫。准备守卫斥责时受到的伤害<c val="80ff80">降低35%</c>，成功命中后再持续<c val="ffff8a"><d ref="Behavior,GuardianJackalAfterProtectionLU,Duration[0]"/>秒</c>。
+Button/Tooltip/WaterAttunementTowerlu=<c val="80c0ff">技能</c><n/>将高塔调谐为<c val="80c0ff">水系</c>。需要附近有水系调谐法球。改变调谐会清空储存的能量。
+Button/Tooltip/WaterAttunementTowerlu2LU2=将日耀要塞调谐为水系。攻击消耗10点能量，为范围内友军提供2.5点生命恢复，并使敌人减速10%，持续3秒。（叠加3x）
+Button/Tooltip/WaterAttunementTowerluLU2=将日耀要塞调谐为水系。攻击消耗10点能量，为范围内友军提供2.5点生命恢复，并使敌人减速10%，持续3秒。（叠加3x）
+Button/Tooltip/WaterElementalLU=<c val="FFD966">单位 - 重型灵能支援</c><n/>重型远程单位，攻击可击退敌人，并散发共享的<c val="80c0ff">绿洲祝福</c>。绿洲导管根据附近的水系调谐法球数量提高其射程和攻击速度。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
+Commander/Description/Luxoria=神王法老阿蒙通过战略、政务以及协调帝国的魔法教团统御卢克索里亚。他本人虽不施法，却能传达阿沙尔与索贝克的祝福，强化调谐网络，并让所有神殿进入大汇流。
+Commander/StoreName/Luxoria=神王法老阿蒙
+DocInfo/DescLong=TB_Lux_Data
+DocInfo/DescShort=卢克索里亚阵营数据与资源。
+DocInfo/Name=TB_Lux_Data
+Effect/Name/BlessingofFireABLU=火焰祝福 — AB
+Effect/Name/BlessingofFireStructureABLU=火焰祝福 — 建筑 — AB
+Effect/Name/BlessingofWaterABLU=水系祝福 — AB
+Effect/Name/BlessingofWaterStructureABLU=水系祝福 — 建筑 — AB
+Effect/Name/BlindedABLUq=致盲 — AB
+Effect/Name/BrazierPeriodicSet=火盆 — 周期 — 效果组
+Effect/Name/BurningABLU=燃烧 — AB
+Effect/Name/BurningDoTDamageLU=燃烧 — DoT — 伤害
+Effect/Name/CatapultAttuneFireSet=CatapultAttuneFireSet
+Effect/Name/CatapultAttuneWaterSet=CatapultAttuneWaterSet
+Effect/Name/CatapultFireMissileDamageLU=CatapultFireMissileDamage
+Effect/Name/CatapultFireMissileLMLU=CatapultFireMissile — LM
+Effect/Name/CatapultFireModeAb=投石车 — 火焰 — 模式 — Ab
+Effect/Name/CatapultRemoveFire=投石车 — 移除 — 火焰
+Effect/Name/CatapultWaterModeAb=投石车 — 水 — 模式 — Ab
+Effect/Name/CatapultremoveWater=投石车 — 移除 — 水
+Effect/Name/ChannelAttunement=引导调谐
+Effect/Name/ConstructionVisualsABLU=ConstructionVisuals — AB
+Effect/Name/EnergyLashDamageLU=EnergyLash — 伤害
+Effect/Name/EnergyLashLMLU=EnergyLash — LM
+Effect/Name/EnergyLashSetLU=EnergyLash — 效果组
+Effect/Name/ErodingSandsAB2=侵蚀之沙 — AB
+Effect/Name/FireAttunementNearGlobeAB=火焰调谐 — 附近 — 法球 — AB
+Effect/Name/FireAttunementSearchAllied=火焰调谐 — 搜索 — 友方
+Effect/Name/FireAttunementSearchSet=火焰调谐 — 搜索 — 效果组
+Effect/Name/FireAttunementSearchStructures=火焰调谐 — 搜索 — 建筑
+Effect/Name/FireBlastPhoenixDamage=火焰冲击 — 火凤凰 — 伤害
+Effect/Name/FireBlastPhoenixLM=火焰冲击 — 火凤凰 — LM
+Effect/Name/FireBlastPhoenixSet=火焰冲击 — 火凤凰 — 效果组
+Effect/Name/FlameLobberCPLU=火焰投射器 — CP
+Effect/Name/FlameLobberDamageLU=火焰投射器 — 伤害
+Effect/Name/FlameLobberImpactSearch=火焰投射器 — 命中 — 搜索
+Effect/Name/FlameLobberImpactSearch2=火焰投射器 — DoT — 搜索
+Effect/Name/FlameLobberLMLU=火焰投射器 — LM
+Effect/Name/GuardianBladeDamagelu=守卫之刃 — 伤害
+Effect/Name/IntimidatingAuraABLU=威慑光环 — AB
+Effect/Name/IntimidatingAuraSearchSaber=威慑光环 — 搜索
+Effect/Name/KineticFeedbackABLU=动能反馈 — AB
+Effect/Name/LUAdvancedConstructionAuto=AdvancedConstructionAuto
+Effect/Name/LUAdvancedConstructionAutoOrder=AdvancedConstructionAutoOrder
+Effect/Name/LUCancelOrderAdvancedConstructionAuto=CancelOrderAdvancedConstructionAuto
+Effect/Name/MysticWellAuraSet=秘法之井 — 光环 — 效果组
+Effect/Name/MysticWellPeriodicSet=秘法之井 — 周期 — 效果组
+Effect/Name/OasisBlessingABLU=绿洲祝福 — AB
+Effect/Name/OasisConduitSearchLU=绿洲导管 — 搜索
+Effect/Name/OasisConduitluAB=绿洲导管 — AB
+Effect/Name/PhotonCannonLM2=光子炮台 (发射弹体)
+Effect/Name/PhotonCannonU2=光子炮台 (伤害)
+Effect/Name/PreservingRiteHealLU=保全仪式 — 治疗
+Effect/Name/PreservingRitesABLU=保全仪式 — AB
+Effect/Name/Refuel2DrainEnergy=补充能量2 — 汲取能量
+Effect/Name/Refuel2GainEnergy=补充能量 2 — 获得能量
+Effect/Name/Refuel2Set=补充能量2 — 效果组
+Effect/Name/RekindledPowerLU=重燃力量
+Effect/Name/SaberDamageLU=弯刀 — 伤害
+Effect/Name/SaberSlashSearchLU=军刀斩击 — 搜索
+Effect/Name/ScorchingSandDamagelu=ScorchingSand — 伤害
+Effect/Name/ScorchingSandLaunchLU=ScorchingSand — LM
+Effect/Name/ScorchingSandsSet=灼热沙砾 — 效果组
+Effect/Name/ScorchingSandsSet2=灼热沙砾 — 效果组
+Effect/Name/ScornedABLU=受蔑视 — AB
+Effect/Name/SearingSandsAB=灼热沙砾 — AB
+Effect/Name/SerpentBrazierAuraSet=蛇 — 火盆 — 光环 — 效果组
+Effect/Name/SerpentCoreDamage=蛇之核心 — 伤害
+Effect/Name/ShieldwallABLU=盾墙 — AB
+Effect/Name/ShieldwallSearch=盾墙 — 搜索
+Effect/Name/SolarLensSetLU=太阳透镜 — 效果组
+Effect/Name/SolarLensSwarm=太阳透镜 — 虫群
+Effect/Name/SolarLensSwarmDamage=太阳透镜 — 虫群 — 伤害
+Effect/Name/Spines2=脊刺
+Effect/Name/SunsBlessingABLU=太阳祝福 — AB
+Effect/Name/SunstoneBastionDamage=太阳石堡垒 — 伤害
+Effect/Name/SwordDamageLU=剑 — 伤害
+Effect/Name/WaterAttunementNearGlobeAB=水系调谐 — 附近 — 法球 — AB
+Effect/Name/WaterAttunementSearchAllied=水系调谐 — 搜索 — 友方
+Effect/Name/WaterAttunementSearchSet=水系调谐 — 搜索 — 效果组
+Effect/Name/WaterAttunementSearchlu=水系调谐 — 搜索
+Effect/Name/WaterCannonABlu=水炮 — AB
+Effect/Name/WaterCannonDamagelu=水炮 — 伤害
+Effect/Name/WaterCannonLMlu=水炮 — LM
+Effect/Name/WaterCannonSetlu=水炮 — 效果组
+Effect/Name/WaterLobberCPLU2=水流投射器 — CP
+Effect/Name/WaterLobberDamageLU2=水流投射器 — 伤害
+Effect/Name/WaterLobberDoTDamage2=水流投射器 — DoT — 伤害
+Effect/Name/WaterLobberEnemySearch=水流投射器 — 敌方 — 搜索
+Effect/Name/WaterLobberFriendlyAB=水流投射器 — 友方 — AB
+Effect/Name/WaterLobberFriendlySearch=水流投射器 — 友方 — 搜索
+Effect/Name/WaterLobberImpactSearch3=水流投射器 — 命中 — 搜索
+Effect/Name/WaterLobberLMLU2=水流投射器 — LM
+Effect/Name/WaterLobberSet=水流投射器 — 效果组
+Effect/Name/WaterLoberABLU2=水流投射器 — AB
+Error/CannotAdvancedConstruction=目标必须是仍在建造的建筑。
+Error/EnergyNotFullCaster=目标的能量不能已满。
+Error/LUAttunementMustMatch=法球与投石车的调谐属性必须一致。
+Error/LUCannotDusk=使用黄昏前，黎明必须准备就绪。
+Error/LUCasterEnergyNotFull=投石车的能量不能已满。
+Error/LUCatapultCannotRefuel=需要附近有属性一致且仍有能量的法球。
+Error/LUChannelCannotTarget=目标必须与法球的调谐属性相同，且能量尚未满。
+Error/LUChannelInvalidTarget=必须以可调谐的友方建筑为目标。
+Error/LUDawnMustBeReady=黎明必须准备就绪。
+Error/LUDawnRecharging=黎明仍在充能。
+Error/LUFeralSensesRequired=必须研究野性感知。
+Error/LUGlobeCannotAttuneFire=需要附近有阿沙尔火盆，且不能已调谐为火焰。
+Error/LUGlobeCannotAttuneWater=需要附近有秘法之井，且不能已调谐为水系。
+Error/LUGlobeMustBeUnattuned=必须处于未调谐状态。
+Error/LUGlobeNeedsBrazier=需要附近有阿沙尔火盆。
+Error/LUGlobeNeedsWell=需要附近有秘法之井。
+Error/LUGlobeNotAlreadyFire=不能已调谐为火焰。
+Error/LUGlobeNotAlreadyWater=不能已调谐为水系。
+Error/LUImmortalRitesAlreadyActive=目标已受到不朽仪式影响。
+Error/LUImmortalizationRequired=必须研究不朽仪式。
+Error/LUKindlePowerRequired=必须研究点燃力量。
+Error/LUMustTargetAir=必须以空中单位为目标。
+Error/LUNeedFireAndWaterGlobe=需要附近有火焰调谐法球和水系调谐法球。
+Error/LUNeedGiantAttunement=需要附近至少有2个火焰调谐法球和1个水系调谐法球。
+Error/LUNeedOneFireGlobe=需要附近至少有1个火焰调谐法球。
+Error/LUNeedOneWaterGlobe=需要附近至少有1个水系调谐法球。
+Error/LUNeedTwoFireGlobes=需要附近至少有2个火焰调谐法球。
+Error/LUNeedTwoWaterGlobes=需要附近至少有2个水系调谐法球。
+Error/LUNeedsFireGlobe=需要附近有火焰调谐法球。
+Error/LUNeedsWaterGlobe=需要附近有水系调谐法球。
+Error/LUNotWhileConstructing=建造建筑时无法使用。
+Error/LUNumbingWatersRequired=必须研究麻痹之水。
+Error/LUOasisConduitRequired=必须研究绿洲导管。
+Error/LUPreservingRitesAlreadyActive=目标已受到保全仪式影响。
+Error/LUStickySnareAlreadyAffected=目标已受到黏性诱捕影响。
+Error/LUStickySnareAlreadyTargeted=目标已被另一黏性诱捕锁定。
+Error/LUStickySnareNotResearched=必须研究黏性诱捕。
+Error/LUStickySnareUnavailableTarget=必须以尚未被诱捕、且未被其他黏性诱捕锁定的空中单位为目标。
+Error/LUTargetEnergyNotFull=目标的能量不能已满。
+Error/LUTargetNeedsEnergy=目标必须有可转移的能量。
+FireAttuneCatap=调谐投石车以开火。攻击消耗10点能量，造成溅射伤害并点燃地面。被击中的敌人持续受到伤害。
+FireAttuneLU=在火盆附近将此法球调谐为火焰，清空所有储存的能量。火焰法球提高附近的生产速度。
+MapInfo/Player00/Name=中立 
+MapInfo/Player01/Name=玩家 1
+MapInfo/Player02/Name=敌对
+Race/Name/Luxoria=卢克索里亚
+Refuel=补充能量
+RequirementNode/Tooltip/AndEqCountBehaviorGlobeFireModeLUCompleteOnlyAtUnit0NECountBehaviorGlobeNearBrazierLUCompleteOnlyAtUnit0=需要附近有阿沙尔火盆，且不能已调谐为火焰。
+RequirementNode/Tooltip/AndEqCountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit0NECountBehaviorGlobeNearMysticWellLUCompleteOnlyAtUnit0=需要附近有秘法之井，且不能已调谐为水系。
+RequirementNode/Tooltip/AndGTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit571313101=需要附近至少有1个火焰调谐法球和1个水系调谐法球。
+RequirementNode/Tooltip/CountBehaviorCatapultFireModeLUCompleteOnlyAtUnit4018244935=火焰调谐
+RequirementNode/Tooltip/CountBehaviorCatapultWaterModeLUCompleteOnlyAtUnit3934369220=水系调谐
+RequirementNode/Tooltip/CountBehaviorGlobeFireModeLUCompleteOnlyAtUnit=火焰调谐
+RequirementNode/Tooltip/CountBehaviorGlobeNearBrazierLUCompleteOnlyAtUnit=阿沙尔火盆 — 附近
+RequirementNode/Tooltip/CountBehaviorGlobeNearMysticWellLUCompleteOnlyAtUnit=秘法之井 — 附近
+RequirementNode/Tooltip/CountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit=水系调谐
+RequirementNode/Tooltip/CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit=火焰调谐法球 — 附近
+RequirementNode/Tooltip/CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit3562922581=火焰调谐法球 — 附近
+RequirementNode/Tooltip/CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit57131310=火焰调谐法球 — 附近
+RequirementNode/Tooltip/CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit=水系调谐法球 — 附近
+RequirementNode/Tooltip/CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit2641563691=水系调谐法球 — 附近
+RequirementNode/Tooltip/CountBehaviorPhoenixDawnReadyLUCompleteOnlyAtUnit=黎明就绪
+RequirementNode/Tooltip/CountUnitGlobeLUCompleteOnly3722528385TechTreeCheat=需要一个已完成的法球。
+RequirementNode/Tooltip/CountUnitKeepLUCompleteOnly3345704420TechTreeCheat=需要一座已完成的日耀要塞。
+RequirementNode/Tooltip/CountUnitMysticWellLUCompleteOnly1872115059=需要一座已完成的秘法之井。
+RequirementNode/Tooltip/CountUnitSerpentBrazierLUCompleteOnly=需要一座已完成的阿沙尔火盆。
+RequirementNode/Tooltip/CountUnitTempleLUCompleteOnly1181813127TechTreeCheat=需要一座已完成的神祠。
+RequirementNode/Tooltip/CountUpgradeAerialRefractionLUCompleteOnly=需要空中折射。
+RequirementNode/Tooltip/CountUpgradeAerialRefractionLUQueuedOrBetter=空中折射已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeClosedCircuitLUCompleteOnly=需要闭合回路。
+RequirementNode/Tooltip/CountUpgradeClosedCircuitLUQueuedOrBetter=闭合回路已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeDebilitatingSandstormsLUCompleteOnly=需要沙暴。
+RequirementNode/Tooltip/CountUpgradeDebilitatingSandstormsLUQueuedOrBetter=沙暴已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeDuneMawGroundingQueuedOrBetterLU=沙丘巨口迫降升级已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeDuneMawStickySnareCompleteOnlyLU=需要沙丘巨口黏性诱捕升级。
+RequirementNode/Tooltip/CountUpgradeDuneMawStickySnareQueuedOrBetterLU=沙丘巨口黏性诱捕升级已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeFeralSensesLUCompleteOnly=需要野性感知。
+RequirementNode/Tooltip/CountUpgradeGuardianJackalRelentlessPursuitUpgradeLUCompleteOnly=需要胡狼守卫无情追击升级。
+RequirementNode/Tooltip/CountUpgradeGuardianJackalRelentlessPursuitUpgradeLUQueuedOrBetter=胡狼守卫无情追击升级已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUCompleteOnly=需要胡狼守卫不屈审判升级。
+RequirementNode/Tooltip/CountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUQueuedOrBetter=胡狼守卫不屈审判升级已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeImmortalizationRitesLUCompleteOnly=需要不朽仪式。
+RequirementNode/Tooltip/CountUpgradeImmortalizationRitesLUQueuedOrBetter=不朽仪式已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeKindlePowerLUCompleteOnly=需要点燃力量。
+RequirementNode/Tooltip/CountUpgradeKindlePowerLUQueuedOrBetter=点燃力量已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeKineticFeedbackLUCompleteOnly=需要动能反馈。
+RequirementNode/Tooltip/CountUpgradeKineticFeedbackLUQueuedOrBetter=动能反馈已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU=仅限卢克索里亚合作任务指挥官使用。
+RequirementNode/Tooltip/CountUpgradeLuxoriaMagicalArmorLevel1CompleteOnly=需要魔法护甲等级1。
+RequirementNode/Tooltip/CountUpgradeLuxoriaMagicalArmorLevel1QueuedOrBetter=魔法护甲等级1已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaMagicalArmorLevel2CompleteOnly=需要魔法护甲等级2。
+RequirementNode/Tooltip/CountUpgradeLuxoriaMagicalArmorLevel2QueuedOrBetter=魔法护甲等级2已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaMagicalArmorLevel3QueuedOrBetter=魔法护甲等级3已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaMagicalWeaponsLevel1CompleteOnly=需要魔法武器等级1。
+RequirementNode/Tooltip/CountUpgradeLuxoriaMagicalWeaponsLevel1QueuedOrBetter=魔法武器等级1已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaMagicalWeaponsLevel2CompleteOnly=需要魔法武器等级2。
+RequirementNode/Tooltip/CountUpgradeLuxoriaMagicalWeaponsLevel2QueuedOrBetter=魔法武器等级2已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaMagicalWeaponsLevel3QueuedOrBetter=魔法武器等级3已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaPhysicalArmorLevel1CompleteOnly=需要物理护甲等级1。
+RequirementNode/Tooltip/CountUpgradeLuxoriaPhysicalArmorLevel1QueuedOrBetter=物理护甲等级1已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaPhysicalArmorLevel2CompleteOnly=需要物理护甲等级2。
+RequirementNode/Tooltip/CountUpgradeLuxoriaPhysicalArmorLevel2QueuedOrBetter=物理护甲等级2已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaPhysicalArmorLevel3QueuedOrBetter=物理护甲等级3已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaPhysicalWeaponsLevel1CompleteOnly=需要物理武器等级1。
+RequirementNode/Tooltip/CountUpgradeLuxoriaPhysicalWeaponsLevel1QueuedOrBetter=物理武器等级1已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaPhysicalWeaponsLevel2CompleteOnly=需要物理武器等级2。
+RequirementNode/Tooltip/CountUpgradeLuxoriaPhysicalWeaponsLevel2QueuedOrBetter=物理武器等级2已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeLuxoriaPhysicalWeaponsLevel3QueuedOrBetter=物理武器等级3已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeMovementUnlockCompleteOnlyLU=需要移动冥想。
+RequirementNode/Tooltip/CountUpgradeMovementUnlockQueuedOrBetterLU=移动冥想已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeNumbingWatersLUCompleteOnly=需要麻痹之水。
+RequirementNode/Tooltip/CountUpgradeNumbingWatersLUQueuedOrBetter=麻痹之水已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeOasisConduitLUCompleteOnly=需要绿洲导管。
+RequirementNode/Tooltip/CountUpgradeOasisConduitLUQueuedOrBetter=绿洲导管已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradePreservingRitesLUCompleteOnly=需要保全仪式。
+RequirementNode/Tooltip/CountUpgradePreservingRitesLUQueuedOrBetter=保全仪式已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradePressurizedCannonLUCompleteOnly=需要加压火炮。
+RequirementNode/Tooltip/CountUpgradePressurizedCannonLUQueuedOrBetter=加压火炮已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeSearingEdgeluCompleteOnly=需要灼热锋刃。
+RequirementNode/Tooltip/CountUpgradeSearingEdgeluQueuedOrBetter=灼热锋刃已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeSearingSandsCompleteOnly=需要灼热沙砾。
+RequirementNode/Tooltip/CountUpgradeSearingSandsQueuedOrBetter=灼热沙砾已研究或已加入队列。
+RequirementNode/Tooltip/CountUpgradeTombshellSiegebreakerShellCompleteOnlyLU=需要破城球。
+RequirementNode/Tooltip/EqCountBehaviorGlobeFireModeLUCompleteOnlyAtUnit0=不能已调谐为火焰。
+RequirementNode/Tooltip/EqCountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit0=不能已调谐为水系。
+RequirementNode/Tooltip/GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit35629225812=需要附近至少有2个火焰调谐法球。
+RequirementNode/Tooltip/GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit571313101=需要附近至少有1个火焰调谐法球。
+RequirementNode/Tooltip/GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911=需要附近至少有1个水系调谐法球。
+RequirementNode/Tooltip/GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636912=需要附近至少有2个水系调谐法球。
+RequirementNode/Tooltip/GTECountUpgradeImmortalizationRitesLUCompleteOnly1=需要不朽仪式。
+RequirementNode/Tooltip/LuxoriaDuneSovereignPrestigeRecruitOr=需要附近有2个火焰调谐法球；使用太阳霸主时需要1个。
+RequirementNode/Tooltip/LuxoriaWaterElementalPrestigeRecruitOr=需要附近有2个水系调谐法球；使用绿洲大祭司时需要1个。
+RequirementNode/Tooltip/NECountBehaviorCatapultFireModeLUCompleteOnlyAtUnit40182449350=必须调谐为火焰。
+RequirementNode/Tooltip/NECountBehaviorCatapultWaterModeLUCompleteOnlyAtUnit39343692200=必须调谐为水系。
+RequirementNode/Tooltip/NECountBehaviorGlobeNearBrazierLUCompleteOnlyAtUnit0=需要附近有阿沙尔火盆。
+RequirementNode/Tooltip/NECountBehaviorGlobeNearMysticWellLUCompleteOnlyAtUnit0=需要附近有秘法之井。
+RequirementNode/Tooltip/NECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit0=需要附近有火焰调谐法球。
+RequirementNode/Tooltip/NECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit0=需要附近有水系调谐法球。
+RequirementNode/Tooltip/NECountBehaviorPhoenixDawnReadyLUCompleteOnlyAtUnit0=黎明必须准备就绪。
+RequirementNode/Tooltip/NotCountUpgradeAerialRefractionLUQueuedOrBetter=空中折射不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeClosedCircuitLUQueuedOrBetter=闭合回路不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeDebilitatingSandstormsLUQueuedOrBetter=沙暴不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeDuneMawGroundingQueuedOrBetterLU=沙丘巨口迫降升级不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeDuneMawStickySnareQueuedOrBetterLU=沙丘巨口黏性诱捕升级不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeGuardianJackalRelentlessPursuitUpgradeLUQueuedOrBetter=胡狼守卫无情追击升级不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUQueuedOrBetter=胡狼守卫不屈审判升级不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeImmortalizationRitesLUQueuedOrBetter=不朽仪式不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeKindlePowerLUQueuedOrBetter=点燃力量不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeKineticFeedbackLUQueuedOrBetter=动能反馈不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaMagicalArmorLevel1QueuedOrBetter=魔法护甲等级1不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaMagicalArmorLevel2QueuedOrBetter=魔法护甲等级2不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaMagicalArmorLevel3QueuedOrBetter=魔法护甲等级3不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaMagicalWeaponsLevel1QueuedOrBetter=魔法武器等级1不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaMagicalWeaponsLevel2QueuedOrBetter=魔法武器等级2不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaMagicalWeaponsLevel3QueuedOrBetter=魔法武器等级3不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaPhysicalArmorLevel1QueuedOrBetter=物理护甲等级1不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaPhysicalArmorLevel2QueuedOrBetter=物理护甲等级2不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaPhysicalArmorLevel3QueuedOrBetter=物理护甲等级3不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaPhysicalWeaponsLevel1QueuedOrBetter=物理武器等级1不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaPhysicalWeaponsLevel2QueuedOrBetter=物理武器等级2不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeLuxoriaPhysicalWeaponsLevel3QueuedOrBetter=物理武器等级3不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeMovementUnlockQueuedOrBetterLU=移动冥想不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeNumbingWatersLUQueuedOrBetter=麻痹之水不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeOasisConduitLUQueuedOrBetter=绿洲导管不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradePreservingRitesLUQueuedOrBetter=保全仪式不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradePressurizedCannonLUQueuedOrBetter=加压火炮不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeSearingEdgeluQueuedOrBetter=灼热锋刃不能已研究或已加入队列。
+RequirementNode/Tooltip/NotCountUpgradeSearingSandsQueuedOrBetter=灼热沙砾不能已研究或已加入队列。
+RequirementNode/Tooltip/OrCountUnitSerpentBrazierLUCompleteOnlyCountUnitMysticWellLUCompleteOnly1872115059=需要一座已完成的阿沙尔火盆或秘法之井。
+RequirementNode/Tooltip/OrNECountBehaviorCatapultFireModeLUCompleteOnlyAtUnit40182449350NECountBehaviorCatapultWaterModeLUCompleteOnlyAtUnit39343692200=必须调谐为火焰或水系。
+RequirementNode/Tooltip/ShowKindlePowerCoopLU=仅限卢克索里亚合作任务指挥官使用；点燃力量不能已研究或已加入队列。
+RequirementNode/Tooltip/ShowMovementUnlockUpgradeLU=仅限卢克索里亚合作任务指挥官使用；移动冥想不能已研究或已加入队列。
+Unit/Description/SobekMarshCrocodileLU=鳄鱼近战斗士
+Unit/Description/SobekNileCrocodileLU=鳄鱼近战斗士
+Unit/Description/SobekPetsuchosAscendantLU=圣河炮击单位
+Unit/Description/SobekPetsuchosLU=圣河炮击单位
+Unit/Description/SobekRiverOracleLU=远程支援施法单位
+Unit/Description/SobekRiverSanctumLU=索贝克生产原型
+Unit/Description/SobekScaledSentinelLU=鳄鱼近战斗士
+Unit/Description/SobekTempleGuardLU=重型前线步兵
+Unit/Description/SolarHierophantLU=远程支援施法单位
+Unit/Description/SunforgedUshabtiLU=重型前线步兵
+Unit/LifeArmorName/TerranBuildingPlating=卢克索里亚建筑护甲
+Unit/LifeArmorName/TerranInfantryArmor=卢克索里亚步兵护甲
+Unit/LifeArmorName/ZergAirArmor=卢克索里亚元素护甲
+Unit/LifeArmorName/ZergGroundArmor=卢克索里亚步兵护甲
+Unit/Name/AcolyteArmyExcludedLU=侍僧
+Unit/Name/AcolyteLU=侍僧
+Unit/Name/Arachnatidlu=蛛形兽
+Unit/Name/ArcaneHorror=奥术恐兽
+Unit/Name/CatacombsLU=地下陵墓
+Unit/Name/CatapultLU=投石车
+Unit/Name/DesertMonkey=沙漠猴
+Unit/Name/DuneMawLU=沙丘巨口
+Unit/Name/DuneSovereignLU=沙丘君王
+Unit/Name/Egg=凤凰蛋
+Unit/Name/EnergyLashMissileUnitLU=能量鞭弹体单位
+Unit/Name/FireBlastPhoenixUnit=火凤凰火焰冲击单位
+Unit/Name/FlameLobberMissileUnitLU=火焰投射器弹体单位
+Unit/Name/GlobeFireLU=法球
+Unit/Name/GlobeLU=法球
+Unit/Name/HitTestSphereLU=隐形目标假体
+Unit/Name/JackalGuardianLU=胡狼守卫
+Unit/Name/KeepLU=日耀要塞
+Unit/Name/MysticWellLU=秘法之井
+Unit/Name/PhoenixLU=火凤凰
+Unit/Name/PointDefenseDrone=沙漠猴
+Unit/Name/PyramidLU=金字塔
+Unit/Name/Revenantda=亡魂
+Unit/Name/SaberLU=弯刀
+Unit/Name/SandSharkLU=沙鲨
+Unit/Name/SandSharklu=沙鲨
+Unit/Name/SandstoneGiantLU=砂岩巨人
+Unit/Name/ScorchingSandMissileUnit=灼热沙砾弹体单位
+Unit/Name/SerpentBrazierLU=阿沙尔火盆
+Unit/Name/SerpentCore=蛇之核心
+Unit/Name/ShieldBearerLU=持盾卫士
+Unit/Name/SkirmisherLU=沙矛兵
+Unit/Name/SobekMarshCrocodileLU=沼泽鳄
+Unit/Name/SobekNileCrocodileLU=尼罗鳄
+Unit/Name/SobekPetsuchosAscendantLU=升格圣鳄
+Unit/Name/SobekPetsuchosLU=圣鳄
+Unit/Name/SobekRiverOracleLU=河流先知
+Unit/Name/SobekRiverSanctumLU=河流圣所
+Unit/Name/SobekScaledSentinelLU=鳞甲哨卫
+Unit/Name/SobekTempleGuardLU=鳄神殿守卫
+Unit/Name/SolarHierophantLU=太阳大祭司
+Unit/Name/SolarPrismLU=太阳棱镜
+Unit/Name/SorcererLU=术士
+Unit/Name/SunOrb=太阳法球
+Unit/Name/SunforgedUshabtiLU=日铸乌沙布提
+Unit/Name/SunstoneBastion=太阳石堡垒
+Unit/Name/TempleGuardLU=神殿卫士
+Unit/Name/TempleLU=神祠
+Unit/Name/TombshellLU=墓甲兽
+Unit/Name/TowerLU=高塔
+Unit/Name/Towermissilelu=高塔弹体
+Unit/Name/WaterCannonMissileUnitlu=水炮弹体单位
+Unit/Name/WaterElementalLU=水元素
+Unit/Name/WaterLobberMissileUnitLU2=水流投射器弹体单位
+Upgrade/Name/AerialRefractionLU=空中折射
+Upgrade/Name/ButchersArcLU=屠夫横扫
+Upgrade/Name/DebilitatingSandstormsLU=沙暴
+Upgrade/Name/FeralSensesLU=野性感知
+Upgrade/Name/FocusedLensLU=聚焦透镜
+Upgrade/Name/KindlePowerLU=点燃力量
+Upgrade/Name/KineticFeedbackLU=动能反馈
+Upgrade/Name/LuxoriaCommanderAscendantHostLU=升华大军
+Upgrade/Name/LuxoriaCommanderEconomyLU=双重统筹
+Upgrade/Name/LuxoriaCommanderLevel02LU=太阳与绿洲敕令
+Upgrade/Name/LuxoriaCommanderLevel03LU=深层导管
+Upgrade/Name/LuxoriaCommanderLevel04LU=灼烧教义
+Upgrade/Name/LuxoriaCommanderLevel05LU=深邃绿洲
+Upgrade/Name/LuxoriaCommanderLevel06LU=沙丘风暴
+Upgrade/Name/LuxoriaCommanderLevel07LU=崇高祝福
+Upgrade/Name/LuxoriaCommanderLevel08LU=调谐集结
+Upgrade/Name/LuxoriaCommanderLevel09LU=沙漠工业
+Upgrade/Name/LuxoriaCommanderLevel10LU=大汇流
+Upgrade/Name/LuxoriaCommanderLevel11LU=仪式超载
+Upgrade/Name/LuxoriaCommanderLevel12LU=保全大师
+Upgrade/Name/LuxoriaCommanderLevel13LU=堡垒教义
+Upgrade/Name/LuxoriaCommanderLevel14LU=远伸导管
+Upgrade/Name/LuxoriaCommanderLevel15LU=完美集结
+Upgrade/Name/LuxoriaCommanderStartingSupplyLU=合作任务动员
+Upgrade/Name/LuxoriaMagicalArmorLevel1=魔法护甲 — 等级 1
+Upgrade/Name/LuxoriaMagicalArmorLevel2=魔法护甲 — 等级 2
+Upgrade/Name/LuxoriaMagicalArmorLevel3=魔法护甲 — 等级 3
+Upgrade/Name/LuxoriaMagicalWeaponsLevel1=魔法武器 — 等级 1
+Upgrade/Name/LuxoriaMagicalWeaponsLevel2=魔法武器 — 等级 2
+Upgrade/Name/LuxoriaMagicalWeaponsLevel3=魔法武器 — 等级 3
+Upgrade/Name/LuxoriaPhysicalArmorLevel1=物理护甲 — 等级 1
+Upgrade/Name/LuxoriaPhysicalArmorLevel2=物理护甲 — 等级 2
+Upgrade/Name/LuxoriaPhysicalArmorLevel3=物理护甲 — 等级 3
+Upgrade/Name/LuxoriaPhysicalWeaponsLevel1=物理武器 — 等级 1
+Upgrade/Name/LuxoriaPhysicalWeaponsLevel2=物理武器 — 等级 2
+Upgrade/Name/LuxoriaPhysicalWeaponsLevel3=物理武器 — 等级 3
+Upgrade/Name/LuxoriaPrestigeGrandConfluenceLU=P3：活体网络
+Upgrade/Name/LuxoriaPrestigeOasisCovenantLU=P2：仪式议会
+Upgrade/Name/LuxoriaPrestigeOasisHierophantLU=P4：绿洲大祭司
+Upgrade/Name/LuxoriaPrestigeSolarAscendancyLU=P1：太阳霸主
+Upgrade/Name/MovementUnlockUpgradeLU=移动冥想
+Upgrade/Name/NumbingWatersLU=麻痹之水
+Upgrade/Name/OasisConduitLU=绿洲导管
+Upgrade/Name/PreservingRitesLU=保全仪式
+Upgrade/Name/PressurizedCannonLU=加压火炮
+Upgrade/Name/SearingEdgelu=灼热锋刃
+Upgrade/Name/SearingSands=灼热沙砾
+Upgrade/Name/StabilizedCoreLU=稳定核心
+Upgrade/Name/TombshellSiegebreakerShellLU=破城球
+Upgrade/Name/UnstoppableMassLU=不可阻挡的巨体
+Upgrade/Tooltip/LuxoriaCommanderAscendantHostLU=所有卢克索里亚战斗单位的最大生命值提高10%。
+Upgrade/Tooltip/LuxoriaCommanderEconomyLU=沙漠猴采集晶体矿和高能瓦斯的速度提高25%。蛇之核心可同时训练两个单位。
+Upgrade/Tooltip/LuxoriaCommanderLevel02LU=解锁太阳敕令和绿洲显现。
+Upgrade/Tooltip/LuxoriaCommanderLevel03LU=法球、高塔与日耀要塞的最大能量翻倍，大幅改善网络充能及能量传输，降低高塔的射击能量消耗，并在储能较高时解锁升华高塔射击与日耀要塞饱和轰击。
+Upgrade/Tooltip/LuxoriaCommanderLevel04LU=卢克索里亚的所有燃烧伤害提高50%。
+Upgrade/Tooltip/LuxoriaCommanderLevel05LU=绿洲与秘法之水的恢复量提高至每秒4点生命值。
+Upgrade/Tooltip/LuxoriaCommanderLevel06LU=解锁沙丘风暴。
+Upgrade/Tooltip/LuxoriaCommanderLevel07LU=太阳祝福使攻击速度与移动速度提高+25%。绿洲祝福除治疗效果外，还使护甲提高+1。
+Upgrade/Tooltip/LuxoriaCommanderLevel08LU=调谐后的日耀要塞根据附近相同属性的法球，为新训练单位赋予印记。
+Upgrade/Tooltip/LuxoriaCommanderLevel09LU=侍僧建造所有建筑的速度提高50%。法球的晶体矿费用减少25。
+Upgrade/Tooltip/LuxoriaCommanderLevel10LU=解锁大汇流。
+Upgrade/Tooltip/LuxoriaCommanderLevel11LU=大汇流强化术士与侍僧。
+Upgrade/Tooltip/LuxoriaCommanderLevel12LU=立即解锁保全仪式，将其冷却时间缩短至20秒，保护持续时间延长至4秒。不朽仪式仍会正常升级此技能。
+Upgrade/Tooltip/LuxoriaCommanderLevel13LU=高塔与日耀要塞的武器射程提高+2，攻击速度提高25%。
+Upgrade/Tooltip/LuxoriaCommanderLevel14LU=扩展卢克索里亚的调谐网络与权能影响范围。
+Upgrade/Tooltip/LuxoriaCommanderLevel15LU=卢克索里亚的所有招募建筑都会根据附近的火焰与水系法球，为单位同时赋予两种印记。
+Upgrade/Tooltip/LuxoriaCommanderStartingSupplyLU=提供足够容纳卢克索里亚合作任务初始工人数量的初始人口上限。
+Upgrade/Tooltip/LuxoriaPrestigeGrandConfluenceLU=<c val="FFD966">活体网络</c><n/><n/>卢克索里亚放弃短暂投射，将每个法球化为永久的领地导体。<n/><n/><c val="80FF80">优势:</c><n/>- 法球可在<c val="80ff80">任何地点</c>调谐为火焰或水系，无需附近的火盆或秘法之井。<n/>- 火法球永久投射太阳祝福，水法球永久投射绿洲祝福。<n/>- 生产印记最多计入<c val="80ff80">8个火</c>法球和<c val="80c0ff">8个水</c>法球。<n/><n/><c val="FF8080">劣势:</c><n/>- 无法使用太阳敕令和绿洲显现。
+Upgrade/Tooltip/LuxoriaPrestigeOasisCovenantLU=<c val="FFD966">仪式议会</c><n/><n/>卢克索里亚将战斗托付给祭司团。侍僧与术士成为军队的主要增幅力量，代价是失去永久集结强化。<n/><n/><c val="80FF80">优势:</c><n/>- 侍僧训练速度<c val="80ff80">提高50%</c>。<n/>- 蔑视最多叠加<c val="80ff80">5层</c>，使符合条件的直接攻击每次最多额外造成<c val="ff8040">+10点伤害</c>。<n/>- 术士获得<c val="80ff80">最大能量+100</c>，地面及冥想时能量恢复增强，落沙/沙暴的能量消耗<c val="80ff80">降低25%</c>。<n/>- 保全仪式影响<c val="80c0ff">半径3的区域</c>内的友军；研究不朽仪式会升级同一范围效果。<n/><n/><c val="FF8080">劣势:</c><n/>- 完全禁用调谐集结和完美集结。
+Upgrade/Tooltip/LuxoriaPrestigeOasisHierophantLU=<c val="FFD966">绿洲大祭司</c><n/><n/>卢克索里亚提升水之教派，使所有水系导体更高效，并让水元素成为持久作战军队的核心。<n/><n/><c val="80FF80">优势:</c><n/>- 绿洲显现的充能时间<c val="ffff8a">缩短30秒</c>。<n/>- 绿洲祝福额外获得<c val="80ff80">每秒生命恢复+2</c>和<c val="80ff80">护甲+1</c>。此改动作用于共享祝福，因此也适用于秘法之井、水元素、绿洲显现及水法球投射提供的祝福。<n/>- 每个水系调谐法球在计算绿洲印记等级时视为<c val="80c0ff">两个法球</c>，并为水元素提供双倍的绿洲导体加成。<n/>- 附近<c val="80c0ff">一个</c>水系调谐法球即可满足水元素正常需要两个法球的招募条件。<n/>- 水元素消耗的晶体矿和高能瓦斯<c val="80ff80">减少20%</c>，训练速度<c val="80ff80">提高25%</c>。<n/><n/><c val="FF8080">劣势:</c><n/>- 无法使用太阳敕令。
+Upgrade/Tooltip/LuxoriaPrestigeSolarAscendancyLU=<c val="FFD966">太阳霸主</c><n/><n/>卢克索里亚将网络奉献给太阳的无情权威，加速火焰调谐集结，并以更少导体将沙丘君王投入战场。<n/><n/><c val="80FF80">优势:</c><n/>- 太阳敕令的充能时间<c val="ffff8a">缩短30秒</c>，施加<c val="ff8040">双倍燃烧层数</c>。<n/>- 太阳祝福进一步增强。<n/>- 每个火焰调谐法球在计算太阳印记等级时视为<c val="80ff80">两个法球</c>。<n/>- 附近<c val="80ff80">一个</c>火焰调谐法球即可满足沙丘君王正常需要两个法球的招募条件。<n/><n/><c val="FF8080">劣势:</c><n/>- 无法使用绿洲显现。
+UserData/MasteryUpgrades/LuxoriaMastery1_Name=绵延祝福
+UserData/MasteryUpgrades/LuxoriaMastery1_ValueFormat=祝福持续时间+~A~秒
+UserData/MasteryUpgrades/LuxoriaMastery2_Name=调谐权能
+UserData/MasteryUpgrades/LuxoriaMastery2_ValueFormat=顶部面板冷却时间缩短~A~%
+UserData/MasteryUpgrades/LuxoriaMastery3_Name=导管储备
+UserData/MasteryUpgrades/LuxoriaMastery3_ValueFormat=法球/高塔能量+~A~；日耀要塞能量+~B~
+UserData/MasteryUpgrades/LuxoriaMastery4_Name=完美集结效能
+UserData/MasteryUpgrades/LuxoriaMastery4_ValueFormat=永久印记效果+~A~%
+UserData/MasteryUpgrades/LuxoriaMastery5_Name=侍僧效率
+UserData/MasteryUpgrades/LuxoriaMastery5_ValueFormat=侍僧建造速度+~A~%
+UserData/MasteryUpgrades/LuxoriaMastery6_Name=大汇流持续时间
+UserData/MasteryUpgrades/LuxoriaMastery6_ValueFormat=大汇流持续时间+~A~秒
+UserData/PlayerCommanders/Luxoria_Description=神王法老阿蒙，汇流之主。他是一位天赋卓绝的战略家与执政者，自身不具魔法，却通过全局性的火焰与水系敕令协调卢克索里亚的神殿，并能令所有法球暂时进入大汇流。
+UserData/PlayerCommanders/Luxoria_InfoDetails=调谐权能|可在战场任意位置施展太阳敕令与绿洲显现。
+UserData/PlayerCommanders/Luxoria_InfoDetails_001=大汇流|暂时使所有法球同时投射两种调谐属性，并为防御网络充能。
+UserData/PlayerCommanders/Luxoria_InfoDetails_002=网络作战|随进度强化法球、高塔、仪式与地下陵墓战兽，而非免费提供常规研究。
+UserData/PlayerCommanders/Luxoria_Name=神王法老阿蒙
+UserData/PlayerPrestige/CommanderPrestigeLuxoriaOasisHierophant_Description=<c val="FFD966">绿洲大祭司</c><n/><n/>卢克索里亚提升水之教派，使所有水系导体更高效，并让水元素成为持久作战军队的核心。<n/><n/><c val="80FF80">优势:</c><n/>- 绿洲显现的充能时间<c val="ffff8a">缩短30秒</c>。<n/>- 绿洲祝福额外获得<c val="80ff80">每秒生命恢复+2</c>和<c val="80ff80">护甲+1</c>。此改动作用于共享祝福，因此也适用于秘法之井、水元素、绿洲显现及水法球投射提供的祝福。<n/>- 每个水系调谐法球在计算绿洲印记等级时视为<c val="80c0ff">两个法球</c>，并为水元素提供双倍的绿洲导体加成。<n/>- 附近<c val="80c0ff">一个</c>水系调谐法球即可满足水元素正常需要两个法球的招募条件。<n/>- 水元素消耗的晶体矿和高能瓦斯<c val="80ff80">减少20%</c>，训练速度<c val="80ff80">提高25%</c>。<n/><n/><c val="FF8080">劣势:</c><n/>- 无法使用太阳敕令。
+UserData/PlayerPrestige/CommanderPrestigeLuxoriaOasisHierophant_Name=绿洲大祭司
+WaterAttuneCat=将投石车调谐为水系。攻击消耗10点能量，为区域内友方单位提供2.5点生命恢复，并使敌人减速10%，持续3秒。（叠加3次）
+WaterAttuneLU=在秘法之井附近将此法球调谐为水系，清空所有储存的能量。水系法球降低附近的招募费用。
+Weapon/Name/EnergyLashLU=能量鞭
+Weapon/Name/FireBlastPhoenixLU=火焰冲击
+Weapon/Name/FlameLobberLU=火焰投射器
+Weapon/Name/GuardianBladelu=守卫之刃
+Weapon/Name/KeepFireLobberLU=要塞火焰投射器
+Weapon/Name/KeepWaterLobberLU=要塞水流投射器
+Weapon/Name/MonkeyDummyWeapon=猴子占位武器
+Weapon/Name/PhotonCannon2=光子炮台 
+Weapon/Name/SaberLU=弯刀
+Weapon/Name/SandstoneGiantBoulderLU=投掷巨石
+Weapon/Name/SandstoneGiantFistsLU=巨人之拳
+Weapon/Name/ScorchingSandLU=灼热沙砾
+Weapon/Name/SerpentCoreWeapon=蛇之核心武器
+Weapon/Name/SobekMarshCrocodileWeaponLU=粉碎噬咬
+Weapon/Name/SobekNileCrocodileWeaponLU=粉碎噬咬
+Weapon/Name/SobekPetsuchosAscendantWeaponLU=神圣日光
+Weapon/Name/SobekPetsuchosWeaponLU=神圣日光
+Weapon/Name/SobekRiverOracleWeaponLU=河流法杖
+Weapon/Name/SobekScaledSentinelWeaponLU=青铜长矛
+Weapon/Name/SobekTempleGuardWeaponLU=新月战斧
+Weapon/Name/SolarHierophantWeaponLU=太阳法杖
+Weapon/Name/SolarLensAirLU=太阳透镜
+Weapon/Name/SolarLensLU=太阳透镜
+Weapon/Name/SunforgedUshabtiWeaponLU=日铸镰形剑
+Weapon/Name/SunstoneBastionWeapon=日石堡垒武器
+Weapon/Name/SwordShieldbearerLU=剑
+Weapon/Name/ThunderstaffLU=雷霆法杖
+Weapon/Name/Thunderstafflu=雷霆法杖
+Weapon/Name/TowerUnattunedBoltLU=未调谐飞矢
+Weapon/Name/WaterCannonLU=水炮
+Weapon/Name/WaterLobberLU=水流投射器
+Weapon/Name/ZapLU=电击
+catapultrefuel=投石车从调谐属性相同的法球吸取10点能量。
+ï»¿Abil/Name/BraceLU=架稳

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUnit id="RTSChangelingVarangian" parent="ChangelingMarine">
+        <Name value="Unit/Name/Varangian"/>
+    </CUnit>
+    <CActorUnit id="RTSChangelingVarangian" parent="GenericUnitMorph" unitName="RTSChangelingVarangian">
+        <Model value="Varangian"/>
+        <PortraitModel value="SynoidARESPortrait"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-ares.dds"/>
+        <DeathArray index="Normal" ModelLink="ChangelingDeath" SoundLink="Changling_Explode"/>
+    </CActorUnit>
+    <CEffectCreateUnit id="RTSChangelingVarangianCU" parent="RTSChangelingCreateDisguise">
+        <SpawnUnit value="RTSChangelingVarangian"/>
+    </CEffectCreateUnit>
+    <CValidatorUnitCompareField id="RTSChangelingTargetEsch">
+        <Field value="Race"/>
+        <Value value="Esch"/>
+    </CValidatorUnitCompareField>
+</Catalog>

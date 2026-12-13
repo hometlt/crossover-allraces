@@ -1,0 +1,430 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Catalog>
+  <CRequirement id="LearnLuxoriaPhysicalWeaponsLevel1">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaPhysicalWeaponsLevel1QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaPhysicalWeaponsLevel2">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaPhysicalWeaponsLevel1CompleteOnly"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaPhysicalWeaponsLevel2QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaPhysicalWeaponsLevel3">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaPhysicalWeaponsLevel2CompleteOnly"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaPhysicalWeaponsLevel3QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaMagicalWeaponsLevel1">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaMagicalWeaponsLevel1QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaMagicalWeaponsLevel2">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaMagicalWeaponsLevel1CompleteOnly"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaMagicalWeaponsLevel2QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaMagicalWeaponsLevel3">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaMagicalWeaponsLevel2CompleteOnly"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaMagicalWeaponsLevel3QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaPhysicalArmorLevel1">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaPhysicalArmorLevel1QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaPhysicalArmorLevel2">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaPhysicalArmorLevel1CompleteOnly"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaPhysicalArmorLevel2QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaPhysicalArmorLevel3">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaPhysicalArmorLevel2CompleteOnly"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaPhysicalArmorLevel3QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaMagicalArmorLevel1">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaMagicalArmorLevel1QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaMagicalArmorLevel2">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaMagicalArmorLevel1CompleteOnly"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaMagicalArmorLevel2QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnLuxoriaMagicalArmorLevel3">
+    <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaMagicalArmorLevel2CompleteOnly"/>
+    <NodeArray index="Show" Link="NotCountUpgradeLuxoriaMagicalArmorLevel3QueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="UseMovementUnlockUpgradeLU">
+    <EditorCategories value="TechType:Ability"/>
+    <NodeArray index="Use" Link="CountUpgradeMovementUnlockCompleteOnlyLU"/>
+  </CRequirement>
+  <CRequirement id="LearnMovementUnlockUpgradeLU">
+    <EditorCategories value="Race:Luxoria,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU"/>
+    <NodeArray index="Show" Link="ShowMovementUnlockUpgradeLU"/>
+  </CRequirement>
+  <CRequirement id="HaveSunholdlu">
+    <EditorCategories value="Race:Terran,TechType:Unit"/>
+    <CanBeSuppressed index="Use" value="0"/>
+    <NodeArray index="Use" Link="CountUnitKeepLUCompleteOnly3345704420TechTreeCheat"/>
+  </CRequirement>
+  <CRequirement id="HaveShrinelu">
+    <EditorCategories value="Race:Terran,TechType:Unit"/>
+    <CanBeSuppressed index="Use" value="0"/>
+    <NodeArray index="Use" Link="CountUnitTempleLUCompleteOnly1181813127TechTreeCheat"/>
+  </CRequirement>
+  <CRequirement id="UseDuneMawStickySnareLU">
+    <EditorCategories value="Race:Protoss,TechType:Ability"/>
+    <NodeArray index="Use" Link="CountUpgradeDuneMawStickySnareCompleteOnlyLU"/>
+  </CRequirement>
+  <CRequirement id="LearnDuneMawStickySnareLU">
+    <EditorCategories value="Race:Protoss,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeDuneMawStickySnareQueuedOrBetterLU"/>
+  </CRequirement>
+  <CRequirement id="RecruitDuneSovereignlu">
+    <NodeArray index="Use" Link="LuxoriaDuneSovereignPrestigeRecruitOr"/>
+  </CRequirement>
+  <CRequirement id="LearnDuneMawGroundingLU">
+    <EditorCategories value="Race:Protoss,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeDuneMawGroundingQueuedOrBetterLU"/>
+  </CRequirement>
+  <CRequirement id="UseTombshellSiegebreakerShellLU">
+    <EditorCategories value="Race:Luxoria,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeTombshellSiegebreakerShellCompleteOnlyLU"/>
+  </CRequirement>
+  <CRequirement id="HaveGlobelu">
+    <EditorCategories value="Race:Terran,TechType:Unit"/>
+    <CanBeSuppressed index="Use" value="0"/>
+    <NodeArray index="Use" Link="CountUnitGlobeLUCompleteOnly3722528385TechTreeCheat"/>
+  </CRequirement>
+  <CRequirement id="HaveWellorBrazier">
+    <EditorCategories value="Race:Terran,TechType:Unit"/>
+    <CanBeSuppressed index="Use" value="0"/>
+    <NodeArray index="Use" Link="OrCountUnitSerpentBrazierLUCompleteOnlyCountUnitMysticWellLUCompleteOnly1872115059"/>
+  </CRequirement>
+  <CRequirement id="LearnRelentlessPursuitlu">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeGuardianJackalRelentlessPursuitUpgradeLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnUnyieldingJudgement">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnDebilitatingSandstormLU">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeDebilitatingSandstormsLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="RecruitPhoenixlu">
+    <NodeArray index="Use" Link="AndGTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit571313101"/>
+  </CRequirement>
+  <CRequirement id="RecruitWaterElementallu">
+    <NodeArray index="Use" Link="LuxoriaWaterElementalPrestigeRecruitOr"/>
+  </CRequirement>
+  <CRequirement id="RecruitSolarPrismLU">
+    <NodeArray index="Use" Link="GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911"/>
+  </CRequirement>
+  <CRequirement id="UseGuardianJackalRelentlessPursuitLU">
+    <NodeArray index="Use" Link="CountUpgradeGuardianJackalRelentlessPursuitUpgradeLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="UseGuardianJackalUnyieldingJudgmentLU">
+    <NodeArray index="Use" Link="CountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="CatapultIsRefuelable">
+    <NodeArray index="Use" Link="OrNECountBehaviorCatapultFireModeLUCompleteOnlyAtUnit40182449350NECountBehaviorCatapultWaterModeLUCompleteOnlyAtUnit39343692200"/>
+  </CRequirement>
+  <CRequirement id="LearnKineticFeedback">
+    <EditorCategories value="Race:Luxoria,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeKineticFeedbackLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnSearingSands">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeSearingSandsQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnSearingEdge">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeSearingEdgeluQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="PhoenixDawnReadyLU">
+    <NodeArray index="Use" Link="NECountBehaviorPhoenixDawnReadyLUCompleteOnlyAtUnit0"/>
+  </CRequirement>
+  <CRequirement id="HasFeralSensesLU">
+    <EditorCategories value="Race:Luxoria,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeFeralSensesLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LearnKindlePowerLU">
+    <EditorCategories value="Race:Luxoria,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU"/>
+    <NodeArray index="Show" Link="ShowKindlePowerCoopLU"/>
+  </CRequirement>
+  <CRequirement id="LearnPressureCannonlu">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradePressurizedCannonLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnOasisConduitlu">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeOasisConduitLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnNumbingWaterslu">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeNumbingWatersLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="UseKineticFeedback">
+    <EditorCategories value="Race:Luxoria,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeKineticFeedbackLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="UseDebilitatingSandstormlu">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeDebilitatingSandstormsLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="UseSearingSandsLU">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeSearingSandsCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="UseImmortalizationRitesLU">
+    <NodeArray index="Use" Link="GTECountUpgradeImmortalizationRitesLUCompleteOnly1"/>
+  </CRequirement>
+  <CRequirement id="LearnImmortalizationRitesLU">
+    <NodeArray index="Show" Link="NotCountUpgradeImmortalizationRitesLUQueuedOrBetter"/>
+    <NodeArray index="Use" Link="CountUpgradePreservingRitesLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="UsePreservedRitelu">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradePreservingRitesLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="UseKindlePowerlu">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeKindlePowerLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LearnPreservedRiteLU">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradePreservingRitesLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="UseNumbingWaterslu">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeNumbingWatersLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="UsePressurizedCannonslu">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradePressurizedCannonLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="UseOasisConduitlu">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeOasisConduitLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="UseSearingEdgeq">
+    <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeSearingEdgeluCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="WaterAttunableCatapult">
+    <NodeArray index="Use" Link="NECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit0"/>
+  </CRequirement>
+  <CRequirement id="FireAttunableLU">
+    <NodeArray index="Use" Link="AndEqCountBehaviorGlobeFireModeLUCompleteOnlyAtUnit0NECountBehaviorGlobeNearBrazierLUCompleteOnlyAtUnit0"/>
+  </CRequirement>
+  <CRequirement id="WaterAttunable">
+    <NodeArray index="Use" Link="AndEqCountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit0NECountBehaviorGlobeNearMysticWellLUCompleteOnlyAtUnit0"/>
+  </CRequirement>
+  <CRequirement id="FireAttunableCatapult">
+    <NodeArray index="Use" Link="NECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit0"/>
+  </CRequirement>
+  <CRequirement id="LearnClosedCircuitLU">
+    <NodeArray index="Show" Link="NotCountUpgradeClosedCircuitLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="UseClosedCircuitLU">
+    <NodeArray index="Use" Link="CountUpgradeClosedCircuitLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalWeaponsLevel1CompleteOnly">
+    <Count Link="LuxoriaPhysicalWeaponsLevel1" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalWeaponsLevel1QueuedOrBetter">
+    <Count Link="LuxoriaPhysicalWeaponsLevel1" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaPhysicalWeaponsLevel1QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaPhysicalWeaponsLevel1QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalWeaponsLevel2CompleteOnly">
+    <Count Link="LuxoriaPhysicalWeaponsLevel2" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalWeaponsLevel2QueuedOrBetter">
+    <Count Link="LuxoriaPhysicalWeaponsLevel2" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaPhysicalWeaponsLevel2QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaPhysicalWeaponsLevel2QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalWeaponsLevel3CompleteOnly">
+    <Count Link="LuxoriaPhysicalWeaponsLevel3" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalWeaponsLevel3QueuedOrBetter">
+    <Count Link="LuxoriaPhysicalWeaponsLevel3" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaPhysicalWeaponsLevel3QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaPhysicalWeaponsLevel3QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalWeaponsLevel1CompleteOnly">
+    <Count Link="LuxoriaMagicalWeaponsLevel1" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalWeaponsLevel1QueuedOrBetter">
+    <Count Link="LuxoriaMagicalWeaponsLevel1" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaMagicalWeaponsLevel1QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaMagicalWeaponsLevel1QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalWeaponsLevel2CompleteOnly">
+    <Count Link="LuxoriaMagicalWeaponsLevel2" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalWeaponsLevel2QueuedOrBetter">
+    <Count Link="LuxoriaMagicalWeaponsLevel2" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaMagicalWeaponsLevel2QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaMagicalWeaponsLevel2QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalWeaponsLevel3CompleteOnly">
+    <Count Link="LuxoriaMagicalWeaponsLevel3" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalWeaponsLevel3QueuedOrBetter">
+    <Count Link="LuxoriaMagicalWeaponsLevel3" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaMagicalWeaponsLevel3QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaMagicalWeaponsLevel3QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalArmorLevel1CompleteOnly">
+    <Count Link="LuxoriaPhysicalArmorLevel1" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalArmorLevel1QueuedOrBetter">
+    <Count Link="LuxoriaPhysicalArmorLevel1" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaPhysicalArmorLevel1QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaPhysicalArmorLevel1QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalArmorLevel2CompleteOnly">
+    <Count Link="LuxoriaPhysicalArmorLevel2" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalArmorLevel2QueuedOrBetter">
+    <Count Link="LuxoriaPhysicalArmorLevel2" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaPhysicalArmorLevel2QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaPhysicalArmorLevel2QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalArmorLevel3CompleteOnly">
+    <Count Link="LuxoriaPhysicalArmorLevel3" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPhysicalArmorLevel3QueuedOrBetter">
+    <Count Link="LuxoriaPhysicalArmorLevel3" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaPhysicalArmorLevel3QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaPhysicalArmorLevel3QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalArmorLevel1CompleteOnly">
+    <Count Link="LuxoriaMagicalArmorLevel1" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalArmorLevel1QueuedOrBetter">
+    <Count Link="LuxoriaMagicalArmorLevel1" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaMagicalArmorLevel1QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaMagicalArmorLevel1QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalArmorLevel2CompleteOnly">
+    <Count Link="LuxoriaMagicalArmorLevel2" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalArmorLevel2QueuedOrBetter">
+    <Count Link="LuxoriaMagicalArmorLevel2" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaMagicalArmorLevel2QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaMagicalArmorLevel2QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalArmorLevel3CompleteOnly">
+    <Count Link="LuxoriaMagicalArmorLevel3" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaMagicalArmorLevel3QueuedOrBetter">
+    <Count Link="LuxoriaMagicalArmorLevel3" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeLuxoriaMagicalArmorLevel3QueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeLuxoriaMagicalArmorLevel3QueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeDuneMawStickySnareCompleteOnlyLU">
+    <Count Link="DuneMawStickySnareUpgradeLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeDuneMawStickySnareQueuedOrBetterLU">
+    <Count Link="DuneMawStickySnareUpgradeLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeDuneMawStickySnareQueuedOrBetterLU">
+    <OperandArray index="0" value="CountUpgradeDuneMawStickySnareQueuedOrBetterLU"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeDuneMawGroundingCompleteOnlyLU">
+    <Count Link="DuneMawGroundingUpgradeLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeDuneMawGroundingQueuedOrBetterLU">
+    <Count Link="DuneMawGroundingUpgradeLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeDuneMawGroundingQueuedOrBetterLU">
+    <OperandArray index="0" value="CountUpgradeDuneMawGroundingQueuedOrBetterLU"/>
+  </CRequirementNot>
+  <CRequirement id="LearnAerialRefractionLU">
+    <EditorCategories value="Race:Luxoria,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeAerialRefractionLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="UseAerialRefractionLU">
+    <EditorCategories value="Race:Luxoria,TechType:Upgrade"/>
+    <NodeArray index="Use" Link="CountUpgradeAerialRefractionLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaCommanderEconomyActiveReq">
+    <NodeArray index="Show" Link="CountUpgradeLuxoriaCommanderEconomyLUCompleteOnly"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaCommanderEconomyLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaCommanderLevel02ActiveReq">
+    <NodeArray index="Show" Link="CountUpgradeLuxoriaCommanderLevel02LUCompleteOnly"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaCommanderLevel02LUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaCommanderLevel06ActiveReq">
+    <NodeArray index="Show" Link="CountUpgradeLuxoriaCommanderLevel06LUCompleteOnly"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaCommanderLevel06LUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaCommanderLevel08ActiveReq">
+    <NodeArray index="Show" Link="CountUpgradeLuxoriaCommanderLevel08LUCompleteOnly"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaCommanderLevel08LUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaCommanderLevel10ActiveReq">
+    <NodeArray index="Show" Link="CountUpgradeLuxoriaCommanderLevel10LUCompleteOnly"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaCommanderLevel10LUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaCommanderLevel11ActiveReq">
+    <NodeArray index="Show" Link="CountUpgradeLuxoriaCommanderLevel11LUCompleteOnly"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaCommanderLevel11LUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaCommanderLevel15ActiveReq">
+    <NodeArray index="Show" Link="CountUpgradeLuxoriaCommanderLevel15LUCompleteOnly"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaCommanderLevel15LUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaPrestigeSolarActiveReq">
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaPrestigeSolarAscendancyLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaPrestigeRitualActiveReq">
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaPrestigeOasisCovenantLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaPrestigeLivingNetworkActiveReq">
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaPrestigeGrandConfluenceLUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaGlobeFireAttunableReq">
+    <NodeArray index="Use" Link="LuxoriaFireAttuneOrLivingNetwork"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaGlobeWaterAttunableReq">
+    <NodeArray index="Use" Link="LuxoriaWaterAttuneOrLivingNetwork"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaCommanderLevel03ActiveReq">
+    <NodeArray index="Show" Link="CountUpgradeLuxoriaCommanderLevel03LUCompleteOnly"/>
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaCommanderLevel03LUCompleteOnly"/>
+  </CRequirement>
+  <CRequirement id="LearnFeralSensesLU">
+    <EditorCategories value="Race:Luxoria,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeFeralSensesLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LearnFocusedLensLU">
+    <EditorCategories value="Race:Luxoria,TechType:Upgrade"/>
+    <NodeArray index="Show" Link="NotCountUpgradeFocusedLensLUQueuedOrBetter"/>
+  </CRequirement>
+  <CRequirement id="LuxoriaPrestigeOasisActiveReq">
+    <NodeArray index="Use" Link="CountUpgradeLuxoriaPrestigeOasisHierophantLUCompleteOnly"/>
+  </CRequirement>
+</Catalog>

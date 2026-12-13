@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="ARUmojanDataTerUButtonBase"/>
+    <CButton default="1" id="ARUmojanDataTerUCommandButton" parent="ARUmojanDataTerUButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARUmojanDataUmojanButtonBase"/>
+    <CButton default="1" id="ARUmojanDataUmojanButton" parent="ARUmojanDataUmojanButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Umojan\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Umojan\##icon##.dds"/>
+    </CButton>
+</Catalog>

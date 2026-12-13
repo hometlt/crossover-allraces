@@ -1,0 +1,437 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Catalog>
+  <CRequirementCountUnit id="CountUnitKeepLUCompleteOnly3345704420TechTreeCheat">
+    <Count Link="KeepLU" State="CompleteOnly"/>
+  </CRequirementCountUnit>
+  <CRequirementCountUnit id="CountUnitTempleLUCompleteOnly1181813127TechTreeCheat">
+    <Count Link="TempleLU" State="CompleteOnly"/>
+  </CRequirementCountUnit>
+  <CRequirementCountBehavior id="CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit3562922581">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="NearFireAttunedGlobeLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementGTE id="GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit35629225812">
+    <OperandArray index="0" value="CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit3562922581"/>
+    <OperandArray index="1" value="2"/>
+  </CRequirementGTE>
+  <CRequirementConst id="3"/>
+  <CRequirementAnd id="AndEqCountBehaviorGlobeFireModeLUCompleteOnlyAtUnit0NECountBehaviorGlobeNearBrazierLUCompleteOnlyAtUnit0">
+    <OperandArray value="EqCountBehaviorGlobeFireModeLUCompleteOnlyAtUnit0"/>
+    <OperandArray value="NECountBehaviorGlobeNearBrazierLUCompleteOnlyAtUnit0"/>
+  </CRequirementAnd>
+  <CRequirementAnd id="AndEqCountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit0NECountBehaviorGlobeNearMysticWellLUCompleteOnlyAtUnit0">
+    <OperandArray value="EqCountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit0"/>
+    <OperandArray value="NECountBehaviorGlobeNearMysticWellLUCompleteOnlyAtUnit0"/>
+  </CRequirementAnd>
+  <CRequirementAnd id="AndGTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit571313101">
+    <OperandArray value="GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911"/>
+    <OperandArray value="GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit571313101"/>
+  </CRequirementAnd>
+  <CRequirementCountBehavior id="CountBehaviorCatapultFireModeLUCompleteOnlyAtUnit4018244935">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="CatapultFireModeLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountBehavior id="CountBehaviorCatapultWaterModeLUCompleteOnlyAtUnit3934369220">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="CatapultWaterModeLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountBehavior id="CountBehaviorGlobeFireModeLUCompleteOnlyAtUnit">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="GlobeFireModeLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountBehavior id="CountBehaviorGlobeNearBrazierLUCompleteOnlyAtUnit">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="GlobeNearBrazierLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountBehavior id="CountBehaviorGlobeNearMysticWellLUCompleteOnlyAtUnit">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="GlobeNearMysticWellLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountBehavior id="CountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="GlobeWaterModeLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountBehavior id="CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="NearFireAttunedGlobeLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountBehavior id="CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit57131310">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="NearFireAttunedGlobeLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountBehavior id="CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="NearWaterAttunedGlobeLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountBehavior id="CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit2641563691">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="NearWaterAttunedGlobeLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountBehavior id="CountBehaviorPhoenixDawnReadyLUCompleteOnlyAtUnit">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="PhoenixDawnReadyLU" State="CompleteOnlyAtUnit"/>
+  </CRequirementCountBehavior>
+  <CRequirementCountUnit id="CountUnitGlobeLUCompleteOnly3722528385TechTreeCheat">
+    <Count Link="GlobeLU" State="CompleteOnly"/>
+  </CRequirementCountUnit>
+  <CRequirementCountUnit id="CountUnitMysticWellLUCompleteOnly1872115059">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="MysticWellLU" State="CompleteOnly"/>
+  </CRequirementCountUnit>
+  <CRequirementCountUnit id="CountUnitSerpentBrazierLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="SerpentBrazierLU" State="CompleteOnly"/>
+  </CRequirementCountUnit>
+  <CRequirementCountUpgrade id="CountUpgradeAdeptTaldarimCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="AdeptTaldarim" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeClosedCircuitLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="ClosedCircuitLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeClosedCircuitLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="ClosedCircuitLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeDebilitatingSandstormsLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="DebilitatingSandstormsLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeDebilitatingSandstormsLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="DebilitatingSandstormsLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeFeralSensesLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="FeralSensesLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeGuardianJackalRelentlessPursuitUpgradeLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="GuardianJackalRelentlessPursuitUpgradeLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeGuardianJackalRelentlessPursuitUpgradeLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="GuardianJackalRelentlessPursuitUpgradeLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="GuardianJackalUnyieldingJudgmentUpgradeLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="GuardianJackalUnyieldingJudgmentUpgradeLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeImmortalizationRitesLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="ImmortalizationRitesLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeImmortalizationRitesLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="ImmortalizationRitesLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeKindlePowerLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="KindlePowerLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeKindlePowerLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="KindlePowerLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeKineticFeedbackLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="KineticFeedbackLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeKineticFeedbackLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="KineticFeedbackLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeNumbingWatersLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="NumbingWatersLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeNumbingWatersLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="NumbingWatersLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeOasisConduitLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="OasisConduitLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeOasisConduitLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="OasisConduitLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradePreservingRitesLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="PreservingRitesLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradePreservingRitesLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="PreservingRitesLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradePressurizedCannonLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="PressurizedCannonLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradePressurizedCannonLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="PressurizedCannonLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeSearingEdgeluCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="SearingEdgelu" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeSearingEdgeluQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="SearingEdgelu" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeSearingSandsCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="SearingSands" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeSearingSandsQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="SearingSands" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementEq id="EqCountBehaviorGlobeFireModeLUCompleteOnlyAtUnit0">
+    <OperandArray index="0" value="CountBehaviorGlobeFireModeLUCompleteOnlyAtUnit"/>
+    <OperandArray index="1" value="0"/>
+  </CRequirementEq>
+  <CRequirementEq id="EqCountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit0">
+    <OperandArray index="0" value="CountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit"/>
+    <OperandArray index="1" value="0"/>
+  </CRequirementEq>
+  <CRequirementGTE id="GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit571313101">
+    <OperandArray index="0" value="CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit57131310"/>
+    <OperandArray index="1" value="1"/>
+  </CRequirementGTE>
+  <CRequirementGTE id="GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911">
+    <OperandArray index="0" value="CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit2641563691"/>
+    <OperandArray index="1" value="1"/>
+  </CRequirementGTE>
+  <CRequirementGTE id="GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636912">
+    <OperandArray index="0" value="CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit2641563691"/>
+    <OperandArray index="1" value="2"/>
+  </CRequirementGTE>
+  <CRequirementGTE id="GTECountUpgradeImmortalizationRitesLUCompleteOnly1">
+    <OperandArray index="0" value="CountUpgradeImmortalizationRitesLUCompleteOnly"/>
+    <OperandArray index="1" value="1"/>
+  </CRequirementGTE>
+  <CRequirementNE id="NECountBehaviorCatapultFireModeLUCompleteOnlyAtUnit40182449350">
+    <OperandArray index="0" value="CountBehaviorCatapultFireModeLUCompleteOnlyAtUnit4018244935"/>
+    <OperandArray index="1" value="0"/>
+  </CRequirementNE>
+  <CRequirementNE id="NECountBehaviorCatapultWaterModeLUCompleteOnlyAtUnit39343692200">
+    <OperandArray index="0" value="CountBehaviorCatapultWaterModeLUCompleteOnlyAtUnit3934369220"/>
+    <OperandArray index="1" value="0"/>
+  </CRequirementNE>
+  <CRequirementNE id="NECountBehaviorGlobeNearBrazierLUCompleteOnlyAtUnit0">
+    <OperandArray index="0" value="CountBehaviorGlobeNearBrazierLUCompleteOnlyAtUnit"/>
+    <OperandArray index="1" value="0"/>
+  </CRequirementNE>
+  <CRequirementNE id="NECountBehaviorGlobeNearMysticWellLUCompleteOnlyAtUnit0">
+    <OperandArray index="0" value="CountBehaviorGlobeNearMysticWellLUCompleteOnlyAtUnit"/>
+    <OperandArray index="1" value="0"/>
+  </CRequirementNE>
+  <CRequirementNE id="NECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit0">
+    <OperandArray index="0" value="CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit"/>
+    <OperandArray index="1" value="0"/>
+  </CRequirementNE>
+  <CRequirementNE id="NECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit0">
+    <OperandArray index="0" value="CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit"/>
+    <OperandArray index="1" value="0"/>
+  </CRequirementNE>
+  <CRequirementNE id="NECountBehaviorPhoenixDawnReadyLUCompleteOnlyAtUnit0">
+    <OperandArray index="0" value="CountBehaviorPhoenixDawnReadyLUCompleteOnlyAtUnit"/>
+    <OperandArray index="1" value="0"/>
+  </CRequirementNE>
+  <CRequirementNot id="NotCountUpgradeClosedCircuitLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeClosedCircuitLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradeDebilitatingSandstormsLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeDebilitatingSandstormsLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradeGuardianJackalRelentlessPursuitUpgradeLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeGuardianJackalRelentlessPursuitUpgradeLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradeImmortalizationRitesLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeImmortalizationRitesLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradeKindlePowerLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeKindlePowerLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradeKineticFeedbackLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeKineticFeedbackLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradeNumbingWatersLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeNumbingWatersLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradeOasisConduitLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeOasisConduitLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradePreservingRitesLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradePreservingRitesLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradePressurizedCannonLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradePressurizedCannonLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradeSearingEdgeluQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeSearingEdgeluQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementNot id="NotCountUpgradeSearingSandsQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeSearingSandsQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementOr id="OrCountUnitSerpentBrazierLUCompleteOnlyCountUnitMysticWellLUCompleteOnly1872115059">
+    <OperandArray value="CountUnitSerpentBrazierLUCompleteOnly"/>
+    <OperandArray value="CountUnitMysticWellLUCompleteOnly1872115059"/>
+  </CRequirementOr>
+  <CRequirementOr id="OrNECountBehaviorCatapultFireModeLUCompleteOnlyAtUnit40182449350NECountBehaviorCatapultWaterModeLUCompleteOnlyAtUnit39343692200">
+    <OperandArray value="NECountBehaviorCatapultFireModeLUCompleteOnlyAtUnit40182449350"/>
+    <OperandArray value="NECountBehaviorCatapultWaterModeLUCompleteOnlyAtUnit39343692200"/>
+  </CRequirementOr>
+  <CRequirementCountUpgrade id="UpgradeMutalisk2CompleteOnly">
+    <Count Link="PhoenixLU"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="UpgradeMutalisk2QueuedOrBetter">
+    <Count Link="PhoenixLU"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="UpgradeUltralisk2CompleteOnly">
+    <Count Link="SandSharklu"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="UpgradeUltralisk2QueuedOrBetter">
+    <Count Link="SandSharklu"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="UpgradeZergling2CompleteOnly">
+    <Count Link="CarrionBirdLU"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="UpgradeZergling2QueuedOrBetter">
+    <Count Link="CarrionBirdLU"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU">
+    <Count Link="LuxoriaCoopCommanderAccessLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeMovementUnlockCompleteOnlyLU">
+    <Count Link="MovementUnlockUpgradeLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeMovementUnlockQueuedOrBetterLU">
+    <Count Link="MovementUnlockUpgradeLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeMovementUnlockQueuedOrBetterLU">
+    <OperandArray index="0" value="CountUpgradeMovementUnlockQueuedOrBetterLU"/>
+  </CRequirementNot>
+  <CRequirementAnd id="ShowMovementUnlockUpgradeLU">
+    <OperandArray index="0" value="CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU"/>
+    <OperandArray index="1" value="NotCountUpgradeMovementUnlockQueuedOrBetterLU"/>
+  </CRequirementAnd>
+  <CRequirementAnd id="ShowKindlePowerCoopLU">
+    <OperandArray index="0" value="CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU"/>
+    <OperandArray index="1" value="NotCountUpgradeKindlePowerLUQueuedOrBetter"/>
+  </CRequirementAnd>
+  <CRequirementCountUpgrade id="CountUpgradeTombshellSiegebreakerShellCompleteOnlyLU">
+    <Count Link="TombshellSiegebreakerShellLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeAerialRefractionLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="AerialRefractionLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeAerialRefractionLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="AerialRefractionLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeAerialRefractionLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeAerialRefractionLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaCommanderEconomyLUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="LuxoriaCommanderEconomyLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaCommanderLevel02LUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="LuxoriaCommanderLevel02LU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaCommanderLevel06LUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="LuxoriaCommanderLevel06LU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaCommanderLevel08LUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="LuxoriaCommanderLevel08LU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaCommanderLevel10LUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="LuxoriaCommanderLevel10LU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaCommanderLevel11LUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="LuxoriaCommanderLevel11LU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaCommanderLevel15LUCompleteOnly">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="LuxoriaCommanderLevel15LU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPrestigeSolarAscendancyLUCompleteOnly">
+    <Count Link="LuxoriaPrestigeSolarAscendancyLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPrestigeOasisCovenantLUCompleteOnly">
+    <Count Link="LuxoriaPrestigeOasisCovenantLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPrestigeGrandConfluenceLUCompleteOnly">
+    <Count Link="LuxoriaPrestigeGrandConfluenceLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementAnd id="LuxoriaLivingNetworkFireAttuneAnd">
+    <OperandArray value="EqCountBehaviorGlobeFireModeLUCompleteOnlyAtUnit0"/>
+    <OperandArray value="CountUpgradeLuxoriaPrestigeGrandConfluenceLUCompleteOnly"/>
+  </CRequirementAnd>
+  <CRequirementOr id="LuxoriaFireAttuneOrLivingNetwork">
+    <OperandArray value="AndEqCountBehaviorGlobeFireModeLUCompleteOnlyAtUnit0NECountBehaviorGlobeNearBrazierLUCompleteOnlyAtUnit0"/>
+    <OperandArray value="LuxoriaLivingNetworkFireAttuneAnd"/>
+  </CRequirementOr>
+  <CRequirementAnd id="LuxoriaLivingNetworkWaterAttuneAnd">
+    <OperandArray value="EqCountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit0"/>
+    <OperandArray value="CountUpgradeLuxoriaPrestigeGrandConfluenceLUCompleteOnly"/>
+  </CRequirementAnd>
+  <CRequirementOr id="LuxoriaWaterAttuneOrLivingNetwork">
+    <OperandArray value="AndEqCountBehaviorGlobeWaterModeLUCompleteOnlyAtUnit0NECountBehaviorGlobeNearMysticWellLUCompleteOnlyAtUnit0"/>
+    <OperandArray value="LuxoriaLivingNetworkWaterAttuneAnd"/>
+  </CRequirementOr>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaCommanderLevel03LUCompleteOnly">
+    <Count Link="LuxoriaCommanderLevel03LU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementCountUpgrade id="CountUpgradeFeralSensesLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="FeralSensesLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeFeralSensesLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeFeralSensesLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeFocusedLensLUQueuedOrBetter">
+    <Flags index="TechTreeCheat" value="0"/>
+    <Count Link="FocusedLensLU" State="QueuedOrBetter"/>
+  </CRequirementCountUpgrade>
+  <CRequirementNot id="NotCountUpgradeFocusedLensLUQueuedOrBetter">
+    <OperandArray index="0" value="CountUpgradeFocusedLensLUQueuedOrBetter"/>
+  </CRequirementNot>
+  <CRequirementCountUpgrade id="CountUpgradeLuxoriaPrestigeOasisHierophantLUCompleteOnly">
+    <Count Link="LuxoriaPrestigeOasisHierophantLU" State="CompleteOnly"/>
+  </CRequirementCountUpgrade>
+  <CRequirementAnd id="LuxoriaSolarSovereignOneGlobeAnd">
+    <OperandArray value="CountUpgradeLuxoriaPrestigeSolarAscendancyLUCompleteOnly"/>
+    <OperandArray value="GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit571313101"/>
+  </CRequirementAnd>
+  <CRequirementOr id="LuxoriaDuneSovereignPrestigeRecruitOr">
+    <OperandArray value="GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit35629225812"/>
+    <OperandArray value="LuxoriaSolarSovereignOneGlobeAnd"/>
+  </CRequirementOr>
+  <CRequirementAnd id="LuxoriaOasisElementalOneGlobeAnd">
+    <OperandArray value="CountUpgradeLuxoriaPrestigeOasisHierophantLUCompleteOnly"/>
+    <OperandArray value="GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911"/>
+  </CRequirementAnd>
+  <CRequirementOr id="LuxoriaWaterElementalPrestigeRecruitOr">
+    <OperandArray value="GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636912"/>
+    <OperandArray value="LuxoriaOasisElementalOneGlobeAnd"/>
+  </CRequirementOr>
+</Catalog>

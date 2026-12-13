@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUnit id="Varangian">
+        <DeathRevealRadius value="3"/>
+        <Race value="Esch"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="AIPressForwardDisabled" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="125"/>
+        <LifeMax value="125"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranVehiclePlating"/>
+        <Speed value="2.25"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="46.0625"/>
+        <Sight value="11"/>
+        <CostResource index="Minerals" value="50"/>
+        <RepairTime value="41.667"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="30"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <WeaponArray Link="PassacagliaCannon" Turret="SynoidWarbot"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+        </CardLayouts>
+        <Radius value="0.75"/>
+        <InnerRadius value="0.5"/>
+        <CargoSize value="1"/>
+        <ScoreMake value="150"/>
+        <ScoreKill value="300"/>
+        <SubgroupPriority value="14"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Campaign"/>
+        <GlossaryPriority value="470"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+            <ChanceArray index="Turn" value="33"/>
+        </Fidget>
+        <Food value="-2"/>
+        <LifeArmor value="1"/>
+        <MinimapRadius value="1"/>
+    </CUnit>
+    <CActorUnit id="Varangian" parent="GenericUnitStandardNoAutoSoundLinks" unitName="Varangian">
+        <On Terms="ActorCreation" Send="AnimGroupApply B"/>
+        <DeathArray index="Normal" ModelLink="UmojanLabWarbotDeath" SoundLink="UmojanLab_SentryBot_DeathExplosion_Init"/>
+        <DeathActorModelLow value="UnitDeathModel"/>
+        <PortraitModel value="SynoidARESPortrait"/>
+        <BarOffset value="40"/>
+        <GlossaryAnim value="Stand,C"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-warbot.dds"/>
+        </GroupIcon>
+        <GroupSoundArray index="Ready" value="SynoidWarbot_Ready"/>
+        <GroupSoundArray index="What" value="SynoidWarbot_What"/>
+        <GroupSoundArray index="Yes" value="SynoidWarbot_What"/>
+        <GroupSoundArray index="Attack" value="SynoidWarbot_Attack"/>
+        <GroupSoundArray index="Pissed" value="SynoidWarbot_Pissed"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <NameOffset value="40"/>
+        <SoundArray index="Ready" value="SynoidWarbot_Ready"/>
+        <SoundArray index="What" value="SynoidWarbot_What"/>
+        <SoundArray index="Yes" value="SynoidWarbot_Yes"/>
+        <SoundArray index="Attack" value="SynoidWarbot_Attack"/>
+        <SoundArray index="Pissed" value="SynoidWarbot_Pissed"/>
+        <UnitFlags index="SuppressStandIntro" value="1"/>
+        <UnitFlags index="SuppressWalkIntro" value="1"/>
+        <UnitFlags index="SuppressWalkOutro" value="1"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-ares.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-warbot.dds"/>
+        </Wireframe>
+        <EditorModel value="Varangian"/>
+    </CActorUnit>
+    <CActorAction id="VarangianAttack" parent="GenericAttack" effectImpact="VarangianU" effectLaunch="VarangianBLM">
+        <LaunchAssets Sound="Microbot_AttackLaunch"/>
+        <Missile value="SynoidWarbotBLM2"/>
+        <ImpactMap index="None" Model="UmojanLabWarbotAttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact"/>
+    </CActorAction>
+    <CActorModel id="VarangianAttackLeft" parent="ModelAnimationStyleOneShot">
+        <Inherits index="BaseModelScale" value="1"/>
+        <Inherits index="Scale" value="1"/>
+        <On Terms="Effect.VarangianBLM.Start; At Caster" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachWeapon02"/>
+        <Model value="ThorHandGunAttackLaunch"/>
+    </CActorModel>
+    <CActorModel id="VarangianAttackRight" parent="ModelAnimationStyleOneShot">
+        <Inherits index="BaseModelScale" value="1"/>
+        <Inherits index="Scale" value="1"/>
+        <On Terms="Effect.VarangianBLM.Start; At Caster" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachWeapon03"/>
+        <Model value="ThorHandGunAttackLaunch"/>
+    </CActorModel>
+    <CActorMissile id="VarangianMissile" parent="GenericAttackMissile" unitName="SynoidWarbotBMissile2"/>
+    <CModel id="Varangian" Prefix="Units\" Race="Terran">
+        <Model value="Assets\Units\Terran\ARES\ARES.m3"/>
+        <Flags index="AutoUnload" value="1"/>
+        <Lighting value="UmojanLabMicrobot"/>
+        <PlanetPanelCamera value="Star2CameraHigher18"/>
+        <ScaleMax value="0.470000,0.470000,0.470000"/>
+        <ScaleMin value="0.470000,0.470000,0.470000"/>
+        <SelectionRadius value="1.500000"/>
+        <ShadowRadius value="1.000000"/>
+        <TechPurchaseCamera value="Star2CameraHigher18"/>
+        <Tipability value="0.750000"/>
+        <TipabilityLength value="0.375000"/>
+        <TipabilityWidth value="0.375000"/>
+        <UnitGlossaryCamera value="Star2CameraHigher18"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CWeaponLegacy id="PassacagliaCannon">
+        <EditorCategories value="Race:Synoid"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-infantryweaponslevel0.dds"/>
+        <DisplayEffect value="VarangianU"/>
+        <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Period value="0.8608"/>
+        <DamagePoint value="0.05"/>
+        <Backswing value="0.75"/>
+        <Effect value="VarangianBPersistent"/>
+    </CWeaponLegacy>
+    <CEffectDamage id="VarangianU" parent="DU_WEAP">
+        <EditorCategories value="Race:Synoid"/>
+        <AttributeBonus index="Armored" value="7"/>
+        <Kind value="Ranged"/>
+        <Amount value="10"/>
+    </CEffectDamage>
+    <CEffectLaunchMissile id="VarangianBLM">
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactEffect value="VarangianU"/>
+        <AmmoUnit value="SynoidWarbotBMissile2"/>
+    </CEffectLaunchMissile>
+    <CEffectCreatePersistent id="VarangianBPersistent">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetUnit"/>
+        <PeriodCount value="4"/>
+        <PeriodicEffectArray value="VarangianBLM"/>
+        <PeriodicPeriodArray value="0.0625"/>
+    </CEffectCreatePersistent>
+</Catalog>

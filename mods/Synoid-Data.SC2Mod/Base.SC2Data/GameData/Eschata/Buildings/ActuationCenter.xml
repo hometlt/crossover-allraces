@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUnit id="ActuationCenter">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Esch"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventReveal" value="1"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="TownCamera" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <ResourceDropOff index="Minerals" value="1"/>
+        <ResourceDropOff index="Vespene" value="1"/>
+        <ResourceDropOff index="Terrazine" value="1"/>
+        <ResourceDropOff index="Custom" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Phased" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="1500"/>
+        <LifeMax value="1500"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="11"/>
+        <Food value="15"/>
+        <CostCategory value="Economy"/>
+        <CostResource index="Minerals" value="400"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5Passive"/>
+        <AbilArray Link="ActuationTrain"/>
+        <AbilArray Link="RallyNexus"/>
+        <AbilArray Link="ExplodingGeneratorDrop"/>
+        <WeaponArray Turret="Nexus"/>
+        <EffectArray index="Create" value="NexusCreateSet"/>
+        <EffectArray index="Birth" value="NexusBirthSet"/>
+        <CardLayouts>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5Passive,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Prospector" Type="AbilCmd" AbilCmd="ActuationTrain,Train1" Row="0" Column="0"/>
+            <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="RallyNexus,Rally1" Row="1" Column="4"/>
+            <LayoutButtons Face="ExplodingGeneratorDrop" Type="AbilCmd" AbilCmd="ExplodingGeneratorDrop,Execute" Row="0" Column="1"/>
+        </CardLayouts>
+        <CardLayouts CardId="0002">
+            <LayoutButtons Face="Cancel" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <Radius value="2"/>
+        <SeparationRadius value="2"/>
+        <Footprint value="Footprint5x5Contour"/>
+        <PlacementFootprint value="Footprint5x5DropOff"/>
+        <ScoreMake value="400"/>
+        <ScoreKill value="400"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="28"/>
+        <MinimapRadius value="2.5"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Campaign"/>
+        <TacticalAI value="Nexus"/>
+        <TacticalAIThink value="AIThinkNexus"/>
+        <GlossaryPriority value="10"/>
+        <KillDisplay value="Never"/>
+        <TechTreeProducedUnitArray value="Probe"/>
+        <TechTreeProducedUnitArray value="Mothership"/>
+    </CUnit>
+    <CActorUnit id="CommandOutpost2" parent="TerranBuildingEx" unitName="ActuationCenter">
+        <Aliases value="_UnitHuge"/>
+        <Macros index="1" value="BuildingFlattenTerrainMacro"/>
+        <Macros value="SnowVisualBuildingMacroMP"/>
+        <Macros value="QueueAnim"/>
+        <Macros value="MacroTownhallDeco_Protoss"/>
+        <Macros value="ProtossPlayerDecalMacro"/>
+        <Macros value="SprayHelperMacro"/>
+        <AcceptedHostedPropTransfers index="Decal" value="0"/>
+        <Remove Terms="UnitConstruction; ValidateUnit NoDarkProtoss" Send="TextureSelectById NexusDarkDiffuse"/>
+        <Remove Terms="UnitConstruction; ValidateUnit NoDarkProtoss" Send="TextureSelectById NexusDarkSpecular"/>
+        <Remove Terms="UnitConstruction; ValidateUnit NoDarkProtoss" Send="TextureSelectById NexusDarkEmissive"/>
+        <On index="69" Terms="UnitDeathCustomize; CreepEngulfs" Send="CreepEngulfmentStopTransition"/>
+        <On index="70" Terms="ActorCreation; CreepIntersects" Send="CreepEngulfmentStartTransition"/>
+        <On index="71" Terms="UnitBirth.ActuationCenter" Target="" Send="Create PlayerLogoDoodadList"/>
+        <On index="72" Terms="UnitBirth.ActuationCenter; PlayerHasClanDecal" Target="" Send="Create ProtossClanFlag"/>
+        <On index="73" Terms="UnitBirth.ActuationCenter; PlayerHasTrophy" Send="Create ProtossPlayerTrophy"/>
+        <On index="74" Terms="UnitConstruction.*.Start" Send="Create SynoidBuild"/>
+        <On index="75" Terms="UnitConstruction.*.Finish" Target="SynoidBuild" Send="Destroy"/>
+        <On index="76" removed="1"/>
+        <On index="77" removed="1"/>
+        <On index="78" removed="1"/>
+        <On index="79" removed="1"/>
+        <EventDataSound Name="BuildingWarpIn" Actor="UnitSound" Sound="Protoss_BuildingWarpIn"/>
+        <CreepHeightClass value="Medium"/>
+        <BuildModel value="CommandCenter_Remastered_Build"/>
+        <DeathArray index="Normal" ModelLink="TerranBuildingDeath"/>
+        <DeathArray index="UnderConstruction" ModelLink="NexusDeathUnderConstruction" SoundLink="Nexus_Explode"/>
+        <DeathCustoms ModelLink="TZNexusDeath" Name="DarkProtoss"/>
+        <DeathCustoms ModelLink="ProtossWarpInDeath" Name="Variation0"/>
+        <PlacementModel value="ActuationCenter"/>
+        <PlacementActorModel value="CommandOutpostPlacementModel"/>
+        <PlaceholderActorModel value="CommandOutpostPlaceholder"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <BarOffset value="225"/>
+        <BarWidth value="200"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-mycochoir.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\wireframe-terran-mycochoir.dds"/>
+        <HighlightTooltip value="Unit/Name/CommandOutpost2"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+        <NameOffset value="170"/>
+        <SoundArray index="Ready" value="CommandCenter_Ready"/>
+        <SoundArray index="What" value="CommandCenter_What"/>
+        <StatusHarvesterData Text="UI/HarvesterCountMinerals" SearchFilters="HarvestableResource;Player,Ally,Enemy" SearchRadius="8"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-building-mycochoir.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-mycochoir.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CModel id="ActuationCenter" parent="CommandCenterBase">
+        <Model value="Assets\Doodads\DOM_LabCrates\DOM_LabCrates_05.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Radius value="1.000000"/>
+        <ScaleMax value="1.400000,1.400000,2.200000"/>
+        <ScaleMin value="1.400000,1.400000,2.200000"/>
+        <SelectionRadius value="1.000000"/>
+    </CModel>
+    <CAbilTrain id="ActuationTrain">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <Activity value="UI/Assembling"/>
+        <InfoArray index="Train1" Time="17">
+            <Button DefaultButtonFace="Prospector"/>
+            <Unit value="Catalyst"/>
+        </InfoArray>
+        <InfoArray index="Train2" Time="40">
+            <Button DefaultButtonFace="Buoy" Requirements="HaveSateliteUplink"/>
+            <Unit value="Buoy"/>
+        </InfoArray>
+        <Alert value="TrainWorkerComplete"/>
+    </CAbilTrain>
+</Catalog>

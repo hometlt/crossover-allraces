@@ -1,0 +1,803 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <CUpgrade id="LuxoriaCoopCommanderAccessLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+  </CUpgrade>
+  <CUpgrade id="MovementUnlockUpgradeLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Ability" />
+    <Icon value="Assets\Textures\btn-ability-protoss-blink.dds" />
+    <AffectedUnitArray value="SorcererLU" />
+    <AffectedUnitArray value="SorcererMeditatingLU" />
+    <ScoreResult value="BuildOrder" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPhysicalWeapons">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Terran,UpgradeType:AttackBonus" />
+    <ScoreResult value="BuildOrder" />
+    <ScoreCount value="WeaponTechnologyCount" />
+    <ScoreValue value="WeaponTechnologyValue" />
+    <EffectArray Reference="Weapon,DuneSovereignTalonsLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,SwordShieldbearerLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,GuardianBladeLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,SaberLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,SandstoneGiantFistsLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,SandstoneGiantBoulderLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,DuneMawGroundWeaponLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,DuneMawAirWeaponLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,TombshellClawsLU,Level" Value="1" />
+    <EffectArray Reference="Effect,DuneSovereignTalonsDamageLU,Amount" Value="3" />
+    <EffectArray Reference="Effect,SwordDamageLU,Amount" Value="1" />
+    <EffectArray Reference="Effect,GuardianBladeDamageLU,Amount" Value="3" />
+    <EffectArray Reference="Effect,SaberDamageLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,SandstoneGiantFistDamageLU,Amount" Value="3" />
+    <EffectArray Reference="Effect,SandstoneGiantBoulderDamageLU,Amount" Value="5" />
+    <EffectArray Reference="Effect,DuneMawGroundDamageLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,DuneMawAirDamageLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,TombshellClawDamageLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,GuardianBladeDamageLU,AttributeBonus[Armored]" Value="2" />
+    <EffectArray Reference="Weapon,SandSharkBiteLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,SandSharkBurrowStrikeLU,Level" Value="1" />
+    <EffectArray Reference="Effect,SandSharkBiteDamageLU,Amount" Value="3" />
+    <AffectedUnitArray value="DuneSovereignLU" />
+    <AffectedUnitArray value="ShieldBearerLU" />
+    <AffectedUnitArray value="JackalGuardianLU" />
+    <AffectedUnitArray value="SaberLU" />
+    <AffectedUnitArray value="SandstoneGiantLU" />
+    <AffectedUnitArray value="DuneMawLU" />
+    <AffectedUnitArray value="TombshellLU" />
+    <AffectedUnitArray value="SandSharkLU" />
+    <AffectedUnitArray value="SandSharkBurrowedLU" />
+    <LeaderAlias value="TechLuxoriaPhysicalWeapons" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaMagicalWeapons">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Terran,UpgradeType:AttackBonus" />
+    <ScoreResult value="BuildOrder" />
+    <ScoreCount value="WeaponTechnologyCount" />
+    <ScoreValue value="WeaponTechnologyValue" />
+    <EffectArray Reference="Weapon,DuneSovereignBombardmentLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,FireBlastPhoenixLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,SolarLensLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,WaterCannonLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,ThunderstaffLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,EnergyLashLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,ZapLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,TowerUnattunedBoltLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,TowerSunspikeLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,TowerOasisLanceLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,KeepFireLobberLU,Level" Value="1" />
+    <EffectArray Reference="Weapon,KeepWaterLobberLU,Level" Value="1" />
+    <EffectArray Reference="Effect,DuneSovereignBombDamageLU,Amount" Value="1" />
+    <EffectArray Reference="Effect,FireBlastPhoenixDamage,Amount" Value="2" />
+    <EffectArray Reference="Effect,SolarLensSwarmDamage,Amount" Value="1" />
+    <EffectArray Reference="Effect,WaterCannonDamagelu,Amount" Value="3" />
+    <EffectArray Reference="Effect,ThunderstaffMainDamageLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,Thunderstaff2DamageLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,Thunderstaff3DamageLU,Amount" Value="1" />
+    <EffectArray Reference="Effect,Thunderstaff4DamageLU,Amount" Value="1" />
+    <EffectArray Reference="Effect,EnergyLashDamageLU,Amount" Value="1" />
+    <EffectArray Reference="Effect,SorcererAttackDamageLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,TowerUnattunedDamageLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,TowerSunspikeDamageFaintLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,TowerSunspikeDamageChargedLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,TowerSunspikeDamageEmpoweredLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,TowerSunspikeDamageOverchargedLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,TowerOasisDamageFaintLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,TowerOasisDamageChargedLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,TowerOasisDamageEmpoweredLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,TowerOasisDamageOverchargedLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,KeepFireLobberDamageLU,Amount" Value="2" />
+    <EffectArray Reference="Effect,KeepWaterLobberDamageLU,Amount" Value="2" />
+    <AffectedUnitArray value="DuneSovereignLU" />
+    <AffectedUnitArray value="PhoenixLU" />
+    <AffectedUnitArray value="SolarPrismLU" />
+    <AffectedUnitArray value="WaterElementalLU" />
+    <AffectedUnitArray value="TempleGuardLU" />
+    <AffectedUnitArray value="AcolyteLU" />
+    <AffectedUnitArray value="SorcererLU" />
+    <AffectedUnitArray value="TowerLU" />
+    <AffectedUnitArray value="KeepLU" />
+    <LeaderAlias value="TechLuxoriaMagicalWeapons" />
+    <EffectArray Reference="Weapon,SolarLensAirLU,Level" Value="1" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPhysicalArmor">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Terran,UpgradeType:ArmorBonus" />
+    <ScoreResult value="BuildOrder" />
+    <ScoreCount value="ArmorTechnologyCount" />
+    <ScoreValue value="ArmorTechnologyValue" />
+    <EffectArray Reference="Unit,DuneSovereignLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,DuneSovereignLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,ShieldBearerLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,ShieldBearerLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,JackalGuardianLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,JackalGuardianLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,SaberLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,SaberLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,SandstoneGiantLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,SandstoneGiantLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,DuneMawLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,DuneMawLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,TombshellLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,TombshellLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,SandSharkLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,SandSharkLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,SandSharkBurrowedLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,SandSharkBurrowedLU,LifeArmorLevel" Value="1" />
+    <AffectedUnitArray value="DuneSovereignLU" />
+    <AffectedUnitArray value="ShieldBearerLU" />
+    <AffectedUnitArray value="JackalGuardianLU" />
+    <AffectedUnitArray value="SaberLU" />
+    <AffectedUnitArray value="SandstoneGiantLU" />
+    <AffectedUnitArray value="DuneMawLU" />
+    <AffectedUnitArray value="TombshellLU" />
+    <AffectedUnitArray value="SandSharkLU" />
+    <AffectedUnitArray value="SandSharkBurrowedLU" />
+    <LeaderAlias value="TechLuxoriaPhysicalArmor" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaMagicalArmor">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Terran,UpgradeType:ArmorBonus" />
+    <ScoreResult value="BuildOrder" />
+    <ScoreCount value="ArmorTechnologyCount" />
+    <ScoreValue value="ArmorTechnologyValue" />
+    <EffectArray Reference="Unit,PhoenixLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,PhoenixLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,SolarPrismLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,SolarPrismLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,WaterElementalLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,WaterElementalLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,TempleGuardLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,TempleGuardLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,AcolyteLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,AcolyteLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,SorcererLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,SorcererLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,SorcererMeditatingLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,SorcererMeditatingLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,TowerLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,TowerLU,LifeArmor" Value="1" />
+    <EffectArray Reference="Unit,KeepLU,LifeArmorLevel" Value="1" />
+    <EffectArray Reference="Unit,KeepLU,LifeArmor" Value="1" />
+    <AffectedUnitArray value="PhoenixLU" />
+    <AffectedUnitArray value="SolarPrismLU" />
+    <AffectedUnitArray value="WaterElementalLU" />
+    <AffectedUnitArray value="TempleGuardLU" />
+    <AffectedUnitArray value="AcolyteLU" />
+    <AffectedUnitArray value="SorcererLU" />
+    <AffectedUnitArray value="SorcererMeditatingLU" />
+    <AffectedUnitArray value="TowerLU" />
+    <AffectedUnitArray value="KeepLU" />
+    <LeaderAlias value="TechLuxoriaMagicalArmor" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPhysicalWeaponsLevel1" parent="LuxoriaPhysicalWeapons">
+    <Icon value="Icons\LU_PhysicalWeapons1.dds" />
+    <ScoreAmount value="200" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneSovereignTalonsLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SwordShieldbearerLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,GuardianBladeLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SaberLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandstoneGiantFistsLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandstoneGiantBoulderLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneMawGroundWeaponLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneMawAirWeaponLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,TombshellClawsLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandSharkBiteLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandSharkBurrowStrikeLU,Icon" Value="Icons\LU_PhysicalWeapons1.dds" />
+    <Name value="Upgrade/Name/LuxoriaPhysicalWeaponsLevel1" />
+    <LeaderLevel value="1" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPhysicalWeaponsLevel2" parent="LuxoriaPhysicalWeapons">
+    <Icon value="Icons\LU_PhysicalWeapons2.dds" />
+    <ScoreAmount value="350" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneSovereignTalonsLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SwordShieldbearerLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,GuardianBladeLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SaberLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandstoneGiantFistsLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandstoneGiantBoulderLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneMawGroundWeaponLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneMawAirWeaponLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,TombshellClawsLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandSharkBiteLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandSharkBurrowStrikeLU,Icon" Value="Icons\LU_PhysicalWeapons2.dds" />
+    <Name value="Upgrade/Name/LuxoriaPhysicalWeaponsLevel2" />
+    <LeaderLevel value="2" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPhysicalWeaponsLevel3" parent="LuxoriaPhysicalWeapons">
+    <Icon value="Icons\LU_PhysicalWeapons3.dds" />
+    <ScoreAmount value="500" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneSovereignTalonsLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SwordShieldbearerLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,GuardianBladeLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SaberLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandstoneGiantFistsLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandstoneGiantBoulderLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneMawGroundWeaponLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneMawAirWeaponLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,TombshellClawsLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandSharkBiteLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SandSharkBurrowStrikeLU,Icon" Value="Icons\LU_PhysicalWeapons3.dds" />
+    <Name value="Upgrade/Name/LuxoriaPhysicalWeaponsLevel3" />
+    <LeaderLevel value="3" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaMagicalWeaponsLevel1" parent="LuxoriaMagicalWeapons">
+    <Icon value="Icons\LU_MagicalWeapons1.dds" />
+    <ScoreAmount value="200" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneSovereignBombardmentLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,FireBlastPhoenixLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SolarLensLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,WaterCannonLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,ThunderstaffLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,EnergyLashLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,ZapLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,TowerSunspikeLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,TowerOasisLanceLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,KeepFireLobberLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,KeepWaterLobberLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" />
+    <Name value="Upgrade/Name/LuxoriaMagicalWeaponsLevel1" />
+    <LeaderLevel value="1" />
+    <EffectArray Reference="Weapon,SolarLensAirLU,Icon" Value="Icons\LU_MagicalWeapons1.dds" Operation="Set" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaMagicalWeaponsLevel2" parent="LuxoriaMagicalWeapons">
+    <Icon value="Icons\LU_MagicalWeapons2.dds" />
+    <ScoreAmount value="350" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneSovereignBombardmentLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,FireBlastPhoenixLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SolarLensLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,WaterCannonLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,ThunderstaffLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,EnergyLashLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,ZapLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,TowerSunspikeLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,TowerOasisLanceLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,KeepFireLobberLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,KeepWaterLobberLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" />
+    <Name value="Upgrade/Name/LuxoriaMagicalWeaponsLevel2" />
+    <LeaderLevel value="2" />
+    <EffectArray Reference="Weapon,SolarLensAirLU,Icon" Value="Icons\LU_MagicalWeapons2.dds" Operation="Set" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaMagicalWeaponsLevel3" parent="LuxoriaMagicalWeapons">
+    <Icon value="Icons\LU_MagicalWeapons3.dds" />
+    <ScoreAmount value="500" />
+    <EffectArray Operation="Set" Reference="Weapon,DuneSovereignBombardmentLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,FireBlastPhoenixLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,SolarLensLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,WaterCannonLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,ThunderstaffLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,EnergyLashLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,ZapLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,TowerSunspikeLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,TowerOasisLanceLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,KeepFireLobberLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <EffectArray Operation="Set" Reference="Weapon,KeepWaterLobberLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" />
+    <Name value="Upgrade/Name/LuxoriaMagicalWeaponsLevel3" />
+    <LeaderLevel value="3" />
+    <EffectArray Reference="Weapon,SolarLensAirLU,Icon" Value="Icons\LU_MagicalWeapons3.dds" Operation="Set" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPhysicalArmorLevel1" parent="LuxoriaPhysicalArmor">
+    <Icon value="Icons\LU_PhysicalArmor1.dds" />
+    <ScoreAmount value="200" />
+    <EffectArray Operation="Set" Reference="Actor,DuneSovereignLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,ShieldBearerLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,JackalGuardianLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SaberLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SandstoneGiantLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,DuneMawLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,TombshellLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SandSharkLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor1.dds" />
+    <Name value="Upgrade/Name/LuxoriaPhysicalArmorLevel1" />
+    <LeaderLevel value="1" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPhysicalArmorLevel2" parent="LuxoriaPhysicalArmor">
+    <Icon value="Icons\LU_PhysicalArmor2.dds" />
+    <ScoreAmount value="350" />
+    <EffectArray Operation="Set" Reference="Actor,DuneSovereignLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,ShieldBearerLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,JackalGuardianLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SaberLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SandstoneGiantLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,DuneMawLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,TombshellLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SandSharkLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor2.dds" />
+    <Name value="Upgrade/Name/LuxoriaPhysicalArmorLevel2" />
+    <LeaderLevel value="2" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPhysicalArmorLevel3" parent="LuxoriaPhysicalArmor">
+    <Icon value="Icons\LU_PhysicalArmor3.dds" />
+    <ScoreAmount value="500" />
+    <EffectArray Operation="Set" Reference="Actor,DuneSovereignLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,ShieldBearerLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,JackalGuardianLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SaberLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SandstoneGiantLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,DuneMawLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,TombshellLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SandSharkLU,LifeArmorIcon" Value="Icons\LU_PhysicalArmor3.dds" />
+    <Name value="Upgrade/Name/LuxoriaPhysicalArmorLevel3" />
+    <LeaderLevel value="3" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaMagicalArmorLevel1" parent="LuxoriaMagicalArmor">
+    <Icon value="Icons\LU_MagicalArmor1.dds" />
+    <ScoreAmount value="200" />
+    <EffectArray Operation="Set" Reference="Actor,PhoenixLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,MagnifierLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,WaterElementalLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,TempleGuardLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,AcolyteLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SorcererLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SorcererMeditatingLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,TowerLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor1.dds" />
+    <EffectArray Operation="Set" Reference="Actor,FortLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor1.dds" />
+    <Name value="Upgrade/Name/LuxoriaMagicalArmorLevel1" />
+    <LeaderLevel value="1" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaMagicalArmorLevel2" parent="LuxoriaMagicalArmor">
+    <Icon value="Icons\LU_MagicalArmor2.dds" />
+    <ScoreAmount value="350" />
+    <EffectArray Operation="Set" Reference="Actor,PhoenixLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,MagnifierLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,WaterElementalLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,TempleGuardLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,AcolyteLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SorcererLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SorcererMeditatingLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,TowerLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor2.dds" />
+    <EffectArray Operation="Set" Reference="Actor,FortLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor2.dds" />
+    <Name value="Upgrade/Name/LuxoriaMagicalArmorLevel2" />
+    <LeaderLevel value="2" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaMagicalArmorLevel3" parent="LuxoriaMagicalArmor">
+    <Icon value="Icons\LU_MagicalArmor3.dds" />
+    <ScoreAmount value="500" />
+    <EffectArray Operation="Set" Reference="Actor,PhoenixLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,MagnifierLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,WaterElementalLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,TempleGuardLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,AcolyteLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SorcererLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,SorcererMeditatingLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,TowerLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor3.dds" />
+    <EffectArray Operation="Set" Reference="Actor,FortLU,LifeArmorIcon" Value="Icons\LU_MagicalArmor3.dds" />
+    <Name value="Upgrade/Name/LuxoriaMagicalArmorLevel3" />
+    <LeaderLevel value="3" />
+  </CUpgrade>
+  <CUpgrade id="DuneMawStickySnareUpgradeLU">
+    <Race value="Prot" />
+    <EditorCategories value="Race:Protoss,UpgradeType:Talents" />
+    <ScoreResult value="BuildOrder" />
+    <Icon value="Assets\Textures\btn-ability-zerg-fungalgrowth.dds" />
+    <AffectedUnitArray value="DuneMawLU" />
+    <ScoreAmount value="200" />
+  </CUpgrade>
+  <CUpgrade id="TombshellSiegebreakerShellLU">
+    <Alert value="ResearchComplete" />
+    <Race value="Luxoria" />
+    <Icon value="Assets\Textures\btn-upgrade-protoss-charge-color.dds" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Ability" />
+    <ScoreResult value="BuildOrder" />
+    <AffectedUnitArray value="TombshellLU" />
+    <ScoreAmount value="200" />
+  </CUpgrade>
+  <CUpgrade id="DebilitatingSandstormsLU" />
+  <CUpgrade id="ImmortalizationRitesLU">
+    <EditorCategories value="Race:Terran" />
+  </CUpgrade>
+  <CUpgrade id="ClosedCircuitLU">
+    <EditorCategories value="Race:Terran" />
+  </CUpgrade>
+  <CUpgrade id="GuardianJackalRelentlessPursuitUpgradeLU">
+    <EditorCategories value="Race:Terran" />
+  </CUpgrade>
+  <CUpgrade id="GuardianJackalUnyieldingJudgmentUpgradeLU">
+    <EditorCategories value="Race:Terran" />
+  </CUpgrade>
+  <CUpgrade id="ButchersArcLU">
+    <EffectArray Operation="Set" Reference="Effect,SaberDamageLU,AreaArray[0].Fraction" Value="0.66" />
+  </CUpgrade>
+  <CUpgrade id="FeralSensesLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Ability" />
+    <Icon value="Assets\Textures\BTN-Status-Detector.dds" />
+    <AffectedUnitArray value="DesertMonkey" />
+    <ScoreResult value="BuildOrder" />
+  </CUpgrade>
+  <CUpgrade id="FocusedLensLU">
+    <EffectArray Reference="Weapon,SolarLensLU,Range" Value="2" />
+    <EffectArray Reference="Weapon,SolarLensLU,MinScanRange" Value="2" />
+    <EffectArray Reference="Weapon,SolarLensAirLU,Range" Value="2" />
+    <EffectArray Reference="Weapon,SolarLensAirLU,MinScanRange" Value="2" />
+  </CUpgrade>
+  <CUpgrade id="NumbingWatersLU">
+    <LeaderAlias value="PressurizedCannonLU" />
+  </CUpgrade>
+  <CUpgrade id="PreservingRitesLU" />
+  <CUpgrade id="KindlePowerLU">
+    <LeaderAlias value="PreservingRitesLU" />
+  </CUpgrade>
+  <CUpgrade id="PressurizedCannonLU">
+    <EffectArray Reference="Behavior,WaterCannonKnockbackingLU,Duration" Value="0.200000" />
+  </CUpgrade>
+  <CUpgrade id="OasisConduitLU">
+    <LeaderAlias value="PressurizedCannonLU" />
+  </CUpgrade>
+  <CUpgrade id="SearingEdgelu">
+    <EffectArray Reference="Effect,SwordDamageLU,AttributeBonus[Light]" Value="6" />
+  </CUpgrade>
+  <CUpgrade id="SearingSands" />
+  <CUpgrade id="KineticFeedbackLU">
+    <LeaderAlias value="SearingSands" />
+  </CUpgrade>
+  <CUpgrade id="StabilizedCoreLU">
+    <EffectArray Operation="Set" Reference="Weapon,SolarLensLU,Marker" Value="1:0:(0|0|0|0):(0|0|0|0):Weapon/SolarLensLU" />
+  </CUpgrade>
+  <CUpgrade id="UnstoppableMassLU">
+    <EffectArray Operation="Set" Reference="Behavior,IntimidatingAuraSaber,Modification.MoveSpeedMinimum" Value="2.250000" />
+    <EffectArray Operation="Set" Reference="Behavior,IntimidatingAuraSaber,Modification.StateFlags[Unstoppable]" Value="1" />
+  </CUpgrade>
+  <CUpgrade id="WaterElementalBurstingCurrentLU">
+    <EditorCategories value="Race:Luxoria" />
+  </CUpgrade>
+  <CUpgrade id="AerialRefractionLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Talents" />
+    <Alert value="ResearchComplete" />
+    <Icon value="Icons\LU_FocusedLens.dds" />
+    <Name value="Upgrade/Name/AerialRefractionLU" />
+    <AffectedUnitArray value="SolarPrismLU" />
+    <ScoreResult value="BuildOrder" />
+    <ScoreAmount value="200" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderAscendantHostLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Assets\Icons\Luxoria\Lux_Icon.dds" />
+    <EffectArray Operation="Multiply" Reference="Unit,AcolyteLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,AcolyteLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="AcolyteLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,ShieldBearerLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,ShieldBearerLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="ShieldBearerLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,SkirmisherLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,SkirmisherLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="SkirmisherLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,SaberLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,SaberLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="SaberLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,SorcererLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,SorcererLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="SorcererLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,SorcererMeditatingLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,SorcererMeditatingLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="SorcererMeditatingLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,JackalGuardianLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,JackalGuardianLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="JackalGuardianLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,TempleGuardLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,TempleGuardLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="TempleGuardLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,SolarPrismLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,SolarPrismLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="SolarPrismLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,PhoenixLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,PhoenixLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="PhoenixLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,WaterElementalLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,WaterElementalLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="WaterElementalLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,SandstoneGiantLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,SandstoneGiantLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="SandstoneGiantLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,SandSharkLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,SandSharkLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="SandSharkLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,SandSharkBurrowedLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,SandSharkBurrowedLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="SandSharkBurrowedLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,TombshellLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,TombshellLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="TombshellLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,DuneMawLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,DuneMawLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="DuneMawLU" />
+    <EffectArray Operation="Multiply" Reference="Unit,DuneSovereignLU,LifeStart" Value="1.10" />
+    <EffectArray Operation="Multiply" Reference="Unit,DuneSovereignLU,LifeMax" Value="1.10" />
+    <AffectedUnitArray value="DuneSovereignLU" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderStartingSupplyLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <EffectArray Reference="Unit,SerpentCore,Food" Value="4" />
+    <AffectedUnitArray value="SerpentCore" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPrestigeSolarAscendancyLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_AttuneFire.dds" />
+    <EffectArray Reference="Abil,LuxoriaSolarDecree,Cost[0].Cooldown.TimeUse" Value="30" Operation="Subtract" />
+    <EffectArray Reference="Abil,LuxoriaSolarDecree,Cost[0].Cooldown.TimeStart" Value="30" Operation="Subtract" />
+    <EffectArray Reference="Behavior,SunBlessingLU,Modification.MoveSpeedMultiplier" Value="0.15" />
+    <EffectArray Reference="Behavior,SunBlessingLU,Modification.AttackSpeedMultiplier" Value="0.15" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPrestigeOasisCovenantLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_PreservingRite.dds" />
+    <EffectArray Reference="Abil,TrainSerpentCore,InfoArray[Train2].Time" Value="0.666667" Operation="Multiply" />
+    <EffectArray Reference="Unit,SorcererLU,EnergyMax" Value="100" />
+    <EffectArray Reference="Unit,SorcererMeditatingLU,EnergyMax" Value="100" />
+    <EffectArray Reference="Abil,SandfallLU,Cost[0].Vital[Energy]" Value="0.75" Operation="Multiply" />
+    <EffectArray Reference="Abil,SandstormLU,Cost[0].Vital[Energy]" Value="0.75" Operation="Multiply" />
+    <AffectedUnitArray value="AcolyteLU" />
+    <AffectedUnitArray value="SorcererLU" />
+    <AffectedUnitArray value="SorcererMeditatingLU" />
+    <EffectArray Reference="Unit,SorcererLU,EnergyRegenRate" Value="1" Operation="Add" />
+    <EffectArray Reference="Unit,SorcererMeditatingLU,EnergyRegenRate" Value="2" Operation="Add" />
+    <EffectArray Reference="Behavior,ScornedLU,MaxStackCount" Value="5" Operation="Set" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPrestigeGrandConfluenceLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_Globe.dds" />
+    <AffectedUnitArray value="GlobeLU" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderEconomyLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_DuneMonkey.dds" />
+    <EffectArray Reference="Abil,GatherDesertMonkey,ResourceAmountMultiplier[Minerals]" Value="0.25" />
+    <EffectArray Reference="Abil,GatherDesertMonkey,ResourceAmountMultiplier[Vespene]" Value="0.25" />
+    <AffectedUnitArray value="DesertMonkey" />
+    <AffectedUnitArray value="SerpentCore" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel02LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Assets\Icons\Luxoria\Lux_Icon.dds" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel03LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_Globe.dds" />
+    <EffectArray Reference="Unit,GlobeLU,EnergyMax" Value="100" />
+    <EffectArray Reference="Unit,TowerLU,EnergyMax" Value="100" />
+    <EffectArray Reference="Unit,KeepLU,EnergyMax" Value="200" />
+    <EffectArray Reference="Behavior,GlobeFireModeLU,Modification.VitalRegenArray[Energy]" Value="2" />
+    <EffectArray Reference="Behavior,GlobeWaterModeLU,Modification.VitalRegenArray[Energy]" Value="2" />
+    <EffectArray Reference="Effect,ChannelAttunement,RechargeVitalRate" Value="18" Operation="Set" />
+    <EffectArray Reference="Effect,CatapultRefuelDrainTargetLU,VitalArray[Energy].Change" Value="-25" Operation="Set" />
+    <EffectArray Reference="Effect,CatapultRefuelGainCasterLU,VitalArray[Energy].Change" Value="25" Operation="Set" />
+    <EffectArray Reference="Effect,TowerDrainEnergyLU,VitalArray[Energy].Change" Value="-4" Operation="Set" />
+    <AffectedUnitArray value="GlobeLU" />
+    <AffectedUnitArray value="TowerLU" />
+    <AffectedUnitArray value="KeepLU" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel04LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_Burning.dds" />
+    <EffectArray Reference="Effect,BurningDoTDamageLU,Amount" Value="1.5" Operation="Set" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel05LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_OasisBlessing.dds" />
+    <EffectArray Reference="Behavior,OasisBlessingLU,Modification.VitalRegenArray[Life]" Value="1.5" Operation="Add" />
+    <EffectArray Reference="Behavior,BlessingofWaterLU,Modification.VitalRegenArray[Life]" Value="4" Operation="Set" />
+    <EffectArray Reference="Behavior,MysticWater,Modification.VitalRegenArray[Life]" Value="4" Operation="Set" />
+    <EffectArray Reference="Behavior,MysticWaterAllied,Modification.VitalRegenArray[Life]" Value="4" Operation="Set" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel06LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_Sandstorm.dds" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel07LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_SunBlessing.dds" />
+    <EffectArray Reference="Behavior,SunBlessingLU,Modification.MoveSpeedMultiplier" Value="1.25" Operation="Set" />
+    <EffectArray Reference="Behavior,SunBlessingLU,Modification.AttackSpeedMultiplier" Value="1.25" Operation="Set" />
+    <EffectArray Reference="Behavior,OasisBlessingLU,Modification.LifeArmorBonus" Value="1" Operation="Add" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel08LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_Sunhold.dds" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel09LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_Globe.dds" />
+    <EffectArray Reference="Unit,GlobeLU,CostResource[Minerals]" Value="25" Operation="Subtract" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build1].Time" Value="0.5" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build2].Time" Value="0.5" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build3].Time" Value="0.5" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build4].Time" Value="0.5" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build5].Time" Value="0.5" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build6].Time" Value="0.5" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build7].Time" Value="0.5" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build8].Time" Value="0.5" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build9].Time" Value="0.5" Operation="Multiply" />
+    <AffectedUnitArray value="GlobeLU" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel10LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Assets\Icons\Luxoria\Lux_Icon.dds" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel11LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_Sorceror.dds" />
+    <EffectArray Reference="Unit,SorcererLU,EnergyRegenRate" Value="0.75" Operation="Add" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel12LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_PreservingRite.dds" />
+    <EffectArray Reference="Abil,PreservingRiteLU,Cost[0].Cooldown.TimeUse" Value="20" Operation="Set" />
+    <EffectArray Reference="Behavior,PreservingRitesLU,Duration" Value="4" Operation="Set" />
+    <EffectArray Reference="Behavior,PreservingRitesImmortalLU,Duration" Value="4" Operation="Set" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel13LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_Tower.dds" />
+    <EffectArray Reference="Weapon,TowerUnattunedBoltLU,Range" Value="2" />
+    <EffectArray Reference="Weapon,TowerUnattunedBoltLU,Period" Value="0.75" Operation="Multiply" />
+    <EffectArray Reference="Weapon,TowerSunspikeLU,Range" Value="2" />
+    <EffectArray Reference="Weapon,TowerSunspikeLU,Period" Value="0.75" Operation="Multiply" />
+    <EffectArray Reference="Weapon,TowerOasisLanceLU,Range" Value="2" />
+    <EffectArray Reference="Weapon,TowerOasisLanceLU,Period" Value="0.75" Operation="Multiply" />
+    <EffectArray Reference="Weapon,KeepFireLobberLU,Range" Value="2" />
+    <EffectArray Reference="Weapon,KeepFireLobberLU,Period" Value="0.75" Operation="Multiply" />
+    <EffectArray Reference="Weapon,KeepWaterLobberLU,Range" Value="2" />
+    <EffectArray Reference="Weapon,KeepWaterLobberLU,Period" Value="0.75" Operation="Multiply" />
+    <AffectedUnitArray value="TowerLU" />
+    <AffectedUnitArray value="KeepLU" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel14LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_Globe.dds" />
+    <EffectArray Reference="Effect,BrazierGrantGlobePowerSearchLU,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,MysticWellGrantGlobePowerSearchLU,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,FireAttunementSearchAllied,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,FireAttunementSearchStructures,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,WaterAttunementSearchAllied,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,WaterAttunementSearchlu,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaSolarDecreeAlliedSearch,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaSolarDecreeEnemySearch,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaOasisManifestationAlliedSearch,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaOasisManifestationEnemySearch,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaDuneTempestSearch,AreaArray[0].Radius" Value="14" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaGrandConfluenceDualBlessingSearch,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaGrandConfluenceOasisStructureSearch,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaLivingNetworkFireBlessingSearch,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaLivingNetworkWaterBlessingSearch,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Abil,LuxoriaSolarDecree,Cost[0].Cooldown.TimeUse" Value="60" Operation="Set" />
+    <EffectArray Reference="Abil,LuxoriaSolarDecree,Cost[0].Cooldown.TimeStart" Value="60" Operation="Set" />
+    <EffectArray Reference="Abil,LuxoriaOasisManifestation,Cost[0].Cooldown.TimeUse" Value="60" Operation="Set" />
+    <EffectArray Reference="Abil,LuxoriaOasisManifestation,Cost[0].Cooldown.TimeStart" Value="60" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaSolarArrivalSearchLU,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Effect,LuxoriaOasisArrivalSearchLU,AreaArray[0].Radius" Value="8" Operation="Set" />
+    <EffectArray Reference="Actor,LuxoriaDuneTempestActor,Scale" Value="4.0" Operation="Set" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaCommanderLevel15LU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Assets\Icons\Luxoria\Lux_Icon.dds" />
+  </CUpgrade>
+  <CUpgrade id="MasteryLuxoriaBlessingDuration">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <MaxLevel value="30" />
+    <LeaderAlias value="" />
+    <EffectArray Reference="Behavior,SunBlessingLU,Duration" Value="1" />
+    <EffectArray Reference="Behavior,OasisBlessingLU,Duration" Value="1" />
+    <EffectArray Reference="Behavior,BlessingOfFireLUUnit,Duration" Value="1" />
+    <EffectArray Reference="Behavior,BlessingofWaterLU,Duration" Value="1" />
+  </CUpgrade>
+  <CUpgrade id="MasteryLuxoriaProjectionCooldown">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <MaxLevel value="30" />
+    <LeaderAlias value="" />
+    <EffectArray Reference="Abil,LuxoriaSolarDecree,Cost[0].Cooldown.TimeUse" Value="0.995" Operation="Multiply" />
+    <EffectArray Reference="Abil,LuxoriaOasisManifestation,Cost[0].Cooldown.TimeUse" Value="0.995" Operation="Multiply" />
+    <EffectArray Reference="Abil,LuxoriaDuneTempest,Cost[0].Cooldown.TimeUse" Value="0.995" Operation="Multiply" />
+    <EffectArray Reference="Abil,LuxoriaSolarDecree,Cost[0].Cooldown.TimeStart" Value="0.995" Operation="Multiply" />
+    <EffectArray Reference="Abil,LuxoriaOasisManifestation,Cost[0].Cooldown.TimeStart" Value="0.995" Operation="Multiply" />
+    <EffectArray Reference="Abil,LuxoriaDuneTempest,Cost[0].Cooldown.TimeStart" Value="0.995" Operation="Multiply" />
+  </CUpgrade>
+  <CUpgrade id="MasteryLuxoriaEnergyMax">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <MaxLevel value="30" />
+    <LeaderAlias value="" />
+    <EffectArray Reference="Unit,GlobeLU,EnergyMax" Value="2" />
+    <EffectArray Reference="Unit,TowerLU,EnergyMax" Value="2" />
+    <EffectArray Reference="Unit,KeepLU,EnergyMax" Value="4" />
+  </CUpgrade>
+  <CUpgrade id="MasteryLuxoriaMusterPotency">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <MaxLevel value="30" />
+    <LeaderAlias value="" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint1LU,Modification.AttackSpeedMultiplier" Value="0.0004" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint1LU,Modification.MoveSpeedMultiplier" Value="0.0002" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint1LU,Modification.VitalRegenArray[Life]" Value="0.005" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint2LU,Modification.AttackSpeedMultiplier" Value="0.0008" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint2LU,Modification.MoveSpeedMultiplier" Value="0.0004" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint2LU,Modification.VitalRegenArray[Life]" Value="0.01" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint3LU,Modification.AttackSpeedMultiplier" Value="0.0012" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint3LU,Modification.MoveSpeedMultiplier" Value="0.0006" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint3LU,Modification.VitalRegenArray[Life]" Value="0.015" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint3LU,Modification.LifeArmorBonus" Value="0.01" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint4LU,Modification.AttackSpeedMultiplier" Value="0.0016" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint4LU,Modification.MoveSpeedMultiplier" Value="0.0008" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint4LU,Modification.VitalRegenArray[Life]" Value="0.02" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint4LU,Modification.LifeArmorBonus" Value="0.01" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint5LU,Modification.AttackSpeedMultiplier" Value="0.002" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint5LU,Modification.MoveSpeedMultiplier" Value="0.001" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint5LU,Modification.VitalRegenArray[Life]" Value="0.025" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint5LU,Modification.LifeArmorBonus" Value="0.02" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint6LU,Modification.AttackSpeedMultiplier" Value="0.0024" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint6LU,Modification.MoveSpeedMultiplier" Value="0.0012" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint6LU,Modification.VitalRegenArray[Life]" Value="0.03" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint6LU,Modification.LifeArmorBonus" Value="0.02" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint7LU,Modification.AttackSpeedMultiplier" Value="0.0028000000000000004" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint7LU,Modification.MoveSpeedMultiplier" Value="0.0014000000000000002" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint7LU,Modification.VitalRegenArray[Life]" Value="0.035" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint7LU,Modification.LifeArmorBonus" Value="0.03" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint8LU,Modification.AttackSpeedMultiplier" Value="0.0032" />
+    <EffectArray Reference="Behavior,LuxoriaSolarImprint8LU,Modification.MoveSpeedMultiplier" Value="0.0016" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint8LU,Modification.VitalRegenArray[Life]" Value="0.04" />
+    <EffectArray Reference="Behavior,LuxoriaOasisImprint8LU,Modification.LifeArmorBonus" Value="0.03" />
+  </CUpgrade>
+  <CUpgrade id="MasteryLuxoriaAcolyteConstruction">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <MaxLevel value="30" />
+    <LeaderAlias value="" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build1].Time" Value="0.9913" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build2].Time" Value="0.9913" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build3].Time" Value="0.9913" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build4].Time" Value="0.9913" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build5].Time" Value="0.9913" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build6].Time" Value="0.9913" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build7].Time" Value="0.9913" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build8].Time" Value="0.9913" Operation="Multiply" />
+    <EffectArray Reference="Abil,BuildAcolyteLU,InfoArray[Build9].Time" Value="0.9913" Operation="Multiply" />
+  </CUpgrade>
+  <CUpgrade id="MasteryLuxoriaConfluenceDuration">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <MaxLevel value="30" />
+    <LeaderAlias value="" />
+    <EffectArray Reference="Behavior,LuxoriaGrandConfluenceGlobeLU,Duration" Value="0.5" />
+    <EffectArray Reference="Behavior,LuxoriaGrandConfluenceTowerLU,Duration" Value="0.5" />
+    <EffectArray Reference="Behavior,LuxoriaGrandConfluenceKeepLU,Duration" Value="0.5" />
+    <EffectArray Reference="Behavior,LuxoriaGrandConfluenceSorcererLU,Duration" Value="0.5" />
+    <EffectArray Reference="Behavior,LuxoriaGrandConfluenceAcolyteLU,Duration" Value="0.5" />
+    <EffectArray Reference="Behavior,LuxoriaGrandConfluenceCombatBonus,Duration" Value="0.5" />
+  </CUpgrade>
+  <CUpgrade id="LuxoriaPrestigeOasisHierophantLU">
+    <Race value="Luxoria" />
+    <EditorCategories value="Race:Luxoria,UpgradeType:Story" />
+    <Icon value="Icons\LU_OasisBlessing.dds" />
+    <EffectArray Reference="Abil,LuxoriaOasisManifestation,Cost[0].Cooldown.TimeUse" Value="30" Operation="Subtract" />
+    <EffectArray Reference="Abil,LuxoriaOasisManifestation,Cost[0].Cooldown.TimeStart" Value="30" Operation="Subtract" />
+    <EffectArray Reference="Behavior,OasisBlessingLU,Modification.VitalRegenArray[Life]" Value="2" Operation="Add" />
+    <EffectArray Reference="Behavior,OasisBlessingLU,Modification.LifeArmorBonus" Value="1" Operation="Add" />
+    <EffectArray Reference="Behavior,OasisConduitlu,Modification.AttackSpeedMultiplier" Value="1.30" Operation="Set" />
+    <EffectArray Reference="Behavior,OasisConduitlu,Modification.WeaponRange" Value="2" Operation="Set" />
+    <EffectArray Reference="Unit,WaterElementalLU,CostResource[Minerals]" Value="0.8" Operation="Multiply" />
+    <EffectArray Reference="Unit,WaterElementalLU,CostResource[Vespene]" Value="0.8" Operation="Multiply" />
+    <EffectArray Reference="Abil,TempleTrainLU,InfoArray[Train5].Time" Value="0.75" Operation="Multiply" />
+    <AffectedUnitArray value="WaterElementalLU" />
+  </CUpgrade>
+</Catalog>

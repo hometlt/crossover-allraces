@@ -1,0 +1,3002 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <CUnit id="DuneMawLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <FlagArray index="AIThreatAir" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Attributes index="Biological" value="1" />
+    <LifeStart value="105" />
+    <LifeMax value="105" />
+    <LifeArmorName value="Unit/LifeArmorName/ProtossGroundArmor" />
+    <Speed value="2.75" />
+    <Acceleration value="4" />
+    <Sight value="10" />
+    <Food value="-2" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="125" />
+    <CostResource index="Vespene" value="75" />
+    <BuildTime value="36" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="50" />
+    <BehaviorArray Link="DuneMawGroundModeLU" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="DuneMawToggleModeLU" />
+    <AbilArray Link="DuneMawStickySnareLU" />
+    <WeaponArray Link="DuneMawGroundWeaponLU" />
+    <WeaponArray Link="DuneMawAirWeaponLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="SwitchPreyLU" Type="AbilCmd" AbilCmd="DuneMawToggleModeLU,Execute" Row="2" Column="0" />
+      <LayoutButtons>
+        <Face value="DuneMawStickySnareLU" />
+        <Type value="AbilCmd" />
+        <AbilCmd value="DuneMawStickySnareLU,Execute" />
+        <Requirements value="UseDuneMawStickySnareLU" />
+        <Row value="2" />
+        <Column value="1" />
+      </LayoutButtons>
+    </CardLayouts>
+    <Radius value="0.75" />
+    <SeparationRadius value="0.7" />
+    <InnerRadius value="0.45" />
+    <CargoSize value="2" />
+    <SubgroupPriority value="17" />
+    <MinimapRadius value="0.75" />
+    <Mass value="0.75" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Ranged" />
+    <GlossaryCategory value="Unit/Category/ProtossUnits" />
+    <HotkeyCategory value="Unit/Category/ProtossUnits" />
+    <GlossaryPriority value="145" />
+    <ScoreMake value="200" />
+    <ScoreKill value="200" />
+    <ScoreResult value="BuildOrder" />
+  </CUnit>
+  <CUnit id="CatacombsLU">
+    <Description value="Unit/Description/CatacombsLU" />
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventDefeat" value="1" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="PenaltyRevealed" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TownAlert" value="1" />
+    <FlagArray index="NoPortraitTalk" value="1" />
+    <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
+    <FogVisibility value="Snapshot" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Structure" value="1" />
+    <LifeStart value="1000" />
+    <LifeMax value="1000" />
+    <LifeArmor value="2" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating" />
+    <StationaryTurningRate value="719.4726" />
+    <TurningRate value="719.4726" />
+    <Sight value="9" />
+    <CostCategory value="Technology" />
+    <CostResource index="Minerals" value="150" />
+    <CostResource index="Vespene" value="100" />
+    <RepairTime value="80" />
+    <AttackTargetPriority value="11" />
+    <AbilArray Link="BuildInProgress" />
+    <AbilArray Link="que5" />
+    <AbilArray Link="CatacombsTrainLU" />
+    <AbilArray Link="Rally" />
+    <BehaviorArray Link="TerranBuildingBurnDown" />
+    <CardLayouts>
+      <LayoutButtons Face="TombshellLU" Type="AbilCmd" AbilCmd="CatacombsTrainLU,Train2" Row="0" Column="2" />
+      <LayoutButtons Face="SandSharkluunit" Type="AbilCmd" AbilCmd="CatacombsTrainLU,Train1" Row="0" Column="1" />
+      <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="Rally,Rally1" Row="1" Column="4" />
+      <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3" />
+      <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4" />
+      <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4" />
+      <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3" />
+      <LayoutButtons Face="DuneSovereignLU" Type="AbilCmd" AbilCmd="CatacombsTrainLU,Train4" Row="1" Column="0" />
+      <LayoutButtons Face="DuneMawLU" Type="AbilCmd" AbilCmd="CatacombsTrainLU,Train3" Row="0" Column="0" />
+    </CardLayouts>
+    <Radius value="1.75" />
+    <SeparationRadius value="3" />
+    <InnerRadius value="3" />
+    <Footprint value="Footprint4x4" />
+    <PlacementFootprint value="Footprint4x4Contour" />
+    <ScoreMake value="400" />
+    <ScoreKill value="400" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="3" />
+    <MinimapRadius value="1.75" />
+    <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee" />
+    <GlossaryCategory value="Unit/Category/LuxoriaUnits" />
+    <GlossaryPriority value="30" />
+    <HotkeyCategory value="Unit/Category/LuxoriaUnits" />
+    <TechTreeProducedUnitArray value="JackalGuardianLU" />
+    <TechTreeProducedUnitArray value="TempleGuardLU" />
+    <TechTreeProducedUnitArray value="SolarPrismLU" />
+    <TechTreeProducedUnitArray value="PhoenixLU" />
+    <TechTreeProducedUnitArray value="WaterElementalLU" />
+    <TechTreeProducedUnitArray value="SandstoneGiantLU" />
+  </CUnit>
+  <CUnit id="TowerLU">
+    <DeathRevealRadius value="3" />
+    <Facing value="45" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FogVisibility value="Snapshot" />
+    <LifeStart value="600" />
+    <LifeMax value="600" />
+    <LifeArmor value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranBuildingArmor" />
+    <EnergyMax value="100" />
+    <AttackTargetPriority value="20" />
+    <Radius value="1" />
+    <SeparationRadius value="1" />
+    <Footprint value="Footprint2x2Contour" />
+    <PlacementFootprint value="Footprint2x2" />
+    <ScoreMake value="175" />
+    <ScoreKill value="175" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="2" />
+    <MinimapRadius value="0.75" />
+    <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventDefeat" value="1" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="PenaltyRevealed" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TownAlert" value="1" />
+    <FlagArray index="NoPortraitTalk" value="1" />
+    <FlagArray index="AIDefense" value="1" />
+    <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
+    <AIEvalFactor value="0.8" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Structure" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Sight value="11" />
+    <AbilArray Link="BuildInProgress" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="TowerAttuneFireLU" />
+    <AbilArray Link="TowerAttuneWaterLU" />
+    <BehaviorArray Link="Detector11" />
+    <BehaviorArray Link="UnderConstruction" />
+    <CardLayouts>
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="3" />
+      <LayoutButtons Face="AttackBuilding" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="Detector" Type="Passive" Requirements="NotUnderConstruction" Row="2" Column="3" />
+      <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4" />
+      <LayoutButtons Face="GlobeAttuneFireButtonKeep2" Type="AbilCmd" AbilCmd="TowerAttuneFireLU,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="WaterAttunementTowerlu" Type="AbilCmd" AbilCmd="TowerAttuneWaterLU,Execute" Row="2" Column="1" />
+    </CardLayouts>
+    <GlossaryPriority value="100" />
+    <CostResource index="Minerals" value="125" />
+    <CostResource index="Vespene" value="50" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <WeaponArray Link="TowerUnattunedBoltLU" Turret="TowerTurretLU" />
+    <WeaponArray Link="TowerSunspikeLU" Turret="TowerTurretLU" />
+    <WeaponArray Link="TowerOasisLanceLU" Turret="TowerTurretLU" />
+    <CostCategory value="Technology" />
+  </CUnit>
+  <CUnit id="TowerFireMissileUnitLU" parent="MISSILE">
+    <Race value="Luxoria" />
+    <Mover value="MissileDefault" />
+    <EditorCategories value="ObjectType:Projectile,ObjectFamily:Campaign" />
+  </CUnit>
+  <CUnit id="TowerWaterMissileUnitLU" parent="MISSILE">
+    <Race value="Luxoria" />
+    <Mover value="MissileDefault" />
+    <EditorCategories value="ObjectType:Projectile,ObjectFamily:Campaign" />
+  </CUnit>
+  <CUnit id="TowerUnattunedMissileUnitLU" parent="MISSILE">
+    <Race value="Luxoria" />
+    <Mover value="MissileDefault" />
+    <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee" />
+  </CUnit>
+  <CUnit id="TombshellLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Massive" value="1" />
+    <LifeStart value="360" />
+    <LifeMax value="360" />
+    <LifeArmor value="3" />
+    <LifeArmorName value="Unit/LifeArmorName/ProtossGroundArmor" />
+    <Speed value="2.5976" />
+    <Acceleration value="3.5" />
+    <Sight value="9" />
+    <Food value="-4" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="200" />
+    <CostResource index="Vespene" value="100" />
+    <BuildTime value="45" />
+    <AttackTargetPriority value="22" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="75" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="TombshellPowerballLU" />
+    <BehaviorArray Link="TombshellSpikedShellLU" />
+    <WeaponArray Link="TombshellClawsLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="TombshellPowerballLU" Type="AbilCmd" AbilCmd="TombshellPowerballLU,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="TombshellSpikedShellLU" Type="Passive" Row="1" Column="4" />
+    </CardLayouts>
+    <Radius value="0.75" />
+    <SeparationRadius value="0.75" />
+    <InnerRadius value="0.7" />
+    <CargoSize value="4" />
+    <ScoreMake value="300" />
+    <ScoreKill value="300" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="30" />
+    <MinimapRadius value="1.2" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <AIEvalFactor value="1.5" />
+    <Mass value="1.5" />
+    <GlossaryCategory value="Unit/Category/ProtossUnits" />
+    <GlossaryPriority value="150" />
+    <HotkeyCategory value="Unit/Category/ProtossUnits" />
+  </CUnit>
+  <CUnit id="DuneSovereignLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <FlagArray index="AIThreatAir" value="1" />
+    <FlagArray index="AISplash" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Air" value="1" />
+    <Collide index="Flying" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Massive" value="1" />
+    <LifeStart value="450" />
+    <LifeMax value="450" />
+    <LifeArmor value="2" />
+    <LifeArmorName value="Unit/LifeArmorName/ProtossAirArmor" />
+    <EnergyStart value="100" />
+    <EnergyMax value="100" />
+    <EnergyRegenRate value="0.5625" />
+    <Mover value="Fly" />
+    <Speed value="3.1484" />
+    <Acceleration value="2.5" />
+    <StationaryTurningRate value="360" />
+    <TurningRate value="360" />
+    <Sight value="11" />
+    <Height value="3.75" />
+    <VisionHeight value="4" />
+    <Food value="-6" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="300" />
+    <CostResource index="Vespene" value="200" />
+    <BuildTime value="70" />
+    <AttackTargetPriority value="24" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="100" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="DuneSovereignLungeLU" />
+    <AbilArray Link="DuneSovereignCrownfireLU" />
+    <WeaponArray Link="DuneSovereignBombardmentLU" />
+    <WeaponArray Link="DuneSovereignTalonsLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="XelNaga_Caverns_DoorDefaultClose" Type="Passive" Row="2" Column="1" />
+      <LayoutButtons Face="DuneSovereignLungeLU" Type="AbilCmd" AbilCmd="DuneSovereignLungeLU,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="DuneSovereignCrownfireLU" Type="AbilCmd" AbilCmd="DuneSovereignCrownfireLU,Execute" Row="2" Column="1" />
+    </CardLayouts>
+    <Radius value="1.25" />
+    <SeparationRadius value="1.15" />
+    <InnerRadius value="0.75" />
+    <CargoSize value="8" />
+    <ScoreMake value="500" />
+    <ScoreKill value="500" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="25" />
+    <MinimapRadius value="1.25" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <AIEvalFactor value="2" />
+    <Mass value="1.5" />
+    <GlossaryCategory value="Unit/Category/ProtossUnits" />
+    <GlossaryPriority value="200" />
+    <HotkeyCategory value="Unit/Category/ProtossUnits" />
+  </CUnit>
+  <CUnit id="SandstoneGiantLU">
+    <Description value="Unit/Description/SandstoneGiantLU" />
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="AISplash" value="1" />
+    <FlagArray index="AIHighPrioTarget" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <PlaneArray index="Air" value="1" />
+    <Collide index="Colossus" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="Flying" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Massive" value="1" />
+    <LifeStart value="500" />
+    <LifeMax value="500" />
+    <LifeArmor value="3" />
+    <LifeArmorName value="Unit/LifeArmorName/LuxoriaArmor" />
+    <Speed value="2" />
+    <Acceleration value="2" />
+    <LateralAcceleration value="1.5" />
+    <StationaryTurningRate value="360" />
+    <TurningRate value="180" />
+    <Sight value="11" />
+    <VisionHeight value="4" />
+    <Food value="-6" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="350" />
+    <CostResource index="Vespene" value="200" />
+    <AttackTargetPriority value="30" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="70" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <AbilArray Link="SandstoneGiantToggleBombardmentLU" />
+    <AbilArray Link="SandstoneGiantToggleMeleeLU" />
+    <WeaponArray Link="SandstoneGiantFistsLU" />
+    <WeaponArray Link="SandstoneGiantBoulderLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="SandstoneGiantToweringConstructButtonLU" Type="Passive" Row="1" Column="4" />
+      <LayoutButtons Face="SandstoneGiantCeaseBombardmentButtonLU" Type="AbilCmd" AbilCmd="SandstoneGiantToggleBombardmentLU,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="SandstoneGiantHoldMeleeButtonLU" Type="AbilCmd" AbilCmd="SandstoneGiantToggleMeleeLU,Execute" Row="2" Column="1" />
+    </CardLayouts>
+    <Radius value="1.25" />
+    <SeparationRadius value="1.1" />
+    <InnerRadius value="1.25" />
+    <CargoSize value="8" />
+    <ScoreMake value="500" />
+    <ScoreKill value="500" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="10" />
+    <MinimapRadius value="1.25" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <GlossaryCategory value="Unit/Category/LuxoriaUnits" />
+    <GlossaryPriority value="24" />
+    <HotkeyCategory value="Unit/Category/LuxoriaUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="33" />
+      <ChanceArray index="Idle" value="33" />
+      <ChanceArray index="Turn" value="33" />
+    </Fidget>
+  </CUnit>
+  <CUnit id="SandstoneGiantBoulderMissileLU" parent="MISSILE_INVULNERABLE">
+    <Race value="Luxoria" />
+  </CUnit>
+  <CUnit id="TempleLU">
+    <Description value="Unit/Description/TempleLU" />
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventDefeat" value="1" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="PenaltyRevealed" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TownAlert" value="1" />
+    <FlagArray index="NoPortraitTalk" value="1" />
+    <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
+    <FogVisibility value="Snapshot" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Structure" value="1" />
+    <LifeStart value="1000" />
+    <LifeMax value="1000" />
+    <LifeArmor value="2" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating" />
+    <StationaryTurningRate value="719.4726" />
+    <TurningRate value="719.4726" />
+    <Sight value="9" />
+    <CostCategory value="Technology" />
+    <CostResource index="Minerals" value="250" />
+    <CostResource index="Vespene" value="150" />
+    <RepairTime value="80" />
+    <AttackTargetPriority value="11" />
+    <AbilArray Link="BuildInProgress" />
+    <AbilArray Link="que5" />
+    <AbilArray Link="TempleTrainLU" />
+    <AbilArray Link="Rally" />
+    <BehaviorArray Link="TerranBuildingBurnDown" />
+    <CardLayouts>
+      <LayoutButtons Face="JackalGuardianLU" Type="AbilCmd" AbilCmd="TempleTrainLU,Train1" Row="0" Column="0" />
+      <LayoutButtons Face="TempleGuardLU" Type="AbilCmd" AbilCmd="TempleTrainLU,Train2" Row="0" Column="1" />
+      <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="Rally,Rally1" Row="1" Column="4" />
+      <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3" />
+      <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4" />
+      <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4" />
+      <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3" />
+      <LayoutButtons Face="SolarPrismLU" Type="AbilCmd" AbilCmd="TempleTrainLU,Train3" Row="1" Column="0" />
+      <LayoutButtons Face="WaterElementalLU" Type="AbilCmd" AbilCmd="TempleTrainLU,Train5" Row="1" Column="1" />
+      <LayoutButtons Face="PhoenixLU" Type="AbilCmd" AbilCmd="TempleTrainLU,Train4" Row="2" Column="0" />
+      <LayoutButtons Face="SandstoneGiantlu" Type="AbilCmd" AbilCmd="TempleTrainLU,Train6" Row="2" Column="1" />
+      <LayoutButtons Face="SunforgedUshabtiLU" Type="AbilCmd" AbilCmd="TempleTrainLU,Train7" Row="0" Column="2" />
+      <LayoutButtons Face="SolarHierophantLU" Type="AbilCmd" AbilCmd="TempleTrainLU,Train8" Row="0" Column="3" />
+    </CardLayouts>
+    <Radius value="1.75" />
+    <SeparationRadius value="3" />
+    <InnerRadius value="3" />
+    <Footprint value="Footprint3x3" />
+    <PlacementFootprint value="Footprint3x3" />
+    <ScoreMake value="400" />
+    <ScoreKill value="400" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="3" />
+    <MinimapRadius value="1.75" />
+    <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee" />
+    <GlossaryCategory value="Unit/Category/LuxoriaUnits" />
+    <GlossaryPriority value="30" />
+    <HotkeyCategory value="Unit/Category/LuxoriaUnits" />
+    <TechTreeProducedUnitArray value="JackalGuardianLU" />
+    <TechTreeProducedUnitArray value="TempleGuardLU" />
+    <TechTreeProducedUnitArray value="SolarPrismLU" />
+    <TechTreeProducedUnitArray value="PhoenixLU" />
+    <TechTreeProducedUnitArray value="WaterElementalLU" />
+    <TechTreeProducedUnitArray value="SandstoneGiantLU" />
+    <TechTreeProducedUnitArray value="SunforgedUshabtiLU" />
+    <TechTreeProducedUnitArray value="SolarHierophantLU" />
+  </CUnit>
+  <CUnit id="FireBlastPhoenixUnit" parent="MISSILE">
+    <Race value="Luxoria" />
+    <Mover value="MissileDefault" />
+    <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee" />
+  </CUnit>
+  <CUnit id="JackalGuardianLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Biological" value="1" />
+    <LifeStart value="320" />
+    <LifeMax value="320" />
+    <LifeArmor value="2" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <Speed value="2.8476" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="9" />
+    <Food value="-4" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="225" />
+    <CostResource index="Vespene" value="75" />
+    <RepairTime value="42" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="20" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <AbilArray Link="GuardianJackalRebukeLU" />
+    <WeaponArray Link="GuardianBladeLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="RelentlessPursuitlu" Type="Passive" Requirements="UseGuardianJackalRelentlessPursuitLU" Row="1" Column="4" />
+      <LayoutButtons Face="GuardiansRebukeLU" Type="AbilCmd" AbilCmd="GuardianJackalRebukeLU,Execute" Row="2" Column="0" />
+    </CardLayouts>
+    <Radius value="0.85" />
+    <SeparationRadius value="0.85" />
+    <InnerRadius value="0.75" />
+    <CargoSize value="4" />
+    <ScoreMake value="300" />
+    <ScoreKill value="300" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="15" />
+    <MinimapRadius value="0.85" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Ultralisk" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="21" />
+    <GlossaryStrongArray value="Marauder" />
+    <GlossaryStrongArray value="Immortal" />
+    <GlossaryStrongArray value="Ultralisk" />
+    <GlossaryWeakArray value="Zergling" />
+    <GlossaryWeakArray value="Baneling" />
+    <GlossaryWeakArray value="Marine" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="33" />
+      <ChanceArray index="Idle" value="34" />
+      <ChanceArray index="Turn" value="33" />
+    </Fidget>
+    <TauntDuration index="Cheer" value="5" />
+    <TauntDuration index="Dance" value="5" />
+  </CUnit>
+  <CUnit id="TempleGuardLU">
+    <Description value="Unit/Description/TempleGuardLU" />
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Biological" value="1" />
+    <LifeStart value="120" />
+    <LifeMax value="120" />
+    <LifeArmor value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <Speed value="2.75" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="9" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="150" />
+    <CostResource index="Vespene" value="100" />
+    <RepairTime value="30" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="15" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <WeaponArray Link="ThunderstaffLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="ClosedCircuitLU" Type="Passive" Requirements="UseClosedCircuitLU" Row="1" Column="3" />
+      <LayoutButtons Face="TempleGuardChainLightningLU" Type="Passive" Row="1" Column="4" />
+    </CardLayouts>
+    <InnerRadius value="0.45" />
+    <CargoSize value="2" />
+    <ScoreMake value="250" />
+    <ScoreKill value="250" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="15" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Marine" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="21" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="33" />
+      <ChanceArray index="Idle" value="34" />
+      <ChanceArray index="Turn" value="33" />
+    </Fidget>
+    <TauntDuration index="Cheer" value="5" />
+    <TauntDuration index="Dance" value="5" />
+  </CUnit>
+  <CUnit id="SandSharkLU">
+    <Description value="Unit/Description/SandSharkLU" />
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TurnBeforeMove" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Biological" value="1" />
+    <LifeStart value="200" />
+    <LifeMax value="200" />
+    <LifeArmorName value="Unit/LifeArmorName/LuxoriaArmor" />
+    <Speed value="2.8515" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="719.4726" />
+    <TurningRate value="719.4726" />
+    <Sight value="10" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="175" />
+    <CostResource index="Vespene" value="75" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="35" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <AbilArray Link="SandSharkBurrowDownLU" />
+    <WeaponArray Link="SandSharkBiteLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="BurrowDown" Type="AbilCmd" AbilCmd="SandSharkBurrowDownLU,Execute" Row="2" Column="4" />
+    </CardLayouts>
+    <Radius value="0.9" />
+    <SeparationRadius value="0.85" />
+    <InnerRadius value="0.75" />
+    <CargoSize value="4" />
+    <ScoreMake value="250" />
+    <ScoreKill value="250" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="16" />
+    <MinimapRadius value="1" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <GlossaryCategory value="Unit/Category/LuxoriaUnits" />
+    <GlossaryPriority value="22" />
+    <HotkeyCategory value="Unit/Category/LuxoriaUnits" />
+    <KillDisplay value="Always" />
+    <RankDisplay value="Always" />
+  </CUnit>
+  <CUnit id="SandSharkBurrowedLU">
+    <Name value="Unit/Name/SandSharkLU" />
+    <Description value="Unit/Description/SandSharkLU" />
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="Cloaked" value="1" />
+    <FlagArray index="Buried" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Biological" value="1" />
+    <LifeStart value="200" />
+    <LifeMax value="200" />
+    <LifeArmorName value="Unit/LifeArmorName/LuxoriaArmor" />
+    <Mover value="Burrowed" />
+    <Speed value="3.5" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="719.4726" />
+    <TurningRate value="719.4726" />
+    <Sight value="6" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="175" />
+    <CostResource index="Vespene" value="75" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="35" />
+    <AbilArray Link="burrowedStop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <AbilArray Link="SandSharkBurrowUpLU" />
+    <AbilArray Link="SandSharkDeepTunnelLU" />
+    <BehaviorArray Link="SandSharkBurrowedProtectionLU" />
+    <BehaviorArray Link="SandSharkBurrowStrikeExposureLU" />
+    <BehaviorArray Link="SandSharkBurrowHeightLU" />
+    <WeaponArray Link="SandSharkBurrowStrikeLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="burrowedStop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="SandSharkDeepTunnelButtonLU" Type="AbilCmd" AbilCmd="SandSharkDeepTunnelLU,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="BurrowUp" Type="AbilCmd" AbilCmd="SandSharkBurrowUpLU,Execute" Row="2" Column="4" />
+      <LayoutButtons Face="SandSharkluunit2" Type="Passive" Row="1" Column="4" />
+    </CardLayouts>
+    <Radius value="0.9" />
+    <SeparationRadius value="0" />
+    <InnerRadius value="0.75" />
+    <CargoSize value="4" />
+    <ScoreMake value="250" />
+    <ScoreKill value="250" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="16" />
+    <MinimapRadius value="1" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <LeaderAlias value="SandSharkLU" />
+    <HotkeyAlias value="SandSharkLU" />
+    <SelectAlias value="SandSharkLU" />
+    <SubgroupAlias value="SandSharkLU" />
+    <GlossaryCategory value="Unit/Category/LuxoriaUnits" />
+    <GlossaryPriority value="22" />
+    <HotkeyCategory value="Unit/Category/LuxoriaUnits" />
+    <KillDisplay value="Always" />
+    <RankDisplay value="Always" />
+    <AIEvaluateAlias value="SandSharkLU" />
+  </CUnit>
+  <CUnit id="Arachnatidlu">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TurnBeforeMove" value="1" />
+    <FlagArray index="AISplash" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Massive" value="1" />
+    <LifeStart value="500" />
+    <LifeMax value="500" />
+    <LifeArmor value="1" />
+    <LifeRegenRate value="0.2734" />
+    <LifeArmorName value="Unit/LifeArmorName/ZergGroundArmor" />
+    <Speed value="2.9531" />
+    <SpeedMultiplierCreep value="1.3" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <TurningRate value="360" />
+    <Sight value="9" />
+    <Food value="-6" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="300" />
+    <CostResource index="Vespene" value="200" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="150" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <AbilArray Link="BurrowUltraliskDown" />
+    <AbilArray Link="UltraliskWeaponCooldown" />
+    <BehaviorArray Link="Frenzy" />
+    <WeaponArray Link="KaiserBlades" />
+    <WeaponArray />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="BurrowDown" Type="AbilCmd" AbilCmd="BurrowUltraliskDown,Execute" Row="2" Column="4" />
+      <LayoutButtons Face="Frenzied" Type="Passive" Behavior="Frenzy" Row="2" Column="0" />
+    </CardLayouts>
+    <Radius value="1" />
+    <SeparationRadius value="1" />
+    <InnerRadius value="0.75" />
+    <CargoSize value="8" />
+    <ScoreMake value="500" />
+    <ScoreKill value="500" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="18" />
+    <MinimapRadius value="1" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Ultralisk" />
+    <TacticalAIThink value="AIThinkUltralisk" />
+    <GlossaryCategory value="Unit/Category/ZergUnits" />
+    <GlossaryPriority value="180" />
+    <GlossaryStrongArray value="Marauder" />
+    <GlossaryStrongArray value="Roach" />
+    <GlossaryStrongArray value="Stalker" />
+    <GlossaryWeakArray value="Banshee" />
+    <GlossaryWeakArray value="Mutalisk" />
+    <GlossaryWeakArray value="VoidRay" />
+    <HotkeyCategory value="Unit/Category/ZergUnits" />
+    <KillDisplay value="Always" />
+    <RankDisplay value="Always" />
+    <Fidget>
+      <ChanceArray index="Anim" value="50" />
+      <ChanceArray index="Idle" value="50" />
+    </Fidget>
+    <TauntDuration index="Cheer" value="5" />
+    <TauntDuration index="Dance" value="5" />
+  </CUnit>
+  <CUnit id="WaterLobberMissileUnitLU" parent="MISSILE">
+    <Race value="Luxoria" />
+    <Mover value="CatapultMoverLU" />
+    <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee" />
+  </CUnit>
+  <CUnit id="KeepLU">
+    <Name value="Unit/Name/KeepLU" />
+    <DeathRevealRadius value="3" />
+    <Facing value="315" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventDefeat" value="1" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="PenaltyRevealed" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TownAlert" value="1" />
+    <FlagArray index="NoPortraitTalk" value="1" />
+    <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
+    <FogVisibility value="Snapshot" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Structure" value="1" />
+    <LifeStart value="1000" />
+    <LifeMax value="1000" />
+    <LifeArmor value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating" />
+    <EnergyMax value="200" />
+    <StationaryTurningRate value="719.4726" />
+    <TurningRate value="719.4726" />
+    <Sight value="9" />
+    <CostCategory value="Technology" />
+    <CostResource index="Minerals" value="150" />
+    <RepairTime value="65" />
+    <AttackTargetPriority value="11" />
+    <AbilArray Link="BuildInProgress" />
+    <AbilArray Link="que5" />
+    <AbilArray Link="Rally" />
+    <AbilArray Link="TrainSunholdlu" />
+    <AbilArray Link="KeepAttuneFireLU" />
+    <AbilArray Link="KeepAttuneWaterLU" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="CatapultRefuelLU" />
+    <AbilArray Link="GhostHoldFire" />
+    <WeaponArray Link="KeepFireLobberLU" Turret="SunholdTurret" />
+    <WeaponArray Link="KeepWaterLobberLU" Turret="SunholdTurret" />
+    <CardLayouts>
+      <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="Rally,Rally1" Row="1" Column="4" />
+      <LayoutButtons Face="GlobeAttuneWaterkeepButton" Type="AbilCmd" AbilCmd="KeepAttuneWaterLU,Execute" Row="2" Column="3" />
+      <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4" />
+      <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4" />
+      <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3" />
+      <LayoutButtons Face="HoldFire" Type="AbilCmd" AbilCmd="GhostHoldFire,Execute" Row="1" Column="3" />
+      <LayoutButtons Face="ShieldBearerLU" Type="AbilCmd" AbilCmd="TrainSunholdlu,Train1" Row="0" Column="0" />
+      <LayoutButtons Face="SandSpearsLU" Type="AbilCmd" AbilCmd="TrainSunholdlu,Train2" Row="0" Column="1" />
+      <LayoutButtons Face="SaberLU" Type="AbilCmd" AbilCmd="TrainSunholdlu,Train3" Row="1" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="3" />
+      <LayoutButtons Face="MothershipCoreAttack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="GlobeAttuneFireButtonKeep" Type="AbilCmd" AbilCmd="KeepAttuneFireLU,Execute" Row="2" Column="2" />
+      <LayoutButtons Face="SorcererLU" Type="AbilCmd" AbilCmd="TrainSunholdlu,Train4" Row="1" Column="1" />
+    </CardLayouts>
+    <Radius value="2.5" />
+    <SeparationRadius value="2.5" />
+    <Footprint value="Footprint4x4Contour" />
+    <PlacementFootprint value="Footprint4x4" />
+    <ScoreMake value="150" />
+    <ScoreKill value="150" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="3" />
+    <MinimapRadius value="1.75" />
+    <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee" />
+    <TacticalAI value="Barracks" />
+    <TechAliasArray value="Alias_Barracks" />
+    <GlossaryPriority value="252" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <TechTreeProducedUnitArray value="Marine" />
+    <TechTreeProducedUnitArray value="Marauder" />
+    <TechTreeProducedUnitArray value="Reaper" />
+    <TechTreeProducedUnitArray value="Ghost" />
+    <BehaviorArray Link="LuxoriaKeepSaturationDriver" />
+  </CUnit>
+  <CUnit id="EnergyLashMissileUnitLU" parent="MISSILE">
+    <Race value="Luxoria" />
+    <Mover value="EnergyLashLUMover" />
+    <EditorCategories value="ObjectType:Projectile,ObjectFamily:Campaign" />
+  </CUnit>
+  <CUnit id="PyramidLU">
+    <DeathRevealRadius value="3" />
+    <Facing value="315" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventDefeat" value="1" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="PenaltyRevealed" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TownAlert" value="1" />
+    <FlagArray index="NoPortraitTalk" value="1" />
+    <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
+    <ResourceState value="Harvestable" />
+    <ResourceType value="Vespene" />
+    <FogVisibility value="Snapshot" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Structure" value="1" />
+    <LifeStart value="500" />
+    <LifeMax value="500" />
+    <LifeArmor value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating" />
+    <StationaryTurningRate value="719.4726" />
+    <TurningRate value="719.4726" />
+    <Sight value="9" />
+    <CostCategory value="Economy" />
+    <CostResource index="Minerals" value="75" />
+    <RepairTime value="30" />
+    <AttackTargetPriority value="11" />
+    <AbilArray Link="BuildInProgress" />
+    <BehaviorArray Link="HarvestableVespeneGeyserGas" />
+    <BehaviorArray Link="TerranBuildingBurnDown" />
+    <EffectArray index="Create" value="RefineryRichSearch" />
+    <CardLayouts>
+      <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3" />
+      <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4" />
+      <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3" />
+    </CardLayouts>
+    <Radius value="1.5" />
+    <SeparationRadius value="1.5" />
+    <Footprint value="FootprintGeyserRoundedBuilt" />
+    <PlacementFootprint value="Footprint3x3CappedGeyser" />
+    <BuiltOn value="VespeneGeyser" />
+    <BuiltOn value="SpacePlatformGeyser" />
+    <BuiltOn value="RichVespeneGeyser" />
+    <BuiltOn value="ProtossVespeneGeyser" />
+    <BuiltOn value="PurifierVespeneGeyser" />
+    <BuiltOn value="ShakurasVespeneGeyser" />
+    <BuildOnAs value="RefineryRich" />
+    <ScoreMake value="75" />
+    <ScoreKill value="75" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="1" />
+    <MinimapRadius value="1.5" />
+    <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee" />
+    <GlossaryPriority value="244" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+  </CUnit>
+  <CUnit id="SolarPrismLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="AlwaysThreatens" value="1" />
+    <FlagArray index="AIHighPrioTarget" value="1" />
+    <FlagArray index="AICaster" value="1" />
+    <FlagArray index="AISupport" value="1" />
+    <FlagArray index="AIFleeDamageDisabled" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Air" value="1" />
+    <Collide index="Flying" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Psionic" value="1" />
+    <LifeStart value="100" />
+    <LifeMax value="100" />
+    <LifeArmorName value="Unit/LifeArmorName/ProtossPlating" />
+    <ShieldRegenDelay value="10" />
+    <ShieldRegenRate value="2" />
+    <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields" />
+    <Mover value="Fly" />
+    <Speed value="4" />
+    <Acceleration value="3" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="10" />
+    <Height value="3.75" />
+    <VisionHeight value="4" />
+    <Food value="-2" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="150" />
+    <CostResource index="Vespene" value="50" />
+    <RepairTime value="60" />
+    <AttackTargetPriority value="20" />
+    <BehaviorArray Link="SolarPrismAerialRefractionLockedLU" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="OracleRevelation" />
+    <AbilArray Link="Warpable" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="OracleWeapon" />
+    <AbilArray Link="OracleStasisTrapBuild" />
+    <WeaponArray Link="SolarLensLU" />
+    <WeaponArray Link="SolarLensAirLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="OracleAttack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="AcquireMove" Type="AbilCmd" AbilCmd="move,AcquireMove" Row="0" Column="4" />
+      <LayoutButtons Face="BlindingBeamLU" Type="Passive" Row="1" Column="3" />
+      <LayoutButtons Face="SolarBeamLU" Type="Passive" Row="1" Column="4" />
+    </CardLayouts>
+    <Radius value="0.75" />
+    <SeparationRadius value="0.75" />
+    <ScoreMake value="300" />
+    <ScoreKill value="300" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="17" />
+    <MinimapRadius value="1" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAIThink value="AIThinkOracle" />
+    <AIEvalFactor value="0.3" />
+    <GlossaryCategory value="Unit/Category/ProtossUnits" />
+    <GlossaryPriority value="168" />
+    <GlossaryStrongArray value="SCV" />
+    <GlossaryStrongArray value="Drone" />
+    <GlossaryStrongArray value="Probe" />
+    <GlossaryWeakArray value="VikingFighter" />
+    <GlossaryWeakArray value="Mutalisk" />
+    <GlossaryWeakArray value="Phoenix" />
+    <HotkeyCategory value="Unit/Category/ProtossUnits" />
+    <KillDisplay value="Always" />
+    <RankDisplay value="Always" />
+  </CUnit>
+  <CUnit id="WaterCannonMissileUnitlu" parent="MISSILE">
+    <Race value="Luxoria" />
+    <Mover value="WaterCannonWeaponMoverlu" />
+    <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee" />
+  </CUnit>
+  <CUnit id="WaterLobberMissileUnitLU2" parent="MISSILE">
+    <Race value="Luxoria" />
+    <Mover value="CatapultMoverLU" />
+    <EditorCategories value="ObjectType:Projectile,ObjectFamily:Campaign" />
+  </CUnit>
+  <CUnit id="MysticWellLU">
+    <DeathRevealRadius value="3" />
+    <Facing value="315" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventDefeat" value="1" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="PenaltyRevealed" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TownAlert" value="1" />
+    <FlagArray index="NoPortraitTalk" value="1" />
+    <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
+    <FogVisibility value="Snapshot" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Structure" value="1" />
+    <LifeStart value="600" />
+    <LifeMax value="600" />
+    <LifeArmor value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating" />
+    <StationaryTurningRate value="719.4726" />
+    <TurningRate value="719.4726" />
+    <Sight value="9" />
+    <Food value="8" />
+    <CostCategory value="Economy" />
+    <CostResource index="Minerals" value="150" />
+    <RepairTime value="30" />
+    <AttackTargetPriority value="11" />
+    <AbilArray Link="BuildInProgress" />
+    <AbilArray Link="MysticWellResearch" />
+    <AbilArray Link="que5" />
+    <BehaviorArray Link="MysticWellGlobePowerSourceLU" />
+    <CardLayouts>
+      <LayoutButtons Face="PreservingRitesLU" Type="AbilCmd" AbilCmd="MysticWellResearch,Research1" Row="0" Column="0" />
+      <LayoutButtons Face="ImmortalizationRitesLU" Type="AbilCmd" AbilCmd="MysticWellResearch,Research7" Row="0" Column="0" />
+      <LayoutButtons Face="LuxoriaPhysicalArmorLevel1" Type="AbilCmd" AbilCmd="MysticWellResearch,Research10" Row="0" Column="1" />
+      <LayoutButtons Face="LuxoriaPhysicalArmorLevel2" Type="AbilCmd" AbilCmd="MysticWellResearch,Research11" Row="0" Column="1" />
+      <LayoutButtons Face="LuxoriaPhysicalArmorLevel3" Type="AbilCmd" AbilCmd="MysticWellResearch,Research12" Row="0" Column="1" />
+      <LayoutButtons Face="LuxoriaMagicalArmorLevel1" Type="AbilCmd" AbilCmd="MysticWellResearch,Research13" Row="0" Column="2" />
+      <LayoutButtons Face="LuxoriaMagicalArmorLevel2" Type="AbilCmd" AbilCmd="MysticWellResearch,Research14" Row="0" Column="2" />
+      <LayoutButtons Face="LuxoriaMagicalArmorLevel3" Type="AbilCmd" AbilCmd="MysticWellResearch,Research15" Row="0" Column="2" />
+      <LayoutButtons Face="GlobeAttuneWaterButtonLU2" Type="Passive" Row="0" Column="4" />
+      <LayoutButtons Face="UnyieldingJudgmentLU" Type="AbilCmd" AbilCmd="MysticWellResearch,Research6" Row="1" Column="0" />
+      <LayoutButtons Face="DuneMawStickySnareLU" Type="AbilCmd" AbilCmd="MysticWellResearch,Research9" Row="1" Column="1" />
+      <LayoutButtons Face="SandstormLU" Type="AbilCmd" AbilCmd="MysticWellResearch,Research8" Row="1" Column="2" />
+      <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3" />
+      <LayoutButtons Face="KineticFeedbacklu" Type="AbilCmd" AbilCmd="MysticWellResearch,Research5" Row="1" Column="4" />
+      <LayoutButtons Face="NumbingWaterslu" Type="AbilCmd" AbilCmd="MysticWellResearch,Research2" Row="2" Column="0" />
+      <LayoutButtons Face="PressurizedCannonsLUUpgrade" Type="AbilCmd" AbilCmd="MysticWellResearch,Research3" Row="2" Column="1" />
+      <LayoutButtons Face="OasisConduitLU" Type="AbilCmd" AbilCmd="MysticWellResearch,Research4" Row="2" Column="2" />
+      <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3" />
+      <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4" />
+      <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4" />
+      <LayoutButtons Face="FocusedBeamLU" Type="AbilCmd" AbilCmd="MysticWellResearch,Research16" Row="0" Column="3" />
+    </CardLayouts>
+    <Radius value="1.25" />
+    <SeparationRadius value="1.25" />
+    <Footprint value="Footprint2x2Contour" />
+    <PlacementFootprint value="Footprint2x2" />
+    <ScoreMake value="100" />
+    <ScoreKill value="100" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="3" />
+    <MinimapRadius value="1.25" />
+    <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee" />
+    <TacticalAI value="SupplyDepot" />
+    <TechAliasArray value="Alias_SupplyDepot" />
+    <GlossaryPriority value="248" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+  </CUnit>
+  <CUnit id="FlameLobberMissileUnitLU" parent="MISSILE">
+    <Race value="Luxoria" />
+    <Mover value="CatapultMoverLU" />
+    <EditorCategories value="ObjectType:Projectile,ObjectFamily:Campaign" />
+    <BehaviorArray Link="SunBlessingLU" />
+  </CUnit>
+  <CUnit id="SerpentBrazierLU">
+    <DeathRevealRadius value="3" />
+    <Facing value="315" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventDefeat" value="1" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="PenaltyRevealed" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TownAlert" value="1" />
+    <FlagArray index="NoPortraitTalk" value="1" />
+    <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
+    <FogVisibility value="Snapshot" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Structure" value="1" />
+    <LifeStart value="600" />
+    <LifeMax value="600" />
+    <LifeArmor value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating" />
+    <StationaryTurningRate value="719.4726" />
+    <TurningRate value="719.4726" />
+    <Sight value="9" />
+    <Food value="8" />
+    <CostCategory value="Economy" />
+    <CostResource index="Minerals" value="150" />
+    <RepairTime value="30" />
+    <AttackTargetPriority value="11" />
+    <AbilArray Link="BuildInProgress" />
+    <AbilArray Link="SerpentBrazierResearch" />
+    <AbilArray Link="MysticWellResearch" />
+    <AbilArray Link="que5" />
+    <BehaviorArray Link="BrazierGlobePowerSourceLU" />
+    <CardLayouts>
+      <LayoutButtons Face="SearingEdgeLU" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research3" Row="0" Column="0" />
+      <LayoutButtons Face="SearingSandsLU" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research4" Row="0" Column="1" />
+      <LayoutButtons Face="KindlePower" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research1" Row="0" Column="4" />
+      <LayoutButtons Face="RelentlessPursuitlu" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research5" Row="1" Column="0" />
+      <LayoutButtons Face="ClosedCircuitLU" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research6" Row="1" Column="1" />
+      <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3" />
+      <LayoutButtons Face="LuxoriaPhysicalWeaponsLevel1" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research2" Row="2" Column="0" />
+      <LayoutButtons Face="LuxoriaPhysicalWeaponsLevel2" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research7" Row="2" Column="0" />
+      <LayoutButtons Face="LuxoriaPhysicalWeaponsLevel3" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research8" Row="2" Column="0" />
+      <LayoutButtons Face="LuxoriaMagicalWeaponsLevel1" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research9" Row="2" Column="1" />
+      <LayoutButtons Face="LuxoriaMagicalWeaponsLevel2" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research10" Row="2" Column="1" />
+      <LayoutButtons Face="LuxoriaMagicalWeaponsLevel3" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research11" Row="2" Column="1" />
+      <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3" />
+      <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4" />
+      <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4" />
+      <LayoutButtons Face="TombshellSiegebreakerShellLU" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research12" Row="0" Column="2" />
+      <LayoutButtons Face="MovementUnlockUpgradeLU" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research13" Row="1" Column="2" />
+      <LayoutButtons Face="AerialRefractionLU" Type="AbilCmd" AbilCmd="SerpentBrazierResearch,Research14" Row="0" Column="3" />
+    </CardLayouts>
+    <Footprint value="Footprint2x2Contour" />
+    <PlacementFootprint value="Footprint2x2" />
+    <ScoreMake value="100" />
+    <ScoreKill value="100" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="3" />
+    <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee" />
+    <TacticalAI value="SupplyDepot" />
+    <TechAliasArray value="Alias_SupplyDepot" />
+    <GlossaryPriority value="248" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+  </CUnit>
+  <CUnit id="ScorchingSandMissileUnit" parent="MISSILE">
+    <Race value="Luxoria" />
+    <Mover value="ScorchingSandLUMover" />
+    <EditorCategories value="ObjectType:Projectile,ObjectFamily:Campaign" />
+  </CUnit>
+  <CUnit id="DesertMonkey">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Worker" value="1" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <DefaultAcquireLevel value="Defensive" />
+    <Response value="Flee" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Hover" value="1" />
+    <LifeStart value="50" />
+    <LifeMax value="50" />
+    <LifeRegenRate value="0.2734" />
+    <LifeArmorName value="Unit/LifeArmorName/ZergGroundArmor" />
+    <Speed value="2.8125" />
+    <Acceleration value="2.5" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="11" />
+    <Food value="-1" />
+    <CostCategory value="Economy" />
+    <CostResource index="Minerals" value="50" />
+    <AttackTargetPriority value="20" />
+    <AIOverideTargetPriority value="10" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="10" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <AbilArray Link="GatherDesertMonkey" />
+    <WeaponArray Link="MonkeyDummyWeapon" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="AttackWorker" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="ReturnCargo" Type="AbilCmd" AbilCmd="GatherDesertMonkey,Return" Row="1" Column="1" />
+      <LayoutButtons Face="GatherZerg2" Type="AbilCmd" AbilCmd="GatherDesertMonkey,Gather" Row="1" Column="0" />
+      <LayoutButtons Face="MonkeySensesLU" Type="Passive" Requirements="HasFeralSensesLU" Row="1" Column="4" />
+    </CardLayouts>
+    <Radius value="0.375" />
+    <SeparationRadius value="0.375" />
+    <InnerRadius value="0.375" />
+    <CargoSize value="1" />
+    <ScoreMake value="50" />
+    <ScoreKill value="50" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="4" />
+    <MinimapRadius value="0.375" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Drone" />
+    <GlossaryCategory value="Unit/Category/ZergUnits" />
+    <GlossaryPriority value="20" />
+    <HotkeyCategory value="Unit/Category/ZergUnits" />
+    <KillDisplay value="Always" />
+    <RankDisplay value="Always" />
+    <BehaviorArray Link="FeralInstinctsLU" />
+    <BehaviorArray Link="ReaperJump" />
+    <Mover value="CliffJumper" />
+  </CUnit>
+  <CUnit id="PhoenixLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Air" value="1" />
+    <Collide index="Flying" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Biological" value="1" />
+    <LifeStart value="120" />
+    <LifeMax value="120" />
+    <LifeRegenRate value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/ZergAirArmor" />
+    <Mover value="Fly" />
+    <Speed value="4" />
+    <Acceleration value="3.5" />
+    <StationaryTurningRate value="1499.9414" />
+    <TurningRate value="1499.9414" />
+    <Sight value="11" />
+    <Height value="3.75" />
+    <VisionHeight value="4" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="125" />
+    <CostResource index="Vespene" value="125" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="40" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <AbilArray Link="PhoenixDuskLU" />
+    <WeaponArray Link="FireBlastPhoenixLU" />
+    <BehaviorArray Link="PhoenixDawnReadyLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="DuskPhoenixLu" Type="AbilCmd" AbilCmd="PhoenixDuskLU,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="DawnPhoenixLU" Type="Passive" Requirements="PhoenixDawnReadyLU" Row="1" Column="4" />
+    </CardLayouts>
+    <ScoreMake value="200" />
+    <ScoreKill value="200" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="13" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <GlossaryCategory value="Unit/Category/ZergUnits" />
+    <GlossaryPriority value="130" />
+    <GlossaryStrongArray value="VikingFighter" />
+    <GlossaryStrongArray value="BroodLord" />
+    <GlossaryStrongArray value="VoidRay" />
+    <GlossaryWeakArray value="Thor" />
+    <GlossaryWeakArray value="Corruptor" />
+    <GlossaryWeakArray value="Phoenix" />
+    <HotkeyCategory value="Unit/Category/ZergUnits" />
+    <TacticalAI value="LuxoriaPhoenixLU" />
+  </CUnit>
+  <CUnit id="PhoenixEggLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Attributes index="Biological" value="1" />
+    <LifeStart value="9999" />
+    <LifeMax value="9999" />
+    <LifeArmor value="999" />
+    <Sight value="4" />
+    <Radius value="0.625" />
+    <SeparationRadius value="0" />
+    <BehaviorArray Link="PhoenixEggProtectedLU" />
+    <BehaviorArray Link="PhoenixEggHatchTimerLU" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Campaign" />
+  </CUnit>
+  <CUnit id="SaberLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Biological" value="1" />
+    <LifeStart value="230" />
+    <LifeMax value="230" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <Speed value="2.25" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="9" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="175" />
+    <CostResource index="Vespene" value="50" />
+    <RepairTime value="20" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="10" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <WeaponArray Link="SaberLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="IntimidatingAuraLU" Type="Passive" Row="1" Column="2" />
+      <LayoutButtons Face="UnnaturalPhysiqueLU" Type="Passive" Row="1" Column="3" />
+      <LayoutButtons Face="CleavingStrikeLU" Type="Passive" Row="1" Column="4" />
+    </CardLayouts>
+    <Radius value="0.7" />
+    <SeparationRadius value="0.7" />
+    <InnerRadius value="0.7" />
+    <CargoSize value="1" />
+    <ScoreMake value="50" />
+    <ScoreKill value="50" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="15" />
+    <MinimapRadius value="0.7" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Marine" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="21" />
+    <GlossaryStrongArray value="Marauder" />
+    <GlossaryStrongArray value="Hydralisk" />
+    <GlossaryStrongArray value="Immortal" />
+    <GlossaryWeakArray value="SiegeTankSieged" />
+    <GlossaryWeakArray value="Baneling" />
+    <GlossaryWeakArray value="Colossus" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="33" />
+      <ChanceArray index="Idle" value="33" />
+      <ChanceArray index="Turn" value="33" />
+    </Fidget>
+    <TauntDuration index="Cheer" value="5" />
+    <TauntDuration index="Dance" value="5" />
+    <LifeRegenRate value="3" />
+    <BehaviorArray Link="IntimidatingAuraSaber" />
+  </CUnit>
+  <CUnit id="CatapultLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Biological" value="1" />
+    <LifeStart value="145" />
+    <LifeMax value="145" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <Speed value="2.25" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="9" />
+    <Food value="-1" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="50" />
+    <RepairTime value="20" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="10" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <AbilArray Link="CatapultAttuneFireLU" />
+    <AbilArray Link="CatapultAttuneWaterLU" />
+    <AbilArray Link="CatapultRefuelLU" />
+    <WeaponArray Link="FlameLobberLU" />
+    <WeaponArray Link="WaterLobberLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="GlobeAttuneFireButtonCataputl" Type="AbilCmd" AbilCmd="CatapultAttuneFireLU,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="GlobeAttuneWaterButtonCatapult" Type="AbilCmd" AbilCmd="CatapultAttuneWaterLU,Execute" Row="2" Column="1" />
+      <LayoutButtons Face="CatapultRefuelButtonLU" Type="AbilCmd" AbilCmd="CatapultRefuelLU,Execute" Row="1" Column="0" />
+    </CardLayouts>
+    <Radius value="0.375" />
+    <SeparationRadius value="0.375" />
+    <InnerRadius value="0.375" />
+    <CargoSize value="1" />
+    <ScoreMake value="50" />
+    <ScoreKill value="50" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="15" />
+    <MinimapRadius value="0.375" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Marine" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="21" />
+    <GlossaryStrongArray value="Marauder" />
+    <GlossaryStrongArray value="Hydralisk" />
+    <GlossaryStrongArray value="Immortal" />
+    <GlossaryWeakArray value="SiegeTankSieged" />
+    <GlossaryWeakArray value="Baneling" />
+    <GlossaryWeakArray value="Colossus" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="33" />
+      <ChanceArray index="Idle" value="33" />
+      <ChanceArray index="Turn" value="33" />
+    </Fidget>
+    <TauntDuration index="Cheer" value="5" />
+    <TauntDuration index="Dance" value="5" />
+    <EnergyMax value="100" />
+    <LifeArmor value="1" />
+  </CUnit>
+  <CUnit id="SorcererLU">
+    <Description value="Unit/Description/SorcererLU" />
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <FlagArray index="AIThreatAir" value="1" />
+    <FlagArray index="AIHighPrioTarget" value="1" />
+    <FlagArray index="AICaster" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Psionic" value="1" />
+    <LifeStart value="120" />
+    <LifeMax value="120" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EnergyStart value="75" />
+    <EnergyMax value="200" />
+    <EnergyRegenRate value="0.25" />
+    <Speed value="2.5" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="10" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="100" />
+    <CostResource index="Vespene" value="200" />
+    <RepairTime value="45" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="35" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <AbilArray Link="SandfallLU" />
+    <AbilArray Link="SandstormLU" />
+    <AbilArray Link="MeditateOnLU" />
+    <WeaponArray Link="ZapLU" />
+    <BehaviorArray Link="Detector10" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="SandfallLU" Type="AbilCmd" AbilCmd="SandfallLU,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="SandstormLU" Type="AbilCmd" AbilCmd="SandstormLU,Execute" Row="2" Column="1" />
+      <LayoutButtons Face="MeditateOnLU" Type="AbilCmd" AbilCmd="MeditateOnLU,Execute" Row="2" Column="2" />
+      <LayoutButtons Face="Detector" Type="Passive" Row="1" Column="4" />
+    </CardLayouts>
+    <Radius value="1" />
+    <SeparationRadius value="1" />
+    <InnerRadius value="0.75" />
+    <CargoSize value="2" />
+    <ScoreMake value="275" />
+    <ScoreKill value="275" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="18" />
+    <MinimapRadius value="1" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="LuxoriaSorcererLU" />
+    <TechAliasArray value="Alias_SorcererLU" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="100" />
+    <GlossaryAlias value="SorcererLU" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+  </CUnit>
+  <CUnit id="SorcererMeditatingLU">
+    <Name value="Unit/Name/SorcererLU" />
+    <Description value="Unit/Description/SorcererMeditatingLU" />
+    <LeaderAlias value="SorcererLU" />
+    <HotkeyAlias value="SorcererLU" />
+    <SelectAlias value="SorcererLU" />
+    <SubgroupAlias value="SorcererLU" />
+    <GlossaryAlias value="SorcererLU" />
+    <AIEvaluateAlias value="SorcererLU" />
+    <TechAliasArray value="Alias_SorcererLU" />
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <FlagArray index="AIThreatAir" value="1" />
+    <FlagArray index="AIHighPrioTarget" value="1" />
+    <FlagArray index="AICaster" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <Mover value="Fly" />
+    <PlaneArray index="Air" value="1" />
+    <Collide index="Flying" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Psionic" value="1" />
+    <LifeStart value="120" />
+    <LifeMax value="120" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EnergyStart value="75" />
+    <EnergyMax value="200" />
+    <EnergyRegenRate value="3" />
+    <Speed value="2.5" />
+    <Acceleration value="3" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <BehaviorArray Link="SorcererMeditationHeightLU" />
+    <BehaviorArray Link="MovementLockedUntilUpgradeLU" />
+    <VisionHeight value="4" />
+    <Sight value="10" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="100" />
+    <CostResource index="Vespene" value="200" />
+    <RepairTime value="45" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="35" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="MeditateOffLU" />
+    <BehaviorArray Link="Detector10" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="MeditateOffLU" Type="AbilCmd" AbilCmd="MeditateOffLU,Execute" Row="2" Column="2" />
+      <LayoutButtons Face="Detector" Type="Passive" Row="1" Column="4" />
+    </CardLayouts>
+    <Radius value="1" />
+    <SeparationRadius value="1" />
+    <InnerRadius value="0.75" />
+    <CargoSize value="2" />
+    <ScoreMake value="275" />
+    <ScoreKill value="275" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="18" />
+    <MinimapRadius value="1" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="100" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+  </CUnit>
+  <CUnit id="SorcererAttackMissileLU" parent="StalkerWeapon">
+    <Race value="Luxoria" />
+  </CUnit>
+  <CUnit id="SkirmisherLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Biological" value="1" />
+    <LifeStart value="65" />
+    <LifeMax value="65" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <Speed value="2.25" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="9" />
+    <Food value="-1" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="75" />
+    <CostResource index="Vespene" value="10" />
+    <RepairTime value="20" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="10" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <WeaponArray Link="ScorchingSandLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="SearingSandsLU" Type="Passive" Requirements="UseSearingSandsLU" Row="1" Column="2" />
+      <LayoutButtons Face="KineticFeedbacklu" Type="Passive" Requirements="UseKineticFeedback" Row="1" Column="3" />
+      <LayoutButtons Face="ScouringSandLU" Type="Passive" Row="1" Column="4" />
+    </CardLayouts>
+    <Radius value="0.375" />
+    <SeparationRadius value="0.375" />
+    <InnerRadius value="0.375" />
+    <CargoSize value="1" />
+    <ScoreMake value="50" />
+    <ScoreKill value="50" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="15" />
+    <MinimapRadius value="0.375" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Marine" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="21" />
+    <GlossaryStrongArray value="Marauder" />
+    <GlossaryStrongArray value="Hydralisk" />
+    <GlossaryStrongArray value="Immortal" />
+    <GlossaryWeakArray value="SiegeTankSieged" />
+    <GlossaryWeakArray value="Baneling" />
+    <GlossaryWeakArray value="Colossus" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="33" />
+      <ChanceArray index="Idle" value="33" />
+      <ChanceArray index="Turn" value="33" />
+    </Fidget>
+    <TauntDuration index="Cheer" value="5" />
+    <TauntDuration index="Dance" value="5" />
+  </CUnit>
+  <CUnit id="ShieldBearerLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Psionic" value="1" />
+    <LifeStart value="115" />
+    <LifeMax value="115" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <Speed value="2.75" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="9" />
+    <Food value="-2" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="80" />
+    <RepairTime value="20" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="10" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <AbilArray Link="BraceLU" />
+    <WeaponArray Link="SwordShieldbearerLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="ArcaneSigils" Type="Passive" Row="1" Column="4" />
+      <LayoutButtons Face="LUBraceON" Type="AbilCmd" AbilCmd="BraceLU,On" Row="2" Column="0" />
+      <LayoutButtons Face="AtEasy" Type="AbilCmd" AbilCmd="BraceLU,Off" Row="2" Column="1" />
+      <LayoutButtons Face="SearingEdgeLU" Type="Passive" Requirements="UseSearingEdgeq" Row="1" Column="3" />
+    </CardLayouts>
+    <Radius value="0.375" />
+    <SeparationRadius value="0.375" />
+    <InnerRadius value="0.375" />
+    <CargoSize value="2" />
+    <ScoreMake value="50" />
+    <ScoreKill value="50" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="15" />
+    <MinimapRadius value="0.375" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Zergling" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="21" />
+    <GlossaryStrongArray value="Marine" />
+    <GlossaryStrongArray value="Zergling" />
+    <GlossaryStrongArray value="Zealot" />
+    <GlossaryWeakArray value="SiegeTankSieged" />
+    <GlossaryWeakArray value="Baneling" />
+    <GlossaryWeakArray value="Colossus" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="33" />
+      <ChanceArray index="Idle" value="33" />
+      <ChanceArray index="Turn" value="33" />
+    </Fidget>
+    <TauntDuration index="Cheer" value="5" />
+    <TauntDuration index="Dance" value="5" />
+    <BehaviorArray Link="ArcaneSigilsLU" />
+    <LifeArmor value="1" />
+  </CUnit>
+  <CUnit id="AcolyteLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Hover" value="1" />
+    <LifeStart value="65" />
+    <LifeMax value="65" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <Speed value="2.25" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="9" />
+    <Food value="-1" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="75" />
+    <RepairTime value="20" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="10" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="BuildAcolyteLU" />
+    <AbilArray Link="move" />
+    <AbilArray Link="LUAdvancedConstructionAuto" />
+    <AbilArray Link="PreservingRiteLU" />
+    <AbilArray Link="RekindlePowerLU" />
+    <WeaponArray Link="EnergyLashLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="PreservingRitesLU" Type="AbilCmd" AbilCmd="PreservingRiteLU,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="ConjurefromtheSandsLU" Type="Submenu" SubmenuCardId="0002" Row="1" Column="0" />
+      <LayoutButtons Face="KindlePower" Type="AbilCmd" AbilCmd="RekindlePowerLU,Execute" Row="2" Column="1" />
+      <LayoutButtons Face="ImmortalizationRitesLU" Type="Passive" Requirements="UseImmortalizationRitesLU" Row="1" Column="4" />
+      <LayoutButtons Face="AcolyteArmyExcludeLU" Type="AbilCmd" AbilCmd="AcolyteArmyExcludeLU,Execute" Row="2" Column="4" />
+    </CardLayouts>
+    <CardLayouts CardId="0002">
+      <LayoutButtons Face="SerpentCoreLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build1" Row="0" Column="0" />
+      <LayoutButtons Face="PyramidLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build3" Row="0" Column="1" />
+      <LayoutButtons Face="GlobeLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build2" Row="0" Column="2" />
+      <LayoutButtons Face="Cancel" Type="CancelSubmenu" Row="2" Column="4" />
+      <LayoutButtons Face="SerpentBrazierLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build5" Row="1" Column="1" />
+      <LayoutButtons Face="TowerLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build8" Row="1" Column="2" />
+      <LayoutButtons Face="KeepLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build4" Row="2" Column="0" />
+      <LayoutButtons Face="CatacombsLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build9" Row="2" Column="1" />
+      <LayoutButtons Face="MysticWellLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build6" Row="1" Column="0" />
+      <LayoutButtons Face="Shrinelu" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build7" Row="2" Column="2" />
+    </CardLayouts>
+    <Radius value="0.375" />
+    <SeparationRadius value="0.375" />
+    <InnerRadius value="0.375" />
+    <CargoSize value="1" />
+    <ScoreMake value="50" />
+    <ScoreKill value="50" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="15" />
+    <MinimapRadius value="0.375" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Marine" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="21" />
+    <GlossaryStrongArray value="Marauder" />
+    <GlossaryStrongArray value="Hydralisk" />
+    <GlossaryStrongArray value="Immortal" />
+    <GlossaryWeakArray value="SiegeTankSieged" />
+    <GlossaryWeakArray value="Baneling" />
+    <GlossaryWeakArray value="Colossus" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="33" />
+      <ChanceArray index="Idle" value="33" />
+      <ChanceArray index="Turn" value="33" />
+    </Fidget>
+    <TauntDuration index="Cheer" value="5" />
+    <TauntDuration index="Dance" value="5" />
+    <AbilArray Link="AcolyteArmyExcludeLU" />
+  </CUnit>
+  <CUnit id="AcolyteArmyExcludedLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="0" />
+    <FlagArray index="Worker" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Hover" value="1" />
+    <LifeStart value="65" />
+    <LifeMax value="65" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <Speed value="2.25" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="9" />
+    <Food value="-1" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="75" />
+    <RepairTime value="20" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="10" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="BuildAcolyteLU" />
+    <AbilArray Link="move" />
+    <AbilArray Link="LUAdvancedConstructionAuto" />
+    <AbilArray Link="PreservingRiteLU" />
+    <AbilArray Link="RekindlePowerLU" />
+    <WeaponArray Link="EnergyLashLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="PreservingRitesLU" Type="AbilCmd" AbilCmd="PreservingRiteLU,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="ConjurefromtheSandsLU" Type="Submenu" SubmenuCardId="0002" Row="1" Column="0" />
+      <LayoutButtons Face="KindlePower" Type="AbilCmd" AbilCmd="RekindlePowerLU,Execute" Row="2" Column="1" />
+      <LayoutButtons Face="ImmortalizationRitesLU" Type="Passive" Requirements="UseImmortalizationRitesLU" Row="1" Column="4" />
+      <LayoutButtons Face="AcolyteArmyIncludeLU" Type="AbilCmd" AbilCmd="AcolyteArmyIncludeLU,Execute" Row="2" Column="4" />
+    </CardLayouts>
+    <CardLayouts CardId="0002">
+      <LayoutButtons Face="SerpentCoreLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build1" Row="0" Column="0" />
+      <LayoutButtons Face="PyramidLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build3" Row="0" Column="1" />
+      <LayoutButtons Face="GlobeLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build2" Row="0" Column="2" />
+      <LayoutButtons Face="Cancel" Type="CancelSubmenu" Row="2" Column="4" />
+      <LayoutButtons Face="SerpentBrazierLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build5" Row="1" Column="1" />
+      <LayoutButtons Face="TowerLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build8" Row="1" Column="2" />
+      <LayoutButtons Face="KeepLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build4" Row="2" Column="0" />
+      <LayoutButtons Face="CatacombsLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build9" Row="2" Column="1" />
+      <LayoutButtons Face="MysticWellLU" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build6" Row="1" Column="0" />
+      <LayoutButtons Face="Shrinelu" Type="AbilCmd" AbilCmd="BuildAcolyteLU,Build7" Row="2" Column="2" />
+    </CardLayouts>
+    <Radius value="0.375" />
+    <SeparationRadius value="0.375" />
+    <InnerRadius value="0.375" />
+    <CargoSize value="1" />
+    <ScoreMake value="50" />
+    <ScoreKill value="50" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="15" />
+    <MinimapRadius value="0.375" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Marine" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="21" />
+    <GlossaryStrongArray value="Marauder" />
+    <GlossaryStrongArray value="Hydralisk" />
+    <GlossaryStrongArray value="Immortal" />
+    <GlossaryWeakArray value="SiegeTankSieged" />
+    <GlossaryWeakArray value="Baneling" />
+    <GlossaryWeakArray value="Colossus" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="33" />
+      <ChanceArray index="Idle" value="33" />
+      <ChanceArray index="Turn" value="33" />
+    </Fidget>
+    <TauntDuration index="Cheer" value="5" />
+    <TauntDuration index="Dance" value="5" />
+    <LeaderAlias value="AcolyteLU" />
+    <HotkeyAlias value="AcolyteLU" />
+    <SelectAlias value="AcolyteLU" />
+    <SubgroupAlias value="AcolyteLU" />
+    <AIEvaluateAlias value="AcolyteLU" />
+    <AbilArray Link="AcolyteArmyIncludeLU" />
+  </CUnit>
+  <CUnit id="GlobeLU">
+    <DeathRevealRadius value="3" />
+    <Facing value="315" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventDefeat" value="1" />
+    <FlagArray index="PenaltyRevealed" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TownAlert" value="1" />
+    <FlagArray index="NoPortraitTalk" value="1" />
+    <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
+    <FogVisibility value="Snapshot" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Structure" value="1" />
+    <LifeStart value="400" />
+    <LifeMax value="400" />
+    <LifeArmor value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating" />
+    <StationaryTurningRate value="719.4726" />
+    <TurningRate value="719.4726" />
+    <Sight value="9" />
+    <Food value="8" />
+    <CostCategory value="Economy" />
+    <CostResource index="Minerals" value="100" />
+    <RepairTime value="30" />
+    <AttackTargetPriority value="11" />
+    <AbilArray Link="BuildInProgressLU" />
+    <AbilArray Link="GlobeAttuneFireLU" />
+    <AbilArray Link="GlobeAttuneWaterLU" />
+    <AbilArray Link="ChannelAttunementLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgressLU,Halt" Row="2" Column="3" />
+      <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgressLU,Cancel" Row="2" Column="4" />
+      <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3" />
+      <LayoutButtons Face="GlobeAttuneFireButtonLU" Type="AbilCmd" AbilCmd="GlobeAttuneFireLU,Execute" Row="0" Column="0" />
+      <LayoutButtons Face="GlobeAttuneWaterButtonLU" Type="AbilCmd" AbilCmd="GlobeAttuneWaterLU,Execute" Row="0" Column="1" />
+      <LayoutButtons Face="ChannelAttunement" Type="AbilCmd" AbilCmd="ChannelAttunementLU,Execute" Row="2" Column="0" />
+    </CardLayouts>
+    <Radius value="1.25" />
+    <SeparationRadius value="1.25" />
+    <Footprint value="Footprint2x2Contour" />
+    <PlacementFootprint value="Footprint2x2" />
+    <ScoreMake value="100" />
+    <ScoreKill value="100" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="3" />
+    <MinimapRadius value="1.25" />
+    <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee" />
+    <GlossaryPriority value="248" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <EnergyMax value="100" />
+    <BehaviorArray Link="LuxoriaLivingNetworkAuraDriver" />
+  </CUnit>
+  <CUnit id="WaterElementalLU">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Psionic" value="1" />
+    <LifeStart value="280" />
+    <LifeMax value="280" />
+    <LifeArmor value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/LuxoriaArmor" />
+    <Speed value="2.25" />
+    <Acceleration value="1000" />
+    <LateralAcceleration value="46.0625" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="10" />
+    <Food value="-4" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="225" />
+    <CostResource index="Vespene" value="125" />
+    <RepairTime value="45" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="30" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <WeaponArray Link="WaterCannonLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="NumbingWaterslu" Type="Passive" Requirements="UseNumbingWaterslu" Row="1" Column="2" />
+      <LayoutButtons Face="PressurizedCannonsLUUpgrade2" Type="Passive" Row="1" Column="3" />
+      <LayoutButtons Face="GlobeAttuneWaterButtonLU2" Type="Passive" Row="1" Column="4" />
+      <LayoutButtons Face="OasisConduitLU" Type="Passive" Requirements="UseOasisConduitlu" Row="2" Column="4" />
+    </CardLayouts>
+    <Radius value="1" />
+    <SeparationRadius value="0.75" />
+    <InnerRadius value="1" />
+    <CargoSize value="4" />
+    <ScoreMake value="350" />
+    <ScoreKill value="350" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="15" />
+    <MinimapRadius value="1" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAI value="Marauder" />
+    <GlossaryCategory value="Unit/Category/LuxoriaUnits" />
+    <GlossaryPriority value="21" />
+    <HotkeyCategory value="Unit/Category/LuxoriaUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="33" />
+      <ChanceArray index="Idle" value="33" />
+      <ChanceArray index="Turn" value="33" />
+    </Fidget>
+    <BehaviorArray Link="MysticWellGlobePowerSourceLU" />
+    <BehaviorArray Link="WaterElementalOasisConduitReceiverLU" />
+  </CUnit>
+  <CUnit id="SunstoneBastion">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <LifeStart value="200" />
+    <LifeMax value="200" />
+    <LifeArmor value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/ProtossArmor" />
+    <ShieldsStart value="100" />
+    <ShieldsMax value="100" />
+    <ShieldRegenDelay value="10" />
+    <ShieldRegenRate value="2" />
+    <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields" />
+    <Speed value="2.25" />
+    <Acceleration value="1000" />
+    <Sight value="9" />
+    <Food value="-4" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="250" />
+    <CostResource index="Vespene" value="100" />
+    <RepairTime value="55" />
+    <AttackTargetPriority value="20" />
+    <DamageDealtXP value="1" />
+    <DamageTakenXP value="1" />
+    <KillXP value="35" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="move" />
+    <BehaviorArray Link="HardenedShield" />
+    <WeaponArray Link="SunstoneBastionWeapon" Turret="SunstoneBastionTurret" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="HardenedShield" Type="Passive" Row="2" Column="0" />
+    </CardLayouts>
+    <Radius value="0.75" />
+    <SeparationRadius value="0.625" />
+    <InnerRadius value="0.5" />
+    <CargoSize value="4" />
+    <ScoreMake value="350" />
+    <ScoreKill value="350" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="7" />
+    <MinimapRadius value="0.625" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <GlossaryCategory value="Unit/Category/ProtossUnits" />
+    <GlossaryPriority value="120" />
+    <GlossaryStrongArray value="SiegeTankSieged" />
+    <GlossaryStrongArray value="Roach" />
+    <GlossaryStrongArray value="Stalker" />
+    <GlossaryWeakArray value="Marine" />
+    <GlossaryWeakArray value="Zergling" />
+    <GlossaryWeakArray value="Zealot" />
+    <HotkeyCategory value="Unit/Category/ProtossUnits" />
+    <Fidget>
+      <ChanceArray index="Anim" value="5" />
+      <ChanceArray index="Idle" value="90" />
+    </Fidget>
+    <TauntDuration index="Dance" value="5" />
+  </CUnit>
+  <CUnit id="SunOrb">
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="AlwaysThreatens" value="1" />
+    <FlagArray index="AIHighPrioTarget" value="1" />
+    <FlagArray index="AICaster" value="1" />
+    <FlagArray index="AISupport" value="1" />
+    <FlagArray index="AIFleeDamageDisabled" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <PlaneArray index="Air" value="1" />
+    <Collide index="Flying" value="1" />
+    <Attributes index="Light" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Psionic" value="1" />
+    <LifeStart value="100" />
+    <LifeMax value="100" />
+    <LifeArmorName value="Unit/LifeArmorName/ProtossPlating" />
+    <EnergyStart value="50" />
+    <EnergyMax value="200" />
+    <EnergyRegenRate value="0.5625" />
+    <ShieldsStart value="60" />
+    <ShieldsMax value="60" />
+    <ShieldRegenDelay value="10" />
+    <ShieldRegenRate value="2" />
+    <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields" />
+    <Mover value="Fly" />
+    <Speed value="4" />
+    <Acceleration value="3" />
+    <StationaryTurningRate value="999.8437" />
+    <TurningRate value="999.8437" />
+    <Sight value="10" />
+    <Height value="3.75" />
+    <VisionHeight value="4" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <CostResource index="Minerals" value="150" />
+    <CostResource index="Vespene" value="150" />
+    <RepairTime value="60" />
+    <AttackTargetPriority value="20" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="OracleRevelation" />
+    <AbilArray Link="Warpable" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="OracleWeapon" />
+    <AbilArray Link="OracleStasisTrapBuild" />
+    <WeaponArray Link="Oracle" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="OracleAttack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="AcquireMove" Type="AbilCmd" AbilCmd="move,AcquireMove" Row="0" Column="4" />
+      <LayoutButtons Face="OracleRevelation" Type="AbilCmd" AbilCmd="OracleRevelation,Execute" Row="2" Column="0" />
+      <LayoutButtons Face="OracleBuildStasisTrap" Type="AbilCmd" AbilCmd="OracleStasisTrapBuild,Build1" Row="2" Column="1" />
+      <LayoutButtons Face="OracleWeaponOn" Type="AbilCmd" AbilCmd="OracleWeapon,On" Row="2" Column="2" />
+      <LayoutButtons Face="OracleWeaponOff" Type="AbilCmd" AbilCmd="OracleWeapon,Off" Row="2" Column="3" />
+      <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="OracleStasisTrapBuild,Halt" Row="2" Column="4" />
+    </CardLayouts>
+    <Radius value="0.75" />
+    <SeparationRadius value="0.75" />
+    <ScoreMake value="300" />
+    <ScoreKill value="300" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="17" />
+    <MinimapRadius value="1" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <TacticalAIThink value="AIThinkOracle" />
+    <AIEvalFactor value="0.3" />
+    <GlossaryCategory value="Unit/Category/ProtossUnits" />
+    <GlossaryPriority value="168" />
+    <GlossaryStrongArray value="SCV" />
+    <GlossaryStrongArray value="Drone" />
+    <GlossaryStrongArray value="Probe" />
+    <GlossaryWeakArray value="VikingFighter" />
+    <GlossaryWeakArray value="Mutalisk" />
+    <GlossaryWeakArray value="Phoenix" />
+    <HotkeyCategory value="Unit/Category/ProtossUnits" />
+    <KillDisplay value="Always" />
+    <RankDisplay value="Always" />
+  </CUnit>
+  <CUnit id="SerpentCore">
+    <DeathRevealRadius value="3" />
+    <Facing value="315" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventReveal" value="1" />
+    <FlagArray index="PreventDefeat" value="1" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TownAlert" value="1" />
+    <FlagArray index="NoPortraitTalk" value="1" />
+    <FlagArray index="TownCamera" value="1" />
+    <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
+    <ResourceDropOff index="Minerals" value="1" />
+    <ResourceDropOff index="Vespene" value="1" />
+    <ResourceDropOff index="Terrazine" value="1" />
+    <ResourceDropOff index="Custom" value="1" />
+    <FogVisibility value="Snapshot" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Structure" value="1" />
+    <LifeStart value="1500" />
+    <LifeMax value="1500" />
+    <LifeArmor value="3" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating" />
+    <Sight value="11" />
+    <Food value="11" />
+    <CostCategory value="Economy" />
+    <CostResource index="Minerals" value="400" />
+    <RepairTime value="150" />
+    <AttackTargetPriority value="20" />
+    <AbilArray Link="BuildInProgress" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="SerpentCoreRally" />
+    <AbilArray Link="TrainSerpentCore" />
+    <AbilArray Link="que5PassiveCancelToSelection2" />
+    <AbilArray Link="MonkeySensesResearchlu" />
+    <CardLayouts>
+      <LayoutButtons Face="StopPlanetaryFortress" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="3" />
+      <LayoutButtons Face="AttackBuildingPFort" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5PassiveCancelToSelection2,CancelLast" Row="2" Column="4" />
+      <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4" />
+      <LayoutButtons Face="DesertMonkeyLU" Type="AbilCmd" AbilCmd="TrainSerpentCore,Train1" Row="0" Column="0" />
+      <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="SerpentCoreRally,Rally1" Row="1" Column="4" />
+      <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="SerpentCoreRally,Rally3" Row="1" Column="4" />
+      <LayoutButtons Face="AcolyteLU" Type="AbilCmd" AbilCmd="TrainSerpentCore,Train2" Row="0" Column="1" />
+      <LayoutButtons Face="MonkeySensesLU" Type="AbilCmd" AbilCmd="MonkeySensesResearchlu,Research1" Row="2" Column="0" />
+    </CardLayouts>
+    <Radius value="2.5" />
+    <SeparationRadius value="2.5" />
+    <Footprint value="Footprint5x5Contour" />
+    <PlacementFootprint value="Footprint5x5DropOff" />
+    <ScoreMake value="700" />
+    <ScoreKill value="700" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="3" />
+    <MinimapRadius value="2.5" />
+    <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee" />
+    <TacticalAI value="PlanetaryFortress" />
+    <TacticalAIThink value="AIThinkCommandCenter" />
+    <AIEvalFactor value="0.7" />
+    <TechAliasArray value="Alias_CommandCenter" />
+    <GlossaryCategory value="Unit/Category/TerranUnits" />
+    <GlossaryPriority value="240" />
+    <GlossaryStrongArray value="Marine" />
+    <GlossaryStrongArray value="Zergling" />
+    <GlossaryStrongArray value="Zealot" />
+    <GlossaryWeakArray value="Banshee" />
+    <GlossaryWeakArray value="Mutalisk" />
+    <GlossaryWeakArray value="VoidRay" />
+    <HotkeyCategory value="Unit/Category/TerranUnits" />
+    <BehaviorArray Link="LuxoriaCommanderTwinQueueLU" />
+  </CUnit>
+  <CUnit id="CoopCasterLuxoria" parent="CoopGlobalCaster">
+    <Race value="Luxoria" />
+    <EditorCategories value="ObjectType:Other,ObjectFamily:FactionEvolved" />
+    <LeaderAlias value="" />
+    <AbilArray Link="LuxoriaSolarDecree" />
+    <AbilArray Link="LuxoriaOasisManifestation" />
+    <AbilArray Link="LuxoriaDuneTempest" />
+    <AbilArray Link="LuxoriaGrandConfluence" />
+    <CardLayouts>
+      <LayoutButtons Face="LuxoriaSolarDecree" Type="AbilCmd" AbilCmd="LuxoriaSolarDecree,Execute" Row="0" Column="0" />
+      <LayoutButtons Face="LuxoriaOasisManifestation" Type="AbilCmd" AbilCmd="LuxoriaOasisManifestation,Execute" Row="0" Column="1" />
+      <LayoutButtons Face="LuxoriaDuneTempest" Type="AbilCmd" AbilCmd="LuxoriaDuneTempest,Execute" Row="0" Column="2" />
+      <LayoutButtons Face="LuxoriaGrandConfluence" Type="AbilCmd" AbilCmd="LuxoriaGrandConfluence,Execute" Row="0" Column="3" />
+    </CardLayouts>
+  </CUnit>
+  <CUnit id="SunforgedUshabtiLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <LifeStart value="240" />
+    <LifeMax value="240" />
+    <LifeArmor value="2" />
+    <Speed value="2.5" />
+    <Acceleration value="12" />
+    <LateralAcceleration value="46" />
+    <StationaryTurningRate value="720" />
+    <TurningRate value="720" />
+    <Sight value="10" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <BuildTime value="42" />
+    <AttackTargetPriority value="20" />
+    <Radius value="0.55" />
+    <SeparationRadius value="0.55" />
+    <InnerRadius value="0.385" />
+    <CargoSize value="2" />
+    <SubgroupPriority value="20" />
+    <MinimapRadius value="0.55" />
+    <Mass value="2" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Armored" value="1" />
+    <CostResource index="Minerals" value="175" />
+    <CostResource index="Vespene" value="75" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="SunforgedStoneGuardLU" />
+    <WeaponArray Link="SunforgedUshabtiWeaponLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="SunforgedStoneGuardLU" Type="AbilCmd" AbilCmd="SunforgedStoneGuardLU,Execute" Row="2" Column="0" />
+    </CardLayouts>
+  </CUnit>
+  <CUnit id="SolarHierophantMissileLU" parent="SorcererAttackMissileLU" />
+  <CUnit id="SolarHierophantLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <LifeStart value="150" />
+    <LifeMax value="150" />
+    <LifeArmor value="1" />
+    <Speed value="2.75" />
+    <Acceleration value="12" />
+    <LateralAcceleration value="46" />
+    <StationaryTurningRate value="720" />
+    <TurningRate value="720" />
+    <Sight value="10" />
+    <Food value="-2" />
+    <CostCategory value="Army" />
+    <BuildTime value="40" />
+    <AttackTargetPriority value="20" />
+    <Radius value="0.45" />
+    <SeparationRadius value="0.45" />
+    <InnerRadius value="0.315" />
+    <CargoSize value="2" />
+    <SubgroupPriority value="23" />
+    <MinimapRadius value="0.45" />
+    <Mass value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Ranged" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Light" value="1" />
+    <CostResource index="Minerals" value="100" />
+    <CostResource index="Vespene" value="125" />
+    <EnergyStart value="100" />
+    <EnergyMax value="150" />
+    <EnergyRegenRate value="0.75" />
+    <Attributes index="Psionic" value="1" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="SolarBenedictionLU" />
+    <WeaponArray Link="SolarHierophantWeaponLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="SolarBenedictionLU" Type="AbilCmd" AbilCmd="SolarBenedictionLU,Execute" Row="2" Column="0" />
+    </CardLayouts>
+  </CUnit>
+  <CUnit id="SobekTempleGuardLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <LifeStart value="300" />
+    <LifeMax value="300" />
+    <LifeArmor value="2" />
+    <Speed value="2.7" />
+    <Acceleration value="12" />
+    <LateralAcceleration value="46" />
+    <StationaryTurningRate value="720" />
+    <TurningRate value="720" />
+    <Sight value="10" />
+    <Food value="-4" />
+    <CostCategory value="Army" />
+    <BuildTime value="45" />
+    <AttackTargetPriority value="20" />
+    <Radius value="0.65" />
+    <SeparationRadius value="0.65" />
+    <InnerRadius value="0.45499999999999996" />
+    <CargoSize value="2" />
+    <SubgroupPriority value="20" />
+    <MinimapRadius value="0.65" />
+    <Mass value="2" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Armored" value="1" />
+    <CostResource index="Minerals" value="200" />
+    <CostResource index="Vespene" value="100" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <BehaviorArray Link="SobekPredatorRegenerationLU" />
+    <WeaponArray Link="SobekTempleGuardWeaponLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+    </CardLayouts>
+  </CUnit>
+  <CUnit id="SobekRiverOracleMissileLU" parent="SorcererAttackMissileLU" />
+  <CUnit id="SobekRiverOracleLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <LifeStart value="160" />
+    <LifeMax value="160" />
+    <LifeArmor value="0" />
+    <Speed value="2.75" />
+    <Acceleration value="12" />
+    <LateralAcceleration value="46" />
+    <StationaryTurningRate value="720" />
+    <TurningRate value="720" />
+    <Sight value="10" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <BuildTime value="42" />
+    <AttackTargetPriority value="20" />
+    <Radius value="0.5" />
+    <SeparationRadius value="0.5" />
+    <InnerRadius value="0.35" />
+    <CargoSize value="2" />
+    <SubgroupPriority value="23" />
+    <MinimapRadius value="0.5" />
+    <Mass value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Ranged" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Light" value="1" />
+    <CostResource index="Minerals" value="125" />
+    <CostResource index="Vespene" value="150" />
+    <EnergyStart value="100" />
+    <EnergyMax value="150" />
+    <EnergyRegenRate value="0.75" />
+    <Attributes index="Psionic" value="1" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <AbilArray Link="SobekHealingWatersLU" />
+    <WeaponArray Link="SobekRiverOracleWeaponLU" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+      <LayoutButtons Face="SobekHealingWatersLU" Type="AbilCmd" AbilCmd="SobekHealingWatersLU,Execute" Row="2" Column="0" />
+    </CardLayouts>
+  </CUnit>
+  <CUnit id="SobekRiverSanctumLU">
+    <Description value="Unit/Description/TempleLU" />
+    <DeathRevealRadius value="3" />
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <FlagArray index="Turnable" value="0" />
+    <FlagArray index="PreventDefeat" value="1" />
+    <FlagArray index="PreventDestroy" value="1" />
+    <FlagArray index="PenaltyRevealed" value="1" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="TownAlert" value="1" />
+    <FlagArray index="NoPortraitTalk" value="1" />
+    <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
+    <FogVisibility value="Snapshot" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Burrow" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="Structure" value="1" />
+    <Collide index="RoachBurrow" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Armored" value="1" />
+    <Attributes index="Mechanical" value="1" />
+    <Attributes index="Structure" value="1" />
+    <LifeStart value="1000" />
+    <LifeMax value="1000" />
+    <LifeArmor value="2" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating" />
+    <StationaryTurningRate value="719.4726" />
+    <TurningRate value="719.4726" />
+    <Sight value="9" />
+    <CostCategory value="Technology" />
+    <CostResource index="Minerals" value="250" />
+    <CostResource index="Vespene" value="150" />
+    <RepairTime value="80" />
+    <AttackTargetPriority value="11" />
+    <BehaviorArray Link="TerranBuildingBurnDown" />
+    <Radius value="1.75" />
+    <SeparationRadius value="3" />
+    <InnerRadius value="3" />
+    <Footprint value="Footprint3x3" />
+    <PlacementFootprint value="Footprint3x3" />
+    <ScoreMake value="400" />
+    <ScoreKill value="400" />
+    <ScoreResult value="BuildOrder" />
+    <SubgroupPriority value="3" />
+    <MinimapRadius value="1.75" />
+    <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee" />
+    <GlossaryCategory value="Unit/Category/LuxoriaUnits" />
+    <GlossaryPriority value="30" />
+    <HotkeyCategory value="Unit/Category/LuxoriaUnits" />
+    <AbilArray Link="que5" />
+    <AbilArray Link="SobekSanctumTrainLU" />
+    <AbilArray Link="Rally" />
+    <CardLayouts>
+      <LayoutButtons Face="SobekTempleGuardLU" Type="AbilCmd" AbilCmd="SobekSanctumTrainLU,Train1" Row="0" Column="0" />
+      <LayoutButtons Face="SobekRiverOracleLU" Type="AbilCmd" AbilCmd="SobekSanctumTrainLU,Train2" Row="0" Column="1" />
+      <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4" />
+      <LayoutButtons Face="SobekNileCrocodileLU" Type="AbilCmd" AbilCmd="SobekSanctumTrainLU,Train3" Row="0" Column="2" />
+      <LayoutButtons Face="SobekPetsuchosLU" Type="AbilCmd" AbilCmd="SobekSanctumTrainLU,Train4" Row="1" Column="0" />
+      <LayoutButtons Face="SobekPetsuchosAscendantLU" Type="AbilCmd" AbilCmd="SobekSanctumTrainLU,Train5" Row="1" Column="1" />
+      <LayoutButtons Face="SobekMarshCrocodileLU" Type="AbilCmd" AbilCmd="SobekSanctumTrainLU,Train6" Row="0" Column="3" />
+      <LayoutButtons Face="SobekScaledSentinelLU" Type="AbilCmd" AbilCmd="SobekSanctumTrainLU,Train7" Row="0" Column="4" />
+    </CardLayouts>
+    <TechTreeProducedUnitArray value="SobekNileCrocodileLU" />
+    <TechTreeProducedUnitArray value="SobekPetsuchosLU" />
+    <TechTreeProducedUnitArray value="SobekPetsuchosAscendantLU" />
+    <TechTreeProducedUnitArray value="SobekMarshCrocodileLU" />
+    <TechTreeProducedUnitArray value="SobekScaledSentinelLU" />
+  </CUnit>
+  <CUnit id="SobekNileCrocodileLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <LifeStart value="150" />
+    <LifeMax value="150" />
+    <LifeArmor value="1" />
+    <Speed value="1.15" />
+    <Acceleration value="12" />
+    <LateralAcceleration value="46" />
+    <StationaryTurningRate value="720" />
+    <TurningRate value="720" />
+    <Sight value="10" />
+    <Food value="-2" />
+    <CostCategory value="Army" />
+    <BuildTime value="25" />
+    <AttackTargetPriority value="20" />
+    <Radius value="0.7" />
+    <SeparationRadius value="0.7" />
+    <InnerRadius value="0.48999999999999994" />
+    <CargoSize value="2" />
+    <SubgroupPriority value="16" />
+    <MinimapRadius value="0.7" />
+    <Mass value="2" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Armored" value="1" />
+    <EnergyStart value="0" />
+    <EnergyMax value="0" />
+    <EnergyRegenRate value="0" />
+    <CostResource index="Minerals" value="100" />
+    <CostResource index="Vespene" value="25" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+    </CardLayouts>
+    <WeaponArray Link="SobekNileCrocodileWeaponLU" />
+  </CUnit>
+  <CUnit id="SobekPetsuchosMissileLU" parent="SorcererAttackMissileLU" />
+  <CUnit id="SobekPetsuchosLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <LifeStart value="330" />
+    <LifeMax value="330" />
+    <LifeArmor value="2" />
+    <Speed value="2.0" />
+    <Acceleration value="12" />
+    <LateralAcceleration value="46" />
+    <StationaryTurningRate value="720" />
+    <TurningRate value="720" />
+    <Sight value="10" />
+    <Food value="-5" />
+    <CostCategory value="Army" />
+    <BuildTime value="55" />
+    <AttackTargetPriority value="20" />
+    <Radius value="0.85" />
+    <SeparationRadius value="0.85" />
+    <InnerRadius value="0.595" />
+    <CargoSize value="2" />
+    <SubgroupPriority value="19" />
+    <MinimapRadius value="0.85" />
+    <Mass value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Ranged" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Light" value="1" />
+    <EnergyStart value="0" />
+    <EnergyMax value="0" />
+    <EnergyRegenRate value="0" />
+    <Attributes index="Psionic" value="1" />
+    <CostResource index="Minerals" value="250" />
+    <CostResource index="Vespene" value="175" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+    </CardLayouts>
+    <WeaponArray Link="SobekPetsuchosWeaponLU" />
+  </CUnit>
+  <CUnit id="SobekPetsuchosAscendantMissileLU" parent="SorcererAttackMissileLU" />
+  <CUnit id="SobekPetsuchosAscendantLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <LifeStart value="440" />
+    <LifeMax value="440" />
+    <LifeArmor value="3" />
+    <Speed value="1.9" />
+    <Acceleration value="12" />
+    <LateralAcceleration value="46" />
+    <StationaryTurningRate value="720" />
+    <TurningRate value="720" />
+    <Sight value="10" />
+    <Food value="-7" />
+    <CostCategory value="Army" />
+    <BuildTime value="70" />
+    <AttackTargetPriority value="20" />
+    <Radius value="1.0" />
+    <SeparationRadius value="1.0" />
+    <InnerRadius value="0.7" />
+    <CargoSize value="2" />
+    <SubgroupPriority value="19" />
+    <MinimapRadius value="1.0" />
+    <Mass value="1" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Ranged" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Light" value="1" />
+    <EnergyStart value="0" />
+    <EnergyMax value="0" />
+    <EnergyRegenRate value="0" />
+    <Attributes index="Psionic" value="1" />
+    <CostResource index="Minerals" value="350" />
+    <CostResource index="Vespene" value="250" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+    </CardLayouts>
+    <WeaponArray Link="SobekPetsuchosAscendantWeaponLU" />
+  </CUnit>
+  <CUnit id="SobekMarshCrocodileLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <LifeStart value="280" />
+    <LifeMax value="280" />
+    <LifeArmor value="2" />
+    <Speed value="1.45" />
+    <Acceleration value="12" />
+    <LateralAcceleration value="46" />
+    <StationaryTurningRate value="720" />
+    <TurningRate value="720" />
+    <Sight value="10" />
+    <Food value="-3" />
+    <CostCategory value="Army" />
+    <BuildTime value="35" />
+    <AttackTargetPriority value="20" />
+    <Radius value="0.8" />
+    <SeparationRadius value="0.8" />
+    <InnerRadius value="0.5599999999999999" />
+    <CargoSize value="2" />
+    <SubgroupPriority value="16" />
+    <MinimapRadius value="0.8" />
+    <Mass value="2" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Armored" value="1" />
+    <EnergyStart value="0" />
+    <EnergyMax value="0" />
+    <EnergyRegenRate value="0" />
+    <CostResource index="Minerals" value="150" />
+    <CostResource index="Vespene" value="75" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+    </CardLayouts>
+    <WeaponArray Link="SobekMarshCrocodileWeaponLU" />
+  </CUnit>
+  <CUnit id="SobekScaledSentinelLU">
+    <Race value="Luxoria" />
+    <Mob value="Multiplayer" />
+    <LifeStart value="200" />
+    <LifeMax value="200" />
+    <LifeArmor value="1" />
+    <Speed value="2.8" />
+    <Acceleration value="12" />
+    <LateralAcceleration value="46" />
+    <StationaryTurningRate value="720" />
+    <TurningRate value="720" />
+    <Sight value="10" />
+    <Food value="-2" />
+    <CostCategory value="Army" />
+    <BuildTime value="30" />
+    <AttackTargetPriority value="20" />
+    <Radius value="0.5" />
+    <SeparationRadius value="0.5" />
+    <InnerRadius value="0.35" />
+    <CargoSize value="2" />
+    <SubgroupPriority value="16" />
+    <MinimapRadius value="0.5" />
+    <Mass value="2" />
+    <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
+    <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
+    <FlagArray index="UseLineOfSight" value="1" />
+    <FlagArray index="ArmySelect" value="1" />
+    <FlagArray index="AIThreatGround" value="1" />
+    <PlaneArray index="Ground" value="1" />
+    <Collide index="Ground" value="1" />
+    <Collide index="ForceField" value="1" />
+    <Collide index="Small" value="1" />
+    <Attributes index="Biological" value="1" />
+    <Attributes index="Armored" value="1" />
+    <EnergyStart value="0" />
+    <EnergyMax value="0" />
+    <EnergyRegenRate value="0" />
+    <CostResource index="Minerals" value="125" />
+    <CostResource index="Vespene" value="50" />
+    <AbilArray Link="stop" />
+    <AbilArray Link="move" />
+    <AbilArray Link="attack" />
+    <CardLayouts>
+      <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0" />
+      <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1" />
+      <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2" />
+      <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3" />
+      <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
+    </CardLayouts>
+    <WeaponArray Link="SobekScaledSentinelWeaponLU" />
+  </CUnit>
+</Catalog>

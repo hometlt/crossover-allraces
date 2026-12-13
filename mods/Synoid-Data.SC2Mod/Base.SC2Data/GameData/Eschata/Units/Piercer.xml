@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUnit id="Piercer">
+        <Description value="Button/Tooltip/BuildPiercer"/>
+        <DeathRevealRadius value="3"/>
+        <Race value="Esch"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="AIPressForwardDisabled" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="75"/>
+        <LifeMax value="75"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <Speed value="3"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="64"/>
+        <TurningRate value="360"/>
+        <Sight value="7"/>
+        <Food value="-2"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="100"/>
+        <RepairTime value="45"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="50"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="move"/>
+        <WeaponArray Link="Piercer"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+        </CardLayouts>
+        <Radius value="0.5625"/>
+        <InnerRadius value="0.5"/>
+        <CargoSize value="2"/>
+        <ScoreMake value="250"/>
+        <ScoreKill value="250"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="71"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Campaign"/>
+        <TacticalAI value="Marine"/>
+        <TacticalAIThink value="AIThinkMarine"/>
+        <AIKiteRange value="10"/>
+        <AIEvalFactor value="1.5"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="136"/>
+        <GlossaryStrongArray value="Marauder"/>
+        <GlossaryStrongArray value="Roach"/>
+        <GlossaryStrongArray value="Adept"/>
+        <GlossaryWeakArray value="SiegeTank"/>
+        <GlossaryWeakArray value="Zergling"/>
+        <GlossaryWeakArray value="Immortal"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+        </Fidget>
+    </CUnit>
+    <CActorUnit id="Piercer" parent="GenericUnitBase" unitName="Piercer">
+        <Aliases value="_UnitLarge"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Cyclone_Land"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Cyclone_Land2"/>
+        <On Terms="Effect.PiercerU.Start" Send="AnimPlay Attack Walk,Start,One NonLooping"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <LookAtPriorityList value="CycloneWeaponTurretLookAt"/>
+        <LookAtPriorityList value="CycloneLockOnTurretLookAt"/>
+        <DeathArray index="Normal" ModelLink="TerranSmallUnitDeath" SoundLink="Hellion_Explode"/>
+        <PortraitModel value="PiercerPortrait"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="1.000000"/>
+            <RangeDown value="1.000000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSiegeTank"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2"/>
+        <BarOffset value="40"/>
+        <BarWidth value="50"/>
+        <ErrorArray Error="CantSeeBuildLocation" Sound="UI_GenericError" GroupSound="UI_GenericError"/>
+        <ErrorArray Error="CantSeeLandLocation" Sound="UI_GenericError" GroupSound="UI_GenericError"/>
+        <ErrorArray Error="CantBuildLocationInvalid" Sound="UI_GenericError" GroupSound="UI_GenericError"/>
+        <ErrorArray Error="CantLandLocationInvalid" Sound="UI_GenericError" GroupSound="UI_GenericError"/>
+        <ErrorArray Error="CouldntReachTarget" Sound="UI_GenericError" GroupSound="UI_GenericError"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\btn-synoid-unit-missilehurricane.dds"/>
+        </GroupIcon>
+        <GroupSoundArray index="What" value="SiegeTank_GroupWhat"/>
+        <GroupSoundArray index="Yes" value="SiegeTank_GroupYes"/>
+        <GroupSoundArray index="Attack" value="SiegeTank_GroupAttack"/>
+        <GroupSoundArray index="Board" value="SiegeTank_GroupBoard"/>
+        <HeroIcon value="Assets\Icons\Synoid\btn-synoid-unit-missilehurricane.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <SoundArray index="Birth" value="SiegeTank_Birth"/>
+        <SoundArray index="Ready" value="SynoidWarbot_Ready"/>
+        <SoundArray index="Help" value="SynoidWarbot_Pissed"/>
+        <SoundArray index="What" value="SynoidWarbot_What"/>
+        <SoundArray index="Yes" value="SynoidWarbot_Yes"/>
+        <SoundArray index="Attack" value="Cyclone_Attack"/>
+        <SoundArray index="Pissed" value="SynoidWarbot_Pissed"/>
+        <SoundArray index="Movement" value="Cyclone_Move_Start"/>
+        <SoundArray index="Turning" value="SiegeTank_Turning"/>
+        <SoundArray index="Board" value="SiegeTank_Board"/>
+        <SoundArray index="Click" value="SiegeTank_Click"/>
+        <SoundArray index="ClickError" value="SiegeTank_ClickError"/>
+        <SoundArray index="Highlight" value="SiegeTank_Highlight"/>
+        <UnitFlags index="StandAnimBirthVariation" value="0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-missilehurricane.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\btn-synoid-unit-missilehurricane.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorAction id="EskPiercer" parent="GenericAttack" effectAttack="PiercerU" effectImpact="" effectLaunch="">
+        <On index="1" Terms="Effect.Start; FromEffectTreeDescendant" Send="ActionImpact"/>
+        <On index="2" Terms="Effect.Stop; FromEffectTreeDescendant" Send="ActionImpactPhysics"/>
+        <On index="6" Terms="Effect.Start; At Caster" Send="Create"/>
+        <LaunchAttachQuery Methods="FilterTarget00"/>
+        <LaunchAssets Model="WarHoundAttackLaunch" Sound="PiercerAttackLaunch"/>
+        <BeamScope value="Caster"/>
+        <ImpactMap index="None" Model="PiercerAttackImpact" Sound="Nova_SniperRifle_AttackImpact" ModelReaction="WarHoundAttackImpactReaction"/>
+        <ImpactMap index="Shield" Sound="WarHoundAttackImpactShield" ModelReaction="WarHoundAttackImpactReactionShield"/>
+        <ImpactPhysics Name="RailgunImpact" MatchKeys="Basic" Physics="RailgunAttackDeathForce"/>
+        <DamageMap index="None" Model="WarHoundAttackDamage" Sound="WarHoundAttackDamage" ModelReaction="WarHoundAttackDamageReaction"/>
+        <DamageMap index="Shield" Sound="WarHoundAttackDamageShield" ModelReaction="WarHoundAttackDamageReactionShield"/>
+        <ActionFlags index="LaunchForceSite" value="1"/>
+    </CActorAction>
+    <CActorBeamSimple id="EskPiercerBeam" parent="BeamSimpleAnimationStyleOneShot">
+        <Macros value="ActionTargetTeleportDestroy"/>
+        <Model value="PiercerAttackBeam"/>
+    </CActorBeamSimple>
+    <CModel id="Piercer" parent="CycloneBase">
+        <Model value="Assets\Units\MissileHurricane.m3"/>
+        <ScaleMax value="0.750000,0.750000,0.750000"/>
+        <ScaleMin value="0.750000,0.750000,0.750000"/>
+        <SelectionRadius value="0.800000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="PiercerPortrait" parent="CyclonePortraitBase">
+        <Model value="Assets\Portraits\Terran\WidowMine_Umojan_Portrait\WidowMine_Umojan_Portrait.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <FacialController value=""/>
+        <Flags index="Facial" value="0"/>
+        <Image value="Assets\Textures\WidowMine_Umojan_Portrait_Static.dds"/>
+        <Lighting value="WidowMine_Umojan_Portrait"/>
+    </CModel>
+    <CModel id="PiercerAttackBeam" parent="PersistentSpellFX">
+        <Model value="Assets\Effects\Protoss\InterceptorMissile\InterceptorMissile.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ScaleMax value="3.000000,1.000000,3.000000"/>
+        <ScaleMin value="3.000000,1.000000,3.000000"/>
+    </CModel>
+    <CModel id="PiercerAttackImpact" parent="ImpactFX">
+        <Model value="Assets\Effects\Protoss\PhoenixMissileImpact\PhoenixMissileImpact.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CWeaponLegacy id="Piercer">
+        <EditorCategories value="Race:Synoid"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-vehicleweaponslevel0.dds"/>
+        <DisplayEffect value="PiercerU"/>
+        <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Period value="1"/>
+        <Effect value="PiercerU"/>
+    </CWeaponLegacy>
+    <CEffectDamage id="PiercerU" parent="DU_WEAP">
+        <ValidatorArray value="CasterIsNotHidden"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Kind value="Ranged"/>
+        <Amount value="12"/>
+        <Death value="Blast"/>
+    </CEffectDamage>
+    <CEffectCreatePersistent id="PiercerWepPer">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetUnit"/>
+        <TimeScaleSource Value="Caster"/>
+        <Flags index="Channeled" value="1"/>
+        <PeriodCount value="2"/>
+        <PeriodicEffectArray value="PiercerU"/>
+        <PeriodicPeriodArray value="0"/>
+    </CEffectCreatePersistent>
+    <CSound id="PiercerAttackLaunch" parent="Combat">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Terran\Raven\Raven_PointDefenseDroneAttackLaunch0.wav"/>
+        <AssetArray File="Assets\Sounds\Terran\Raven\Raven_PointDefenseDroneAttackLaunch1.wav"/>
+        <AssetArray File="Assets\Sounds\Terran\Raven\Raven_PointDefenseDroneAttackLaunch2.wav"/>
+        <DupeDestroyCount value="8"/>
+        <Pitch value="-3.000000,1.000000"/>
+        <SustainFade index="1" Time="2500"/>
+        <Volume value="-3.000000,-3.000000"/>
+    </CSound>
+</Catalog>

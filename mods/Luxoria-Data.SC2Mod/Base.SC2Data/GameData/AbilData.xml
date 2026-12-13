@@ -1,0 +1,963 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <CAbilEffectTarget id="DuneMawStickySnareLU">
+    <Alignment value="Negative" />
+    <EditorCategories value="AbilityorEffectType:Units,Race:Protoss" />
+    <Effect index="0" value="DuneMawStickySnareLMLU" />
+    <Flags index="AllowMovement" value="1" />
+    <Flags index="AutoCast" value="1" />
+    <Flags index="AutoCastOn" value="1" />
+    <Flags index="NoDeceleration" value="1" />
+    <Flags index="ReExecutable" value="1" />
+    <Cost>
+      <Cooldown Location="Unit" TimeUse="12" />
+    </Cost>
+    <TargetFilters value="Air,Visible;Self,Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Range value="9" />
+    <Arc value="360" />
+    <AutoCastFilters value="Air,Visible;Self,Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AutoCastRange value="13" />
+    <CastOutroTime value="0.250000" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="DuneMawStickySnareLU" Requirements="UseDuneMawStickySnareLU" />
+    <UseMarkerArray index="Approach" value="1" />
+    <UseMarkerArray index="Prep" value="1" />
+    <AutoCastValidatorArray value="DuneMawStickySnareResearchedLU" />
+    <AutoCastValidatorArray value="DuneMawStickySnareTargetAirLU" />
+    <AutoCastValidatorArray value="DuneMawStickySnareTargetNotAffectedLU" />
+    <AutoCastValidatorArray value="DuneMawStickySnareNoMarkersLU" />
+    <AutoCastValidatorArray value="DuneMawStickySnareTargetNotReservedLU" />
+    <CastIntroTime value="0.600000" />
+  </CAbilEffectTarget>
+  <CAbilResearch id="MonkeySensesResearchlu">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <InfoArray index="Research1" Time="65" Upgrade="FeralSensesLU">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="MonkeySensesLU" Requirements="LearnFeralSensesLU" />
+    </InfoArray>
+  </CAbilResearch>
+  <CAbilEffectInstant id="TowerAttuneFireLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <Effect index="0" value="TowerAttuneFireSetLU" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="GlobeAttuneFireButtonKeep" Requirements="FireAttunableCatapult" />
+  </CAbilEffectInstant>
+  <CAbilEffectInstant id="TowerAttuneWaterLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <Effect index="0" value="TowerAttuneWaterSetLU" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="GlobeAttuneWaterkeepButton" Requirements="WaterAttunableCatapult" />
+  </CAbilEffectInstant>
+  <CAbilTrain id="CatacombsTrainLU">
+    <EditorCategories value="Race:Protoss,AbilityorEffectType:Structures" />
+    <Activity value="UI/Building" />
+    <InfoArray index="Train1" Time="45" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="SandSharkLU" />
+      <Unit value="SandSharkLU" />
+    </InfoArray>
+    <InfoArray index="Train2" Time="45" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="TombshellLU" />
+      <Unit value="TombshellLU" />
+    </InfoArray>
+    <InfoArray index="Train3" Time="36" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="DuneMawLU" />
+      <Unit value="DuneMawLU" />
+    </InfoArray>
+    <InfoArray index="Train4" Time="70" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="DuneSovereignLU" Requirements="RecruitDuneSovereignlu" />
+      <Unit value="DuneSovereignLU" />
+    </InfoArray>
+  </CAbilTrain>
+  <CAbilEffectInstant id="DuneMawToggleModeLU">
+    <EditorCategories value="AbilityorEffectType:Units,Race:Protoss" />
+    <Effect index="0" value="DuneMawToggleModeSwitchLU" />
+    <Flags index="AllowMovement" value="1" />
+    <Flags index="NoDeceleration" value="1" />
+    <Flags index="Transient" value="1" />
+    <Cost>
+      <Cooldown Location="Unit" TimeUse="0.5" />
+    </Cost>
+    <CmdButtonArray index="Execute" DefaultButtonFace="SwitchPreyLU" />
+  </CAbilEffectInstant>
+  <CAbilEffectInstant id="TombshellPowerballLU">
+    <EditorCategories value="AbilityorEffectType:Units,Race:Protoss" />
+    <Effect index="0" value="TombshellPowerballStartSetLU" />
+    <Flags index="AllowMovement" value="1" />
+    <Flags index="NoDeceleration" value="1" />
+    <Flags index="Transient" value="1" />
+    <Cost>
+      <Cooldown Link="TombshellPowerballLU" Location="Unit" TimeUse="12" />
+    </Cost>
+    <CmdButtonArray index="Execute" DefaultButtonFace="TombshellPowerballLU" />
+  </CAbilEffectInstant>
+  <CAbilAugment id="DuneSovereignLungeLU">
+    <EditorCategories value="Race:Protoss,AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="DuneSovereignLungeLU" />
+    <AbilCmd value="attack,Execute" />
+    <Flags index="AutoCast" value="1" />
+    <Flags index="AutoCastOn" value="1" />
+    <Cost>
+      <Cooldown Link="DuneSovereignLungeLU" Location="Unit" TimeUse="8" />
+    </Cost>
+    <AutoCastValidatorArray value="CasterNotHoldingPosition" />
+  </CAbilAugment>
+  <CAbilEffectTarget id="DuneSovereignCrownfireLU">
+    <EditorCategories value="AbilityorEffectType:Units,Race:Protoss" />
+    <Alignment value="Negative" />
+    <Effect index="0" value="DuneSovereignCrownfireSetLU" />
+    <Flags index="AllowMovement" value="1" />
+    <Cost>
+      <Vital index="Energy" value="20" />
+      <Cooldown Location="Unit" TimeUse="10" />
+    </Cost>
+    <Range value="6.5" />
+    <Arc value="90" />
+    <CursorEffect value="DuneSovereignCrownfireSearchLU" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="DuneSovereignCrownfireLU" />
+    <CastIntroTime value="0.800000" />
+    <CastOutroTime value="0.250000" />
+  </CAbilEffectTarget>
+  <CAbilMorph id="SandSharkBurrowDownLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="BurrowDown" />
+    <Flags index="DisableAbils" value="1" />
+    <Flags index="IgnoreFacing" value="1" />
+    <Flags index="SuppressMovement" value="1" />
+    <InfoArray Unit="SandSharkBurrowedLU">
+      <SectionArray index="Abils">
+        <DurationArray index="Delay" value="1.1" />
+      </SectionArray>
+      <SectionArray index="Actor">
+        <DurationArray index="Duration" value="1.1" />
+      </SectionArray>
+      <SectionArray index="Mover">
+        <DurationArray index="Delay" value="1.1" />
+      </SectionArray>
+      <SectionArray index="Stats">
+        <DurationArray index="Delay" value="1.1" />
+      </SectionArray>
+    </InfoArray>
+  </CAbilMorph>
+  <CAbilMorph id="SandSharkBurrowUpLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="BurrowUp" />
+    <Flags index="DisableAbils" value="1" />
+    <Flags index="IgnoreFacing" value="1" />
+    <Flags index="SuppressMovement" value="1" />
+    <InfoArray Unit="SandSharkLU">
+      <SectionArray index="Abils">
+        <DurationArray index="Delay" value="1.5" />
+      </SectionArray>
+      <SectionArray index="Actor">
+        <DurationArray index="Duration" value="1.5" />
+      </SectionArray>
+      <SectionArray index="Mover">
+        <DurationArray index="Delay" value="1.5" />
+      </SectionArray>
+      <SectionArray index="Stats">
+        <DurationArray index="Delay" value="1.5" />
+      </SectionArray>
+    </InfoArray>
+  </CAbilMorph>
+  <CAbilEffectTarget id="SandSharkDeepTunnelLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="SandSharkDeepTunnelButtonLU">
+      <Flags index="ToSelection" value="1" />
+    </CmdButtonArray>
+    <Effect index="0" value="SandSharkDeepTunnelTeleportLU" />
+    <Range value="20" />
+    <CastIntroTime value="1.5" />
+    <TargetFilters value="Ground;Self,Player,Ally,Neutral,Enemy,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <Cost>
+      <Cooldown Location="Unit" TimeUse="30" />
+    </Cost>
+    <Flags index="BestUnit" value="0" />
+    <Flags index="RequireTargetVision" value="0" />
+    <Arc value="360" />
+  </CAbilEffectTarget>
+  <CAbilEffectInstant id="SandstoneGiantToggleBombardmentLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="SandstoneGiantCeaseBombardmentButtonLU" />
+    <Effect index="0" value="SandstoneGiantToggleBombardmentSwitchLU" />
+  </CAbilEffectInstant>
+  <CAbilEffectInstant id="SandstoneGiantToggleMeleeLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="SandstoneGiantHoldMeleeButtonLU" />
+    <Effect index="0" value="SandstoneGiantToggleMeleeSwitchLU" />
+  </CAbilEffectInstant>
+  <CAbilEffectTarget id="SandfallLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <Effect index="0" value="SandfallDelayLU" />
+    <Range value="12" />
+    <Arc value="360" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <CursorEffect value="SandfallCursorSearchLU" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="SandfallLU" />
+    <Cost>
+      <Vital index="Energy" value="75" />
+    </Cost>
+    <CastIntroTime value="0" />
+    <CastOutroTime value="0" />
+  </CAbilEffectTarget>
+  <CAbilEffectTarget id="SandstormLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <Effect index="0" value="SandstormPersistentLU" />
+    <Range value="10" />
+    <Arc value="360" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <CursorEffect value="SandstormCursorSearchLU" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="SandstormLU" Requirements="UseDebilitatingSandstormlu" />
+    <Cost>
+      <Vital index="Energy" value="100" />
+    </Cost>
+    <CastIntroTime value="0.4" />
+    <CastOutroTime value="0.1" />
+  </CAbilEffectTarget>
+  <CAbilMorph id="MeditateOnLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:MorphsandBurrows" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="MeditateOnLU" />
+    <Flags index="DisableAbils" value="1" />
+    <Flags index="IgnoreFacing" value="1" />
+    <Flags index="SuppressMovement" value="1" />
+    <InfoArray Unit="SorcererMeditatingLU">
+      <SectionArray index="Abils">
+        <DurationArray index="Delay" value="1" />
+      </SectionArray>
+      <SectionArray index="Actor">
+        <DurationArray index="Delay" value="1" />
+      </SectionArray>
+      <SectionArray index="Mover">
+        <DurationArray index="Delay" value="1" />
+      </SectionArray>
+    </InfoArray>
+    <Flags index="IgnoreUnitCost" value="1" />
+  </CAbilMorph>
+  <CAbilMorph id="MeditateOffLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:MorphsandBurrows" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="MeditateOffLU" />
+    <Flags index="DisableAbils" value="1" />
+    <Flags index="IgnoreFacing" value="1" />
+    <Flags index="SuppressMovement" value="1" />
+    <ValidatorArray value="SorcererCanEndMeditationLU" />
+    <InfoArray Unit="SorcererLU">
+      <SectionArray index="Abils">
+        <DurationArray index="Delay" value="1" />
+      </SectionArray>
+      <SectionArray index="Actor">
+        <DurationArray index="Delay" value="1" />
+      </SectionArray>
+      <SectionArray index="Mover">
+        <DurationArray index="Delay" value="1" />
+      </SectionArray>
+    </InfoArray>
+    <Flags index="IgnoreUnitCost" value="1" />
+    <ValidatorArray value="RTSCasterNotOnDeepWater" />
+  </CAbilMorph>
+  <CAbilTrain id="TempleTrainLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Structures" />
+    <InfoArray index="Train1" Time="42" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="JackalGuardianLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+      <Unit value="JackalGuardianLU" />
+    </InfoArray>
+    <InfoArray index="Train2" Time="40" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="TempleGuardLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+      <Unit value="TempleGuardLU" />
+    </InfoArray>
+    <InfoArray index="Train3" Time="35" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="SolarPrismLU" Requirements="RecruitSolarPrismLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+      <Unit value="SolarPrismLU" />
+    </InfoArray>
+    <InfoArray index="Train4" Time="45" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="PhoenixLU" Requirements="RecruitPhoenixlu">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+      <Unit value="PhoenixLU" />
+    </InfoArray>
+    <InfoArray index="Train5" Time="50" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="WaterElementalLU" Requirements="RecruitWaterElementallu">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+      <Unit value="WaterElementalLU" />
+    </InfoArray>
+    <InfoArray index="Train6" Time="65" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="SandstoneGiantLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+      <Unit value="SandstoneGiantLU" />
+    </InfoArray>
+    <InfoArray index="Train7" Time="42" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="SunforgedUshabtiLU" />
+      <Unit value="SunforgedUshabtiLU" />
+    </InfoArray>
+    <InfoArray index="Train8" Time="40" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="SolarHierophantLU" />
+      <Unit value="SolarHierophantLU" />
+    </InfoArray>
+  </CAbilTrain>
+  <CAbilEffectTarget id="PhoenixDuskLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <Alignment value="Negative" />
+    <Effect index="0" value="PhoenixDuskStartSetLU" />
+    <Range value="8" />
+    <Arc value="360" />
+    <TargetFilters value="Ground,Visible;Self,Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="DuskPhoenixLu" Requirements="PhoenixDawnReadyLU" />
+    <CursorEffect value="PhoenixDuskCursorSearchLU" />
+    <CastIntroTime value="0" />
+    <CastOutroTime value="0" />
+  </CAbilEffectTarget>
+  <CAbilEffectInstant id="KeepAttuneFireLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="GlobeAttuneFireButtonCatapult" Requirements="FireAttunableCatapult" />
+    <Effect index="0" value="KeepAttuneFireSet" />
+    <Cost>
+      <Resource index="Minerals" value="100" />
+    </Cost>
+  </CAbilEffectInstant>
+  <CAbilEffectInstant id="KeepAttuneWaterLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="GlobeAttuneWaterButtonCatapult" Requirements="WaterAttunableCatapult" />
+    <Effect index="0" value="KeepAttuneWaterSet" />
+    <Cost>
+      <Resource index="Minerals" value="100" />
+    </Cost>
+  </CAbilEffectInstant>
+  <CAbilBuildable id="BuildInProgressLU" parent="BuildInProgress">
+    <PowerBuildBonusRate value="0.5" />
+  </CAbilBuildable>
+  <CAbilEffectTarget id="GuardianJackalRebukeLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="GuardiansRebukeLU" />
+    <Effect index="0" value="GuardianJackalRebukePersistentLU" />
+    <Flags index="AutoCast" value="1" />
+    <Flags index="AutoCastOn" value="1" />
+    <Range value="2.25" />
+    <Arc value="360" />
+    <TargetFilters value="Ground,Visible;Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AutoCastFilters value="Ground,Visible;Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <AutoCastRange value="2.25" />
+    <AutoCastValidatorArray value="GuardianJackalRebukeAutoCountLU" />
+    <CastIntroTime value="0" />
+    <CastOutroTime value="0.6" />
+    <Cost>
+      <Cooldown TimeUse="14" />
+    </Cost>
+  </CAbilEffectTarget>
+  <CAbilEffectTarget id="ChannelAttunementLU">
+    <Alignment value="Positive" />
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <Effect index="0" value="ChannelAttunement" />
+    <Flags index="AllowMovement" value="1" />
+    <Flags index="AutoCast" value="1" />
+    <Flags index="AutoCastOn" value="1" />
+    <Flags index="NoDeceleration" value="1" />
+    <Flags index="ReExecutable" value="1" />
+    <Flags index="Smart" value="1" />
+    <TargetFilters value="Structure,Visible;Self,Ally,Neutral,Enemy,Missile,Uncommandable,Dead,Hidden,Invulnerable" />
+    <TargetSorts RequestCount="1">
+      <SortArray value="TSAlliancePassive" />
+      <SortArray value="TSLifeFraction" />
+      <SortArray value="TSDistance" />
+    </TargetSorts>
+    <Range value="4" />
+    <Arc value="360" />
+    <SmartValidatorArray value="ChannelAttunementCanTargetLU" />
+    <SmartValidatorArray value="NotWarpingIn" />
+    <AutoCastAcquireLevel value="Defensive" />
+    <AutoCastFilters value="Visible;Neutral,Enemy,Missile,Stasis,Dead,Invulnerable" />
+    <AutoCastRange value="6" />
+    <AutoCastValidatorArray value="ChannelAttunementCanTargetLU" />
+    <AutoCastValidatorArray value="NotWarpingIn" />
+    <UseMarkerArray index="Approach" value="0" />
+    <UseMarkerArray index="Prep" value="0" />
+    <AINotifyEffect value="ChannelAttunement" />
+    <DefaultError value="RequiresHealTarget" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="Heal" />
+    <AcquireAttackers value="1" />
+  </CAbilEffectTarget>
+  <CAbilResearch id="MysticWellResearch">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Structures" />
+    <InfoArray index="Research1" Time="80" Upgrade="PreservingRitesLU">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="PreservingRitesLU" Requirements="LearnPreservedRiteLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research2" Time="65" Upgrade="NumbingWatersLU">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="NumbingWaterslu" Requirements="LearnNumbingWaterslu">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research3" Time="75" Upgrade="PressurizedCannonLU">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="PressurizedCannonsLUUpgrade" Requirements="LearnPressureCannonlu">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research4" Time="100" Upgrade="OasisConduitLU">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="OasisConduitLU" Requirements="LearnOasisConduitlu">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research5" Time="70" Upgrade="KineticFeedbackLU">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="KineticFeedbacklu" Requirements="LearnKineticFeedback">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research6" Time="100" Upgrade="GuardianJackalUnyieldingJudgmentUpgradeLU">
+      <Resource index="Minerals" value="175" />
+      <Resource index="Vespene" value="175" />
+      <Button DefaultButtonFace="UnyieldingJudgmentLU" Requirements="LearnUnyieldingJudgement">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research7" Time="100" Upgrade="ImmortalizationRitesLU">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="ImmortalizationRitesLU" Requirements="LearnImmortalizationRitesLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research8" Time="75" Upgrade="DebilitatingSandstormsLU">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="SandstormLU" Requirements="LearnDebilitatingSandstormLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research9" Time="60" Upgrade="DuneMawStickySnareUpgradeLU">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="DuneMawStickySnareLU" Requirements="LearnDuneMawStickySnareLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research10" Time="75" Upgrade="LuxoriaPhysicalArmorLevel1">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="LuxoriaPhysicalArmorLevel1" Requirements="LearnLuxoriaPhysicalArmorLevel1">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research11" Time="100" Upgrade="LuxoriaPhysicalArmorLevel2">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="LuxoriaPhysicalArmorLevel2" Requirements="LearnLuxoriaPhysicalArmorLevel2">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research12" Time="125" Upgrade="LuxoriaPhysicalArmorLevel3">
+      <Resource index="Minerals" value="200" />
+      <Resource index="Vespene" value="200" />
+      <Button DefaultButtonFace="LuxoriaPhysicalArmorLevel3" Requirements="LearnLuxoriaPhysicalArmorLevel3">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research13" Time="75" Upgrade="LuxoriaMagicalArmorLevel1">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="LuxoriaMagicalArmorLevel1" Requirements="LearnLuxoriaMagicalArmorLevel1">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research14" Time="100" Upgrade="LuxoriaMagicalArmorLevel2">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="LuxoriaMagicalArmorLevel2" Requirements="LearnLuxoriaMagicalArmorLevel2">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research15" Time="125" Upgrade="LuxoriaMagicalArmorLevel3">
+      <Resource index="Minerals" value="200" />
+      <Resource index="Vespene" value="200" />
+      <Button DefaultButtonFace="LuxoriaMagicalArmorLevel3" Requirements="LearnLuxoriaMagicalArmorLevel3">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research16" Time="75" Upgrade="FocusedLensLU">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="FocusedBeamLU" Requirements="LearnFocusedLensLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+  </CAbilResearch>
+  <CAbilResearch id="SerpentBrazierResearch">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Structures" />
+    <InfoArray index="Research1" Time="80" Upgrade="KindlePowerLU">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="KindlePower" Requirements="LearnKindlePowerLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research2" Time="75" Upgrade="LuxoriaPhysicalWeaponsLevel1">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="LuxoriaPhysicalWeaponsLevel1" Requirements="LearnLuxoriaPhysicalWeaponsLevel1">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research3" Time="70" Upgrade="SearingEdgelu">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="SearingEdgeLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research4" Time="70" Upgrade="SearingSands">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="SearingSandsLU" Requirements="LearnSearingSands">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research5" Time="90" Upgrade="GuardianJackalRelentlessPursuitUpgradeLU">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="RelentlessPursuitlu" Requirements="LearnRelentlessPursuitlu">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research6" Time="55" Upgrade="ClosedCircuitLU">
+      <Resource index="Minerals" value="75" />
+      <Resource index="Vespene" value="75" />
+      <Button DefaultButtonFace="ClosedCircuitLU" Requirements="LearnClosedCircuitLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research7" Time="100" Upgrade="LuxoriaPhysicalWeaponsLevel2">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="LuxoriaPhysicalWeaponsLevel2" Requirements="LearnLuxoriaPhysicalWeaponsLevel2">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research8" Time="125" Upgrade="LuxoriaPhysicalWeaponsLevel3">
+      <Resource index="Minerals" value="200" />
+      <Resource index="Vespene" value="200" />
+      <Button DefaultButtonFace="LuxoriaPhysicalWeaponsLevel3" Requirements="LearnLuxoriaPhysicalWeaponsLevel3">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research9" Time="75" Upgrade="LuxoriaMagicalWeaponsLevel1">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="LuxoriaMagicalWeaponsLevel1" Requirements="LearnLuxoriaMagicalWeaponsLevel1">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research10" Time="100" Upgrade="LuxoriaMagicalWeaponsLevel2">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="LuxoriaMagicalWeaponsLevel2" Requirements="LearnLuxoriaMagicalWeaponsLevel2">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research11" Time="125" Upgrade="LuxoriaMagicalWeaponsLevel3">
+      <Resource index="Minerals" value="200" />
+      <Resource index="Vespene" value="200" />
+      <Button DefaultButtonFace="LuxoriaMagicalWeaponsLevel3" Requirements="LearnLuxoriaMagicalWeaponsLevel3">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research12" Time="65" Upgrade="TombshellSiegebreakerShellLU">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="TombshellSiegebreakerShellLU" />
+    </InfoArray>
+    <InfoArray index="Research13" Time="90" Upgrade="MovementUnlockUpgradeLU">
+      <Resource index="Minerals" value="150" />
+      <Resource index="Vespene" value="150" />
+      <Button DefaultButtonFace="MovementUnlockUpgradeLU" Requirements="LearnMovementUnlockUpgradeLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+    <InfoArray index="Research14" Time="65" Upgrade="AerialRefractionLU">
+      <Resource index="Minerals" value="100" />
+      <Resource index="Vespene" value="100" />
+      <Button DefaultButtonFace="AerialRefractionLU" Requirements="LearnAerialRefractionLU">
+        <Flags index="ShowInGlossary" value="1" />
+      </Button>
+    </InfoArray>
+  </CAbilResearch>
+  <CAbilEffectTarget id="RekindlePowerLU">
+    <Alignment value="Positive" />
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <DataCollection value="CatapultRefuelLU" />
+    <Effect index="0" value="RekindledPowerLU" />
+    <Flags index="AutoCast" value="1" />
+    <Flags index="AutoCastOn" value="1" />
+    <TargetFilters value="-;-" />
+    <Range value="7" />
+    <AutoCastAcquireLevel value="Defensive" />
+    <AutoCastFilters value="Visible;Ally,Neutral,Enemy" />
+    <AutoCastRange value="6" />
+    <AutoCastValidatorArray value="RekindlePowerAuto" />
+    <AINotifyEffect value="CatapultRefuelLU" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="KindlePower" Requirements="UseKindlePowerlu" />
+    <Cost>
+      <Cooldown TimeUse="30" />
+    </Cost>
+  </CAbilEffectTarget>
+  <CAbilEffectTarget id="LUAdvancedConstructionAuto">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <Flags index="AllowMovement" value="1" />
+    <Flags index="AutoCast" value="1" />
+    <Flags index="AutoCastOffOwnerLeave" value="1" />
+    <Flags index="AutoCastOn" value="1" />
+    <Flags index="BestUnit" value="0" />
+    <Flags index="NoDeceleration" value="1" />
+    <Flags index="ReExecutable" value="1" />
+    <Flags index="PassengerAcquirePassengers" value="1" />
+    <TargetFilters value="UnderConstruction;Ally,Neutral,Enemy" />
+    <Range value="500" />
+    <Arc value="360" />
+    <AutoCastAcquireLevel value="Defensive" />
+    <AutoCastFilters value="Visible;-" />
+    <AutoCastRange value="7" />
+    <CastIntroTime value="0.125" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="ErodingBoltsLU">
+      <Flags index="ToSelection" value="1" />
+    </CmdButtonArray>
+  </CAbilEffectTarget>
+  <CAbilEffectTarget id="CatapultRefuelLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <Effect index="0" value="CatapultRefuelSwitchLU" />
+    <Flags index="AutoCast" value="1" />
+    <Flags index="AutoCastOn" value="1" />
+    <TargetFilters value="-;-" />
+    <Range value="6" />
+    <AutoCastRange value="6" />
+    <AutoCastValidatorArray value="CatapultCanRefuelLU" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="CatapultRefuelButtonLU" />
+    <Alignment value="Positive" />
+    <Arc value="360" />
+    <AutoCastAcquireLevel value="Defensive" />
+    <AutoCastFilters value="Visible;Ally,Neutral,Enemy" />
+  </CAbilEffectTarget>
+  <CAbilEffectInstant id="GlobeAttuneFireLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="GlobeAttuneFireButtonLU" Requirements="LuxoriaGlobeFireAttunableReq" />
+    <Effect index="0" value="GlobeAttuneFireSetLU" />
+  </CAbilEffectInstant>
+  <CAbilEffectInstant id="GlobeAttuneWaterLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="GlobeAttuneWaterButtonLU" Requirements="LuxoriaGlobeWaterAttunableReq" />
+    <Effect index="0" value="GlobeAttuneWaterSetLU" />
+  </CAbilEffectInstant>
+  <CAbilEffectInstant id="CatapultAttuneFireLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="GlobeAttuneFireButtonCataputl" Requirements="FireAttunableCatapult" />
+    <Effect index="0" value="CatapultAttuneFireSet" />
+  </CAbilEffectInstant>
+  <CAbilEffectInstant id="CatapultAttuneWaterLU">
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="GlobeAttuneWaterButtonCatapult" Requirements="WaterAttunableCatapult" />
+    <Effect index="0" value="CatapultAttuneWaterSet" />
+  </CAbilEffectInstant>
+  <CAbilHarvest id="GatherDesertMonkey">
+    <EditorCategories value="Race:Zerg,AbilityorEffectType:Units" />
+  </CAbilHarvest>
+  <CAbilBehavior id="BraceLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <CmdButtonArray index="On" DefaultButtonFace="LUBraceON">
+      <Flags index="ToSelection" value="1" />
+    </CmdButtonArray>
+    <CmdButtonArray index="Off" DefaultButtonFace="AtEasy">
+      <Flags index="ToSelection" value="1" />
+    </CmdButtonArray>
+    <Flags index="Toggle" value="1" />
+    <Flags index="Transient" value="1" />
+    <Cost />
+    <BehaviorArray value="BraceLU" />
+  </CAbilBehavior>
+  <CAbilBuild id="BuildAcolyteLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Units" />
+    <FlagArray index="Interruptible" value="1" />
+    <FlagArray index="PeonDisableCollision" value="1" />
+    <FlagArray index="RangeIncludesBuilding" value="0" />
+    <InfoArray index="Build1" Unit="SerpentCore" Time="100">
+      <Button DefaultButtonFace="SerpentCoreLU" />
+    </InfoArray>
+    <InfoArray index="Build2" Unit="GlobeLU" Time="30">
+      <Button DefaultButtonFace="GlobeLU" />
+    </InfoArray>
+    <InfoArray index="Build3" Unit="PyramidLU" Time="30">
+      <Button DefaultButtonFace="PyramidLU" />
+      <ValidatorArray value="HasVespene" />
+    </InfoArray>
+    <InfoArray index="Build4" Unit="KeepLU" Time="46">
+      <Button DefaultButtonFace="KeepLU" Requirements="HaveGlobelu" />
+    </InfoArray>
+    <InfoArray index="Build5" Unit="SerpentBrazierLU" Time="50">
+      <Button DefaultButtonFace="SerpentBrazierLU" />
+    </InfoArray>
+    <InfoArray index="Build6" Unit="MysticWellLU" Time="50">
+      <Button DefaultButtonFace="MysticWellLU" />
+    </InfoArray>
+    <InfoArray index="Build7" Unit="TempleLU" Time="80">
+      <Button DefaultButtonFace="Shrinelu" Requirements="HaveWellorBrazier" />
+    </InfoArray>
+    <InfoArray index="Build8" Unit="TowerLU" Time="50">
+      <Button DefaultButtonFace="TowerLU" Requirements="HaveShrinelu" />
+    </InfoArray>
+    <InfoArray index="Build9" Unit="CatacombsLU" Time="43">
+      <Button DefaultButtonFace="CatacombsLU" Requirements="HaveSunholdlu" />
+    </InfoArray>
+    <InfoArray index="Build14" Time="50">
+      <Button State="Suppressed" Requirements="HaveBarracks" />
+    </InfoArray>
+    <FidgetDelayMin value="5" />
+    <FidgetDelayMax value="5" />
+  </CAbilBuild>
+  <CAbilEffectTarget id="PreservingRiteLU">
+    <Alignment value="Positive" />
+    <EditorCategories value="AbilityorEffectType:Units" />
+    <Effect index="0" value="LuxoriaPreservingRitesPrestigeSwitch" />
+    <Flags index="AutoCast" value="1" />
+    <Flags index="AutoCastOn" value="1" />
+    <Range value="7" />
+    <AutoCastAcquireLevel value="Defensive" />
+    <AutoCastFilters value="Visible;Neutral,Enemy,Missile,Stasis,Dead,Hallucination,Invulnerable" />
+    <AutoCastRange value="7" />
+    <AutoCastValidatorArray value="PreservingRitesAutoCastCombine" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="PreservingRitesLU" Requirements="UsePreservedRitelu" />
+    <Cost>
+      <Cooldown TimeUse="30" />
+    </Cost>
+  </CAbilEffectTarget>
+  <CAbilTrain id="TrainSerpentCore">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Structures" />
+    <InfoArray index="Train1" Time="17" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="DesertMonkeyLU">
+        <Flags index="ToSelection" value="1" />
+      </Button>
+      <Unit value="DesertMonkey" />
+    </InfoArray>
+    <InfoArray index="Train2" Time="21" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="AcolyteLU" />
+      <Unit value="AcolyteLU" />
+    </InfoArray>
+    <Alert value="TrainWorkerComplete" />
+  </CAbilTrain>
+  <CAbilRally id="SerpentCoreRally">
+    <OrderArray index="0">
+      <DisplayType value="Rally" />
+      <Color value="255,245,140,70" />
+      <Model value="Assets\UI\Feedback\WayPointRally\WayPointRally.m3" />
+      <LineTexture value="Assets\Textures\WayPointLine.dds" />
+    </OrderArray>
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Structures" />
+    <InfoArray index="0" UseFilters="-;Worker">
+      <SetValidators value="NotResourcesOrEnemyTargetType" />
+      <UseValidators value="NotQueen" />
+    </InfoArray>
+    <InfoArray SetOnGround="0" UseFilters="Worker;-">
+      <UseValidators value="NotQueen" />
+    </InfoArray>
+    <InfoArray SetOnGround="0">
+      <SetValidators value="Failure" />
+    </InfoArray>
+  </CAbilRally>
+  <CAbilTrain id="TrainSunholdlu">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:Structures" />
+    <InfoArray index="Train1" Time="21" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="ShieldBearerLU">
+        <Flags index="ToSelection" value="1" />
+      </Button>
+      <Unit value="ShieldBearerLU" />
+    </InfoArray>
+    <InfoArray index="Train2" Time="28" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="SandSpearsLU" />
+      <Unit value="SkirmisherLU" />
+    </InfoArray>
+    <InfoArray index="Train3" Time="40" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="SaberLU" />
+      <Unit value="SaberLU" />
+    </InfoArray>
+    <InfoArray index="Train4" Time="45" Effect="LuxoriaCommanderTrainingFinishSwitch">
+      <Button DefaultButtonFace="SorcererLU" />
+      <Unit value="SorcererLU" />
+    </InfoArray>
+    <Alert value="TrainWorkerComplete" />
+  </CAbilTrain>
+  <CAbilQueue id="que5PassiveCancelToSelection2">
+    <AbilSetId value="QueueCancelToSelection" />
+    <EditorCategories value="Race:Neutral,AbilityorEffectType:Structures" />
+    <CmdButtonArray index="CancelLast">
+      <Flags index="ToSelection" value="1" />
+    </CmdButtonArray>
+    <QueueSize value="5" />
+    <Flags index="Passive" value="1" />
+  </CAbilQueue>
+  <CAbilEffectTarget id="LuxoriaSolarDecree">
+    <EditorCategories value="AbilityorEffectType:Units,Race:Luxoria" />
+    <Effect index="0" value="LuxoriaSolarArrivalSetLU" />
+    <Flags index="RequireTargetVision" value="0" />
+    <Flags index="Transient" value="1" />
+    <Cost>
+      <Cooldown Location="Unit" TimeStart="75" TimeUse="75" />
+    </Cost>
+    <Range value="500" />
+    <RangeSlop value="0" />
+    <Arc value="360" />
+    <CursorEffect value="LuxoriaSolarDecreeAlliedSearch" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="LuxoriaSolarDecree" Requirements="LuxoriaCommanderLevel02ActiveReq" />
+  </CAbilEffectTarget>
+  <CAbilEffectTarget id="LuxoriaOasisManifestation">
+    <EditorCategories value="AbilityorEffectType:Units,Race:Luxoria" />
+    <Effect index="0" value="LuxoriaOasisArrivalSetLU" />
+    <Flags index="RequireTargetVision" value="0" />
+    <Flags index="Transient" value="1" />
+    <Cost>
+      <Cooldown Location="Unit" TimeStart="75" TimeUse="75" />
+    </Cost>
+    <Range value="500" />
+    <RangeSlop value="0" />
+    <Arc value="360" />
+    <CursorEffect value="LuxoriaOasisManifestationAlliedSearch" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="LuxoriaOasisManifestation" Requirements="LuxoriaCommanderLevel02ActiveReq" />
+  </CAbilEffectTarget>
+  <CAbilEffectInstant id="LuxoriaGrandConfluence">
+    <EditorCategories value="AbilityorEffectType:Units,Race:Luxoria" />
+    <Effect index="0" value="LuxoriaGrandConfluenceInitialSet" />
+    <Flags index="Transient" value="1" />
+    <Cost>
+      <Cooldown Location="Unit" TimeStart="180" TimeUse="180" />
+    </Cost>
+    <CmdButtonArray index="Execute" DefaultButtonFace="LuxoriaGrandConfluence" Requirements="LuxoriaCommanderLevel10ActiveReq" />
+  </CAbilEffectInstant>
+  <CAbilEffectTarget id="LuxoriaDuneTempest">
+    <EditorCategories value="AbilityorEffectType:Units,Race:Luxoria" />
+    <Effect index="0" value="LuxoriaDuneTempestPersistent" />
+    <Flags index="RequireTargetVision" value="0" />
+    <Flags index="Transient" value="1" />
+    <Cost>
+      <Cooldown Location="Unit" TimeStart="120" TimeUse="120" />
+    </Cost>
+    <Range value="500" />
+    <RangeSlop value="0" />
+    <Arc value="360" />
+    <CursorEffect value="LuxoriaDuneTempestSearch" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="LuxoriaDuneTempest" Requirements="LuxoriaCommanderLevel06ActiveReq" />
+  </CAbilEffectTarget>
+  <CAbilMorph id="AcolyteArmyExcludeLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:MorphsandBurrows" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="AcolyteArmyExcludeLU" />
+    <Flags index="IgnoreFacing" value="1" />
+    <InfoArray Unit="AcolyteArmyExcludedLU">
+      <SectionArray index="Abils">
+        <DurationArray index="Delay" value="0" />
+      </SectionArray>
+      <SectionArray index="Actor">
+        <DurationArray index="Delay" value="0" />
+        <DurationArray index="Duration" value="0" />
+      </SectionArray>
+      <SectionArray index="Mover">
+        <DurationArray index="Delay" value="0" />
+      </SectionArray>
+      <SectionArray index="Stats">
+        <DurationArray index="Delay" value="0" />
+      </SectionArray>
+    </InfoArray>
+  </CAbilMorph>
+  <CAbilMorph id="AcolyteArmyIncludeLU">
+    <EditorCategories value="Race:Terran,AbilityorEffectType:MorphsandBurrows" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="AcolyteArmyIncludeLU" />
+    <Flags index="IgnoreFacing" value="1" />
+    <InfoArray Unit="AcolyteLU">
+      <SectionArray index="Abils">
+        <DurationArray index="Delay" value="0" />
+      </SectionArray>
+      <SectionArray index="Actor">
+        <DurationArray index="Delay" value="0" />
+        <DurationArray index="Duration" value="0" />
+      </SectionArray>
+      <SectionArray index="Mover">
+        <DurationArray index="Delay" value="0" />
+      </SectionArray>
+      <SectionArray index="Stats">
+        <DurationArray index="Delay" value="0" />
+      </SectionArray>
+    </InfoArray>
+  </CAbilMorph>
+  <CAbilEffectInstant id="SunforgedStoneGuardLU">
+    <Effect value="SunforgedStoneGuardApplyLU" index="0" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="SunforgedStoneGuardLU" />
+    <Cost>
+      <Cooldown Location="Unit" TimeUse="20" />
+    </Cost>
+  </CAbilEffectInstant>
+  <CAbilEffectTarget id="SolarBenedictionLU">
+    <Effect value="SolarBenedictionApplyLU" index="0" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="SolarBenedictionLU" />
+    <Cost>
+      <Cooldown Location="Unit" TimeUse="12" />
+      <Vital index="Energy" value="40" />
+    </Cost>
+    <Range value="7" />
+    <TargetFilters value="-;Neutral,Enemy,Structure,Worker,Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <CastIntroTime value="0.55" />
+    <CastOutroTime value="0.15" />
+  </CAbilEffectTarget>
+  <CAbilEffectTarget id="SobekHealingWatersLU">
+    <Effect value="SobekHealingWatersSearchLU" index="0" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="SobekHealingWatersLU" />
+    <Cost>
+      <Cooldown Location="Unit" TimeUse="15" />
+      <Vital index="Energy" value="50" />
+    </Cost>
+    <Range value="7" />
+    <TargetFilters value="Ground;Missile,Stasis,Dead,Hidden,Invulnerable" />
+    <CastIntroTime value="0.55" />
+    <CastOutroTime value="0.15" />
+  </CAbilEffectTarget>
+  <CAbilTrain id="SobekSanctumTrainLU">
+    <InfoArray index="Train1" Time="45">
+      <Button DefaultButtonFace="SobekTempleGuardLU" />
+      <Unit value="SobekTempleGuardLU" />
+    </InfoArray>
+    <InfoArray index="Train2" Time="42">
+      <Button DefaultButtonFace="SobekRiverOracleLU" />
+      <Unit value="SobekRiverOracleLU" />
+    </InfoArray>
+    <InfoArray index="Train3" Time="25">
+      <Button DefaultButtonFace="SobekNileCrocodileLU" />
+      <Unit value="SobekNileCrocodileLU" />
+    </InfoArray>
+    <InfoArray index="Train4" Time="55">
+      <Button DefaultButtonFace="SobekPetsuchosLU" />
+      <Unit value="SobekPetsuchosLU" />
+    </InfoArray>
+    <InfoArray index="Train5" Time="70">
+      <Button DefaultButtonFace="SobekPetsuchosAscendantLU" />
+      <Unit value="SobekPetsuchosAscendantLU" />
+    </InfoArray>
+    <InfoArray index="Train6" Time="35">
+      <Button DefaultButtonFace="SobekMarshCrocodileLU" />
+      <Unit value="SobekMarshCrocodileLU" />
+    </InfoArray>
+    <InfoArray index="Train7" Time="30">
+      <Button DefaultButtonFace="SobekScaledSentinelLU" />
+      <Unit value="SobekScaledSentinelLU" />
+    </InfoArray>
+  </CAbilTrain>
+  <CAbilBehavior id="ShieldBearerBraceLU">
+          <EditorCategories value="AbilityorEffectType:Units" />
+          <CmdButtonArray index="On" DefaultButtonFace="LUBraceON" />
+          <CmdButtonArray index="Off" DefaultButtonFace="AtEasy" />
+      </CAbilBehavior>
+</Catalog>

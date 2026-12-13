@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Desc>
+    <Frame type="TechTreePanel" name="GameUI/UIContainer/FullscreenUpperContainer/HelpMenuDialogGame/PanelFrame/TechTreePanel" file="GameUI">
+        <Frame type="Frame" name="CategoryFrame_PrTD">
+            <Anchor relative="$parent" />
+            <Visible val="false" />
+            <!--Line1-->
+            <Frame type="TechTreeStructureFrame" name="TalDarimCynosure" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent" pos="Min" offset="10" />
+                <Height val="130" />
+                <Width val="300" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimFracturer" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimCynosure" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/TalDarimCynosure" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimPeristyle" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimFracturer" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/TalDarimFracturer" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
+            <!--Line2-->
+            <Frame type="TechTreeStructureFrame" name="TalDarimArchway" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimCynosure" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/TalDarimCynosure" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimDuplicator" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimArchway" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/TalDarimArchway" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimCyberneticsKernel" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimArchway" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/TalDarimArchway" pos="Min" offset="0" />
+                <Height val="90" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimParticleCannon" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimDuplicator" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/TalDarimDuplicator" pos="Min" offset="0" />
+                <Height val="90" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimPrismaticTower" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimDuplicator" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/TalDarimDuplicator" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="90" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimDeathCouncil" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimCyberneticsKernel" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/TalDarimCyberneticsKernel" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimStararch" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimDeathCouncil" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/TalDarimDeathCouncil" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimAutomationFacility" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimStararch" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/TalDarimStararch" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimAscendantArchives" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimDeathCouncil" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/TalDarimDeathCouncil" pos="Min" offset="0" />
+                <Height val="90" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimBloodShrine" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimAscendantArchives" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/TalDarimAscendantArchives" pos="Min" offset="0" />
+                <Height val="90" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimFleetLodestar" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimStararch" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/TalDarimStararch" pos="Min" offset="0" />
+                <Height val="90" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TalDarimAutomationBay" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TalDarimAutomationFacility" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/TalDarimAutomationFacility" pos="Min" offset="0" />
+                <Height val="90" />
+            </Frame>
+            <!--=====================================================================================================================
+
+            TalDarimCynosure    TalDarimFracturer       TalDarimPeristyle
+                ├─────────────────────────────────┐
+             TalDarimArchway              TalDarimDuplicator
+                │                               ├─────────────────────────────────┐
+             TalDarimCyberneticsKernel         TalDarimParticleCannon   TalDarimPrismaticTower
+                ├───────────────────────────────────────┬─────────────────────┐
+            TalDarimDeathCouncil              TalDarimStararch      TalDarimAutomationFacility
+                │                                 │                        │
+                ├─TalDarimAscendantArchives       └─TalDarimFleetLodestar   └TalDarimAutomationBay
+                └ TalDarimBloodShrine
+
+            ========================================================================================================================-->
+        </Frame>
+    </Frame>
+</Desc>

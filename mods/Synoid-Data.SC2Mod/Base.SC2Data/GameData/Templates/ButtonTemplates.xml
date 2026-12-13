@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="ARSynoidDataTerranButtonBase"/>
+    <CButton default="1" id="ARSynoidDataTerranCommandButton" parent="ARSynoidDataTerranButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARSynoidDataSynoidButtonBase"/>
+    <CButton default="1" id="ARSynoidDataSynoidCommandButton" parent="ARSynoidDataSynoidButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="##icon##"/>
+        <AlertIcon value="##icon##"/>
+    </CButton>
+    <CButton default="1" id="ARSynoidDataSynoidButton" parent="ARSynoidDataSynoidButtonBase">
+        <?token id="icon" value="##id##"?>
+        <Icon value="Assets\Icons\Synoid\##icon##.dds"/>
+        <AlertIcon value="Assets\Icons\Synoid\##icon##.dds"/>
+    </CButton>
+</Catalog>

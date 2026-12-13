@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="ResearchButton">
+        <EditorCategories value="Race:UPL"/>
+        <Tooltip value="Button/Tooltip/##originButton##"/>
+        <AlertTooltip value="Button/Tooltip/##originButton##"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-RiotBlaster2" id="AdvancePoliceSecurity">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\talsonisex3_debris_splat_diff_03.dds" id="SpaceTrashCoordination">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-building-BattleStation" id="CreateBattleStation">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-Routhe-Tank-Material-Absorption-Armor" id="UPLResearchMaterialAbsorbptionArmor">
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-upgrade-protoss-fenix-purificationblast.dds" id="UPLSeekerDronExplode">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-HornetRacing" id="ResearchHornetRacing">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton id="ResearchRiotOfficerShield" parent="ResearchButton">
+        <Icon value="Assets\Icons\upl\btn-upl-ability-shielddefense.dds"/>
+        <AlertIcon value="Assets\Icons\upl\btn-upl-ability-shielddefense.dds"/>
+        <Tooltip value="Button/Tooltip/RiotOfficerShield"/>
+        <AlertTooltip value="Button/Tooltip/RiotOfficerShield"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-upgrade-permanentlycloaked" id="SeekerShell">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-StarArmorIcon2" id="StarArmor">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-StarMechaIcon" id="StarMecha">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-unit-sieged" id="UPLHeavyGunnerSieged">
+        <AlertIcon value="Assets\Icons\UPL\btn-upl-unit-sieged.dds"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLAPCButton" icon="Assets\Textures\wireframe-upl-APC.dds" id="APC">
+        <AlertIcon value="Assets\Textures\wireframe-upl-APC.dds"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-gather.dds" id="GatherUPL">
+        <EditorCategories value="Race:UPL"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="GatherProt"/>
+        <Universal value="1"/>
+        <SimpleDisplayText value="SimpleDisplay/Gather"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-penetratorround.dds" id="LotC_EP01M03_SnipeShot">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-setrallypoint.dds" id="RallyCARR">
+        <EditorCategories value="Race:UPL"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="Rally"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-setworkerrallypoint" id="RallyMiningDrone">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="RallyEgg"/>
+        <Universal value="1"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-setrallypoint.dds" id="SetRallyPointTransport">
+        <EditorCategories value="Race:UPL"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="Rally"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-commandlink" id="UPLCommStationCommandLink">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-unit-sieged" id="UPLHeavyGunnerSiege">
+        <AlertIcon value="Assets\Icons\UPL\btn-upl-unit-sieged.dds"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-unit-infantryheavy" id="UPLHeavyGunnerUnsiege">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton id="UPLSelectBuilder" parent="SelectBuilder">
+        <EditorCategories value="Race:UPL"/>
+        <Hotkey value="Button/Hotkey/UPLSelectBuilder"/>
+        <HotkeyAlias value="UPLSelectBuilder"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLAPCLoadButton" id="APCLoad">
+        <HotkeyAlias value="BunkerLoad"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-deploy" id="APCOpenDoor">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-undeploy" id="APCCloseDoor">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLAPCUnloadAllButton" id="APCUnloadAll">
+        <HotkeyAlias value="BunkerUnloadAll"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-nanoweave" id="InfantryHeavyNanoweaveBodyArmor">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-nanoweave" id="InfantryFlamethrowerNanoweaveBodyArmor">
+        <HotkeyAlias value="InfantryHeavyNanoweaveBodyArmor"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn_UPL_Survivability_Training" id="UPLSurvivabilityTraining">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="UPLTurretCargoUnload">
+        <EditorCategories value="Race:UPL"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="BunkerUnloadAll"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-load.dds" id="UPLTurretCargoLoad">
+        <EditorCategories value="Race:UPL"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="BunkerLoad"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-smokegrenade" id="APCSmokeGrenade">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-detonate" id="InfantryFlamethrowerDetonate">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-repair.dds" id="HazmatRepair">
+        <EditorCategories value="Race:UPL"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-building-uplsolitaire" id="UPLSolitaire">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipplatinglevel1.dds" id="UPLShipPlatingLevel1">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipplatinglevel2.dds" id="UPLShipPlatingLevel2">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLShipPlatingLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipplatinglevel3.dds" id="UPLShipPlatingLevel3">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLShipPlatingLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipweaponslevel1.dds" id="UPLShipWeaponsLevel1">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipweaponslevel2.dds" id="UPLShipWeaponsLevel2">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLShipWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipweaponslevel3.dds" id="UPLShipWeaponsLevel3">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLShipWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-vehicleplating-lvl1" id="UPLVehiclePlatingLevel1">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-vehicleplating-lvl2" id="UPLVehiclePlatingLevel2">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLVehiclePlatingLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-vehicleplating-lvl3" id="UPLVehiclePlatingLevel3">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLVehiclePlatingLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-vehicleweapons-lvl1" id="UPLVehicleWeaponsLevel1">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-vehicleweapons-lvl2" id="UPLVehicleWeaponsLevel2">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLVehicleWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-vehicleweapons-lvl3" id="UPLVehicleWeaponsLevel3">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLVehicleWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-infantryarmor-lvl1" id="UPLInfantryArmorLevel1">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-infantryarmor-lvl2" id="UPLInfantryArmorLevel2">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLInfantryArmorLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-infantryarmor-lvl3" id="UPLInfantryArmorLevel3">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLInfantryArmorLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-infantryweapons-lvl1" id="UPLInfantryWeaponsLevel1">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-infantryweapons-lvl2" id="UPLInfantryWeaponsLevel2">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLInfantryWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-infantryweapons-lvl3" id="UPLInfantryWeaponsLevel3">
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="UPLInfantryWeaponsLevel1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-load.dds" id="UPLPoliceCruiserTransportLoad">
+        <EditorCategories value="Race:UPL"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+        <Hotkey value="Button/Hotkey/OspreyLoad"/>
+        <HotkeyAlias value="BunkerLoad"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-fullenvironmentalprotection" id="HazmatTechnicianHEVSuit">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-building-protoss-pylon.dds" id="LotC_CasterDummy">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="UPLPoliceCruiserTransportUnloadAll">
+        <EditorCategories value="Race:UPL"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="BunkerUnloadAll"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-building-uplnightjar" id="UPLNightjar">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-nuclearstrike-color.dds" id="UPLNukeCalldown">
+        <EditorCategories value="Race:UPL"/>
+        <HidesForSimpleText value="0"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButtonBase" id="Peters">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-armorpiercingrounds" id="HeavyInfantryArmorPiercinGrounds">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-destroyarmor" id="AltonPetersArmorDecayLaunch">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-thermite" id="InfantryFlamethrowerIncendiary">
+        <EditorCategories value="Race:UPL"/>
+        <TooltipFlags index="ShowHotkey" value="0"/>
+        <TooltipFlags index="ShowCooldown" value="0"/>
+        <TooltipFlags index="ShowAutocast" value="0"/>
+        <HotkeyAlias value=""/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-naniteignition" id="InfantryFlamethrowerBurningUpgraded">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upgrades-upl-infantryweapons-lvl3" id="InfantryHeavyAttackmove">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-techupgrade-terran-jotunboosters.dds" id="InfantryRocket1Range">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn_UPL_Infantryrocket_Explosive_Rocket" id="InfantryRocketAOEResearched">
+        <!---->
+        <Icon value="Assets\Icons\UPL\btn_UPL_Infantryrocket_Explosive_Rocket.dds"/>
+        <EditorCategories value="Race:UPL"/>
+        <TooltipFlags index="ShowHotkey" value="0"/>
+        <TooltipFlags index="ShowCooldown" value="0"/>
+        <TooltipFlags index="ShowAutocast" value="0"/>
+        <HotkeyAlias value=""/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-sprint" id="Sprint">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-nanoweave" id="InfantryOfficerNanoweaveBodyArmor">
+        <AlertTooltip value="Button/Tooltip/InfantryFlamethrowerNanoweaveBodyArmor2"/>
+        <EditorCategories value="Race:UPL"/>
+        <HotkeyAlias value="InfantryHeavyNanoweaveBodyArmor"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn_UPL_Infantryrocket_Explosive_Rocket" id="ResearchInfantryRocketAOE">
+        <AlertTooltip value="Button/Tooltip/InfantryRocketAOEResearched2"/>
+        <EditorCategories value="Race:UPL"/>
+        <AlertIcon value="Assets\Icons\upl\btn-upl-ability-grenadelauncher.dds"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-thermite" id="ResearchRaptorIncendiary">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-miningdronecombatmode" id="ResearchMiningDroneGrenadeLauncher">
+        <TooltipFlags index="ShowCooldown" value="0"/>
+        <AlertTooltip value="Button/Tooltip/MiningDroneSwitchMode2"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-infantryofficercharge" id="OfficerAuraUpgrade">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-personnelcarrier" id="OspreyPersonnelCarrier">
+        <AlertTooltip value="Button/Tooltip/CSVPersonnelCarrier2"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-firstaid" id="MyraDavisHealingPatch2">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-ability-metamateria-suit" id="CondorCloak">
+        <AlertTooltip value="Button/Tooltip/RaptorCloak2"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-upgrade-nova-equipment-jetpack.dds" id="ResearchZ1EnergyUpgrade">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-unit-sieged" id="SpaceSandbag">
+        <AlertIcon value="Assets\Icons\UPL\btn-upl-unit-sieged.dds"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-upgrade-nova-equipment-jetpack.dds" id="Z1EnergyUpgrade">
+        <HotkeyAlias value="ResearchZ1EnergyUpgrade"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLButton" icon="btn-upl-unit-z2" id="UPLTrainZ2">
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+</Catalog>

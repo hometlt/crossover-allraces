@@ -1,0 +1,1443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-phaseshift2.dds" id="ConductorPhaseShiftResearch">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\con5_red_void.dds" id="HybridDeformerSelfDestruction">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-generatecreep.dds" id="HybridButtonNemesisAttackPassive">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-protoss-alarak-ascendant'spsiorbtravelsfurther.dds" id="HybridDominatorDomination">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-protoss-alarak-ascendant'spsiorbtravelsfurther.dds" id="HybridDominatorDomination@Extended">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+        <Tooltip value="Button/Tooltip/HybridDominatorDomination"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-leech.dds" id="HybridPsyonCorrosionOfStructurePassive">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="ZHBRCancelStationarity">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="ZHBRNavigatorLoad@UnloadAllStationarity">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-warpprism-autounloadon.dds" id="ZHBRRaceControl@TeleportPage">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-armory-smartservos.dds" id="ZHBRStationarity">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="HybridUniversalButtonCancelSiegeMode">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-armory-smartservos.dds" id="HybridUniversalButtonSiegeMode">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-protoss-fenix-dragoonsuit-weapon.dds" id="HybridStriderActivateEvaporator">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-armory-smartservos.dds" id="HybridSpiritSiegeMode">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="HybridSpiritCancelSiegeMod">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-protoss-alarak-permanentcloak.dds" id="HybridCloakedSpiritW">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-protoss-fenix-dragoonsuit-weapon.dds" id="HybridStriderActivateEvaporator@Extended">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-voidrayprismaticalignment.dds" id="HybridStriderDeactivateEvaporator">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-voidrayprismaticalignment.dds" id="HybridStriderDeactivateEvaporator@Extended">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-shieldcapacitor.dds" id="ZHBRVoidBarrier">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-shieldcapacitor.dds" id="ZHBRConductor@VoidBarrierExtended">
+        <Tooltip value="Button/Tooltip/ZHBRVoidBarrier"/>
+        <AlertName value="Button/Name/ZHBRVoidBarrier"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidBarrier"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-armory-smartservos.dds" id="ZHBREnergator@VoidTrance">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-terran-decloak-color.dds" id="ZHBRChimera@Emerge">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-terran-decloak-color.dds" id="ZHBRChimera@EmergeExtended">
+        <Name value="Button/Name/ZHBRChimera@Emerge"/>
+        <AlertName value="Button/Name/ZHBRChimera@Emerge"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRChimera@Emerge"/>
+        <Tooltip value="Button/Tooltip/ZHBRChimera@Emerge"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-nova-neckbreaker.dds" id="ZHBRChimera@Pounce">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-nova-neckbreaker.dds" id="ZHBRChimera@PounceExtended">
+        <EditorCategories value="Race:ZHBR"/>
+        <Tooltip value="Button/Tooltip/ZHBRChimera@Pounce"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-envision.dds" id="ZHBRDeactivateEvaporator">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-poisonnova.dds" id="ZHBRDominatorCliffMovePassive">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-hornerhan-fleethyperjump.dds" id="HybridDeformerDestructionArise">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-frenzy.dds" id="HybridPsyonImmunetoAttackSpeedChangePassive">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-stetmann-stetelliteoverloadspeed.dds" id="ZHBRAcceleration">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-stetmann-stetelliteoverloadspeed.dds" id="ZHBRAcceleration@Extended">
+        <Name value="Button/Name/ZHBRAcceleration"/>
+        <Tooltip value="Button/Tooltip/ZHBRAcceleration"/>
+        <AlertName value="Button/Name/ZHBRAcceleration"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRAcceleration"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-stetmann-stetelliteoverloadspeed.dds" id="ZHBRAcceleration@Research">
+        <Name value="Button/Name/ZHBRAcceleration"/>
+        <Tooltip value="Button/Tooltip/ZHBRAcceleration"/>
+        <AlertName value="Button/Name/ZHBRAcceleration"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRAcceleration"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-cloakfield-color.dds" id="ZHBRChimera@Fade">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-cloakfield-color.dds" id="ZHBRChimera@FadeExtended">
+        <Tooltip value="Button/Tooltip/ZHBRChimera@Fade"/>
+        <AlertName value="Button/Name/ZHBRChimera@Fade"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRChimera@Fade"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-disruptor-clusternova.dds" id="ZHBRConstruct@ClusterNovaAG">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-avatarofform-psionicblast.dds" id="ZHBRConstruct@ClusterNovaAA">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-scarabshot.dds" id="ZHBRDreadnokWeapon">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-warpprism-transferlink.dds" id="ZHBREnergationDeformer">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="ZHBREnergator@CancelVoidTrance">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-warpprism-transferlink.dds" id="ZHBREnergator@EnergationRange">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+        <HotkeyAlias value="ZHBREnergation"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-hero-propheticvision.dds" id="ZHBRNavigator@FromTheVoid">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="ZHBRPrimeSummoningCancel">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-disruptor-novabattery.dds" id="ZHBRRaceControl@AirBattleUnitPage">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-disruptor-novabattery.dds" id="ZHBRRaceControl@AirBattleUnitPageUnitExtended">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-darktemplar-blink.dds" id="ZHBRRaceControl@AirSupportUnitPageUnitExtended">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-stalker-predectiveblink.dds" id="ZHBRRaceControl@GroundUnitPageUnitExtended">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-stetmann-topbar-speedconfiguration.dds" id="ZHBRRaceControl@GroundUnitPageUnitExtendedNextMenu">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-consume.dds" id="ZHBRSentinelLeap">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-consume.dds" id="ZHBRSentinelLeap@Extended">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+        <Tooltip value="Button/Tooltip/ZHBRSentinelLeap"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-dehakaspawn.dds" id="ZHBRSentinelProtectionJumpPassive">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-leapattack.dds" id="ZHBRSentinelSubjugationResearch">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-disruptor-novabattery.dds" id="ZHBRRaceControl@AirBattleUnitPageVoidRift">
+        <Name value="Button/Name/ZHBRHybridRaceControl@AirBattleUnitPage"/>
+        <Tooltip value="Button/Tooltip/ZHBRRaceControl@AirBattleUnitPage"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-disruptor-novabattery.dds" id="ZHBRRaceControl@AirBattleUnitPageExtended">
+        <Name value="Button/Name/ZHBRHybridRaceControl@AirBattleUnitPage"/>
+        <Tooltip value="Button/Tooltip/ZHBRRaceControl@AirBattleUnitPage"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-amplifier" id="ZHBRRaceControl@ChooseAmplifier">
+        <Tooltip value="Button/Tooltip/ZHBRAmplifier"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonAmplifier"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-capsule" id="ZHBRRaceControl@ChooseCapsule">
+        <Tooltip value="Button/Tooltip/ZHBRCapsule"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonCapsule"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-constructantiair" id="ZHBRRaceControl@ChooseConstructAntiAir">
+        <Tooltip value="Button/Tooltip/ZHBRConstruct@AntiAir"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonConstructAntiAir"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-constructantiground" id="ZHBRRaceControl@ChooseConstructAntiGround">
+        <Tooltip value="Button/Tooltip/ZHBRConstruct@AntiGround"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonConstructAntiGround"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-crypt" id="ZHBRRaceControl@ChooseCrypt">
+        <Tooltip value="Button/Tooltip/ZHBRCrypt"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonCrypt"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-deformer" id="ZHBRRaceControl@ChooseDeformer">
+        <Tooltip value="Button/Tooltip/ZHBRDeformer"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonDeformer"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-harvester" id="ZHBRRaceControl@ChooseHarvester">
+        <Tooltip value="Button/Tooltip/ZHBRHarvester"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonHarvester"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-holdingcell" id="ZHBRRaceControl@ChooseHoldingCell">
+        <Tooltip value="Button/Tooltip/ZHBRHoldingCell"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonHoldingCell"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-ioniccrystal" id="ZHBRRaceControl@ChooseIonicCrystal">
+        <Tooltip value="Button/Tooltip/ZHBRIonicCrystal"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonIonicCrystal"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-keystone" id="ZHBRRaceControl@ChooseKeystone">
+        <Tooltip value="Button/Tooltip/ZHBRKeystone"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonKeystone"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-projector" id="ZHBRRaceControl@ChooseProjector">
+        <Tooltip value="Button/Tooltip/ZHBRProjector"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonProjector"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-tomb" id="ZHBRRaceControl@ChooseTomb">
+        <Tooltip value="Button/Tooltip/ZHBRTomb"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonTomb"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-vespeneconcentrator" id="ZHBRRaceControl@ChooseVespeneConcentrator">
+        <Tooltip value="Button/Tooltip/ZHBRVespeneConcentrator"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonVespeneConcentrator"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-voidforge" id="ZHBRRaceControl@ChooseVoidForge">
+        <Tooltip value="Button/Tooltip/ZHBRVoidForge"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonVoidForge"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-voidrift" id="ZHBRRaceControl@ChooseVoidRift">
+        <Tooltip value="Button/Tooltip/ZHBRVoidRift"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonVoidRift"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-stasiscell" id="ZHBRRaceControl@ChooseStasisCell">
+        <Tooltip value="Button/Tooltip/ZHBRStasisCell"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonStasisCell"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-tips-researchunlocked.dds" id="ZHBRRaceControl@ResearchPage">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-temple" id="ZHBRRaceControl@ChooseTemple">
+        <Tooltip value="Button/Tooltip/ZHBRTemple"/>
+        <Hotkey value="Button/Hotkey/ZHBRMinionBuild@SummonTemple"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-stetmann-topbar-speedconfiguration.dds" id="ZHBRRaceControl@SwapPage">
+        <Tooltip value="Button/Name/ZHBRRaceControl@SwapPage"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-spearofadun-warpharmonization.dds" id="ZHBRPermanentPower">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-phaseshift2.dds" id="ZHBRPhaseShift">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-phaseshift2.dds" id="ZHBRPhaseShift@Extended">
+        <Name value="Button/Name/ZHBRPhaseShift"/>
+        <Tooltip value="Button/Tooltip/ZHBRPhaseShift"/>
+        <AlertName value="Button/Name/ZHBRPhaseShift"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPhaseShift"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-phaseshift2.dds" id="ZHBRPhaseShift@Research">
+        <Name value="Button/Name/ZHBRPhaseShift"/>
+        <Tooltip value="Button/Tooltip/ZHBRPhaseShift"/>
+        <AlertName value="Button/Name/ZHBRPhaseShift"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPhaseShift"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-hydralisk-muscularaugments.dds" id="ZHBRBrokenDNA">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-hydralisk-muscularaugments.dds" id="ZHBRBrokenDNA@Passive">
+        <Name value="Button/Name/ZHBRBrokenDNA"/>
+        <Tooltip value="Button/Tooltip/ZHBRBrokenDNA"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-voidstasis.dds" id="ZHBRAnnihilation">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-voidstasis.dds" id="ZHBRAnnihilation@Passive">
+        <Name value="Button/Name/ZHBRAnnihilation"/>
+        <Tooltip value="Button/Tooltip/ZHBRAnnihilation"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-artanis-scarabsplashradius.dds" id="ZHBRPlasmaticBlast">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-artanis-scarabsplashradius.dds" id="ZHBRPlasmaticBlast@Extended">
+        <Name value="Button/Name/ZHBRPlasmaticBlast"/>
+        <Tooltip value="Button/Tooltip/ZHBRPlasmaticBlast"/>
+        <AlertName value="Button/Name/ZHBRPlasmaticBlast"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPlasmaticBlast"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-artanis-scarabsplashradius.dds" id="ZHBRPlasmaticBlast@Passive">
+        <Name value="Button/Name/ZHBRPlasmaticBlast"/>
+        <Tooltip value="Button/Tooltip/ZHBRPlasmaticBlast"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-alarak-massteleport.dds" id="ZHBRIndestructible">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-alarak-massteleport.dds" id="ZHBRIndestructible@Passive">
+        <Name value="Button/Name/ZHBRIndestructible"/>
+        <Tooltip value="Button/Tooltip/ZHBRIndestructible"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\mineralshields_coop.dds" id="ZHBRMineralMining">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-capsule" id="ZHBRMinionBuild@SummonCapsule">
+        <Tooltip value="Button/Tooltip/ZHBRCapsule"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRCapsule"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-capsule.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-tomb" id="ZHBRMinionBuild@SummonTomb">
+        <Tooltip value="Button/Tooltip/ZHBRTomb"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRTomb"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-tomb.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-crypt" id="ZHBRMinionBuild@SummonCrypt">
+        <Tooltip value="Button/Tooltip/ZHBRCrypt"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRCrypt"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-crypt.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-deformer" id="ZHBRMinionBuild@SummonDeformer">
+        <Tooltip value="Button/Tooltip/ZHBRDeformer"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRDeformer"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-deformer.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-holdingcell" id="ZHBRMinionBuild@SummonHoldingCell">
+        <Tooltip value="Button/Tooltip/ZHBRHoldingCell"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRHoldingCell"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-holdingcell.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-keystone" id="ZHBRMinionBuild@SummonKeystone">
+        <Tooltip value="Button/Tooltip/ZHBRKeystone"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRKeystone"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-keystone.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="ZHBRNavigatorLoad@UnloadAll">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="ZHBRNavigatorLoad@UnloadAllExtended">
+        <Name value="Button/Name/ZHBRNavigatorLoad@UnloadAll"/>
+        <Tooltip value="Button/Tooltip/ZHBRNavigatorLoad@UnloadAll"/>
+        <AlertName value="Button/Name/ZHBRNavigatorLoad@UnloadAll"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRNavigatorLoad@UnloadAll"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-terran-load.dds" id="ZHBRNavigatorLoad@Load">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <!-- <HotkeyAlias value="BunkerLoad"/> -->
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-terran-load.dds" id="ZHBRNavigatorLoad@LoadExtended">
+        <Tooltip value="Button/Tooltip/ZHBRNavigatorLoad@Load"/>
+        <AlertName value="Button/Name/ZHBRNavigatorLoad@Load"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRNavigatorLoad@Load"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="ZHBRNavigatorLoad@UnloadAllM">
+        <Hotkey value="Button/Hotkey/ZHBRNavigatorLoad@UnloadAll"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <!-- <HotkeyAlias value="BunkerUnloadAll"/> -->
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-alarak-reliquaryofsouls.dds" id="ZHBRInterdimensionalOverload@Extended">
+        <Name value="Button/Name/ZHBRInterdimensionalOverload"/>
+        <Tooltip value="Button/Tooltip/ZHBRInterdimensionalOverload"/>
+        <AlertName value="Button/Name/ZHBRInterdimensionalOverload"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRInterdimensionalOverload"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-alarak-reliquaryofsouls.dds" id="ZHBRInterdimensionalOverload">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-topbar-stasisbeam.dds" id="ZHBRNemesisDisintegrator@Disintegrator">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-topbar-stasisbeam.dds" id="ZHBRNemesisDisintegrator@DisintegratorExtended">
+        <Name value="Button/Name/ZHBRNemesisDisintegrator@Disintegrator"/>
+        <Tooltip value="Button/Tooltip/ZHBRNemesisDisintegrator@Disintegrator"/>
+        <AlertName value="Button/Name/ZHBRNemesisDisintegrator@Disintegrator"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRNemesisDisintegrator@Disintegrator"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-topbar-stasisbeam.dds" id="ZHBRNemesisDisintegrator@DisintegratorPassive">
+        <Name value="Button/Name/ZHBRNemesisDisintegrator@Disintegrator"/>
+        <Tooltip value="Button/Tooltip/ZHBRNemesisDisintegrator@Disintegrator"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-stalker-vengeanceofthevoid.dds" id="ZHBRNemesisDisintegrator@Ionizer">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-stalker-vengeanceofthevoid.dds" id="ZHBRNemesisDisintegrator@IonizerExtended">
+        <Name value="Button/Name/ZHBRNemesisDisintegrator@Ionizer"/>
+        <Tooltip value="Button/Tooltip/ZHBRNemesisDisintegrator@Ionizer"/>
+        <AlertName value="Button/Name/ZHBRNemesisDisintegrator@Ionizer"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRNemesisDisintegrator@Ionizer"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-stalker-vengeanceofthevoid.dds" id="ZHBRNemesisDisintegrator@IonizerPassive">
+        <Name value="Button/Name/ZHBRNemesisDisintegrator@Ionizer"/>
+        <Tooltip value="Button/Tooltip/ZHBRNemesisDisintegrator@Ionizer"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-warpprism-autounloadon.dds" id="ZHBRStructureTeleport">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\zergqueenemmisive.dds" id="ZHBRVoidPhantom">
+        <EditorCategories value="Race:ZHBR"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\zergqueenemmisive.dds" id="ZHBRVoidPhantom@Extended">
+        <Name value="Button/Name/ZHBRVoidPhantom"/>
+        <Tooltip value="Button/Tooltip/ZHBRVoidPhantom"/>
+        <AlertName value="Button/Name/ZHBRVoidPhantom"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidPhantom"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-darktemplar-voidfury.dds" id="ZHBRVoidToxin">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\tip_hybridnemesis.dds" id="ZHBRUpgradeToAdvancedNemesis">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\tip_hybridnemesis.dds" id="ZHBRUpgradeToAdvancedNemesis@Research">
+        <Name value="Button/Name/ZHBRUpgradeToAdvancedNemesis"/>
+        <Tooltip value="Button/Tooltip/ZHBRUpgradeToAdvancedNemesis"/>
+        <AlertName value="Button/Name/ZHBRUpgradeToAdvancedNemesis"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRUpgradeToAdvancedNemesis"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-terran-plasmashot.dds" id="ZHBRPlasmaticBlast@PlasmaticCharge">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-terran-plasmashot.dds" id="ZHBRPlasmaticBlast@PlasmaticChargeExtended">
+        <Name value="Button/Name/ZHBRPlasmaticBlast@PlasmaticCharge"/>
+        <Tooltip value="Button/Tooltip/ZHBRPlasmaticBlast@PlasmaticCharge"/>
+        <AlertName value="Button/Name/ZHBRPlasmaticBlast@PlasmaticCharge"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPlasmaticBlast@PlasmaticCharge"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-terran-plasmashot.dds" id="ZHBRPlasmaticBlast@PlasmaticChargePassive">
+        <Name value="Button/Name/ZHBRPlasmaticBlast@PlasmaticCharge"/>
+        <Tooltip value="Button/Tooltip/ZHBRPlasmaticBlast@PlasmaticCharge"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-darktemplar-voidfury.dds" id="ZHBRToxicity">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-darktemplar-voidfury.dds" id="ZHBRToxicity@Research">
+        <Name value="Button/Name/ZHBRToxicity"/>
+        <Tooltip value="Button/Tooltip/ZHBRToxicity"/>
+        <AlertName value="Button/Name/ZHBRToxicity"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRToxicity"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\BTN-Ability-Terran-Decloak-color.dds" id="ZHBRPollinatorShadowMantle@Off">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\BTN-Ability-Terran-Decloak-color.dds" id="ZHBRPollinatorShadowMantle@OffExtended">
+        <Name value="Button/Name/ZHBRPollinatorShadowMantle@Off"/>
+        <Tooltip value="Button/Tooltip/ZHBRPollinatorShadowMantle@Off"/>
+        <AlertName value="Button/Name/ZHBRPollinatorShadowMantle@Off"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPollinatorShadowMantle@Off"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds" id="ZHBRPollinatorShadowMantle@On">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds" id="ZHBRPollinatorShadowMantle@OnExtended">
+        <Name value="Button/Name/ZHBRPollinatorShadowMantle@On"/>
+        <Tooltip value="Button/Tooltip/ZHBRPollinatorShadowMantle@On"/>
+        <AlertName value="Button/Name/ZHBRPollinatorShadowMantle@On"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPollinatorShadowMantle@On"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-artanis-pylonpower.dds" id="ZHBRPowerField">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-artanis-pylonpower.dds" id="ZHBRPowerField@Extended">
+        <Name value="Button/Name/ZHBRPowerField"/>
+        <Tooltip value="Button/Tooltip/ZHBRPowerField"/>
+        <AlertName value="Button/Name/ZHBRPowerField"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPowerField"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="ZHBRPowerField@Cancel">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-command-cancel.dds" id="ZHBRPowerField@CancelExtended">
+        <Name value="Button/Name/ZHBRPowerField@Cancel"/>
+        <Tooltip value="Button/Tooltip/ZHBRPowerField@Cancel"/>
+        <AlertName value="Button/Name/ZHBRPowerField@Cancel"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPowerField@Cancel"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\tip_voidrift.dds" id="ZHBRPrimeSummoning">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\tip_voidrift.dds" id="ZHBRPrimeSummoning@Research">
+        <Name value="Button/Name/ZHBRPrimeSummoning"/>
+        <Tooltip value="Button/Tooltip/ZHBRPrimeSummoning"/>
+        <AlertName value="Button/Name/ZHBRPrimeSummoning"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPrimeSummoning"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-stetmann-banelingmanashield.dds" id="ZHBRRestorationShield">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-hornerhan-salvagebonus.dds" id="ZHBRVoidBonus">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-hornerhan-salvagebonus.dds" id="ZHBRVoidBonus@Research">
+        <Name value="Button/Name/ZHBRVoidBonus"/>
+        <Tooltip value="Button/Tooltip/ZHBRVoidBonus"/>
+        <AlertName value="Button/Name/ZHBRVoidBonus"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidBonus"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-avatarofessence-devolutionwave.dds" id="ZHBRVoidChasm">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-avatarofessence-devolutionwave.dds" id="ZHBRVoidChasm@Extended">
+        <Name value="Button/Name/ZHBRVoidChasm"/>
+        <Tooltip value="Button/Tooltip/ZHBRVoidChasm"/>
+        <AlertName value="Button/Name/ZHBRVoidChasm"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidChasm"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-avatarofessence-devolutionwave.dds" id="ZHBRVoidChasm@Research">
+        <Name value="Button/Name/ZHBRVoidChasm"/>
+        <Tooltip value="Button/Tooltip/ZHBRVoidChasm"/>
+        <AlertName value="Button/Name/ZHBRVoidChasm"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidChasm"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-spearofadun-shieldovercharge.dds" id="ZHBRTransfusion">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-shieldrecharge.dds" id="ZHBRUltimateUnitOfTransfusion">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-shieldrecharge.dds" id="ZHBRUltimateUnitOfTransfusion@Passive">
+        <Name value="Button/Name/ZHBRUltimateUnitOfTransfusion"/>
+        <Tooltip value="Button/Tooltip/ZHBRUltimateUnitOfTransfusion"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-conductor" id="ZHBRVoidRiftTrain@SummonConductor">
+        <Tooltip value="Button/Tooltip/ZHBRConductor"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRConductor"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-conductor.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-proteus" id="ZHBRVoidRiftTrain@SummonProteus">
+        <Tooltip value="Button/Tooltip/ZHBRProteus"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRProteus"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-proteus.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-psyon" id="ZHBRVoidRiftTrain@SummonPsyon">
+        <Tooltip value="Button/Tooltip/ZHBRPsyon"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPsyon"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-warpprism-shieldboosters.dds" id="ZHBRVoidShield">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-warpprism-transferlink.dds" id="ZHBREnergation">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-warpprism-transferlink.dds" id="ZHBREnergation@Extended">
+        <Name value="Button/Name/ZHBREnergation"/>
+        <Tooltip value="Button/Tooltip/ZHBREnergation"/>
+        <AlertName value="Button/Name/ZHBREnergation"/>
+        <AlertTooltip value="Button/Tooltip/ZHBREnergation"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-astralwind.dds" id="ZHBRDisappearance">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-astralwind.dds" id="ZHBRDisappearance@Extended">
+        <Name value="Button/Name/ZHBRDisappearance"/>
+        <Tooltip value="Button/Tooltip/ZHBRDisappearance"/>
+        <AlertName value="Button/Name/ZHBRDisappearance"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRDisappearance"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-astralwind.dds" id="ZHBRDisappearance@Research">
+        <Name value="Button/Name/ZHBRDisappearance"/>
+        <Tooltip value="Button/Tooltip/ZHBRDisappearance"/>
+        <AlertName value="Button/Name/ZHBRDisappearance"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRDisappearance"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-envision.dds" id="ZHBRRevealingSacrifice">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-envision.dds" id="ZHBRRevealingSacrifice@Extended">
+        <Name value="Button/Name/ZHBRRevealingSacrifice"/>
+        <Tooltip value="Button/Tooltip/ZHBRRevealingSacrifice"/>
+        <AlertName value="Button/Name/ZHBRRevealingSacrifice"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRRevealingSacrifice"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-nova-monomolecularblade.dds" id="ZHBRMoveSpirit">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-nova-monomolecularblade.dds" id="ZHBRMoveSpirit@Research">
+        <Name value="Button/Name/ZHBRCloakedSpirit"/>
+        <Tooltip value="Button/Tooltip/ZHBRCloakedSpirit"/>
+        <AlertName value="Button/Name/ZHBRCloakedSpirit"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRCloakedSpirit"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-constructantiair" id="ZHBRConstruct@TransformToConstructAntiAir">
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-constructantiair.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-constructantiground" id="ZHBRConstruct@TransformToConstructAntiGround">
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-constructantiground.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-doubleshieldrecharge.dds" id="ZHBRIonicField">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-doubleshieldrecharge.dds" id="ZHBRIonicField@Passive">
+        <Name value="Button/Name/ZHBRIonicField"/>
+        <Tooltip value="Button/Tooltip/ZHBRIonicField"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-terran-liftoff.dds" id="ZHBRIonicCrystalMorph@TransformToMoveableIonicCrystal">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-terran-land.dds" id="ZHBRIonicCrystalMorph@TransformToStaticIonicCrystal">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-armoraura.dds" id="ZHBREnhancedArmor">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-armoraura.dds" id="ZHBREnhancedArmor@Research">
+        <Name value="Button/Name/ZHBREnhancedArmor"/>
+        <Tooltip value="Button/Tooltip/ZHBREnhancedArmor"/>
+        <AlertName value="Button/Name/ZHBREnhancedArmor"/>
+        <AlertTooltip value="Button/Tooltip/ZHBREnhancedArmor"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-groundcarapace-level1.dds" id="ZHBRGroundArmorUpgradeLevel1">
+        <Tooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundArmor1"/>
+        <AlertTooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundArmor1"/>
+        <Hotkey value="Button/Hotkey/ZHBRGroundArmorUpgradeLevel"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-groundcarapace-level2.dds" id="ZHBRGroundArmorUpgradeLevel2">
+        <Tooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundArmor2"/>
+        <AlertTooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundArmor2"/>
+        <Hotkey value="Button/Hotkey/ZHBRGroundArmorUpgradeLevel"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <HotkeyAlias value="ZHBRGroundArmorUpgradeLevel1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-groundcarapace-level3.dds" id="ZHBRGroundArmorUpgradeLevel3">
+        <Tooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundArmor3"/>
+        <AlertTooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundArmor3"/>
+        <Hotkey value="Button/Hotkey/ZHBRGroundArmorUpgradeLevel"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <HotkeyAlias value="ZHBRGroundArmorUpgradeLevel1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-bothattacks-level1.dds" id="ZHBRGroundWeaponUpgradeLevel1">
+        <Tooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundWeapons1"/>
+        <AlertTooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundWeapons1"/>
+        <Hotkey value="Button/Hotkey/ZHBRGroundWeaponUpgradeLevel"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-bothattacks-level2.dds" id="ZHBRGroundWeaponUpgradeLevel2">
+        <Tooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundWeapons2"/>
+        <AlertTooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundWeapons2"/>
+        <Hotkey value="Button/Hotkey/ZHBRGroundWeaponUpgradeLevel"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <HotkeyAlias value="ZHBRGroundWeaponUpgradeLevel1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-bothattacks-level3.dds" id="ZHBRGroundWeaponUpgradeLevel3">
+        <Tooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundWeapons3"/>
+        <AlertTooltip value="Button/Tooltip/ZHBREngineUpgrades@UpgradeGroundWeapons3"/>
+        <Hotkey value="Button/Hotkey/ZHBRGroundWeaponUpgradeLevel"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <HotkeyAlias value="ZHBRGroundWeaponUpgradeLevel1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-oracle-stasiscalibration.dds" id="ZHBRVoidImmunity">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-minion" id="ZHBRTempleTrain@SummonMinion">
+        <Tooltip value="Button/Tooltip/ZHBRMinion"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRMinion"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-minion.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-kerrigan-vespeneefficiency.dds" id="ZHBRVespeneMining">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-zerg-flyercarapace-level1.dds" id="ZHBRAirArmorUpgradeLevel1">
+        <Tooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeArmor1"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeArmor1"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-zerg-flyercarapace-level2.dds" id="ZHBRAirArmorUpgradeLevel2">
+        <Tooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeArmor2"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeArmor2"/>
+        <Hotkey value="Button/Hotkey/ZHBRAirArmorUpgradeLevel1"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <HotkeyAlias value="ZHBRAirArmorUpgradeLevel1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-zerg-flyercarapace-level3.dds" id="ZHBRAirArmorUpgradeLevel3">
+        <Tooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeArmor3"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeArmor3"/>
+        <Hotkey value="Button/Hotkey/ZHBRAirArmorUpgradeLevel1"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <HotkeyAlias value="ZHBRAirArmorUpgradeLevel1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-airattacks-level1.dds" id="ZHBRAirWeaponUpgradeLevel1">
+        <Tooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeAirWeapon1"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeAirWeapon1"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-airattacks-level2.dds" id="ZHBRAirWeaponUpgradeLevel2">
+        <Tooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeAirWeapon2"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeAirWeapon2"/>
+        <Hotkey value="Button/Hotkey/ZHBRAirWeaponUpgradeLevel1"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <HotkeyAlias value="ZHBRAirWeaponUpgradeLevel1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-dehaka-airattacks-level3.dds" id="ZHBRAirWeaponUpgradeLevel3">
+        <Tooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeAirWeapon3"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidPortalUpgrades@UpgradeAirWeapon3"/>
+        <Hotkey value="Button/Hotkey/ZHBRAirWeaponUpgradeLevel1"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <HotkeyAlias value="ZHBRAirWeaponUpgradeLevel1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-advancednemesis" id="ZHBRVoidRiftTrain@SummonAdvancedNemesis">
+        <Tooltip value="Button/Tooltip/ZHBRNemesis"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRNemesis"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-advancednemesis.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-strider" id="ZHBRVoidRiftTrain@SummonStrider">
+        <Tooltip value="Button/Tooltip/ZHBRStrider"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRStrider"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-strider.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-advancedprotoss" id="ZHBRVoidRiftTrain@SummonAdvancedDominator">
+        <Tooltip value="Button/Tooltip/ZHBRDominator"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRDominator"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-advancedprotoss.dds"/>
+        <Hotkey value="Button/Hotkey/ZHBRVoidRiftTrain@SummonDominator"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-dominator" id="ZHBRVoidRiftTrain@SummonDominator">
+        <Tooltip value="Button/Tooltip/ZHBRDominator"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRDominator"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-dominator.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-advancedzerg" id="ZHBRVoidRiftTrain@SummonAdvancedBehemoth">
+        <Tooltip value="Button/Tooltip/ZHBRBehemoth"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRBehemoth"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-advancedzerg.dds"/>
+        <Hotkey value="Button/Hotkey/ZHBRVoidRiftTrain@SummonBehemoth"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-behemoth" id="ZHBRVoidRiftTrain@SummonBehemoth">
+        <Tooltip value="Button/Tooltip/ZHBRBehemoth"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRBehemoth"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-behemoth.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-dreadnok" id="ZHBRVoidRiftTrain@SummonDreadnok">
+        <Tooltip value="Button/Tooltip/ZHBRDreadnok"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRDreadnok"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-dreadnok.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-stalker-predectiveblink.dds" id="ZHBRRaceControl@GroundUnitPage">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-stalker-predectiveblink.dds" id="ZHBRRaceControl@GroundUnitPageVoidRift">
+        <Name value="Button/Name/ZHBRHybridRaceControl@GroundUnitPage"/>
+        <Tooltip value="Button/Tooltip/ZHBRRaceControl@GroundUnitPage"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-stalker-predectiveblink.dds" id="ZHBRRaceControl@GroundUnitPageExtended">
+        <Name value="Button/Name/ZHBRHybridRaceControl@GroundUnitPage"/>
+        <Tooltip value="Button/Tooltip/ZHBRRaceControl@GroundUnitPage"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-navigator" id="ZHBRVoidRiftTrain@SummonNavigator">
+        <Tooltip value="Button/Tooltip/ZHBRNavigator"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRNavigator"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-navigator.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-energator" id="ZHBRVoidRiftTrain@SummonEnergator">
+        <Tooltip value="Button/Tooltip/ZHBREnergator"/>
+        <AlertTooltip value="Button/Tooltip/ZHBREnergator"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-energator.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-pollinator" id="ZHBRVoidRiftTrain@SummonPollinator">
+        <Tooltip value="Button/Tooltip/ZHBRPollinator"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPollinator"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-pollinator.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-darktemplar-blink.dds" id="ZHBRRaceControl@AirSupportUnitPage">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-darktemplar-blink.dds" id="ZHBRRaceControl@AirSupportUnitPageVoidRift">
+        <Name value="Button/Name/ZHBRHybridRaceControl@AirSupportUnitPage"/>
+        <Tooltip value="Button/Tooltip/ZHBRRaceControl@AirSupportUnitPage"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-darktemplar-blink.dds" id="ZHBRRaceControl@AirSupportUnitPageExtended">
+        <Name value="Button/Name/ZHBRHybridRaceControl@AirSupportUnitPage"/>
+        <Tooltip value="Button/Tooltip/ZHBRRaceControl@AirSupportUnitPage"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-shapeshifter" id="ZHBRVoidRiftTrain@SummonShapeshifter">
+        <Tooltip value="Button/Tooltip/ZHBRShapeshifter"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRShapeshifter"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-shapeshifter.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-nemesis" id="ZHBRVoidRiftTrain@SummonNemesis">
+        <Tooltip value="Button/Tooltip/ZHBRNemesis"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRNemesis"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-nemesis.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-warrior" id="ZHBRVoidRiftTrain@SummonWarrior">
+        <Tooltip value="Button/Tooltip/ZHBRWarrior"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRWarrior"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-warrior.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-flayer" id="ZHBRVoidRiftTrain@SummonFlayer">
+        <Tooltip value="Button/Tooltip/ZHBRFlayer"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRFlayer"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-flayer.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-chimera" id="ZHBRVoidRiftTrain@SummonChimera">
+        <Tooltip value="Button/Tooltip/ZHBRChimera"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRChimera"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-chimera.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-warbringer" id="ZHBRVoidRiftTrain@SummonWarbringer">
+        <Tooltip value="Button/Tooltip/ZHBRWarbringer"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRWarbringer"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-warbringer.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-sentinel" id="ZHBRVoidRiftTrain@SummonSentinel">
+        <Tooltip value="Button/Tooltip/ZHBRSentinel"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRSentinel"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-sentinel.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\tip_Hybriddominator.dds" id="ZHBRUpgradeToAdvancedDominator">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\tip_Hybriddominator.dds" id="ZHBRUpgradeToAdvancedDominator@Passive">
+        <Name value="Button/Name/ZHBRUpgradeToAdvancedDominator"/>
+        <Tooltip value="Button/Tooltip/ZHBRUpgradeToAdvancedDominator"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-invulnerabilityshield.dds" id="ZHBRTimeWarp">
+        <AlertIcon value="Assets\Textures\btn-ability-protoss-timewarp.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-invulnerabilityshield.dds" id="ZHBRTimeWarp@Extended">
+        <Name value="Button/Name/ZHBRTimeWarp"/>
+        <Tooltip value="Button/Tooltip/ZHBRTimeWarp"/>
+        <AlertName value="Button/Name/ZHBRTimeWarp"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRTimeWarp"/>
+        <AlertIcon value="Assets\Textures\btn-ability-protoss-timewarp.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-confusion.dds" id="ZHBRConfusion">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-confusion.dds" id="ZHBRConfusion@Extended">
+        <Name value="Button/Name/ZHBRConfusion"/>
+        <Tooltip value="Button/Tooltip/ZHBRConfusion"/>
+        <AlertName value="Button/Name/ZHBRConfusion"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRConfusion"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-energize.dds" id="ZHBRPsionicTornado">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-energize.dds" id="ZHBRPsionicTornado@Extended">
+        <Name value="Button/Name/ZHBRPsionicTornado"/>
+        <Tooltip value="Button/Tooltip/ZHBRPsionicTornado"/>
+        <AlertName value="Button/Name/ZHBRPsionicTornado"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRPsionicTornado"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-zerg-adrenalglands.dds" id="ZHBRFlayerFury@Research">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-zerg-adrenalglands.dds" id="ZHBRFlayerFury">
+        <TooltipCooldownOverrideText value="Button/CooldownOverrider/ZHBRFlayerFury"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-kerrigan-broodlordspeed.dds" id="ZHBRFlayerBerserker">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-kerrigan-broodlordspeed.dds" id="ZHBRFlayerBerserker@Passive">
+        <Name value="Button/Name/ZHBRFlayerBerserker"/>
+        <Tooltip value="Button/Tooltip/ZHBRFlayerBerserker"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-warpprism-autounloadoff.dds" id="ZHBRMinionBuild@SummonStructure">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-warpprism-autounloadon.dds" id="ZHBRMinionBuild@SummonAdvancedStructured">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-unit-spirit" id="ZHBRMinionMorph">
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-unit-spirit.dds"/>
+        <Hotkey value="Button/Hotkey/ZHBRIonicPylonMorph"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-projector" id="ZHBRMinionBuild@SummonProjector">
+        <Tooltip value="Button/Tooltip/ZHBRProjector"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRProjector"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-projector.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-vespeneconcentrator" id="ZHBRMinionBuild@SummonVespeneConcentrator">
+        <Tooltip value="Button/Tooltip/ZHBRVespeneConcentrator"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVespeneConcentrator"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-vespeneconcentrator.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-voidforge" id="ZHBRMinionBuild@SummonVoidForge">
+        <Tooltip value="Button/Tooltip/ZHBRVoidForge"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidForge"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-voidforge.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-stasiscell" id="ZHBRMinionBuild@SummonStasisCell">
+        <Tooltip value="Button/Tooltip/ZHBRStasisCell"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRStasisCell"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-stasiscell.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-constructantiair" id="ZHBRMinionBuild@SummonConstructAntiAir">
+        <Tooltip value="Button/Tooltip/ZHBRConstruct@AntiAir"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRConstruct@AntiAir"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-constructantiair.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-constructantiground" id="ZHBRMinionBuild@SummonConstructAntiGround">
+        <Tooltip value="Button/Tooltip/ZHBRConstruct@AntiGround"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRConstruct@AntiGround"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-constructantiground.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-voidrift" id="ZHBRMinionBuild@SummonVoidRift">
+        <Tooltip value="Button/Tooltip/ZHBRVoidRift"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRVoidRift"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-voidrift.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-amplifier" id="ZHBRMinionBuild@SummonAmplifier">
+        <Tooltip value="Button/Tooltip/ZHBRAmplifier"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-amplifier.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-gather.dds" id="ZHBRMinionHarvest@Gather">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <HotkeyAlias value="GatherProt"/>
+        <Universal value="1"/>
+        <SimpleDisplayText value="SimpleDisplay/ZHBRMinionHarvest@Gather"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-harvester" id="ZHBRMinionBuild@SummonHarvester">
+        <Tooltip value="Button/Tooltip/ZHBRHarvester"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRHarvester"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-harvester.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-temple" id="ZHBRMinionBuild@SummonTemple">
+        <Tooltip value="Button/Tooltip/ZHBRTemple"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRTemple"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-temple.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-ioniccrystal" id="ZHBRMinionBuild@SummonIonicCrystal">
+        <Tooltip value="Button/Tooltip/ZHBRIonicCrystal"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRIonicCrystal"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-ioniccrystal.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-command-returncargo.dds" id="ZHBRMinionHarvest@Return">
+        <EditorCategories value="Race:ZHBR"/>
+        <TintRacially value="1"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-constructantiair" id="ZHBRMinionBuild@ConstructAntiAir">
+        <Tooltip value="Button/Tooltip/ZHBRConstruct@AntiAir"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRConstruct@AntiAir"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-constructantiair.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataHybridsButton" icon="btn-hybrids-building-constructantiground" id="ZHBRMinionBuild@ConstructAntiGround">
+        <Tooltip value="Button/Tooltip/ZHBRConstruct@AntiGround"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRConstruct@AntiGround"/>
+        <AlertIcon value="Assets\Icons\Hybrids\btn-hybrids-building-constructantiground.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRButtonBase" id="ZHBRMinionBuild@ConstructUniversal">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\tip_Hybridbehemoth.dds" id="ZHBRUpgradeToAdvancedBehemoth">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\tip_Hybridbehemoth.dds" id="ZHBRUpgradeToAdvancedBehemoth@Passive">
+        <Name value="Button/Name/ZHBRUpgradeToAdvancedBehemoth"/>
+        <Tooltip value="Button/Tooltip/ZHBRUpgradeToAdvancedBehemoth"/>
+        <AlertName value="Button/Name/ZHBRUpgradeToAdvancedBehemoth"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRUpgradeToAdvancedBehemoth"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-consume.dds" id="ZHBRConsumeDNA">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-consume.dds" id="ZHBRConsumeDNA@Extended">
+        <Name value="Button/Name/ZHBRConsumeDNA"/>
+        <Tooltip value="Button/Tooltip/ZHBRConsumeDNA"/>
+        <AlertName value="Button/Name/ZHBRConsumeDNA"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRConsumeDNA"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-leapattack.dds" id="ZHBRSentinelSubjugationJump@SubjugationJump">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zerg-dehaka-leapattack.dds" id="ZHBRSentinelSubjugationJump@Extended">
+        <Name value="Button/Name/ZHBRSentinelJump"/>
+        <Tooltip value="Button/Tooltip/ZHBRSentinelJump"/>
+        <AlertName value="Button/Name/ZHBRSentinelJump"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRSentinelJump"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-spearofadun-solarlance.dds" id="ZHBREvaporator">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-shadowcannon.dds" id="ZHBRWarbringerMaceStrike@MaceCannonPassive">
+        <AlertIcon value="Assets\Textures\btn-ability-protoss-phasedisruptor.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Name value="Button/Name/ZHBRWarbringerMaceStrike@MaceCannon"/>
+        <Tooltip value="Button/Tooltip/ZHBRWarbringerMaceStrike@MaceCannon"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-spearofadun-orbitalstrike.dds" id="ZHBRWarbringerMaceStrike@Passive">
+        <EditorCategories value="Race:ZHBR"/>
+        <Name value="Button/Name/ZHBRWarbringerMaceStrike"/>
+        <Tooltip value="Button/Tooltip/ZHBRWarbringerMaceStrike"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-spearofadun-orbitalstrike.dds" id="ZHBRWarbringerMaceStrike">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-spearofadun-orbitalstrike.dds" id="ZHBRWarbringerMaceStrike@Extended">
+        <Name value="Button/Name/ZHBRWarbringerMaceStrike"/>
+        <Tooltip value="Button/Tooltip/ZHBRWarbringerMaceStrike"/>
+        <AlertName value="Button/Name/ZHBRWarbringerMaceStrike"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRWarbringerMaceStrike"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-shadowcannon.dds" id="ZHBRWarbringerMaceStrike@MaceCannon">
+        <AlertIcon value="Assets\Textures\btn-ability-protoss-phasedisruptor.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-shadowcannon.dds" id="ZHBRWarbringerMaceStrike@MaceCannonExtended">
+        <Name value="Button/Name/ZHBRWarbringerMaceStrike@MaceCannon"/>
+        <Tooltip value="Button/Tooltip/ZHBRWarbringerMaceStrike@MaceCannon"/>
+        <AlertName value="Button/Name/ZHBRWarbringerMaceStrike@MaceCannon"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRWarbringerMaceStrike@MaceCannon"/>
+        <AlertIcon value="Assets\Textures\btn-ability-protoss-phasedisruptor.dds"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-engineeringbay-orbitaldrop.dds" id="ZHBRWarbringerOrbitalGuidance">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-mengsk-engineeringbay-orbitaldrop.dds" id="ZHBRWarbringerOrbitalGuidance@Passive">
+        <Name value="Button/Name/ZHBRWarbringerOrbitalGuidance"/>
+        <Tooltip value="Button/Tooltip/ZHBRWarbringerOrbitalGuidance"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-terran-nova-terrandefendermodestructureattack.dds" id="ZHBRWarriorDeconstruction">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-upgrade-terran-nova-terrandefendermodestructureattack.dds" id="ZHBRWarriorDeconstruction@Passive">
+        <Name value="Button/Name/ZHBRWarriorDeconstruction"/>
+        <Tooltip value="Button/Tooltip/ZHBRWarriorDeconstruction"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-psionicorb.dds" id="ZHBRDestructionOrb">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-psionicorb.dds" id="ZHBRDestructionOrb@Extended">
+        <Name value="Button/Name/ZHBRDestructionOrb"/>
+        <Tooltip value="Button/Tooltip/ZHBRDestructionOrb"/>
+        <AlertName value="Button/Name/ZHBRDestructionOrb"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRDestructionOrb"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-topbar-directlegions.dds" id="ZHBRDeepTunnel">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-topbar-directlegions.dds" id="ZHBRDeepTunnel@Extended">
+        <Name value="Button/Name/ZHBRDeepTunnel"/>
+        <Tooltip value="Button/Tooltip/ZHBRDeepTunnel"/>
+        <AlertName value="Button/Name/ZHBRDeepTunnel"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRDeepTunnel"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-zeratul-topbar-directlegions.dds" id="ZHBRDeepTunnel@Research">
+        <Name value="Button/Name/ZHBRDeepTunnel"/>
+        <Tooltip value="Button/Tooltip/ZHBRDeepTunnel"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <AlertName value="Button/Name/ZHBRDeepTunnel"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRDeepTunnel"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-disintegration.dds" id="ZHBRWormhole">
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+    <CButton parent="ARHybridsDataZHBRCommandButton" icon="Assets\Textures\btn-ability-protoss-disintegration.dds" id="ZHBRWormhole@Extended">
+        <Name value="Button/Name/ZHBRWormhole"/>
+        <Tooltip value="Button/Tooltip/ZHBRWormhole"/>
+        <AlertName value="Button/Name/ZHBRWormhole"/>
+        <AlertTooltip value="Button/Tooltip/ZHBRWormhole"/>
+        <EditorCategories value="Race:ZHBR"/>
+        <Universal value="1"/>
+    </CButton>
+</Catalog>

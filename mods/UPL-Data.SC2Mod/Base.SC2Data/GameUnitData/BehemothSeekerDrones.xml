@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CEffectUseMagazine id="CarrierInterceptor2">
+        <EditorCategories value="Race:UPL"/>
+        <AmmoEffect value="CarrierInterceptorLaunchSet2"/>
+    </CEffectUseMagazine>
+    <CEffectSet id="CarrierInterceptorLaunchSet2">
+        <EditorCategories value="Race:UPL"/>
+    </CEffectSet>
+    <CEffectCreatePersistent id="InterceptorLaunchPersistent2">
+        <EditorCategories value="Race:UPL"/>
+        <WhichLocation Value="TargetUnit"/>
+        <TimeScaleSource Value="Caster"/>
+        <Flags index="Channeled" value="1"/>
+        <PeriodCount value="8"/>
+        <PeriodicValidator value="CasterNotDead"/>
+        <PeriodicEffectArray value="CarrierInterceptor2"/>
+        <PeriodicPeriodArray value="0.375"/>
+    </CEffectCreatePersistent>
+    <CEffectSet id="ReleaseSeekerDronesSet">
+        <EditorCategories value="Race:UPL"/>
+        <EffectArray value="ReleaseSeekerDronesInitialCP"/>
+    </CEffectSet>
+    <CEffectCreatePersistent id="ReleaseSeekerDronesInitialCP">
+        <EditorCategories value="Race:UPL"/>
+        <PeriodCount value="8"/>
+        <PeriodicEffectArray value="ReleaseSeekerDronesIterateMagazine"/>
+        <PeriodicPeriodArray value="0.5"/>
+        <OffsetVectorStartLocation Value="CasterUnit"/>
+    </CEffectCreatePersistent>
+    <CEffectEnumMagazine id="ReleaseSeekerDronesIterateMagazine">
+        <EditorCategories value="Race:UPL"/>
+        <WhichUnit Value="Caster"/>
+        <EffectInternal value="ReleaseSeekerDronesLaunch"/>
+        <EffectExternal value="ReleaseSeekerDronesReleaseSet"/>
+        <MaxCount value="1"/>
+    </CEffectEnumMagazine>
+    <CEffectUseMagazine id="ReleaseSeekerDronesLaunch">
+        <EditorCategories value="Race:UPL"/>
+        <TargetLocation Effect="ReleaseSeekerDronesSet" Value="TargetPoint"/>
+        <AmmoEffect value="ReleaseSeekerDronesReleaseSet"/>
+    </CEffectUseMagazine>
+    <CEffectSet id="ReleaseSeekerDronesReleaseSet">
+        <EditorCategories value="Race:UPL"/>
+        <EffectArray value="ReleaseSeekerDrones"/>
+        <EffectArray value="ReleaseSeekerDronesMoveOrder"/>
+        <EffectArray value="ReleaseSeekerDronesApplyTimedLife"/>
+        <!--        <EffectArray value="ReleaseSeekerDronesApplyTimedLifeWarning"/>-->
+        <!--        <EffectArray value="ReleaseSeekerDronesApplyWanderDelay"/>-->
+    </CEffectSet>
+    <CEffectReleaseMagazine id="ReleaseSeekerDrones">
+        <EditorCategories value="Race:UPL"/>
+        <WhichUnit Value="Target"/>
+    </CEffectReleaseMagazine>
+    <CEffectIssueOrder id="ReleaseSeekerDronesMoveOrder">
+        <EditorCategories value="Race:UPL"/>
+        <Abil value="move"/>
+        <Player Value="Caster"/>
+        <Target Effect="ReleaseSeekerDronesSet" Value="TargetPoint"/>
+    </CEffectIssueOrder>
+    <CEffectApplyBehavior id="ReleaseSeekerDronesApplyTimedLife">
+        <EditorCategories value="Race:UPL"/>
+        <Behavior value="ReleaseSeekerDronesTimedLife"/>
+    </CEffectApplyBehavior>
+    <CAbilEffectTarget id="ReleaseSeekerDrones">
+        <EditorCategories value="Race:UPL,AbilityorEffectType:Units"/>
+        <Effect index="0" value="ReleaseSeekerDronesSet"/>
+        <Range value="15"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="ReleaseSeekerDrones" Requirements="ReleaseSeekerDrones"/>
+        <Flags index="AllowMovement" value="1"/>
+        <!--        <Cost>-->
+        <!--            <Cooldown TimeUse="20"/>-->
+        <!--        </Cost>-->
+    </CAbilEffectTarget>
+    <CRequirement id="ArmUPLSeekerDrone">
+        <EditorCategories value="Race:UPL,TechType:Unit"/>
+        <NodeArray index="Use" Link="LT2210218377CountUnitUPLSeekerDroneQueuedOrBetterAtUnit8"/>
+    </CRequirement>
+    <CRequirement id="ReleaseSeekerDrones">
+        <EditorCategories value="Race:UPL,TechType:Ability"/>
+        <NodeArray index="Use" Link="CountUnitUPLSeekerDroneCompleteOnlyAtUnit"/>
+    </CRequirement>
+    <CButton parent="ARUPLDataUPLButton" icon="SeekerDroneIcon" id="UPLSeekerDrone">
+        <AlertIcon value="Assets\Icons\UPL\btn_SeekerDroneIcon2.dds"/>
+        <EditorCategories value="Race:UPL"/>
+    </CButton>
+    <CButton parent="ARUPLDataUPLCommandButton" icon="Assets\Textures\btn-ability-terran-unloadall.dds" id="ReleaseSeekerDrones">
+        <EditorCategories value="Race:UPL"/>
+        <TintRacially value="1"/>
+    </CButton>
+    <CRequirementLT id="LT2210218377CountUnitUPLSeekerDroneQueuedOrBetterAtUnit8">
+        <OperandArray index="0" value="CountUnitUPLSeekerDroneQueuedOrBetterAtUnit"/>
+        <OperandArray index="1" value="8"/>
+    </CRequirementLT>
+    <CRequirementCountUnit id="CountUnitUPLSeekerDroneQueuedOrBetterAtUnit">
+        <Count Link="UPLSeekerDrone" State="QueuedOrBetterAtUnit"/>
+        <Flags index="TechTreeCheat" value="0"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitUPLSeekerDroneCompleteOnlyAtUnit">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Tooltip value=""/>
+        <Count Link="UPLSeekerDrone" State="CompleteOnlyAtUnit"/>
+    </CRequirementCountUnit>
+    <!--    <CActorUnit id="UPLSeekerDrone3" parent="GenericUnitBase" unitName="UPLSeekerDrone">-->
+    <!--        <Aliases value="_UnitMedium"/>-->
+    <!--        <ModelFlags index="OutlineEmitter" value="1"/>-->
+    <!--        <DeathArray index="Normal" ModelLink="UPLSeekerDroneDeath2" SoundLink="Raven_TargetingDroneExplode"/>-->
+    <!--        <PlacementModel value="PointDefenseDronePlacement"/>-->
+    <!--        <PlacementSound value="Terran_BuildingPlacement"/>-->
+    <!--        <PlacementActorModel value="PointDefenseDronePlacementModel"/>-->
+    <!--        <PlaceholderActorModel value="PointDefenseDronePlaceholderModel"/>-->
+    <!--        <PortraitModel value="ClaymoreMinePortrait"/>-->
+    <!--        <BarOffset value="20"/>-->
+    <!--        <BarWidth value="36"/>-->
+    <!--        <GroupIcon>-->
+    <!--            <Image value="Assets\Textures\wireframe-terran-seekerdrone-toshsgoons.dds"/>-->
+    <!--        </GroupIcon>-->
+    <!--        <HeroIcon value="Assets\Icons\UPL\btn-upl-unit-seekerdrone-toshsgoons.dds"/>-->
+    <!--        <HighlightTooltip value="Unit/Name/UPLSeekerDrone3"/>-->
+    <!--        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-buildingarmor.dds"/>-->
+    <!--        <SoundArray index="What" value="Raven_PointDefenseDroneWhat"/>-->
+    <!--        <UnitIcon value="Assets\Icons\UPL\btn-upl-unit-seekerdrone-toshsgoons.dds"/>-->
+    <!--        <Wireframe>-->
+    <!--            <Image value="Assets\Textures\Wireframe-Terran-PointDefenseDrone.dds"/>-->
+    <!--            <Image value="Assets\Textures\wireframe-terran-seekerdrone-toshsgoons.dds"/>-->
+    <!--        </Wireframe>-->
+    <!--    </CActorUnit>-->
+    <CActorUnit id="UPLSeekerDrone" parent="GenericUnitBase" unitName="UPLSeekerDrone">
+        <Aliases value="_UnitMedium"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <DeathArray index="Normal" ModelLink="UPLSeekerDroneDeath2" SoundLink="Raven_TargetingDroneExplode"/>
+        <PlacementModel value="UPLSeekerDrone2"/>
+        <PlacementSound value="Terran_BuildingPlacement"/>
+        <PlacementActorModel value="PointDefenseDronePlacementModel"/>
+        <PlaceholderActorModel value="PointDefenseDronePlaceholderModel"/>
+        <PortraitModel value="ClaymoreMinePortrait"/>
+        <BarOffset value="20"/>
+        <BarWidth value="36"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\wireframe-terran-seekerdrone-toshsgoons.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\UPL\btn-upl-unit-seekerdrone-toshsgoons.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-buildingarmor.dds"/>
+        <SoundArray index="What" value="Raven_PointDefenseDroneWhat"/>
+        <UnitIcon value="Assets\Icons\UPL\btn-upl-unit-seekerdrone-toshsgoons.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-PointDefenseDrone.dds"/>
+            <Image value="Assets\Textures\wireframe-terran-seekerdrone-toshsgoons.dds"/>
+        </Wireframe>
+        <!--        <Model value="UPLSeekerDrone2"/>-->
+        <!--        <BuildModel value="UPLSeekerDrone2"/>-->
+    </CActorUnit>
+    <!--    <CModel id="UPLSeekerDrone2" parent="Unit" Race="Terran">-->
+    <!--        <Model value="Assets\Units\Test\HitTestSphere\HitTestSphere.m3"/>-->
+    <!--        <EditorCategories value="Race:UPL"/>-->
+    <!--        <PlanetPanelCamera value="Star2CamerMid05"/>-->
+    <!--        <Radius value="0.600000"/>-->
+    <!--        <ScaleMax value="0.400000,0.400000,0.400000"/>-->
+    <!--        <ScaleMin value="0.400000,0.400000,0.400000"/>-->
+    <!--        <SelectionLayer value="1"/>-->
+    <!--        <SelectionRadius value="0.857100"/>-->
+    <!--        <ShadowRadius value="0.857100"/>-->
+    <!--        <SquibTypeDefault value="Metal"/>-->
+    <!--        <TechPurchaseCamera value="Star2CameraMid05"/>-->
+    <!--        <UnitGlossaryCamera value="Star2CameraMid05"/>-->
+    <!--    </CModel>-->
+    <CActorSite id="UPLSeekerDronePayloadSite">
+        <EditorCategories value=""/>
+        <On Terms="UnitBirth.UPLSeekerDrone" Send="Create"/>
+        <On Terms="UnitDeath.UPLSeekerDrone" Send="Destroy"/>
+        <Host Subject="UPLSeekerDronePayload"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+    </CActorSite>
+    <CActorSiteOpLocalOffset id="SOpUPLSeekerDronePayload">
+        <LocalOffset value="0.000000,0.150000,-0.150000"/>
+    </CActorSiteOpLocalOffset>
+    <CActorModel id="UPLSeekerDronePayload" parent="ModelAddition">
+        <On Terms="UnitBirth.UPLSeekerDrone" Send="Create"/>
+        <On Terms="UnitDeath.UPLSeekerDrone" Send="Destroy"/>
+        <Host Subject="UPLSeekerDrone"/>
+        <Inherits index="BaseModelScale" value="0"/>
+        <Inherits index="Scale" value="0"/>
+        <HostSiteOps Ops="SOpAttachTarget SOpUPLSeekerDronePayload"/>
+        <Scale value="2.250000"/>
+    </CActorModel>
+    <!--    <CActorModel id="ReleaseSeekerDronesCooldown" parent="ModelAnimationStyleContinuous">-->
+    <!--        <On Terms="Behavior.ReleaseSeekerDronesCooldown.On" Send="Create"/>-->
+    <!--        <On Terms="Behavior.ReleaseSeekerDronesCooldown.Off" Send="AnimBracketStop BSD"/>-->
+    <!--        <On Terms="ActorCreation" Send="SetTintColor 255,0,0"/>-->
+    <!--        <Host Subject="_Selectable"/>-->
+    <!--        <HostSiteOps Ops="SOpAttachCenter"/>-->
+    <!--    </CActorModel>-->
+    <CActorRange id="ReleaseSeekerDronesRange" parent="RangeAbil" abil="ReleaseSeekerDrones">
+        <Icon value="Assets\Textures\RadarIcon2.dds"/>
+    </CActorRange>
+    <CModel id="UPLSeekerDronePayload">
+        <Model value="assets\effects\terran\hornerhan_strikefighter_bomb\hornerhan_strikefighter_bomb.m3"/>
+        <ScaleMax value="0.500000,0.500000,0.500000"/>
+        <ScaleMin value="0.500000,0.500000,0.500000"/>
+        <EditorCategories value="Race:UPL"/>
+    </CModel>
+    <CModel id="UPLSeekerDrone" parent="Unit" Race="Terran">
+        <Model value="Assets\Models\SeekerDrone_Toshs_GoonsCollection.m3"/>
+        <PlanetPanelCamera value="Star2CamerMid05"/>
+        <Radius value="0.600000"/>
+        <SelectionRadius value="0.857100"/>
+        <ShadowRadius value="0.857100"/>
+        <SquibTypeDefault value="Metal"/>
+        <TechPurchaseCamera value="Star2CameraMid05"/>
+        <UnitGlossaryCamera value="Star2CameraMid05"/>
+        <EditorCategories value="Race:UPL"/>
+        <ScaleMax value="0.500000,0.500000,0.500000"/>
+        <ScaleMin value="0.500000,0.500000,0.500000"/>
+    </CModel>
+    <CModel id="UPLSeekerDroneDeath2" parent="UnitDeath" Race="Terran">
+        <Model value="Assets\Units\Terran\PointDefenseDroneDeathEx1\PointDefenseDroneDeathEx1.m3"/>
+        <LowQualityModel value="TerranLargeUnitDeathLow"/>
+        <EditorCategories value="Race:UPL"/>
+        <ScaleMax value="2.000000,2.000000,2.000000"/>
+        <ScaleMin value="2.000000,2.000000,2.000000"/>
+    </CModel>
+    <CUnit id="UPLSeekerDrone">
+        <DeathRevealRadius value="3"/>
+        <Race value="UPLL"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="AIThreatGround" value="1"/>
+        <FlagArray index="AIThreatAir" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Flying" value="1"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="30"/>
+        <LifeMax value="30"/>
+        <LifeArmorName value="Unit/LifeArmorName/UPLShipPlating"/>
+        <Mover value="Fly"/>
+        <Speed value="2.75"/>
+        <Acceleration value="6"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="11"/>
+        <Height value="4"/>
+        <VisionHeight value="4"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="75"/>
+        <CostResource index="Vespene" value="100"/>
+        <RepairTime value="12"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="30"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="UPLSeekerDroneExplode"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="AcquireMove" Type="AbilCmd" AbilCmd="move,AcquireMove" Row="0" Column="4"/>
+            <LayoutButtons Face="UPLSeekerDronExplode" Type="AbilCmd" AbilCmd="UPLSeekerDroneExplode,Execute" Row="2" Column="0"/>
+            <LayoutButtons>
+                <Face value="LotCUPLSeekerShellPassive"/>
+                <Type value="Passive"/>
+                <Requirements value="LotCUPLSeekerShellCountUpgrade"/>
+                <ShowInGlossary value="0"/>
+                <Row value="2"/>
+                <Column value="2"/>
+            </LayoutButtons>
+        </CardLayouts>
+        <Radius value="0.8125"/>
+        <SeparationRadius value="0.8"/>
+        <ScoreMake value="175"/>
+        <ScoreKill value="175"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="9"/>
+        <MinimapRadius value="0.75"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <GlossaryCategory value="Unit/Category/UPLUnits"/>
+        <GlossaryPriority value="125"/>
+        <HotkeyCategory value="Unit/Category/UPLUnits"/>
+        <KillDisplay value="Always"/>
+        <RankDisplay value="Always"/>
+        <Food value="-1"/>
+        <BehaviorArray Link="BanelingExplode2"/>
+        <WeaponArray Link="VolatileBurst2"/>
+    </CUnit>
+    <CBehaviorBuff id="ReleaseSeekerDronesTimedLife" parent="TimedLife">
+        <EditorCategories value="Race:UPL,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <Duration value="60"/>
+        <!--        <Period value="0.5"/>-->
+        <!--        <PeriodicEffect value="ReleaseSeekerDronesLeashSet"/>-->
+        <!--        <InitialEffect value="ReleaseSeekerDronesBeaconAB"/>-->
+        <!--        <FinalEffect value="ReleaseSeekerDronesBeaconRB"/>-->
+    </CBehaviorBuff>
+</Catalog>

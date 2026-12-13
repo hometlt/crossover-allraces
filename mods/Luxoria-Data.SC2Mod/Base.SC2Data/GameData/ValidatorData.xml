@@ -1,0 +1,899 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Catalog>
+  <CValidatorPlayerRequirement id="MovementUnlockUpgradeResearchedLU">
+    <WhichPlayer Value="Target"/>
+    <Find value="1"/>
+    <Value value="UseMovementUnlockUpgradeLU"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorLocationEnumArea id="TacticalTombshellPowerballEnemyNearbyLU">
+    <WhichLocation Value="CasterUnit"/>
+    <Compare value="GE"/>
+    <Count value="1"/>
+    <SearchFilters value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+    <AreaArray Radius="10"/>
+    <SearchFlags index="ExtendByUnitRadius" value="1"/>
+  </CValidatorLocationEnumArea>
+  <CValidatorUnitCompareBehaviorCount id="TacticalTombshellPowerballNotActiveLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="TombshellPowerballLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="TacticalTombshellUsePowerballLU">
+    <Type value="And"/>
+    <CombineArray value="TacticalTombshellPowerballNotActiveLU"/>
+    <CombineArray value="CasterWantsToMoveOrHasOrders"/>
+    <CombineArray value="TacticalTombshellPowerballEnemyNearbyLU"/>
+  </CValidatorCombine>
+  <CValidatorLocationEnumArea id="TacticalDuneMawAirTargetNearbyLU">
+    <WhichLocation Value="CasterUnit"/>
+    <Compare value="GE"/>
+    <Count value="1"/>
+    <SearchFilters value="Air,Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+    <AreaArray Radius="13"/>
+    <SearchFlags index="ExtendByUnitRadius" value="1"/>
+  </CValidatorLocationEnumArea>
+  <CValidatorLocationEnumArea id="TacticalDuneMawNoAirTargetNearbyLU">
+    <WhichLocation Value="CasterUnit"/>
+    <Compare value="Eq"/>
+    <SearchFilters value="Air,Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+    <AreaArray Radius="16"/>
+    <SearchFlags index="ExtendByUnitRadius" value="1"/>
+  </CValidatorLocationEnumArea>
+  <CValidatorUnitCompareBehaviorCount id="TacticalDuneMawGroundModeActiveLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="DuneMawAntiAirModeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="TacticalDuneMawAirModeActiveLU">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="1"/>
+    <Behavior value="DuneMawAntiAirModeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="TacticalDuneMawSwitchToAirLU">
+    <Type value="And"/>
+    <CombineArray value="TacticalDuneMawGroundModeActiveLU"/>
+    <CombineArray value="TacticalDuneMawAirTargetNearbyLU"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="TacticalDuneMawSwitchToGroundLU">
+    <Type value="And"/>
+    <CombineArray value="TacticalDuneMawAirModeActiveLU"/>
+    <CombineArray value="TacticalDuneMawNoAirTargetNearbyLU"/>
+  </CValidatorCombine>
+  <CValidatorLocationEnumArea id="TacticalSandSharkGroundTargetNearbyLU">
+    <WhichLocation Value="CasterUnit"/>
+    <Compare value="GE"/>
+    <Count value="1"/>
+    <SearchFilters value="Ground,Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+    <AreaArray Radius="12"/>
+    <SearchFlags index="ExtendByUnitRadius" value="1"/>
+  </CValidatorLocationEnumArea>
+  <CValidatorLocationEnumArea id="TacticalSandSharkNoGroundTargetNearbyLU">
+    <WhichLocation Value="CasterUnit"/>
+    <Compare value="Eq"/>
+    <SearchFilters value="Ground,Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+    <AreaArray Radius="16"/>
+    <SearchFlags index="ExtendByUnitRadius" value="1"/>
+  </CValidatorLocationEnumArea>
+  <CValidatorUnitCompareBehaviorCount id="DuneMawAntiAirModeActiveLU">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GT"/>
+    <Behavior value="DuneMawAntiAirModeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitMover id="DuneMawStickySnareTargetAirLU">
+    <Value value="Fly"/>
+    <Find value="1"/>
+    <ResultFailed value="Error,Error/LUMustTargetAir"/>
+    <WhichUnit Value="Target"/>
+  </CValidatorUnitMover>
+  <CValidatorUnitCompareBehaviorCount id="DuneMawStickySnareTargetNotAffectedLU">
+    <Behavior value="DuneMawStickySnaredLU"/>
+    <ResultFailed value="Error,Error/LUStickySnareAlreadyAffected"/>
+    <Compare value="Eq"/>
+    <Value value="0"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorPlayerRequirement id="DuneMawStickySnareResearchedLU">
+    <WhichPlayer Value="Caster"/>
+    <Find value="1"/>
+    <Value value="UseDuneMawStickySnareLU"/>
+    <ResultFailed value="Error,Error/LUStickySnareNotResearched"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorUnitCompareVital id="TowerEnergyAtLeast5LU">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="5"/>
+    <Vital value="Energy"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorUnitCompareVital id="TowerEnergyGE20LU">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="20"/>
+    <Vital value="Energy"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorUnitCompareVital id="TowerEnergyGE45LU">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="45"/>
+    <Vital value="Energy"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorUnitCompareVital id="TowerEnergyGE70LU">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="70"/>
+    <Vital value="Energy"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorUnitType id="ChannelAttunementTargetIsTowerLU">
+    <Value value="TowerLU"/>
+  </CValidatorUnitType>
+  <CValidatorCombine id="ChannelAttunementEnergyTargetLU">
+    <CombineArray value="TargetHasEnergylu"/>
+    <CombineArray value="ChannelAttunementTargetIsTowerLU"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareBehaviorCount id="ChannelAttunementTargetTowerFireModeLU">
+    <Behavior value="TowerFireModeLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="ChannelAttunementTargetTowerWaterModeLU">
+    <Behavior value="TowerWaterModeLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="ChannelAttunementTowerFireMatchLU">
+    <Type value="And"/>
+    <CombineArray value="ChannelAttunementCasterFireModeLU"/>
+    <CombineArray value="ChannelAttunementTargetTowerFireModeLU"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="ChannelAttunementTowerWaterMatchLU">
+    <Type value="And"/>
+    <CombineArray value="ChannelAttunementCasterWaterModeLU"/>
+    <CombineArray value="ChannelAttunementTargetTowerWaterModeLU"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="ChannelAttunementAttunementMatchLU">
+    <CombineArray value="ChannelAttunementFireMatchLU"/>
+    <CombineArray value="ChannelAttunementWaterMatchLU"/>
+    <CombineArray value="ChannelAttunementTowerFireMatchLU"/>
+    <CombineArray value="ChannelAttunementTowerWaterMatchLU"/>
+    <ResultFailed value="Error,Error/LUAttunementMustMatch"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="ChannelAttunementCanTargetLU">
+    <Type value="And"/>
+    <CombineArray value="ChannelAttunementTargetFilter"/>
+    <CombineArray value="ChannelAttunementEnergyTargetLU"/>
+    <CombineArray value="TargetEnergyNotFulllu"/>
+    <CombineArray value="healCasterMinEnergy"/>
+    <CombineArray value="NotWarpingIn"/>
+    <CombineArray value="ChannelAttunementAttunementMatchLU"/>
+    <ResultFailed value="Error,Error/LUChannelCannotTarget"/>
+  </CValidatorCombine>
+  <CValidatorPlayerRequirement id="DuneMawGroundingResearchedLU">
+    <WhichPlayer Value="Caster"/>
+    <Find value="1"/>
+    <Value value="UseDuneMawGroundingLU"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorPlayerRequirement id="TombshellHasSiegebreakerShellLU">
+    <WhichPlayer Value="Caster"/>
+    <Find value="1"/>
+    <Value value="UseTombshellSiegebreakerShellLU"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorCombine id="TombshellStructureBonusReadyLU">
+    <Type value="And"/>
+    <CombineArray value="IsStructureTarget"/>
+    <CombineArray value="TombshellHasSiegebreakerShellLU"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareBehaviorCount id="TombshellPowerballNotActiveLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="TombshellPowerballLU"/>
+    <ResultFailed value="AlreadyTargeted"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitMover id="DuneSovereignLungeTargetAirLU">
+    <Value value="Fly"/>
+    <Find value="1"/>
+    <ResultFailed value="Error,Error/LUMustTargetAir"/>
+  </CValidatorUnitMover>
+  <CValidatorUnitCompareOrderTargetRange id="DuneSovereignLungeMinTriggerDistanceLU">
+    <ResultFailed value="TargetIsTooClose"/>
+    <WhichUnit Value="Caster"/>
+    <OtherUnit Value="Target"/>
+    <Compare value="GT"/>
+    <AbilLink value="attack"/>
+    <Value value="2.25"/>
+  </CValidatorUnitCompareOrderTargetRange>
+  <CValidatorLocationCompareRange id="DuneSovereignLungeMaxDistanceLU">
+    <WhichLocation Value="SourceUnit"/>
+    <Value Value="TargetUnit"/>
+    <Compare value="LT"/>
+    <Range value="8"/>
+    <ResultFailed value="TargetIsOutOfRange"/>
+    <Pathing value="1"/>
+  </CValidatorLocationCompareRange>
+  <CValidatorUnitCompareBehaviorCount id="DuneSovereignNotChargingLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="DuneSovereignChargingLU"/>
+    <ResultFailed value="AlreadyTargeted"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="DuneSovereignLungeNotPrimedLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="DuneSovereignLungePrimedLU"/>
+    <ResultFailed value="AlreadyTargeted"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="DuneSovereignLungePrimedActiveLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="DuneSovereignLungePrimedLU"/>
+    <Compare value="GE"/>
+    <Value value="1"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitWeaponFiring id="DuneSovereignLungeWeaponNotFiringLU">
+    <WhichUnit Value="Caster"/>
+    <Weapon value="DuneSovereignTalonsLU"/>
+    <Find value="0"/>
+  </CValidatorUnitWeaponFiring>
+  <CValidatorUnitWeaponFiring id="SandSharkBurrowStrikeFiringLU">
+    <WhichUnit Value="Caster"/>
+    <Weapon value="SandSharkBurrowStrikeLU"/>
+  </CValidatorUnitWeaponFiring>
+  <CValidatorUnitWeaponFiring id="SandSharkBurrowStrikeNotFiringLU">
+    <WhichUnit Value="Caster"/>
+    <Weapon value="SandSharkBurrowStrikeLU"/>
+    <Find value="0"/>
+  </CValidatorUnitWeaponFiring>
+  <CValidatorUnitOrder id="SandSharkIsUnburrowingLU">
+    <AbilLink value="SandSharkBurrowUpLU"/>
+  </CValidatorUnitOrder>
+  <CValidatorUnitOrder id="SandSharkIsDeepTunnelingLU">
+    <AbilLink value="SandSharkDeepTunnelLU"/>
+  </CValidatorUnitOrder>
+  <CValidatorCombine id="SandSharkBurrowHeightDisabledLU">
+    <CombineArray value="SandSharkIsUnburrowingLU"/>
+    <CombineArray value="SandSharkIsDeepTunnelingLU"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="ShrineCanRecruitSandstoneGiantLU">
+    <Type value="And"/>
+    <CombineArray value="ShrineHas2FireGlobesLU"/>
+    <CombineArray value="ShrineHas1WaterGlobeLU"/>
+    <ResultFailed value="Error,Error/LUNeedGiantAttunement"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareBehaviorCount id="SandstoneGiantBombardmentIsDisabledLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="SandstoneGiantBombardmentDisabledLU"/>
+    <Compare value="GE"/>
+    <Value value="1"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="SandstoneGiantMeleeIsDisabledLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="SandstoneGiantMeleeDisabledLU"/>
+    <Compare value="GE"/>
+    <Value value="1"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorLocationEnumArea id="SorcererLandingNoStructuresLU">
+    <ResultFailed value="CantLandLocationInvalid"/>
+    <WhichLocation Value="CasterUnit"/>
+    <Compare value="Eq"/>
+    <AreaArray Radius="1"/>
+    <SearchFilters value="Structure;Missile,Stasis,Dead"/>
+    <SearchFlags index="ExtendByUnitRadius" value="1"/>
+  </CValidatorLocationEnumArea>
+  <CValidatorCombine id="SorcererCanEndMeditationLU">
+    <ResultFailed value="CantLandLocationInvalid"/>
+    <Type value="And"/>
+    <CombineArray value="Pathable"/>
+    <CombineArray value="SorcererLandingNoStructuresLU"/>
+  </CValidatorCombine>
+  <CValidatorUnitFilters id="CasterIsNotConstructinglu">
+    <WhichUnit Value="Caster"/>
+    <Filters value="-;UnderConstruction"/>
+    <ResultFailed value="Error,Error/LUNotWhileConstructing"/>
+  </CValidatorUnitFilters>
+  <CValidatorUnitCompareBehaviorCount id="ShrineHas1FireGlobeLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+    <Compare value="GE"/>
+    <Value value="1"/>
+    <ResultFailed value="Error,Error/LUNeedOneFireGlobe"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="ShrineHas2FireGlobesLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+    <Compare value="GE"/>
+    <Value value="2"/>
+    <ResultFailed value="Error,Error/LUNeedTwoFireGlobes"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="ShrineHas1WaterGlobeLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+    <Compare value="GE"/>
+    <Value value="1"/>
+    <ResultFailed value="Error,Error/LUNeedOneWaterGlobe"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="ShrineHas2WaterGlobesLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+    <Compare value="GE"/>
+    <Value value="2"/>
+    <ResultFailed value="Error,Error/LUNeedTwoWaterGlobes"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="ShrineHasFireAndWaterGlobesLU">
+    <Type value="And"/>
+    <CombineArray value="ShrineHas1FireGlobeLU"/>
+    <CombineArray value="ShrineHas1WaterGlobeLU"/>
+    <ResultFailed value="Error,Error/LUNeedFireAndWaterGlobe"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareDamageTakenTime id="TargetInCombatextendedlu">
+    <Compare value="LT"/>
+    <Value value="5"/>
+  </CValidatorUnitCompareDamageTakenTime>
+  <CValidatorUnitType id="TempleProductionTargetIsTempleLU">
+    <Value value="TempleLU"/>
+  </CValidatorUnitType>
+  <CValidatorUnitType id="TempleDeliveryTargetIsTempleLU">
+    <Value value="TempleLU"/>
+  </CValidatorUnitType>
+  <CValidatorPlayerRequirement id="HasImmortalizationRitesLU">
+    <WhichPlayer Value="Caster"/>
+    <Find value="1"/>
+    <Value value="UseImmortalizationRitesLU"/>
+    <ResultFailed value="Error,Error/LUImmortalizationRequired"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorUnitCompareBehaviorCount id="PhoenixCasterHasDawnReadyLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="PhoenixDawnReadyLU"/>
+    <Compare value="GT"/>
+    <ResultFailed value="Error,Error/LUDawnMustBeReady"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="PhoenixCasterHasNoDawnCooldownLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="PhoenixDawnCooldownLU"/>
+    <ResultFailed value="Error,Error/LUDawnRecharging"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="PhoenixCanDuskLU">
+    <CombineArray value="PhoenixCasterHasDawnReadyLU"/>
+    <CombineArray value="PhoenixCasterHasNoDawnCooldownLU"/>
+    <Type value="And"/>
+    <ResultFailed value="Error,Error/LUCannotDusk"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareBehaviorCount id="ChannelAttunementCasterFireModeLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="GlobeFireModeLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="ChannelAttunementCasterWaterModeLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="GlobeWaterModeLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="ChannelAttunementTargetFireModeLU">
+    <Behavior value="KeepFireModeLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="ChannelAttunementTargetWaterModeLU">
+    <Behavior value="KeepWaterModeLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="ChannelAttunementFireMatchLU">
+    <CombineArray value="ChannelAttunementCasterFireModeLU"/>
+    <CombineArray value="ChannelAttunementTargetFireModeLU"/>
+    <Type value="And"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="ChannelAttunementWaterMatchLU">
+    <CombineArray value="ChannelAttunementCasterWaterModeLU"/>
+    <CombineArray value="ChannelAttunementTargetWaterModeLU"/>
+    <Type value="And"/>
+  </CValidatorCombine>
+  <CValidatorPlayerRequirement id="HasOasisConduitlu">
+    <Value value="UseOasisConduitlu"/>
+    <Find value="1"/>
+    <ResultFailed value="Error,Error/LUOasisConduitRequired"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorPlayerRequirement id="HasNumbingWaterslu">
+    <Value value="UseNumbingWaterslu"/>
+    <Find value="1"/>
+    <ResultFailed value="Error,Error/LUNumbingWatersRequired"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorUnitType id="IsWaterElementallu">
+    <Value value="WaterElementalLU"/>
+  </CValidatorUnitType>
+  <CValidatorPlayerRequirement id="UseKindlePowerlu">
+    <Value value="UseKindlePowerlu"/>
+    <ResultFailed value="Error,Error/LUKindlePowerRequired"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorPlayerRequirement id="UsePreservingRiteslu">
+    <Value value="UsePreservedRitelu"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorUnitCompareBehaviorCount id="WaterElementalUseRightArmLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="WaterElementalNextRightArmLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="WaterElementalUseLeftArmLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="WaterElementalNextRightArmLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="IsNotPreservedRitelu">
+    <Behavior value="PreservingRitesLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="IsNotPreservedRiteImmortalLU">
+    <Behavior value="PreservingRitesImmortalLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareVital id="TargetHasEnergylu">
+    <Compare value="GE"/>
+    <Value value="1"/>
+    <Vital value="Energy"/>
+    <ResultFailed value="Error,Error/LUTargetNeedsEnergy"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorUnitCompareVital id="TargetEnergyNotFulllu">
+    <ResultFailed value="Error,Error/LUTargetEnergyNotFull"/>
+    <ResultNoUnit value="Error,Error/EnergyNotFullCaster"/>
+    <Compare value="LT"/>
+    <Type value="Fraction"/>
+    <Value value="1"/>
+    <Vital value="Energy"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorCombine id="RekindlePowerAuto">
+    <CombineArray value="TargetEnergyNotFulllu"/>
+    <CombineArray value="TargetHasEnergylu"/>
+    <CombineArray value="UseKindlePowerlu"/>
+    <Type value="And"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareVital id="TargetLifeLTE20Percent">
+    <Type value="Fraction"/>
+    <Compare value="LE"/>
+    <Value value="0.2"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorUnitCompareVital id="TargetLifeLTE30PercentLU">
+    <Type value="Fraction"/>
+    <Compare value="LE"/>
+    <Value value="0.30"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorUnitCompareBehaviorCount id="TargetDoesNotHavePreservingRitesLU">
+    <Behavior value="PreservingRitesLU"/>
+    <ResultFailed value="Error,Error/LUPreservingRitesAlreadyActive"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="TargetDoesNotHaveImmortalRitesLU">
+    <Behavior value="PreservingRitesImmortalLU"/>
+    <ResultFailed value="Error,Error/LUImmortalRitesAlreadyActive"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitFilters id="LUTargetIsUnderConstruction">
+    <Filters value="UnderConstruction;-"/>
+  </CValidatorUnitFilters>
+  <CValidatorLocationEnumArea id="GuardianJackalRebukeAutoCountLU">
+    <WhichLocation Value="CasterUnit"/>
+    <Compare value="GE"/>
+    <Count value="2"/>
+    <SearchFilters value="Ground,Visible;Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+    <AreaArray Radius="3.25"/>
+    <SearchFlags index="ExtendByUnitRadius" value="1"/>
+  </CValidatorLocationEnumArea>
+  <CValidatorPlayerRequirement id="GuardianJackalHasRelentlessPursuitLU">
+    <WhichPlayer Value="Caster"/>
+    <Find value="1"/>
+    <Value value="UseGuardianJackalRelentlessPursuitLU"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorPlayerRequirement id="GuardianJackalHasUnyieldingJudgmentLU">
+    <WhichPlayer Value="Caster"/>
+    <Find value="1"/>
+    <Value value="UseGuardianJackalUnyieldingJudgmentLU"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorCombine id="LUAdvancedConstructionAutoTarget">
+    <ResultFailed value="BuildingIsUnderConstruction,Error/CannotAdvancedConstruction"/>
+    <Type value="And"/>
+    <CombineArray value="TargetIsPlayer"/>
+    <CombineArray value="LUTargetIsUnderConstruction"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareVital id="CatapultRefuelTargetHasEnergyLU">
+    <Vital value="Energy"/>
+    <Compare value="GE"/>
+    <Value value="10"/>
+    <ResultFailed value="Error,Error/LUTargetNeedsEnergy"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorUnitCompareVital id="CatapultRefuelCasterMissingEnergyLU">
+    <WhichUnit Value="Caster"/>
+    <Vital value="Energy"/>
+    <Compare value="LE"/>
+    <Value value="90"/>
+    <ResultFailed value="Error,Error/LUCasterEnergyNotFull"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorUnitCompareBehaviorCount id="CatapultRefuelCasterFireModeLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="CatapultFireModeLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="CatapultRefuelCasterWaterModeLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="CatapultWaterModeLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="CatapultRefuelTargetFireModeLU">
+    <Behavior value="GlobeFireModeLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="CatapultRefuelTargetWaterModeLU">
+    <Behavior value="GlobeWaterModeLU"/>
+    <Compare value="GT"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="CatapultRefuelFireMatchLU">
+    <CombineArray value="CatapultRefuelCasterFireModeLU"/>
+    <CombineArray value="CatapultRefuelTargetFireModeLU"/>
+    <Type value="And"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="CatapultRefuelWaterMatchLU">
+    <CombineArray value="CatapultRefuelCasterWaterModeLU"/>
+    <CombineArray value="CatapultRefuelTargetWaterModeLU"/>
+    <Type value="And"/>
+  </CValidatorCombine>
+  <CValidatorLocationEnumArea id="ThunderstaffFreshTargetAvailableLU">
+    <WhichLocation Value="TargetUnit"/>
+    <Compare value="GE"/>
+    <Count value="1"/>
+    <SearchFilters value="Visible;Player,Ally,Neutral,Missile,Item,Stasis,Dead,Hidden,Invulnerable"/>
+    <AreaArray Radius="4" Validator="noMarkers"/>
+    <SearchFlags index="ExtendByUnitRadius" value="1"/>
+  </CValidatorLocationEnumArea>
+  <CValidatorPlayerRequirement id="TempleGuardHasClosedCircuitLU">
+    <WhichPlayer Value="Caster"/>
+    <Find value="1"/>
+    <Value value="UseClosedCircuitLU"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorCombine id="CatapultRefuelAttunementMatchLU">
+    <CombineArray value="CatapultRefuelFireMatchLU"/>
+    <CombineArray value="CatapultRefuelWaterMatchLU"/>
+    <ResultFailed value="Error,Error/LUAttunementMustMatch"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="CatapultCanRefuelLU">
+    <CombineArray value="CatapultRefuelAttunementMatchLU"/>
+    <CombineArray value="CatapultRefuelTargetHasEnergyLU"/>
+    <CombineArray value="CatapultRefuelCasterMissingEnergyLU"/>
+    <Type value="And"/>
+    <ResultFailed value="Error,Error/LUCatapultCannotRefuel"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareBehaviorCount id="CatapultNearFireLU">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GT"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+    <ResultFailed value="Error,Error/LUNeedsFireGlobe"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="CatapultNearWater">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GT"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+    <ResultFailed value="Error,Error/LUNeedsWaterGlobe"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorPlayerRequirement id="HasFeralSensesLU">
+    <Value value="HasFeralSensesLU"/>
+    <Find value="1"/>
+    <ResultFailed value="Error,Error/LUFeralSensesRequired"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorUnitType id="IsShieldbearerLU">
+    <Value value="ShieldBearerLU"/>
+  </CValidatorUnitType>
+  <CValidatorUnitCompareBehaviorCount id="GlobeHasNearbyBrazierLU">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GT"/>
+    <Behavior value="GlobeNearBrazierLU"/>
+    <ResultFailed value="Error,Error/LUGlobeNeedsBrazier"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="GlobeHasNearbyMysticWellLU">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GT"/>
+    <Behavior value="GlobeNearMysticWellLU"/>
+    <ResultFailed value="Error,Error/LUGlobeNeedsWell"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="GlobeNotFireModeLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="GlobeFireModeLU"/>
+    <ResultFailed value="Error,Error/LUGlobeNotAlreadyFire"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="GlobeNotWaterModeLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="GlobeWaterModeLU"/>
+    <ResultFailed value="Error,Error/LUGlobeNotAlreadyWater"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="GlobeIsUnattunedLU">
+    <Type value="And"/>
+    <CombineArray value="GlobeNotFireModeLU"/>
+    <CombineArray value="GlobeNotWaterModeLU"/>
+    <ResultFailed value="Error,Error/LUGlobeMustBeUnattuned"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="GlobeCanManualAttuneFireLU">
+    <Type value="And"/>
+    <CombineArray value="GlobeHasNearbyBrazierLU"/>
+    <CombineArray value="GlobeNotFireModeLU"/>
+    <ResultFailed value="Error,Error/LUGlobeCannotAttuneFire"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="GlobeCanManualAttuneWaterLU">
+    <Type value="And"/>
+    <CombineArray value="GlobeHasNearbyMysticWellLU"/>
+    <CombineArray value="GlobeNotWaterModeLU"/>
+    <ResultFailed value="Error,Error/LUGlobeCannotAttuneWater"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="GlobeCanAutoAttuneFireLU">
+    <Type value="And"/>
+    <CombineArray value="GlobeHasNearbyBrazierLU"/>
+    <CombineArray value="GlobeIsUnattunedLU"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="GlobeCanAutoAttuneWaterLU">
+    <Type value="And"/>
+    <CombineArray value="GlobeHasNearbyMysticWellLU"/>
+    <CombineArray value="GlobeIsUnattunedLU"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareBehaviorCount id="GlobeHasFireModeLU">
+    <Behavior value="GlobeFireModeLU"/>
+    <Compare value="GT"/>
+    <WhichUnit Value="Caster"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="GlobeHasWaterModeLU">
+    <Behavior value="GlobeWaterModeLU"/>
+    <Compare value="GT"/>
+    <WhichUnit Value="Caster"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="PreservingRitesAutoCastCombine">
+    <Type value="And"/>
+    <CombineArray value="TargetLifeLTE30PercentLU"/>
+    <CombineArray value="TargetInCombatextendedlu"/>
+    <CombineArray value="TargetDoesNotHavePreservingRitesLU"/>
+    <CombineArray value="TargetDoesNotHaveImmortalRitesLU"/>
+  </CValidatorCombine>
+  <CValidatorUnitFilters id="ChannelAttunementTargetFilter">
+    <Filters value="-;Ally,Neutral,Enemy"/>
+    <ResultFailed value="Error,Error/LUChannelInvalidTarget"/>
+  </CValidatorUnitFilters>
+  <CValidatorUnitCompareBehaviorCount id="KeepNearFireLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+    <Compare value="GT"/>
+    <ResultFailed value="Error,Error/LUNeedsFireGlobe"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="KeepNearWaterLU">
+    <WhichUnit Value="Caster"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+    <Compare value="GT"/>
+    <ResultFailed value="Error,Error/LUNeedsWaterGlobe"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="DuneMawStickySnareTargetNotReservedLU">
+    <Compare value="Eq"/>
+    <Value value="0"/>
+    <Behavior value="DuneMawStickySnareReservedLU"/>
+    <ResultFailed value="Error,Error/LUStickySnareAlreadyTargeted"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="DuneMawStickySnareTargetAvailableLU">
+    <CombineArray value="DuneMawStickySnareTargetAirLU"/>
+    <CombineArray value="DuneMawStickySnareTargetNotAffectedLU"/>
+    <CombineArray value="DuneMawStickySnareTargetNotReservedLU"/>
+    <ResultFailed value="Error,Error/LUStickySnareUnavailableTarget"/>
+    <Type value="And"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareMarkerCount id="DuneMawStickySnareNoMarkersLU">
+    <ResultFailed value="Error,Error/LUStickySnareAlreadyTargeted"/>
+  </CValidatorUnitCompareMarkerCount>
+  <CValidatorPlayerRequirement id="AerialRefractionResearchedLU">
+    <WhichPlayer Value="Caster"/>
+    <Find value="1"/>
+    <Value value="UseAerialRefractionLU"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorUnitType id="LuxoriaTargetIsGlobeLU">
+    <WhichUnit Value="Target"/>
+    <Value value="GlobeLU"/>
+  </CValidatorUnitType>
+  <CValidatorUnitType id="LuxoriaTargetIsTowerLU">
+    <WhichUnit Value="Target"/>
+    <Value value="TowerLU"/>
+  </CValidatorUnitType>
+  <CValidatorPlayerRequirement id="LuxoriaCommanderLevel08ActiveValidator">
+    <Find value="1"/>
+    <Value value="LuxoriaCommanderLevel08ActiveReq"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorPlayerRequirement id="LuxoriaCommanderLevel11ActiveValidator">
+    <Find value="1"/>
+    <Value value="LuxoriaCommanderLevel11ActiveReq"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorPlayerRequirement id="LuxoriaCommanderLevel15ActiveValidator">
+    <Find value="1"/>
+    <Value value="LuxoriaCommanderLevel15ActiveReq"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorPlayerRequirement id="LuxoriaCommanderEconomyMissingValidator">
+    <Find value="0"/>
+    <Value value="LuxoriaCommanderEconomyActiveReq"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterKeepFireMode">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="1"/>
+    <Behavior value="KeepFireModeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterKeepWaterMode">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="1"/>
+    <Behavior value="KeepWaterModeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterFireGlobesGE1">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="1"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterFireGlobesGE2">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="2"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterFireGlobesGE3">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="3"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterFireGlobesGE4">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="4"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterFireGlobesGE5">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="5"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterWaterGlobesGE1">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="1"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterWaterGlobesGE2">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="2"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterWaterGlobesGE3">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="3"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterWaterGlobesGE4">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="4"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterWaterGlobesGE5">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="5"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitType id="LuxoriaTargetIsKeepLU">
+    <Value value="KeepLU"/>
+  </CValidatorUnitType>
+  <CValidatorUnitType id="LuxoriaTargetIsSorcererLU">
+    <Value value="SorcererLU"/>
+  </CValidatorUnitType>
+  <CValidatorUnitType id="LuxoriaTargetIsSorcererMeditatingLU">
+    <Value value="SorcererMeditatingLU"/>
+  </CValidatorUnitType>
+  <CValidatorCombine id="LuxoriaTargetIsAnySorcererLU">
+    <Type value="Or"/>
+    <CombineArray value="LuxoriaTargetIsSorcererLU"/>
+    <CombineArray value="LuxoriaTargetIsSorcererMeditatingLU"/>
+  </CValidatorCombine>
+  <CValidatorUnitType id="LuxoriaTargetIsAcolyteLU">
+    <Value value="AcolyteLU"/>
+  </CValidatorUnitType>
+  <CValidatorPlayerRequirement id="LuxoriaPrestigeSolarActiveValidator">
+    <Find value="1"/>
+    <Value value="LuxoriaPrestigeSolarActiveReq"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorPlayerRequirement id="LuxoriaPrestigeRitualActiveValidator">
+    <Find value="1"/>
+    <Value value="LuxoriaPrestigeRitualActiveReq"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorPlayerRequirement id="LuxoriaPrestigeLivingNetworkActiveValidator">
+    <Find value="1"/>
+    <Value value="LuxoriaPrestigeLivingNetworkActiveReq"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorUnitCompareVital id="LuxoriaTowerEnergyGE140">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="140"/>
+    <Vital value="Energy"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorUnitCompareVital id="LuxoriaKeepEnergyGE280">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="280"/>
+    <Vital value="Energy"/>
+  </CValidatorUnitCompareVital>
+  <CValidatorCombine id="LuxoriaAscendantTowerValidator">
+    <Type value="And"/>
+    <CombineArray value="LuxoriaTowerEnergyGE140"/>
+    <CombineArray value="LuxoriaCommanderLevel03ActiveValidator"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="LuxoriaKeepSaturationValidator">
+    <Type value="And"/>
+    <CombineArray value="LuxoriaKeepEnergyGE280"/>
+    <CombineArray value="LuxoriaCommanderLevel03ActiveValidator"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="LuxoriaLivingNetworkAttuneFireValidator">
+    <Type value="And"/>
+    <CombineArray value="LuxoriaPrestigeLivingNetworkActiveValidator"/>
+    <CombineArray value="GlobeIsUnattunedLU"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="LuxoriaLivingNetworkAttuneWaterValidator">
+    <Type value="And"/>
+    <CombineArray value="LuxoriaPrestigeLivingNetworkActiveValidator"/>
+    <CombineArray value="GlobeIsUnattunedLU"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="LuxoriaLivingNetworkFireAuraValidator">
+    <Type value="And"/>
+    <CombineArray value="LuxoriaPrestigeLivingNetworkActiveValidator"/>
+    <CombineArray value="GlobeHasFireModeLU"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="LuxoriaLivingNetworkWaterAuraValidator">
+    <Type value="And"/>
+    <CombineArray value="LuxoriaPrestigeLivingNetworkActiveValidator"/>
+    <CombineArray value="GlobeHasWaterModeLU"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="LuxoriaGlobeCanManualAttuneFireValidator">
+    <Type value="Or"/>
+    <CombineArray value="GlobeCanManualAttuneFireLU"/>
+    <CombineArray value="LuxoriaLivingNetworkAttuneFireValidator"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="LuxoriaGlobeCanManualAttuneWaterValidator">
+    <Type value="Or"/>
+    <CombineArray value="GlobeCanManualAttuneWaterLU"/>
+    <CombineArray value="LuxoriaLivingNetworkAttuneWaterValidator"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="LuxoriaGlobeFireStayAttunedValidator">
+    <Type value="Or"/>
+    <CombineArray value="GlobeHasNearbyBrazierLU"/>
+    <CombineArray value="LuxoriaPrestigeLivingNetworkActiveValidator"/>
+  </CValidatorCombine>
+  <CValidatorCombine id="LuxoriaGlobeWaterStayAttunedValidator">
+    <Type value="Or"/>
+    <CombineArray value="GlobeHasNearbyMysticWellLU"/>
+    <CombineArray value="LuxoriaPrestigeLivingNetworkActiveValidator"/>
+  </CValidatorCombine>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterFireGlobesGE6">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="6"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterFireGlobesGE7">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="7"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterFireGlobesGE8">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="8"/>
+    <Behavior value="NearFireAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterWaterGlobesGE6">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="6"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterWaterGlobesGE7">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="7"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorUnitCompareBehaviorCount id="LuxoriaCasterWaterGlobesGE8">
+    <WhichUnit Value="Caster"/>
+    <Compare value="GE"/>
+    <Value value="8"/>
+    <Behavior value="NearWaterAttunedGlobeLU"/>
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorPlayerRequirement id="LuxoriaCommanderLevel03ActiveValidator">
+    <Find value="1"/>
+    <Value value="LuxoriaCommanderLevel03ActiveReq"/>
+  </CValidatorPlayerRequirement>
+  <CValidatorPlayerRequirement id="LuxoriaPrestigeOasisActiveValidator">
+    <Find value="1"/>
+    <Value value="LuxoriaPrestigeOasisActiveReq"/>
+  </CValidatorPlayerRequirement>
+</Catalog>

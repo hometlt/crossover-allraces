@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Desc>
+    <Frame type="TechTreePanel" name="GameUI/UIContainer/FullscreenUpperContainer/HelpMenuDialogGame/PanelFrame/TechTreePanel" file="GameUI">
+        <Frame type="Frame" name="CategoryFrame_UED">
+            <Anchor relative="$parent" />
+            <Visible val="false" />
+            <!--Line1-->
+            <Frame type="TechTreeStructureFrame" name="Arsenal" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent" pos="Min" offset="10" />
+                <Height val="130" />
+                <Width val="300" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="OperationHeadquarters" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/Arsenal" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/Arsenal" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="VespenePurificationPlant" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/OperationHeadquarters" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/OperationHeadquarters" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="90" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="EnrichmentTower" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/OperationHeadquarters" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/OperationHeadquarters" pos="Min" offset="0" />
+                <Height val="90" />
+            </Frame>
+            <Frame type="Frame" name="ArrowHQET" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/OperationHeadquarters/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/EnrichmentTower" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/OperationHeadquarters/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/OperationHeadquarters/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <Frame type="Frame" name="Arrow1" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/Arsenal/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/TeleportationNode/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/Arsenal/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/Arsenal/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <!--Line2-->
+            <Frame type="TechTreeStructureFrame" name="TeleportationNode" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/Arsenal" pos="Max" offset="30" />
+                <Anchor side="Left" relative="$parent/Arsenal" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="Frame" name="Arrow2" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/TeleportationNode/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/TacticsAcademy/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/TeleportationNode/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/TeleportationNode/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <!--Line3-->
+            <Frame type="TechTreeStructureFrame" name="TacticsAcademy" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TeleportationNode" pos="Max" offset="0" />
+                <Anchor side="Left" relative="$parent/TeleportationNode" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="Image" name="LineH3">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/FieldBureau" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/FieldBureau/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/StarshipMaintenancePlant/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Height val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV8">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH3" pos="Max" offset="0" />
+                <Anchor side="Bottom" relative="$parent/FieldBureau/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/FieldBureau/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV9">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH3" pos="Min" offset="0" />
+                <Anchor side="Bottom" relative="$parent/FieldBureau/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/MunitionsFactory/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Image" name="LineV10">
+                <LayerColor val="##LineColor_Crimson" />
+                <Anchor side="Top" relative="$parent/LineH3" pos="Min" offset="0" />
+                <Anchor side="Bottom" relative="$parent/MunitionsFactory/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/StarshipMaintenancePlant/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Width val="2" />
+            </Frame>
+            <Frame type="Frame" name="Arrow3" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/TacticsAcademy/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/LineH3" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/TacticsAcademy/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/TacticsAcademy/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <!--Line4-->
+            <Frame type="TechTreeStructureFrame" name="FieldBureau" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TacticsAcademy" pos="Max" offset="0" />
+                <Anchor side="Left" relative="$parent/TacticsAcademy" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="MunitionsFactory" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/FieldBureau" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/FieldBureau" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="StarshipMaintenancePlant" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/MunitionsFactory" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/MunitionsFactory" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+            <Frame type="Frame" name="Arrow5" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/MunitionsFactory/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/MilitaryResearchStation/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/MunitionsFactory/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/MunitionsFactory/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="MilitaryResearchStation" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/MunitionsFactory" pos="Max" offset="0" />
+                <Anchor side="Left" relative="$parent/MunitionsFactory" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="Frame" name="ArrowSMPTR" template="TechTreePanel_ARC/VerticalArrow_Crimson">
+                <Anchor side="Top" relative="$parent/StarshipMaintenancePlant/BuildingIconBackgroundImage" pos="Max" offset="-12" />
+                <Anchor side="Bottom" relative="$parent/TachyonRelay/BuildingIconBackgroundImage" pos="Min" offset="12" />
+                <Anchor side="Left" relative="$parent/StarshipMaintenancePlant/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+                <Anchor side="Right" relative="$parent/StarshipMaintenancePlant/BuildingIconBackgroundImage" pos="Mid" offset="0" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="TachyonRelay" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/StarshipMaintenancePlant" pos="Max" offset="0" />
+                <Anchor side="Left" relative="$parent/StarshipMaintenancePlant" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="SuppressionTower" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/MilitaryResearchStation" pos="Max" offset="0" />
+                <Anchor side="Left" relative="$parent/FieldBureau" pos="Min" offset="0" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="HeavyTower" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/SuppressionTower" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/SuppressionTower" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="MissileTower" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/HeavyTower" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/HeavyTower" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="InfusionTower" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/MissileTower" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/MissileTower" pos="Max" offset="#TechTreeHorizontalGap" />
+            </Frame>
+        </Frame>
+    </Frame>
+</Desc>

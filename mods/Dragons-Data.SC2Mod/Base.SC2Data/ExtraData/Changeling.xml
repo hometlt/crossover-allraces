@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CEffectSwitch id="RTSChangelingCustomDisguise">
+        <CaseArray Validator="DisguiseAsFlamespitter" Effect="DisguiseAsFlamespitterCU"/>
+    </CEffectSwitch>
+    <CValidatorCombine id="RTSChangelingHasCustomDisguise">
+        <CombineArray value="DisguiseAsFlamespitter"/>
+    </CValidatorCombine>
+    <CEffectCreateUnit id="DisguiseAsFlamespitterCU" parent="RTSChangelingCreateDisguise">
+        <SpawnUnit value="ChangelingFlamespitter"/>
+    </CEffectCreateUnit>
+    <CValidatorUnitCompareField id="DisguiseAsFlamespitter">
+        <Field value="Race"/>
+        <Value value="Dragon"/>
+    </CValidatorUnitCompareField>
+    <CActorUnit id="ChangelingFlamespitter" parent="Flamespitter" unitName="ChangelingFlamespitter">
+        <AcceptedHostedPropTransfers index="Scale" value="0"/>
+        <On index="0" Terms="UnitBirth.ChangelingFlamespitter" Send="Create SoundEmitter ChangelingVolt_Ambience"/>
+        <On index="1" Terms="UnitBirth.ChangelingFlamespitter"/>
+        <On index="2" Terms="UnitRevive.ChangelingFlamespitter"/>
+        <On index="3" Terms="UnitRevive.ChangelingFlamespitter"/>
+        <On index="4" Terms="UnitConstruction.ChangelingFlamespitter.Start"/>
+        <On index="5" Terms="UnitConstruction.ChangelingFlamespitter.Finish"/>
+        <On index="64" Terms="AbilMorph.*.Finish; MorphTo ChangelingFlamespitter"/>
+        <On index="65" Terms="AbilMorph.*.Start; MorphFrom ChangelingFlamespitter" Send="Destroy"/>
+        <On index="66" removed="1"/>
+        <On index="67" removed="1"/>
+        <On index="68" removed="1"/>
+        <On index="69" removed="1"/>
+        <On index="70" removed="1"/>
+        <On index="71" removed="1"/>
+        <On index="72" removed="1"/>
+        <On index="73" removed="1"/>
+        <On index="74" removed="1"/>
+        <On index="75" removed="1"/>
+        <On index="76" removed="1"/>
+        <On index="77" removed="1"/>
+        <On index="78" removed="1"/>
+        <On index="79" removed="1"/>
+        <On index="80" removed="1"/>
+        <On index="81" removed="1"/>
+        <On index="82" removed="1"/>
+        <On index="83" removed="1"/>
+        <On index="84" removed="1"/>
+        <SoundArray index="Ready" value="Changeling_Ready"/>
+        <SoundArray index="What" value="Changeling_What"/>
+        <SoundArray index="Yes" value="Changeling_Yes"/>
+        <DeathArray index="Normal" ModelLink="ChangelingDeath" SoundLink="Changeling_Death"/>
+    </CActorUnit>
+    <CUnit id="ChangelingFlamespitter" parent="Flamespitter">
+        <Name value="Unit/Name/Changeling"/>
+        <Description value="Button/Tooltip/ChangelingFlamespitter"/>
+        <Race value="Zerg"/>
+        <FlagArray index="NoScore" value="1"/>
+        <FlagArray index="AILifetime" value="1"/>
+        <FlagArray index="AIChangeling" value="1"/>
+        <FlagArray index="ArmySelect" value="0"/>
+        <Food value="0"/>
+        <CostResource index="Minerals" value="0"/>
+        <BehaviorArray index="0" Link="ChangelingDisable"/>
+        <BehaviorArray index="1" removed="1"/>
+        <ScoreMake value="0"/>
+        <ScoreKill value="0"/>
+        <TacticalAIThink value="AIThinkChangelingMarine"/>
+        <HotkeyAlias value="Changeling"/>
+        <SelectAlias value="Changeling"/>
+        <GlossaryCategory value=""/>
+        <GlossaryPriority value="0"/>
+        <GlossaryWeakArray index="0" removed="1"/>
+        <GlossaryWeakArray index="1" removed="1"/>
+        <GlossaryWeakArray index="2" removed="1"/>
+        <GlossaryStrongArray index="0" removed="1"/>
+        <GlossaryStrongArray index="1" removed="1"/>
+        <GlossaryStrongArray index="2" removed="1"/>
+        <LifeStart value="75"/>
+        <LifeMax value="75"/>
+        <AbilArray index="2" removed="1"/>
+        <AbilArray index="3" removed="1"/>
+        <AbilArray index="4" removed="1"/>
+        <AbilArray index="5" removed="1"/>
+        <AbilArray index="6" removed="1"/>
+        <CardLayouts index="0">
+            <LayoutButtons index="5" Face="AcquireMove" AbilCmd="move,AcquireMove" Row="0"/>
+            <LayoutButtons index="6" removed="1"/>
+            <LayoutButtons index="7" removed="1"/>
+            <LayoutButtons index="8" removed="1"/>
+            <LayoutButtons index="9" removed="1"/>
+            <LayoutButtons index="10" removed="1"/>
+            <LayoutButtons index="11" removed="1"/>
+            <LayoutButtons index="12" removed="1"/>
+        </CardLayouts>
+        <LeaderAlias value="Changeling"/>
+        <SubgroupAlias value="Changeling"/>
+    </CUnit>
+</Catalog>
