@@ -13,7 +13,7 @@ Install Node.js 24 or newer, PowerShell 7 and Git on the build machine. Provide 
 
 Provision any locally maintained assets, prepared SC Evo or AI inputs that are outside Git. Keep the ModKit archive and its `.sha256` file together. The build script verifies the digest and extracts the archive with its symlinks. The archive supplies built ModKit modules, the resolved Node dependencies and Linux x64 esbuild. The runner needs no `pnpm install` or ModKit build.
 
-Download both files from the [PvP 2 ModKit runtime release](https://github.com/hometlt/crossover-allraces/releases/tag/pvp2-modkit-linux-20261214.1).
+Download both files from the [PvP 2 ModKit runtime release](https://github.com/hometlt/modkit-extensions-blizzard/releases/tag/pvp2-modkit-linux-20261214.1). Sign in to GitHub with access to the private ModKit Blizzard repository.
 
 ```bash
 pwsh -File tools/build-pvp2.ps1 -GameRoot /srv/sc2 -ModKitArchive /srv/pvp2/pvp2-modkit-linux-x64.tar.gz -WorkRoot /srv/pvp2/run-1
