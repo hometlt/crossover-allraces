@@ -1,0 +1,18 @@
+<Catalog>
+  <CUser id="UniversalAI">
+    <Instances Id="ViseMelee_Dragon">
+      <GameLink GameLink="Dragon"><Field Id="Race" Index="0" /></GameLink>
+      <Int Int="1"><Field Id="MeleeProfileVersion" Index="0" /></Int>
+      <Unit Unit="RazorbackNoFootprint"><Field Id="Scout" Index="0" /></Unit>
+      <Unit Unit="Plodder"><Field Id="Scout" Index="1" /></Unit>
+      <GameLink GameLink="AugmentationPit"><Field Id="BuffBehavior" Index="0" /></GameLink>
+      <Unit Unit="AugmentationPitLesser"><Field Id="BuffGiver" Index="0" /></Unit>
+      <GameLink GameLink="AugmentationPit"><Field Id="BuffBehavior" Index="1" /></GameLink>
+      <Unit Unit="AugmentationPitGreater"><Field Id="BuffGiver" Index="1" /></Unit>
+      <GameLink GameLink="AugmentationPit"><Field Id="BuffBehavior" Index="2" /></GameLink>
+      <Unit Unit="AugmentationPitTowering"><Field Id="BuffGiver" Index="2" /></Unit>
+      <GameLink GameLink="AugmentationPit"><Field Id="BuffBehavior" Index="3" /></GameLink>
+      <Unit Unit="AugmentationPitFrontier"><Field Id="BuffGiver" Index="3" /></Unit>
+    </Instances>
+  </CUser>
+</Catalog>

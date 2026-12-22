@@ -120,7 +120,7 @@
     </CEffectSwitch>
     <CEffectCreatePersistent id="Synoid@BioBatteryRight">
         <EditorCategories value="Race:Synoid"/>
-        <WhichLocation Effect="TargetUnit" Value="TargetUnit"/>
+        <WhichLocation Value="TargetUnit"/>
         <TimeScaleSource Value="Caster"/>
         <InitialEffect value="SynoidBioBatteryDamage"/>
         <PeriodCount value="1"/>
