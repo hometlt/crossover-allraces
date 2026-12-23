@@ -8,7 +8,6 @@ Install Node.js 24 or newer, PowerShell 7 and Git on the build machine. Provide 
 | --- | --- |
 | crossover-allraces | Faction data, author assets, `tools/build-pvp2.ps1` |
 | crossover-library | Shared data, assets, the extension generator and the ViseAI sources |
-| all-races-pvp-2 | Git checkout; its revision is recorded in the manifest |
 | crossover-broodwar | SC Evo data, assets and its preparation script |
 
 Every build generates `ViseAI.SC2Mod` and `ViseAIData.SC2Mod` from `crossover-library/tools/ai` inside its work folder. Computers of the custom races play ViseAI. Terran, Zerg and Protoss computers keep the game's own AI. The extension depends on Void (Multi), and every race starts with 12 workers.
@@ -23,7 +22,7 @@ pwsh -File tools/build-pvp2.ps1 -GameRoot /srv/sc2 -ModKitArchive /srv/pvp2/pvp2
 
 For a previously extracted Linux runtime, pass `-ModKitRoot` in place of `-ModKitArchive`. On Windows, pass a built ModKit workspace that includes `references/VovanSC2GameToolkit/tools/mpqcli/mpqcli.exe`. Linux uses the compressed MPQ writer shipped in ModKit. Pass `-PreparedScevo` to reuse a prepared SC Evo input under the game installation. Use a fresh work folder on the same filesystem as the game installation and run one build at a time against each installation.
 
-The `release` folder contains the extension and its asset packages at their `Mods` paths. The build checks package contents and a 300 MB limit per archive. `pvp2-release.json` records hashes, sizes, dependencies and the four mod repository revisions. The build stages shared packages in `Mods/crossover-library/dist`, where the source asset dependencies resolve. Intermediate shared and Data archives stay outside the release.
+The `release` folder contains the extension and its asset packages at their `Mods` paths. The build checks package contents and a 300 MB limit per archive. `pvp2-release.json` records hashes, sizes, dependencies and the three mod repository revisions. The build stages shared packages in `Mods/crossover-library/dist`, where the source asset dependencies resolve. Intermediate shared and Data archives stay outside the release.
 
 ## Recreate the Linux runtime archive
 
