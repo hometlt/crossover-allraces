@@ -122,6 +122,8 @@
     <CUnit default="1" id="DragonArmyAirArmored" parent="DragonArmyAir">
         <Attributes index="Armored" value="1"/>
         <LifeArmorName value="Unit/LifeArmorName/DragonArmoredArmor"/>
+        <KillXP value="15"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
     </CUnit>
     <CUnit default="1" id="DragonArmyAirLight" parent="DragonArmyAir">
         <Attributes index="Light" value="1"/>
@@ -129,9 +131,14 @@
     <CUnit default="1" id="DragonArmyGroundArmored" parent="DragonArmyGround">
         <Attributes index="Armored" value="1"/>
         <LifeArmorName value="Unit/LifeArmorName/DragonArmoredArmor"/>
+        <Sight value="11"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
     </CUnit>
     <CUnit default="1" id="DragonArmyGroundLight" parent="DragonArmyGround">
         <Attributes index="Light" value="1"/>
+        <ScoreMake value="100"/>
+        <ScoreKill value="100"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
     </CUnit>
     <CUnit default="1" id="GenesisPit" parent="DragonStructure">
         <Name value="Unit/Name/GenesisPit"/>
@@ -181,7 +188,6 @@
         <LifeArmor value="1"/>
         <Mover value="CliffJumper"/>
         <Speed value="3.5"/>
-        <Sight value="11"/>
         <Food value="-2"/>
         <CostResource index="Minerals" value="100"/>
         <CostResource index="Vespene" value="50"/>
@@ -210,7 +216,6 @@
         <ScoreMake value="100"/>
         <ScoreKill value="100"/>
         <SubgroupPriority value="53"/>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
         <GlossaryPriority value="22"/>
         <GlossaryStrongArray value="SCV"/>
         <GlossaryStrongArray value="Drone"/>
@@ -384,8 +389,6 @@
             <LayoutButtons Face="UnseenBeastDeactivateExploration" Type="AbilCmd" AbilCmd="UnseenBeastExploration,Off" Row="2" Column="3"/>
         </CardLayouts>
         <CargoSize value="2"/>
-        <ScoreMake value="100"/>
-        <ScoreKill value="100"/>
         <SubgroupPriority value="54"/>
         <GlossaryPriority value="24"/>
         <GlossaryStrongArray value="SCV"/>
@@ -404,7 +407,6 @@
         <AbilArray Link="UnseenBeastTeleportAssaultTrigger"/>
         <AbilArray Link="UnseenBeastProwl"/>
         <AbilArray Link="UnseenBeastExploration"/>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
     </CUnit>
     <CUnit id="AscendedUnseenBeast" parent="UnseenBeast">
         <Name value="Unit/Name/AscendedUnseenBeast"/>
@@ -490,7 +492,6 @@
         <Food value="-3"/>
         <CostResource index="Minerals" value="150"/>
         <CostResource index="Vespene" value="150"/>
-        <KillXP value="15"/>
         <WeaponArray Link="AuroraConduitNetherShockAir"/>
         <WeaponArray Link="AuroraConduitNetherShockGround"/>
         <SeparationRadius value="0.625"/>
@@ -514,7 +515,6 @@
         <GlossaryWeakArray value="VikingFighter"/>
         <GlossaryWeakArray value="Hydralisk"/>
         <GlossaryWeakArray value="Stalker"/>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
         <StationaryTurningRate value="450"/>
         <TurningRate value="450"/>
     </CUnit>
@@ -542,7 +542,6 @@
         <LifeArmor value="2"/>
         <Speed value="2.5"/>
         <TurningRate value="450"/>
-        <Sight value="11"/>
         <Food value="-6"/>
         <CostResource index="Minerals" value="400"/>
         <CostResource index="Vespene" value="300"/>
@@ -585,7 +584,6 @@
         <BehaviorArray Link="Frenzy"/>
         <BehaviorArray Link="BrimstoneDemolisherInfernalBreath1"/>
         <SeparationRadius value="1"/>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
         <PushPriority value="11"/>
         <StationaryTurningRate value="450"/>
     </CUnit>
@@ -647,7 +645,6 @@
         <LifeStart value="150"/>
         <LifeMax value="150"/>
         <Speed value="2.5"/>
-        <Sight value="11"/>
         <Food value="-3"/>
         <CostResource index="Minerals" value="150"/>
         <CostResource index="Vespene" value="100"/>
@@ -684,7 +681,6 @@
         <GlossaryWeakArray value="Immortal"/>
         <SeparationRadius value="0.625"/>
         <LifeArmor value="1"/>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
         <StationaryTurningRate value="450"/>
         <TurningRate value="450"/>
         <InnerRadius value="0.5"/>
@@ -949,7 +945,6 @@
         <EnergyMax value="200"/>
         <EnergyRegenRate value="0.5625"/>
         <Speed value="2.5"/>
-        <Sight value="11"/>
         <Food value="-4"/>
         <CostResource index="Minerals" value="125"/>
         <CostResource index="Vespene" value="250"/>
@@ -984,7 +979,6 @@
         <GlossaryWeakArray value="Ghost"/>
         <Attributes index="Psionic" value="1"/>
         <SeparationRadius value="0.875"/>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
         <LifeArmor value="1"/>
         <StationaryTurningRate value="450"/>
         <TurningRate value="450"/>
@@ -1215,7 +1209,6 @@
         <Height value="3"/>
         <Food value="-2"/>
         <CostResource index="Minerals" value="150"/>
-        <KillXP value="15"/>
         <AbilArray index="2" Link="ArkwyrmTransport"/>
         <AbilArray Link="DragonTrain"/>
         <AbilArray Link="ArkwyrmUnload"/>
@@ -1243,7 +1236,6 @@
             <ChanceArray index="Idle" value="33"/>
             <ChanceArray index="Turn" value="33"/>
         </Fidget>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
         <StationaryTurningRate value="450"/>
         <TurningRate value="450"/>
     </CUnit>
@@ -1512,8 +1504,6 @@
         <WeaponArray Link="FlamespitterClaws"/>
         <WeaponArray Link="FlamespitterSeekerFlame"/>
         <CargoSize value="2"/>
-        <ScoreMake value="100"/>
-        <ScoreKill value="100"/>
         <SubgroupPriority value="52"/>
         <GlossaryPriority value="21"/>
         <Fidget>
@@ -1536,7 +1526,6 @@
             <LayoutButtons Face="FlamespitterOverheat" Type="Passive" Requirements="FlamespitterFervidReconstitutionNegate" Row="1" Column="1"/>
             <LayoutButtons Face="FlamespitterFervor" Type="Passive" Requirements="FlamespitterFervidReconstitution" Row="1" Column="1"/>
         </CardLayouts>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
         <StationaryTurningRate value="540"/>
         <TurningRate value="540"/>
     </CUnit>
@@ -1584,8 +1573,6 @@
             <LayoutButtons Face="DragonRetarget" Type="Passive" Row="1" Column="0"/>
         </CardLayouts>
         <CargoSize value="2"/>
-        <ScoreMake value="100"/>
-        <ScoreKill value="100"/>
         <SubgroupPriority value="91"/>
         <GlossaryPriority value="23"/>
         <GlossaryStrongArray value="Marine"/>
@@ -1597,7 +1584,6 @@
         <BehaviorArray Link="Negative1Armor"/>
         <AIEvaluateAlias value="Sentry"/>
         <Attributes index="Psionic" value="1"/>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
         <StationaryTurningRate value="495"/>
         <TurningRate value="495"/>
     </CUnit>
@@ -1641,8 +1627,6 @@
         <Radius value="0.875"/>
         <SeparationRadius value="0.875"/>
         <CargoSize value="4"/>
-        <ScoreMake value="100"/>
-        <ScoreKill value="100"/>
         <SubgroupPriority value="61"/>
         <MinimapRadius value="0.875"/>
         <GlossaryPriority value="31"/>
@@ -1658,7 +1642,6 @@
             <ChanceArray index="Idle" value="33"/>
             <ChanceArray index="Turn" value="33"/>
         </Fidget>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
         <StationaryTurningRate value="495"/>
         <TurningRate value="495"/>
         <InnerRadius value="0.5"/>
@@ -1697,7 +1680,6 @@
         <Food value="-4"/>
         <CostResource index="Minerals" value="300"/>
         <CostResource index="Vespene" value="200"/>
-        <KillXP value="15"/>
         <AbilArray Link="VolcanicHarbingerOverload"/>
         <AbilArray Link="VolcanicHarbingerQueue"/>
         <WeaponArray Link="VolcanicHarbingerPlasmaFlare"/>
@@ -1713,7 +1695,6 @@
         <ScoreKill value="250"/>
         <SubgroupPriority value="83"/>
         <MinimapRadius value="0.75"/>
-        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
         <GlossaryPriority value="44"/>
         <GlossaryStrongArray value="Marine"/>
         <GlossaryStrongArray value="Hydralisk"/>
