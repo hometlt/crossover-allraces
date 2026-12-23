@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Catalog>
-    <CUnit id="Atrocity">
+    <CUnit default="1" id="ARSynoidDataSyndUnit">
+        <Race value="Synd"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+    </CUnit>
+    <CUnit id="Atrocity" parent="ARSynoidDataSyndUnit">
         <Subtitle value="UnitSubtitle/SynoidSynth"/>
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Campaign"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Ground" value="1"/>
@@ -95,12 +97,10 @@
         <Speed value="0.5"/>
         <Acceleration value="0.5"/>
     </CUnit>
-    <CUnit id="SynoidChargedIronFletcher">
+    <CUnit id="SynoidChargedIronFletcher" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AISplash" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
@@ -169,13 +169,11 @@
         <Mover value="WarHoundWeapon"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="SynoidChargingIronFletcher">
+    <CUnit id="SynoidChargingIronFletcher" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AISplash" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
@@ -241,12 +239,10 @@
         <Mover value="SynoidCenserBrainwashLink2ndStageMover"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="SynoidBuoyCharging">
+    <CUnit id="SynoidBuoyCharging" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="7"/>
         <DeathRevealDuration value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AlwaysThreatens" value="1"/>
         <FlagArray index="AIThreatGround" value="1"/>
         <FlagArray index="AIThreatAir" value="1"/>
@@ -306,13 +302,11 @@
         <GlossaryAlias value="Buoy"/>
         <HotkeyAlias value="Buoy"/>
     </CUnit>
-    <CUnit id="Chopper">
+    <CUnit id="Chopper" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <ReviveType value="Banshee"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Air" value="1"/>
         <Collide index="Flying" value="1"/>
@@ -381,12 +375,10 @@
             <Cooldown Link="Banshee/Revive"/>
         </ReviveInfoBase>
     </CUnit>
-    <CUnit id="SynoidBuoyCharged">
+    <CUnit id="SynoidBuoyCharged" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="7"/>
         <DeathRevealDuration value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AlwaysThreatens" value="1"/>
         <FlagArray index="AIThreatGround" value="1"/>
         <FlagArray index="AIThreatAir" value="1"/>
@@ -455,15 +447,13 @@
         <Mover value="Frenzy"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="SynoidMindControlTower">
+    <CUnit id="SynoidMindControlTower" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="AIDefense" value="1"/>
@@ -534,13 +524,11 @@
         <Mover value="HellchoirWeaponMover"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="MediTruck">
+    <CUnit id="MediTruck" parent="ARSynoidDataSyndUnit">
         <Description value="Button/Tooltip/BuildMediTruck"/>
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AIPressForwardDisabled" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
@@ -627,11 +615,9 @@
             <ChanceArray index="Idle" value="33"/>
         </Fidget>
     </CUnit>
-    <CUnit id="MagMineSynoid">
+    <CUnit id="MagMineSynoid" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TurnBeforeMove" value="1"/>
         <FlagArray index="AIThreatGround" value="1"/>
         <FlagArray index="AIThreatAir" value="1"/>
@@ -687,13 +673,11 @@
     
     
     
-    <CUnit id="RailCannonWalker">
+    <CUnit id="RailCannonWalker" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="135"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TurnBeforeMove" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
@@ -764,12 +748,10 @@
         <TauntDuration index="Cheer" value="5"/>
         <TauntDuration index="Dance" value="5"/>
     </CUnit>
-    <CUnit id="Cremator">
+    <CUnit id="Cremator" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Ground" value="1"/>
@@ -853,11 +835,9 @@
         <Mover value="SynoidWarbotBMissile"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="SynoidWarDrone2">
+    <CUnit id="SynoidWarDrone2" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Campaign"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Air" value="1"/>
         <Collide index="Flying0" value="1"/>
@@ -923,18 +903,16 @@
         <Mover value="MissileDefault"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="SuperHangar">
+    <CUnit id="SuperHangar" parent="ARSynoidDataSyndUnit">
         <TechAliasArray value="Hangar"/>
         <TechAliasArray value="Alias_SyndHangar"/>
         <DeathRevealRadius value="3"/>
         <Facing value="45"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -1003,18 +981,16 @@
         <SubgroupAlias value="Hangar"/>
         <LifeRegenRate value="2.8007"/>
     </CUnit>
-    <CUnit id="SuperAssembly">
+    <CUnit id="SuperAssembly" parent="ARSynoidDataSyndUnit">
         <TechAliasArray value="Assembly"/>
         <TechAliasArray value="Alias_SyndAssembly"/>
         <DeathRevealRadius value="3"/>
         <Facing value="45"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -1085,18 +1061,16 @@
         <TechTreeProducedUnitArray value="EnthralledSynoid"/>
         <TechTreeProducedUnitArray value="RailCannonWalker"/>
     </CUnit>
-    <CUnit id="SuperGarrison">
+    <CUnit id="SuperGarrison" parent="ARSynoidDataSyndUnit">
         <TechAliasArray value="Garrison"/>
         <TechAliasArray value="Alias_SyndGarrison"/>
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -1174,12 +1148,10 @@
         <Mover value="AutoTurretReleaseWeapon"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="BlimpSynoid">
+    <CUnit id="BlimpSynoid" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AlwaysThreatens" value="1"/>
         <FlagArray index="AIThreatGround" value="1"/>
         <FlagArray index="AIThreatAir" value="1"/>
@@ -1254,13 +1226,11 @@
         <BehaviorArray Link="RegenBioSteel"/>
         <GlossaryPriority value="13"/>
     </CUnit>
-    <CUnit id="BomberBot">
+    <CUnit id="BomberBot" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="45"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AISplash" value="1"/>
         <FlagArray index="AIHighPrioTarget" value="1"/>
         <FlagArray index="AIFleeDamageDisabled" value="1"/>
@@ -1336,10 +1306,8 @@
         <Mover value="D8Charge"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="HealEmitter">
-        <Race value="Synd"/>
+    <CUnit id="HealEmitter" parent="ARSynoidDataSyndUnit">
         <Mob value="Multiplayer"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="Buried" value="1"/>
         <FlagArray index="NoScore" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
@@ -1378,18 +1346,16 @@
         <RankDisplay value="Never"/>
         <GlossaryCategory value="Unit/Category/SynoidUnits"/>
     </CUnit>
-    <CUnit id="GreaterProcessor">
+    <CUnit id="GreaterProcessor" parent="ARSynoidDataSyndUnit">
         <TechAliasArray value="MycoProcessor"/>
         <TechAliasArray value="Alias_SynProcessor"/>
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -1443,10 +1409,8 @@
         <HotkeyCategory value="Unit/Category/SynoidUnits"/>
         <LifeRegenRate value="2.8007"/>
     </CUnit>
-    <CUnit id="InterceptorDrone">
-        <Race value="Synd"/>
+    <CUnit id="InterceptorDrone" parent="ARSynoidDataSyndUnit">
         <Mob value="Multiplayer"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="NoScore" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="AILifetime" value="1"/>
@@ -1488,15 +1452,13 @@
         <RankDisplay value="Never"/>
         <GlossaryCategory value="Unit/Category/SynoidUnits"/>
     </CUnit>
-    <CUnit id="PowerMatrixAmplifier">
+    <CUnit id="PowerMatrixAmplifier" parent="ARSynoidDataSyndUnit">
         <Facing value="45"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -1545,13 +1507,11 @@
         <GlossaryPriority value="333"/>
         <TechTreeUnlockedUnitArray value="Battlecruiser"/>
     </CUnit>
-    <CUnit id="MidasIgniter">
+    <CUnit id="MidasIgniter" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="45"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AISplash" value="1"/>
         <FlagArray index="AIHighPrioTarget" value="1"/>
         <FlagArray index="AIFleeDamageDisabled" value="1"/>
@@ -1636,16 +1596,14 @@
         <Speed value="0.5"/>
         <Acceleration value="0.5"/>
     </CUnit>
-    <CUnit id="Assembly">
+    <CUnit id="Assembly" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="45"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -1734,12 +1692,10 @@
         <Acceleration value="0.5"/>
         <Height value="15"/>
     </CUnit>
-    <CUnit id="IronFletcher">
+    <CUnit id="IronFletcher" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AISplash" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
@@ -1807,15 +1763,13 @@
         <Mover value="AcidSporesWeapon"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="HailfireMortar">
+    <CUnit id="HailfireMortar" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="AIDefense" value="1"/>
@@ -1870,15 +1824,13 @@
         <Mover value="WarHoundWeapon"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="MunitionsDepot">
+    <CUnit id="MunitionsDepot" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -1932,10 +1884,8 @@
         <HotkeyCategory value="Unit/Category/SynoidUnits"/>
         <GlossaryPriority value="21"/>
     </CUnit>
-    <CUnit id="EMPEmitter">
-        <Race value="Synd"/>
+    <CUnit id="EMPEmitter" parent="ARSynoidDataSyndUnit">
         <Mob value="Multiplayer"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="Buried" value="1"/>
         <FlagArray index="NoScore" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
@@ -1974,16 +1924,14 @@
         <RankDisplay value="Never"/>
         <GlossaryCategory value="Unit/Category/SynoidUnits"/>
     </CUnit>
-    <CUnit id="MycoProcessor">
+    <CUnit id="MycoProcessor" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -2045,11 +1993,9 @@
         <Mover value="MissileDefault"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="WarDrone">
+    <CUnit id="WarDrone" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Campaign"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Air" value="1"/>
         <Collide index="Flying0" value="1"/>
@@ -2098,13 +2044,11 @@
         <EnergyMax value="175"/>
         <GlossaryCategory value="Unit/Category/SynoidUnits"/>
     </CUnit>
-    <CUnit id="EnthralledSynoid">
+    <CUnit id="EnthralledSynoid" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <ReviveType value=""/>
-        <Race value="Synd"/>
         <Mob value="Campaign"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Ground" value="1"/>
@@ -2166,16 +2110,14 @@
         <HotkeyCategory value="Unit/Category/SynoidUnits"/>
         <Subtitle value="UnitSubtitle/SynoidSynth"/>
     </CUnit>
-    <CUnit id="PsiIndoctrinatorSynoid">
+    <CUnit id="PsiIndoctrinatorSynoid" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <DeathRevealDuration value="0"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -2229,11 +2171,9 @@
         <Fidget DelayMax="0" DelayMin="0"/>
         <GlossaryPriority value="25"/>
     </CUnit>
-    <CUnit id="Bloodletter">
+    <CUnit id="Bloodletter" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Campaign"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Ground" value="1"/>
@@ -2308,16 +2248,14 @@
         </Fidget>
         <GlossaryCategory value="Unit/Category/SynoidUnits"/>
     </CUnit>
-    <CUnit id="Hangar">
+    <CUnit id="Hangar" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -2386,12 +2324,10 @@
         <TechTreeProducedUnitArray value="SynoidGriffon"/>
         <TechTreeProducedUnitArray value="Chopper"/>
     </CUnit>
-    <CUnit id="SynoidGriffon">
+    <CUnit id="SynoidGriffon" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Air" value="1"/>
         <Collide index="Flying" value="1"/>
@@ -2453,12 +2389,10 @@
         <BehaviorArray Link="AR2SynoidVerifiyAttackPosition"/>
         <GlossaryPriority value="8"/>
     </CUnit>
-    <CUnit id="NOMAD">
+    <CUnit id="NOMAD" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AlwaysThreatens" value="1"/>
         <FlagArray index="AIThreatGround" value="1"/>
         <FlagArray index="AIThreatAir" value="1"/>
@@ -2526,12 +2460,10 @@
         <KillDisplay value="Always"/>
         <RankDisplay value="Always"/>
     </CUnit>
-    <CUnit id="Buoy">
+    <CUnit id="Buoy" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="7"/>
         <DeathRevealDuration value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AlwaysThreatens" value="1"/>
         <FlagArray index="AIThreatGround" value="1"/>
         <FlagArray index="AIThreatAir" value="1"/>
@@ -2704,10 +2636,8 @@
             <Cooldown Link="TeastCapitalShip/Revive"/>
         </ReviveInfoBase>
     </CUnit>
-    <CUnit id="SynoidNukePack">
-        <Race value="Synd"/>
+    <CUnit id="SynoidNukePack" parent="ARSynoidDataSyndUnit">
         <FlagArray index="Turnable" value="0"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
         <FogVisibility value="Dimmed"/>
@@ -2745,16 +2675,14 @@
         <MinimapRadius value="0.75"/>
         <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="SatComTower">
+    <CUnit id="SatComTower" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="AIDefense" value="1"/>
@@ -2826,16 +2754,14 @@
         <EnergyMax value="200"/>
         <EnergyRegenRate value="0.6992"/>
     </CUnit>
-    <CUnit id="SateliteUplink">
+    <CUnit id="SateliteUplink" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -2898,16 +2824,14 @@
         <GlossaryPriority value="15"/>
         <HotkeyCategory value="Unit/Category/SynoidUnits"/>
     </CUnit>
-    <CUnit id="Garrison">
+    <CUnit id="Garrison" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -2975,16 +2899,14 @@
         <TechTreeProducedUnitArray value="Bloodletter"/>
         <TechTreeProducedUnitArray value="Servitor"/>
     </CUnit>
-    <CUnit id="MycoChoir">
+    <CUnit id="MycoChoir" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventReveal" value="1"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="TownCamera" value="1"/>
@@ -3072,15 +2994,13 @@
         <Mover value="HailfireArtilleryWeaponMover"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="HellstormTurret">
+    <CUnit id="HellstormTurret" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="AIDefense" value="1"/>
@@ -3150,13 +3070,11 @@
         <Mover value="InfestedTerransLayEggWeapon"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="Prospector">
+    <CUnit id="Prospector" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Worker" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Ground" value="1"/>
         <Collide index="ForceField" value="1"/>
@@ -3236,12 +3154,10 @@
         <HotkeyCategory value="Unit/Category/SynoidUnits"/>
     </CUnit>
     
-    <CUnit id="Servitor">
+    <CUnit id="Servitor" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Ground" value="1"/>
@@ -3308,15 +3224,13 @@
         <TauntDuration index="Cheer" value="5"/>
         <TauntDuration index="Dance" value="5"/>
     </CUnit>
-    <CUnit id="BioSynthFacility">
+    <CUnit id="BioSynthFacility" parent="ARSynoidDataSyndUnit">
         <DeathTime value="-1"/>
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Campaign"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
@@ -3366,12 +3280,10 @@
         <HotkeyCategory value="Unit/Category/SynoidUnits"/>
         <GlossaryPriority value="17"/>
     </CUnit>
-    <CUnit id="UmpireCraft">
+    <CUnit id="UmpireCraft" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AlwaysThreatens" value="1"/>
         <FlagArray index="AIThreatGround" value="1"/>
         <FlagArray index="AIThreatAir" value="1"/>
@@ -3502,12 +3414,10 @@
         <Mover value="MissileDefault"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="RancorSynoid">
+    <CUnit id="RancorSynoid" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="TurnBeforeMove" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
@@ -3567,10 +3477,8 @@
         <HotkeyCategory value="Unit/Category/SynoidUnits"/>
         <TauntDuration index="Dance" value="5"/>
     </CUnit>
-    <CUnit id="ARESSynoid">
+    <CUnit id="ARESSynoid" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Ground" value="1"/>
@@ -3629,12 +3537,10 @@
             <ChanceArray index="Turn" value="33"/>
         </Fidget>
     </CUnit>
-    <CUnit id="WalkerBeacon">
+    <CUnit id="WalkerBeacon" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="7"/>
         <DeathRevealDuration value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="AlwaysThreatens" value="1"/>
         <FlagArray index="AIThreatGround" value="1"/>
         <FlagArray index="AIThreatAir" value="1"/>
@@ -3689,14 +3595,12 @@
         <KillDisplay value="Always"/>
         <RankDisplay value="Always"/>
     </CUnit>
-    <CUnit id="WalkerBeaconBurrowed">
+    <CUnit id="WalkerBeaconBurrowed" parent="ARSynoidDataSyndUnit">
         <Description value="Button/Tooltip/WalkerBeacon"/>
         <DeathRevealRadius value="7"/>
         <DeathRevealDuration value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="Cloaked" value="1"/>
         <FlagArray index="Buried" value="1"/>
         <FlagArray index="AlwaysThreatens" value="1"/>
@@ -3750,12 +3654,10 @@
         <Mover value="MissileDefault"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="ZerglingHolo">
+    <CUnit id="ZerglingHolo" parent="ARSynoidDataSyndUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="Synd"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
-        <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Ground" value="1"/>
