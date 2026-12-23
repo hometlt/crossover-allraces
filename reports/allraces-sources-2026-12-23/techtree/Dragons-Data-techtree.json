@@ -1,0 +1,3491 @@
+{
+ "mod": "mods/Dragons-Data.SC2Mod",
+ "races": {
+  "Dragon": {
+   "units": {
+    "Arkwyrm": {
+     "name": "Unit/Name/Arkwyrm",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedArkwyrm": {
+     "name": "Unit/Name/AscendedArkwyrm",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Custom": "30"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedAuroraConduit": {
+     "name": "Unit/Name/AscendedAuroraConduit",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150",
+      "Custom": "60"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedBerserker": {
+     "name": "Unit/Name/AscendedBerserker",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "100",
+      "Custom": "70"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedBrimstoneDemolisher": {
+     "name": "Unit/Name/AscendedBrimstoneDemolisher",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "400",
+      "Vespene": "300",
+      "Custom": "140"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedDragonHunter": {
+     "name": "Unit/Name/AscendedDragonHunter",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "50",
+      "Custom": "30"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedFlamespitter": {
+     "name": "Unit/Name/AscendedFlamespitter",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Custom": "20"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedFleshrender": {
+     "name": "Unit/Name/AscendedFleshrender",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "25",
+      "Custom": "15"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedGrimGlider": {
+     "name": "Unit/Name/AscendedGrimGlider",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "400",
+      "Custom": "140"
+     },
+     "food": "-8",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedHandofPower": {
+     "name": "Unit/Name/AscendedHandofPower",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "250",
+      "Custom": "75"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedHornedMagus": {
+     "name": "Unit/Name/AscendedHornedMagus",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "125",
+      "Custom": "35"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedPlodder": {
+     "name": "Unit/Name/AscendedPlodder",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Custom": "20"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedRazorback": {
+     "name": "Unit/Name/AscendedRazorback",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Custom": "40"
+     },
+     "food": "16",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedSkyrazer": {
+     "name": "Unit/Name/AscendedSkyrazer",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100",
+      "Custom": "50"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedUnseenBeast": {
+     "name": "Unit/Name/AscendedUnseenBeast",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "150",
+      "Custom": "50"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AscendedVolcanicHarbinger": {
+     "name": "Unit/Name/AscendedVolcanicHarbinger",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200",
+      "Custom": "100"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AugmentationPitFrontier": {
+     "name": "Unit/Name/AugmentationPit",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "0"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AugmentationPitGreater": {
+     "name": "Unit/Name/AugmentationPit",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "25",
+      "Vespene": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AugmentationPitLesser": {
+     "name": "Unit/Name/AugmentationPit",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "25",
+      "Vespene": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AugmentationPitTowering": {
+     "name": "Unit/Name/AugmentationPit",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "25",
+      "Vespene": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AuroraConduit": {
+     "name": "Unit/Name/AuroraConduit",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AuroraConduitAttackMissile": {
+     "name": "Unit/Name/AuroraConduitAttackMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Berserker": {
+     "name": "Unit/Name/Berserker",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "100"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "BrimstoneDemolisher": {
+     "name": "Unit/Name/BrimstoneDemolisher",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "400",
+      "Vespene": "300"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Coagulator": {
+     "name": "Unit/Name/Coagulator",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "CoagulatorRich": {
+     "name": "Unit/Name/CoagulatorRich",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DeepOne3x3": {
+     "name": "Unit/Name/DeepOne3x3",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Other,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DeepOne4x4": {
+     "name": "Unit/Name/DeepOne4x4",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Other,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DeepOne5x5": {
+     "name": "Unit/Name/DeepOne5x5",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Other,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DenizenoftheDeep": {
+     "name": "Unit/Name/DenizenoftheDeep",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "400"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Plodder",
+      "Razorback"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DragonBuildMissile": {
+     "name": "Unit/Name/DragonBuildMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DragonBuildUnit": {
+     "name": "Unit/Name/DragonBuildUnit",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DragonHunter": {
+     "name": "Unit/Name/DragonHunter",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "50"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DragonHunterAttackMissile": {
+     "name": "Unit/Name/DragonHunterAttackMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DragonTrainMissile": {
+     "name": "Unit/Name/DragonTrainMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Flamespitter": {
+     "name": "Unit/Name/Flamespitter",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "FlamespitterAttackMissile": {
+     "name": "Unit/Name/FlamespitterAttackMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Fleshrender": {
+     "name": "Unit/Name/Fleshrender",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "25"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "FleshrenderAttackMissile": {
+     "name": "Unit/Name/FleshrenderAttackMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "FleshrenderInfernalAscendMissile": {
+     "name": "Unit/Name/FleshrenderInfernalAscendMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "FleshrenderInfernalEffigyMissile": {
+     "name": "Unit/Name/FleshrenderInfernalEffigyMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "FrontierDeepOne": {
+     "name": "Unit/Name/FrontierDeepOne",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "GenesisPitGreater": {
+     "name": "Unit/Name/GenesisPit",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "25"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "GenesisPitLesser": {
+     "name": "Unit/Name/GenesisPit",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "25"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "GenesisPitTowering": {
+     "name": "Unit/Name/GenesisPit",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "25"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "GreaterDeepOne": {
+     "name": "Unit/Name/GreaterDeepOne",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Plodder",
+      "Razorback"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "GreaterDeepOneNoFootprint": {
+     "name": "Unit/Name/GreaterDeepOneNoFootprint",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Plodder",
+      "Razorback"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "GrimGlider": {
+     "name": "Unit/Name/GrimGlider",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "400"
+     },
+     "food": "-8",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HandofPower": {
+     "name": "Unit/Name/HandofPower",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "250"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HandofPowerPortalEntranceUnit": {
+     "name": "Unit/Name/HandofPowerPortalEntranceUnit",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Other,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HandofPowerPortalExitUnit": {
+     "name": "Unit/Name/HandofPowerPortalExitUnit",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Other,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HornedMagus": {
+     "name": "Unit/Name/HornedMagus",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HornedMagusAttackMissile": {
+     "name": "Unit/Name/HornedMagusAttackMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "LesserDeepOne": {
+     "name": "Unit/Name/LesserDeepOne",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Plodder",
+      "Razorback"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "LesserDeepOneNoFootprint": {
+     "name": "Unit/Name/LesserDeepOneNoFootprint",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Plodder",
+      "Razorback"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PhlogistonGuardian": {
+     "name": "Unit/Name/PhlogistonGuardian",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PhlogistonGuardianAttackMissile": {
+     "name": "Unit/Name/PhlogistonGuardianAttackMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Plodder": {
+     "name": "Unit/Name/Plodder",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Razorback": {
+     "name": "Unit/Name/Razorback",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "RazorbackNoFootprint": {
+     "name": "Unit/Name/RazorbackNoFootprint",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "RazorbackUrticatingQuillsMissile": {
+     "name": "Unit/Name/RazorbackUrticatingQuillsMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Skyrazer": {
+     "name": "Unit/Name/Skyrazer",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SkyrazerAttackMissile": {
+     "name": "Unit/Name/SkyrazerAttackMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SunkenGuardian": {
+     "name": "Unit/Name/SunkenGuardian",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SunkenGuardianAttackMissile": {
+     "name": "Unit/Name/SunkenGuardianAttackMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ToweringDeepOne": {
+     "name": "Unit/Name/ToweringDeepOne",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Plodder",
+      "Razorback"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ToweringDeepOneNoFootprint": {
+     "name": "Unit/Name/ToweringDeepOneNoFootprint",
+     "structure": true,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Plodder",
+      "Razorback"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UnseenBeast": {
+     "name": "Unit/Name/UnseenBeast",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "150"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "VolcanicHarbinger": {
+     "name": "Unit/Name/VolcanicHarbinger",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "VolcanicHarbingerOverload": {
+     "name": "Unit/Name/VolcanicHarbingerOverload",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "5"
+     },
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Other",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    }
+   },
+   "commands": [
+    {
+     "source": "Arkwyrm",
+     "abil": "AscendedArkwyrm",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedArkwyrm",
+     "button": "AscendedArkwyrm",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "AscendedDragonHunter",
+     "abil": "AscendedHunter",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedDragonHunter",
+     "button": "AscendedHunter",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "AscendedFleshrender",
+     "abil": "AscendedFleshrenderFree",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedFleshrender",
+     "button": "AscendedFleshrenderFree",
+     "on_card": false,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "AscendedHandofPower",
+     "abil": "HandofPowerPortalEntrance",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "HandofPowerPortalEntranceUnit",
+     "button": "HandofPowerPortalEntrance",
+     "on_card": true,
+     "requirement": "HandofPowerPortal"
+    },
+    {
+     "source": "AscendedHandofPower",
+     "abil": "HandofPowerPortalExit",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "HandofPowerPortalExitUnit",
+     "button": "HandofPowerPortalExit",
+     "on_card": true,
+     "requirement": "HandofPowerPortal"
+    },
+    {
+     "source": "AscendedPlodder",
+     "abil": "PlodderBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "DenizenoftheDeep",
+     "button": "DenizenoftheDeep",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AscendedPlodder",
+     "abil": "PlodderBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "FrontierDeepOne",
+     "button": "FrontierDeepOne",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AscendedPlodder",
+     "abil": "PlodderBuild",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "LesserDeepOne",
+     "button": "LesserDeepOne",
+     "on_card": true,
+     "requirement": "HaveFrontierDeepOne"
+    },
+    {
+     "source": "AscendedPlodder",
+     "abil": "PlodderBuild",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "GreaterDeepOne",
+     "button": "GreaterDeepOne",
+     "on_card": true,
+     "requirement": "HaveLesserDeepOne"
+    },
+    {
+     "source": "AscendedPlodder",
+     "abil": "PlodderBuild",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ToweringDeepOne",
+     "button": "ToweringDeepOne",
+     "on_card": true,
+     "requirement": "HaveLesserDeepOne"
+    },
+    {
+     "source": "AscendedRazorback",
+     "abil": "AscendedRazorback",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedRazorback",
+     "button": "AscendedRazorback",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonMeleeAttacksLevel1",
+     "button": "AugmentDragonMeleeAttacksLevel1",
+     "on_card": true,
+     "requirement": "AugmentDragonMeleeAttacksLevel1"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonMeleeAttacksLevel2",
+     "button": "AugmentDragonMeleeAttacksLevel2",
+     "on_card": true,
+     "requirement": "AugmentDragonMeleeAttacksLevel2"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonMeleeAttacksLevel3",
+     "button": "AugmentDragonMeleeAttacksLevel3",
+     "on_card": true,
+     "requirement": "AugmentDragonMeleeAttacksLevel3"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonFireAttacksLevel1",
+     "button": "AugmentDragonFireAttacksLevel1",
+     "on_card": true,
+     "requirement": "AugmentDragonFireAttacksLevel1"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonFireAttacksLevel2",
+     "button": "AugmentDragonFireAttacksLevel2",
+     "on_card": true,
+     "requirement": "AugmentDragonFireAttacksLevel2"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonFireAttacksLevel3",
+     "button": "AugmentDragonFireAttacksLevel3",
+     "on_card": true,
+     "requirement": "AugmentDragonFireAttacksLevel3"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonScaleArmorLevel1",
+     "button": "AugmentDragonScaleArmorLevel1",
+     "on_card": true,
+     "requirement": "AugmentDragonScaleArmorLevel1"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonScaleArmorLevel2",
+     "button": "AugmentDragonScaleArmorLevel2",
+     "on_card": true,
+     "requirement": "AugmentDragonScaleArmorLevel2"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonScaleArmorLevel3",
+     "button": "AugmentDragonScaleArmorLevel3",
+     "on_card": true,
+     "requirement": "AugmentDragonScaleArmorLevel3"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonPlateArmorLevel1",
+     "button": "AugmentDragonPlateArmorLevel1",
+     "on_card": true,
+     "requirement": "AugmentDragonPlateArmorLevel1"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonPlateArmorLevel2",
+     "button": "AugmentDragonPlateArmorLevel2",
+     "on_card": true,
+     "requirement": "AugmentDragonPlateArmorLevel2"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonPlateArmorLevel3",
+     "button": "AugmentDragonPlateArmorLevel3",
+     "on_card": true,
+     "requirement": "AugmentDragonPlateArmorLevel3"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research13",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RazorbackMigratoryEndurance",
+     "button": "FrontierDeepOneMigratoryEndurance",
+     "on_card": true,
+     "requirement": "AugmentMigratoryEndurance"
+    },
+    {
+     "source": "AugmentationPitFrontier",
+     "abil": "FrontierDeepOneResearch",
+     "cmd": "Research14",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DragonLineage",
+     "button": "FrontierDeepOneDragonLineage",
+     "on_card": true,
+     "requirement": "AugmentDragonLineage"
+    },
+    {
+     "source": "AugmentationPitGreater",
+     "abil": "GreaterDeepOneResearchBerserker",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "BerserkerMadness",
+     "button": "GreaterDeepOneMadness",
+     "on_card": true,
+     "requirement": "AugmentMadness"
+    },
+    {
+     "source": "AugmentationPitGreater",
+     "abil": "GreaterDeepOneResearchSkyrazer",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SkyrazerEmberCore",
+     "button": "GreaterDeepOneEmberCore",
+     "on_card": true,
+     "requirement": "AugmentEmberCore"
+    },
+    {
+     "source": "AugmentationPitGreater",
+     "abil": "GreaterDeepOneResearchHandofPower",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "HandofPowerPortal",
+     "button": "GreaterDeepOnePortal",
+     "on_card": true,
+     "requirement": "AugmentPortal"
+    },
+    {
+     "source": "AugmentationPitGreater",
+     "abil": "GreaterDeepOneResearchBrimstoneDemolisher",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "BrimstoneDemolisherInfernalBreath",
+     "button": "GreaterDeepOneInfernalBreath",
+     "on_card": true,
+     "requirement": "AugmentInfernalBreath"
+    },
+    {
+     "source": "AugmentationPitLesser",
+     "abil": "LesserDeepOneResearchFlamespitter",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FlamespitterFervidReconstitution",
+     "button": "LesserDeepOneFervidReconstitution",
+     "on_card": true,
+     "requirement": "AugmentFervidReconstitution"
+    },
+    {
+     "source": "AugmentationPitLesser",
+     "abil": "LesserDeepOneResearchHunter",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "HunterWickedBarbs",
+     "button": "LesserDeepOneWickedBarbs",
+     "on_card": true,
+     "requirement": "AugmentWickedBarbs"
+    },
+    {
+     "source": "AugmentationPitLesser",
+     "abil": "LesserDeepOneResearchHornedMagus",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "HornedMagusFrenzy",
+     "button": "GreaterDeepOneFrenzy",
+     "on_card": true,
+     "requirement": "AugmentFrenzy"
+    },
+    {
+     "source": "AugmentationPitLesser",
+     "abil": "LesserDeepOneResearchUnseenBeast",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UnseenBeastProwl",
+     "button": "LesserDeepOneProwl",
+     "on_card": true,
+     "requirement": "AugmentProwl"
+    },
+    {
+     "source": "AugmentationPitTowering",
+     "abil": "ToweringDeepOneResearchFleshrender",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FleshrenderProliferation",
+     "button": "ToweringDeepOneProliferation",
+     "on_card": true,
+     "requirement": "AugmentProliferation"
+    },
+    {
+     "source": "AugmentationPitTowering",
+     "abil": "ToweringDeepOneResearchAuroraConduit",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "AuroraConduitConduction",
+     "button": "ToweringDeepOneConduction",
+     "on_card": true,
+     "requirement": "AugmentConduction"
+    },
+    {
+     "source": "AugmentationPitTowering",
+     "abil": "ToweringDeepOneResearchVolcanicHarbinger",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "VolcanicHarbingerPlasmaCatalyst",
+     "button": "ToweringDeepOnePlasmaCatalyst",
+     "on_card": true,
+     "requirement": "AugmentPlasmaCatalyst"
+    },
+    {
+     "source": "AugmentationPitTowering",
+     "abil": "ToweringDeepOneResearchGrimGlider",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "GrimGliderMortalitysEclipse",
+     "button": "ToweringDeepOneMortalitysEclipse",
+     "on_card": true,
+     "requirement": "AugmentWraithNight"
+    },
+    {
+     "source": "AuroraConduit",
+     "abil": "AscendedAuroraConduit",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedAuroraConduit",
+     "button": "AscendedAuroraConduit",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "Berserker",
+     "abil": "AscendedBerserker",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedBerserker",
+     "button": "AscendedBerserker",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "BrimstoneDemolisher",
+     "abil": "AscendedBrimstoneDemolisher",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedBrimstoneDemolisher",
+     "button": "AscendedBrimstoneDemolisher",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "DenizenoftheDeep",
+     "abil": "DenizenoftheDeepBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "Razorback",
+     "button": "Razorback",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "DenizenoftheDeep",
+     "abil": "DenizenoftheDeepBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "Coagulator",
+     "button": "Coagulator",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "DenizenoftheDeep",
+     "abil": "DenizenoftheDeepTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Plodder",
+     "button": "Plodder",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "DragonHunter",
+     "abil": "AscendedHunter",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedDragonHunter",
+     "button": "AscendedHunter",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "Flamespitter",
+     "abil": "AscendedFlamespitter",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedFlamespitter",
+     "button": "AscendedFlamespitter",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "Fleshrender",
+     "abil": "AscendedFleshrender",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedFleshrender",
+     "button": "AscendedFleshrender",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "Fleshrender",
+     "abil": "AscendedFleshrenderFree",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedFleshrender",
+     "button": "AscendedFleshrenderFree",
+     "on_card": false,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "FrontierDeepOne",
+     "abil": "FrontierDeepOneBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "Razorback",
+     "button": "Razorback",
+     "on_card": true,
+     "requirement": "LearnTerranVehicleAndShipArmor1"
+    },
+    {
+     "source": "FrontierDeepOne",
+     "abil": "FrontierDeepOneBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "AugmentationPitFrontier",
+     "button": "AugmentationPitFrontier",
+     "on_card": true,
+     "requirement": "LearnTerranVehicleAndShipArmor1"
+    },
+    {
+     "source": "FrontierDeepOne",
+     "abil": "FrontierDeepOneBuild",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "SunkenGuardian",
+     "button": "SunkenGuardian",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "FrontierDeepOne",
+     "abil": "FrontierDeepOneBuild",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "PhlogistonGuardian",
+     "button": "PhlogistonGuardian",
+     "on_card": true,
+     "requirement": "LearnTerranVehicleAndShipArmor1"
+    },
+    {
+     "source": "GenesisPitGreater",
+     "abil": "GreaterDeepOneTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Berserker",
+     "button": "Berserker",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GenesisPitGreater",
+     "abil": "GreaterDeepOneTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Skyrazer",
+     "button": "Skyrazer",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GenesisPitGreater",
+     "abil": "GreaterDeepOneTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "HandofPower",
+     "button": "HandofPower",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "GenesisPitGreater",
+     "abil": "GreaterDeepOneTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "BrimstoneDemolisher",
+     "button": "BrimstoneDemolisher",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "GenesisPitLesser",
+     "abil": "LesserDeepOneTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Flamespitter",
+     "button": "Flamespitter",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GenesisPitLesser",
+     "abil": "LesserDeepOneTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "DragonHunter",
+     "button": "DragonHunter",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GenesisPitLesser",
+     "abil": "LesserDeepOneTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "HornedMagus",
+     "button": "HornedMagus",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "GenesisPitLesser",
+     "abil": "LesserDeepOneTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UnseenBeast",
+     "button": "UnseenBeast",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "GenesisPitTowering",
+     "abil": "ToweringDeepOneTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fleshrender",
+     "button": "Fleshrender",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GenesisPitTowering",
+     "abil": "ToweringDeepOneTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "AuroraConduit",
+     "button": "AuroraConduit",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GenesisPitTowering",
+     "abil": "ToweringDeepOneTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Arkwyrm",
+     "button": "Arkwyrm",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GenesisPitTowering",
+     "abil": "ToweringDeepOneTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "VolcanicHarbinger",
+     "button": "VolcanicHarbinger",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "GenesisPitTowering",
+     "abil": "ToweringDeepOneTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "GrimGlider",
+     "button": "GrimGlider",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "GreaterDeepOne",
+     "abil": "GreaterDeepOneBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "GenesisPitGreater",
+     "button": "GenesisPitGreater",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GreaterDeepOne",
+     "abil": "GreaterDeepOneBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "AugmentationPitGreater",
+     "button": "AugmentationPitGreater",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GreaterDeepOne",
+     "abil": "GreaterDeepOneTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Berserker",
+     "button": "Berserker",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GreaterDeepOne",
+     "abil": "GreaterDeepOneTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Skyrazer",
+     "button": "Skyrazer",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "GreaterDeepOne",
+     "abil": "GreaterDeepOneTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "HandofPower",
+     "button": "HandofPower",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "GreaterDeepOne",
+     "abil": "GreaterDeepOneTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "BrimstoneDemolisher",
+     "button": "BrimstoneDemolisher",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "GreaterDeepOne",
+     "abil": "GreaterDeepOne",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "GreaterDeepOneNoFootprint",
+     "button": null,
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "GrimGlider",
+     "abil": "AscendedGrimGlider",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedGrimGlider",
+     "button": "AscendedGrimGlider",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "HandofPower",
+     "abil": "AscendedHandofPower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedHandofPower",
+     "button": "AscendedHandofPower",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "HandofPower",
+     "abil": "HandofPowerPortalEntrance",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "HandofPowerPortalEntranceUnit",
+     "button": "HandofPowerPortalEntrance",
+     "on_card": true,
+     "requirement": "HandofPowerPortal"
+    },
+    {
+     "source": "HandofPower",
+     "abil": "HandofPowerPortalExit",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "HandofPowerPortalExitUnit",
+     "button": "HandofPowerPortalExit",
+     "on_card": true,
+     "requirement": "HandofPowerPortal"
+    },
+    {
+     "source": "HornedMagus",
+     "abil": "AscendedHornedMagus",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedHornedMagus",
+     "button": "AscendedHornedMagus",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "LesserDeepOne",
+     "abil": "LesserDeepOneBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "GenesisPitLesser",
+     "button": "GenesisPitLesser",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "LesserDeepOne",
+     "abil": "LesserDeepOneBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "AugmentationPitLesser",
+     "button": "AugmentationPitLesser",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "LesserDeepOne",
+     "abil": "LesserDeepOneTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Flamespitter",
+     "button": "Flamespitter",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "LesserDeepOne",
+     "abil": "LesserDeepOneTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "DragonHunter",
+     "button": "DragonHunter",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "LesserDeepOne",
+     "abil": "LesserDeepOneTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "HornedMagus",
+     "button": "HornedMagus",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "LesserDeepOne",
+     "abil": "LesserDeepOneTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UnseenBeast",
+     "button": "UnseenBeast",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "LesserDeepOne",
+     "abil": "LesserDeepOne",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "LesserDeepOneNoFootprint",
+     "button": null,
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Plodder",
+     "abil": "AscendedPlodder",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedPlodder",
+     "button": "AscendedPlodder",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "Plodder",
+     "abil": "PlodderBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "DenizenoftheDeep",
+     "button": "DenizenoftheDeep",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Plodder",
+     "abil": "PlodderBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "FrontierDeepOne",
+     "button": "FrontierDeepOne",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Plodder",
+     "abil": "PlodderBuild",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "LesserDeepOne",
+     "button": "LesserDeepOne",
+     "on_card": true,
+     "requirement": "HaveFrontierDeepOne"
+    },
+    {
+     "source": "Plodder",
+     "abil": "PlodderBuild",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "GreaterDeepOne",
+     "button": "GreaterDeepOne",
+     "on_card": true,
+     "requirement": "HaveLesserDeepOne"
+    },
+    {
+     "source": "Plodder",
+     "abil": "PlodderBuild",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ToweringDeepOne",
+     "button": "ToweringDeepOne",
+     "on_card": true,
+     "requirement": "HaveLesserDeepOne"
+    },
+    {
+     "source": "Razorback",
+     "abil": "Razorback",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "RazorbackNoFootprint",
+     "button": null,
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "RazorbackNoFootprint",
+     "abil": "AscendedRazorback",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedRazorback",
+     "button": "AscendedRazorback",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "Skyrazer",
+     "abil": "AscendedSkyrazer",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedSkyrazer",
+     "button": "AscendedSkyrazer",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "ToweringDeepOne",
+     "abil": "ToweringDeepOneBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "GenesisPitTowering",
+     "button": "GenesisPitTowering",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ToweringDeepOne",
+     "abil": "ToweringDeepOneBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "AugmentationPitTowering",
+     "button": "AugmentationPitTowering",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ToweringDeepOne",
+     "abil": "ToweringDeepOneTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fleshrender",
+     "button": "Fleshrender",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ToweringDeepOne",
+     "abil": "ToweringDeepOneTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "AuroraConduit",
+     "button": "AuroraConduit",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ToweringDeepOne",
+     "abil": "ToweringDeepOneTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Arkwyrm",
+     "button": "Arkwyrm",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ToweringDeepOne",
+     "abil": "ToweringDeepOneTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "VolcanicHarbinger",
+     "button": "VolcanicHarbinger",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "ToweringDeepOne",
+     "abil": "ToweringDeepOneTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "GrimGlider",
+     "button": "GrimGlider",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "source": "ToweringDeepOne",
+     "abil": "ToweringDeepOne",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "ToweringDeepOneNoFootprint",
+     "button": null,
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UnseenBeast",
+     "abil": "AscendedUnseenBeast",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedUnseenBeast",
+     "button": "AscendedUnseenBeast",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "source": "VolcanicHarbinger",
+     "abil": "AscendedVolcanicHarbinger",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AscendedVolcanicHarbinger",
+     "button": "AscendedVolcanicHarbinger",
+     "on_card": true,
+     "requirement": "NotAscended"
+    }
+   ],
+   "edges": [
+    {
+     "from": "Arkwyrm",
+     "to": "AscendedArkwyrm",
+     "kind": "morphs",
+     "via": "AscendedArkwyrm,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "AscendedDragonHunter",
+     "to": "AscendedDragonHunter",
+     "kind": "morphs",
+     "via": "AscendedHunter,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "AscendedFleshrender",
+     "to": "AscendedFleshrender",
+     "kind": "morphs",
+     "via": "AscendedFleshrenderFree,Execute",
+     "on_card": false,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "AscendedHandofPower",
+     "to": "HandofPowerPortalEntranceUnit",
+     "kind": "spawns",
+     "via": "HandofPowerPortalEntrance,Execute",
+     "on_card": true,
+     "requirement": "HandofPowerPortal"
+    },
+    {
+     "from": "HandofPowerPortal",
+     "to": "HandofPowerPortalEntranceUnit",
+     "kind": "unlocks",
+     "via": "HandofPowerPortal",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeHandofPowerPortalCompleteOnly4045012870",
+     "command": "HandofPowerPortalEntrance,Execute"
+    },
+    {
+     "from": "AscendedHandofPower",
+     "to": "HandofPowerPortalExitUnit",
+     "kind": "spawns",
+     "via": "HandofPowerPortalExit,Execute",
+     "on_card": true,
+     "requirement": "HandofPowerPortal"
+    },
+    {
+     "from": "HandofPowerPortal",
+     "to": "HandofPowerPortalExitUnit",
+     "kind": "unlocks",
+     "via": "HandofPowerPortal",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeHandofPowerPortalCompleteOnly4045012870",
+     "command": "HandofPowerPortalExit,Execute"
+    },
+    {
+     "from": "AscendedPlodder",
+     "to": "DenizenoftheDeep",
+     "kind": "builds",
+     "via": "PlodderBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AscendedPlodder",
+     "to": "FrontierDeepOne",
+     "kind": "builds",
+     "via": "PlodderBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AscendedPlodder",
+     "to": "LesserDeepOne",
+     "kind": "builds",
+     "via": "PlodderBuild,Build3",
+     "on_card": true,
+     "requirement": "HaveFrontierDeepOne"
+    },
+    {
+     "from": "FrontierDeepOne",
+     "to": "LesserDeepOne",
+     "kind": "unlocks",
+     "via": "HaveFrontierDeepOne",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFrontierDeepOneCompleteOnly",
+     "command": "PlodderBuild,Build3"
+    },
+    {
+     "from": "AscendedPlodder",
+     "to": "GreaterDeepOne",
+     "kind": "builds",
+     "via": "PlodderBuild,Build4",
+     "on_card": true,
+     "requirement": "HaveLesserDeepOne"
+    },
+    {
+     "from": "LesserDeepOneNoFootprint",
+     "to": "GreaterDeepOne",
+     "kind": "unlocks",
+     "via": "HaveLesserDeepOne",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitLesserDeepOneNoFootprintCompleteOnly",
+     "command": "PlodderBuild,Build4"
+    },
+    {
+     "from": "AscendedPlodder",
+     "to": "ToweringDeepOne",
+     "kind": "builds",
+     "via": "PlodderBuild,Build5",
+     "on_card": true,
+     "requirement": "HaveLesserDeepOne"
+    },
+    {
+     "from": "LesserDeepOneNoFootprint",
+     "to": "ToweringDeepOne",
+     "kind": "unlocks",
+     "via": "HaveLesserDeepOne",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitLesserDeepOneNoFootprintCompleteOnly",
+     "command": "PlodderBuild,Build5"
+    },
+    {
+     "from": "AscendedRazorback",
+     "to": "AscendedRazorback",
+     "kind": "morphs",
+     "via": "AscendedRazorback,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonMeleeAttacksLevel1",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research1",
+     "on_card": true,
+     "requirement": "AugmentDragonMeleeAttacksLevel1"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonMeleeAttacksLevel2",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research2",
+     "on_card": true,
+     "requirement": "AugmentDragonMeleeAttacksLevel2"
+    },
+    {
+     "from": "DragonMeleeAttacksLevel1",
+     "to": "DragonMeleeAttacksLevel2",
+     "kind": "unlocks",
+     "via": "AugmentDragonMeleeAttacksLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeDragonMeleeAttacksLevel1CompleteOnly",
+     "command": "FrontierDeepOneResearch,Research2"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonMeleeAttacksLevel3",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research3",
+     "on_card": true,
+     "requirement": "AugmentDragonMeleeAttacksLevel3"
+    },
+    {
+     "from": "DragonMeleeAttacksLevel2",
+     "to": "DragonMeleeAttacksLevel3",
+     "kind": "unlocks",
+     "via": "AugmentDragonMeleeAttacksLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeDragonMeleeAttacksLevel2CompleteOnly",
+     "command": "FrontierDeepOneResearch,Research3"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonFireAttacksLevel1",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research4",
+     "on_card": true,
+     "requirement": "AugmentDragonFireAttacksLevel1"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonFireAttacksLevel2",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research5",
+     "on_card": true,
+     "requirement": "AugmentDragonFireAttacksLevel2"
+    },
+    {
+     "from": "DragonFireAttacksLevel1",
+     "to": "DragonFireAttacksLevel2",
+     "kind": "unlocks",
+     "via": "AugmentDragonFireAttacksLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeDragonFireAttacksLevel1CompleteOnly",
+     "command": "FrontierDeepOneResearch,Research5"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonFireAttacksLevel3",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research6",
+     "on_card": true,
+     "requirement": "AugmentDragonFireAttacksLevel3"
+    },
+    {
+     "from": "DragonFireAttacksLevel2",
+     "to": "DragonFireAttacksLevel3",
+     "kind": "unlocks",
+     "via": "AugmentDragonFireAttacksLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeDragonFireAttacksLevel2CompleteOnly",
+     "command": "FrontierDeepOneResearch,Research6"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonScaleArmorLevel1",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research7",
+     "on_card": true,
+     "requirement": "AugmentDragonScaleArmorLevel1"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonScaleArmorLevel2",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research8",
+     "on_card": true,
+     "requirement": "AugmentDragonScaleArmorLevel2"
+    },
+    {
+     "from": "DragonScaleArmorLevel1",
+     "to": "DragonScaleArmorLevel2",
+     "kind": "unlocks",
+     "via": "AugmentDragonScaleArmorLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeDragonScaleArmorLevel1CompleteOnly",
+     "command": "FrontierDeepOneResearch,Research8"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonScaleArmorLevel3",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research9",
+     "on_card": true,
+     "requirement": "AugmentDragonScaleArmorLevel3"
+    },
+    {
+     "from": "DragonScaleArmorLevel2",
+     "to": "DragonScaleArmorLevel3",
+     "kind": "unlocks",
+     "via": "AugmentDragonScaleArmorLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeDragonScaleArmorLevel2CompleteOnly",
+     "command": "FrontierDeepOneResearch,Research9"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonPlateArmorLevel1",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research10",
+     "on_card": true,
+     "requirement": "AugmentDragonPlateArmorLevel1"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonPlateArmorLevel2",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research11",
+     "on_card": true,
+     "requirement": "AugmentDragonPlateArmorLevel2"
+    },
+    {
+     "from": "DragonPlateArmorLevel1",
+     "to": "DragonPlateArmorLevel2",
+     "kind": "unlocks",
+     "via": "AugmentDragonPlateArmorLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeDragonPlateArmorLevel1CompleteOnly",
+     "command": "FrontierDeepOneResearch,Research11"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonPlateArmorLevel3",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research12",
+     "on_card": true,
+     "requirement": "AugmentDragonPlateArmorLevel3"
+    },
+    {
+     "from": "DragonPlateArmorLevel2",
+     "to": "DragonPlateArmorLevel3",
+     "kind": "unlocks",
+     "via": "AugmentDragonPlateArmorLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeDragonPlateArmorLevel2CompleteOnly",
+     "command": "FrontierDeepOneResearch,Research12"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "RazorbackMigratoryEndurance",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research13",
+     "on_card": true,
+     "requirement": "AugmentMigratoryEndurance"
+    },
+    {
+     "from": "AugmentationPitFrontier",
+     "to": "DragonLineage",
+     "kind": "researches",
+     "via": "FrontierDeepOneResearch,Research14",
+     "on_card": true,
+     "requirement": "AugmentDragonLineage"
+    },
+    {
+     "from": "AugmentationPitGreater",
+     "to": "BerserkerMadness",
+     "kind": "researches",
+     "via": "GreaterDeepOneResearchBerserker,Research1",
+     "on_card": true,
+     "requirement": "AugmentMadness"
+    },
+    {
+     "from": "AugmentationPitGreater",
+     "to": "SkyrazerEmberCore",
+     "kind": "researches",
+     "via": "GreaterDeepOneResearchSkyrazer,Research1",
+     "on_card": true,
+     "requirement": "AugmentEmberCore"
+    },
+    {
+     "from": "AugmentationPitGreater",
+     "to": "HandofPowerPortal",
+     "kind": "researches",
+     "via": "GreaterDeepOneResearchHandofPower,Research1",
+     "on_card": true,
+     "requirement": "AugmentPortal"
+    },
+    {
+     "from": "AugmentationPitGreater",
+     "to": "BrimstoneDemolisherInfernalBreath",
+     "kind": "researches",
+     "via": "GreaterDeepOneResearchBrimstoneDemolisher,Research1",
+     "on_card": true,
+     "requirement": "AugmentInfernalBreath"
+    },
+    {
+     "from": "AugmentationPitLesser",
+     "to": "FlamespitterFervidReconstitution",
+     "kind": "researches",
+     "via": "LesserDeepOneResearchFlamespitter,Research1",
+     "on_card": true,
+     "requirement": "AugmentFervidReconstitution"
+    },
+    {
+     "from": "AugmentationPitLesser",
+     "to": "HunterWickedBarbs",
+     "kind": "researches",
+     "via": "LesserDeepOneResearchHunter,Research1",
+     "on_card": true,
+     "requirement": "AugmentWickedBarbs"
+    },
+    {
+     "from": "AugmentationPitLesser",
+     "to": "HornedMagusFrenzy",
+     "kind": "researches",
+     "via": "LesserDeepOneResearchHornedMagus,Research1",
+     "on_card": true,
+     "requirement": "AugmentFrenzy"
+    },
+    {
+     "from": "AugmentationPitLesser",
+     "to": "UnseenBeastProwl",
+     "kind": "researches",
+     "via": "LesserDeepOneResearchUnseenBeast,Research1",
+     "on_card": true,
+     "requirement": "AugmentProwl"
+    },
+    {
+     "from": "AugmentationPitTowering",
+     "to": "FleshrenderProliferation",
+     "kind": "researches",
+     "via": "ToweringDeepOneResearchFleshrender,Research1",
+     "on_card": true,
+     "requirement": "AugmentProliferation"
+    },
+    {
+     "from": "AugmentationPitTowering",
+     "to": "AuroraConduitConduction",
+     "kind": "researches",
+     "via": "ToweringDeepOneResearchAuroraConduit,Research1",
+     "on_card": true,
+     "requirement": "AugmentConduction"
+    },
+    {
+     "from": "AugmentationPitTowering",
+     "to": "VolcanicHarbingerPlasmaCatalyst",
+     "kind": "researches",
+     "via": "ToweringDeepOneResearchVolcanicHarbinger,Research1",
+     "on_card": true,
+     "requirement": "AugmentPlasmaCatalyst"
+    },
+    {
+     "from": "AugmentationPitTowering",
+     "to": "GrimGliderMortalitysEclipse",
+     "kind": "researches",
+     "via": "ToweringDeepOneResearchGrimGlider,Research1",
+     "on_card": true,
+     "requirement": "AugmentWraithNight"
+    },
+    {
+     "from": "AuroraConduit",
+     "to": "AscendedAuroraConduit",
+     "kind": "morphs",
+     "via": "AscendedAuroraConduit,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "Berserker",
+     "to": "AscendedBerserker",
+     "kind": "morphs",
+     "via": "AscendedBerserker,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "BrimstoneDemolisher",
+     "to": "AscendedBrimstoneDemolisher",
+     "kind": "morphs",
+     "via": "AscendedBrimstoneDemolisher,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "DenizenoftheDeep",
+     "to": "Razorback",
+     "kind": "builds",
+     "via": "DenizenoftheDeepBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "DenizenoftheDeep",
+     "to": "Coagulator",
+     "kind": "builds",
+     "via": "DenizenoftheDeepBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "DenizenoftheDeep",
+     "to": "Plodder",
+     "kind": "produces",
+     "via": "DenizenoftheDeepTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "DragonHunter",
+     "to": "AscendedDragonHunter",
+     "kind": "morphs",
+     "via": "AscendedHunter,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "Flamespitter",
+     "to": "AscendedFlamespitter",
+     "kind": "morphs",
+     "via": "AscendedFlamespitter,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "Fleshrender",
+     "to": "AscendedFleshrender",
+     "kind": "morphs",
+     "via": "AscendedFleshrender,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "Fleshrender",
+     "to": "AscendedFleshrender",
+     "kind": "morphs",
+     "via": "AscendedFleshrenderFree,Execute",
+     "on_card": false,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "FrontierDeepOne",
+     "to": "Razorback",
+     "kind": "builds",
+     "via": "FrontierDeepOneBuild,Build1",
+     "on_card": true,
+     "requirement": "LearnTerranVehicleAndShipArmor1"
+    },
+    {
+     "from": "FrontierDeepOne",
+     "to": "AugmentationPitFrontier",
+     "kind": "builds",
+     "via": "FrontierDeepOneBuild,Build2",
+     "on_card": true,
+     "requirement": "LearnTerranVehicleAndShipArmor1"
+    },
+    {
+     "from": "FrontierDeepOne",
+     "to": "SunkenGuardian",
+     "kind": "builds",
+     "via": "FrontierDeepOneBuild,Build3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "FrontierDeepOne",
+     "to": "PhlogistonGuardian",
+     "kind": "builds",
+     "via": "FrontierDeepOneBuild,Build4",
+     "on_card": true,
+     "requirement": "LearnTerranVehicleAndShipArmor1"
+    },
+    {
+     "from": "GenesisPitGreater",
+     "to": "Berserker",
+     "kind": "produces",
+     "via": "GreaterDeepOneTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GenesisPitGreater",
+     "to": "Skyrazer",
+     "kind": "produces",
+     "via": "GreaterDeepOneTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GenesisPitGreater",
+     "to": "HandofPower",
+     "kind": "produces",
+     "via": "GreaterDeepOneTrain,Train3",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "GenesisPitGreater",
+     "to": "BrimstoneDemolisher",
+     "kind": "produces",
+     "via": "GreaterDeepOneTrain,Train4",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "GenesisPitLesser",
+     "to": "Flamespitter",
+     "kind": "produces",
+     "via": "LesserDeepOneTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GenesisPitLesser",
+     "to": "DragonHunter",
+     "kind": "produces",
+     "via": "LesserDeepOneTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GenesisPitLesser",
+     "to": "HornedMagus",
+     "kind": "produces",
+     "via": "LesserDeepOneTrain,Train3",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "GenesisPitLesser",
+     "to": "UnseenBeast",
+     "kind": "produces",
+     "via": "LesserDeepOneTrain,Train4",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "GenesisPitTowering",
+     "to": "Fleshrender",
+     "kind": "produces",
+     "via": "ToweringDeepOneTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GenesisPitTowering",
+     "to": "AuroraConduit",
+     "kind": "produces",
+     "via": "ToweringDeepOneTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GenesisPitTowering",
+     "to": "Arkwyrm",
+     "kind": "produces",
+     "via": "ToweringDeepOneTrain,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GenesisPitTowering",
+     "to": "VolcanicHarbinger",
+     "kind": "produces",
+     "via": "ToweringDeepOneTrain,Train4",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "GenesisPitTowering",
+     "to": "GrimGlider",
+     "kind": "produces",
+     "via": "ToweringDeepOneTrain,Train5",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "GreaterDeepOne",
+     "to": "GenesisPitGreater",
+     "kind": "builds",
+     "via": "GreaterDeepOneBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GreaterDeepOne",
+     "to": "AugmentationPitGreater",
+     "kind": "builds",
+     "via": "GreaterDeepOneBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GreaterDeepOne",
+     "to": "Berserker",
+     "kind": "produces",
+     "via": "GreaterDeepOneTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GreaterDeepOne",
+     "to": "Skyrazer",
+     "kind": "produces",
+     "via": "GreaterDeepOneTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "GreaterDeepOne",
+     "to": "HandofPower",
+     "kind": "produces",
+     "via": "GreaterDeepOneTrain,Train3",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "GreaterDeepOne",
+     "to": "BrimstoneDemolisher",
+     "kind": "produces",
+     "via": "GreaterDeepOneTrain,Train4",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "GreaterDeepOne",
+     "to": "GreaterDeepOneNoFootprint",
+     "kind": "morphs",
+     "via": "GreaterDeepOne,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "GrimGlider",
+     "to": "AscendedGrimGlider",
+     "kind": "morphs",
+     "via": "AscendedGrimGlider,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "HandofPower",
+     "to": "AscendedHandofPower",
+     "kind": "morphs",
+     "via": "AscendedHandofPower,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "HandofPower",
+     "to": "HandofPowerPortalEntranceUnit",
+     "kind": "spawns",
+     "via": "HandofPowerPortalEntrance,Execute",
+     "on_card": true,
+     "requirement": "HandofPowerPortal"
+    },
+    {
+     "from": "HandofPowerPortal",
+     "to": "HandofPowerPortalEntranceUnit",
+     "kind": "unlocks",
+     "via": "HandofPowerPortal",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeHandofPowerPortalCompleteOnly4045012870",
+     "command": "HandofPowerPortalEntrance,Execute"
+    },
+    {
+     "from": "HandofPower",
+     "to": "HandofPowerPortalExitUnit",
+     "kind": "spawns",
+     "via": "HandofPowerPortalExit,Execute",
+     "on_card": true,
+     "requirement": "HandofPowerPortal"
+    },
+    {
+     "from": "HandofPowerPortal",
+     "to": "HandofPowerPortalExitUnit",
+     "kind": "unlocks",
+     "via": "HandofPowerPortal",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeHandofPowerPortalCompleteOnly4045012870",
+     "command": "HandofPowerPortalExit,Execute"
+    },
+    {
+     "from": "HornedMagus",
+     "to": "AscendedHornedMagus",
+     "kind": "morphs",
+     "via": "AscendedHornedMagus,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "LesserDeepOne",
+     "to": "GenesisPitLesser",
+     "kind": "builds",
+     "via": "LesserDeepOneBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "LesserDeepOne",
+     "to": "AugmentationPitLesser",
+     "kind": "builds",
+     "via": "LesserDeepOneBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "LesserDeepOne",
+     "to": "Flamespitter",
+     "kind": "produces",
+     "via": "LesserDeepOneTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "LesserDeepOne",
+     "to": "DragonHunter",
+     "kind": "produces",
+     "via": "LesserDeepOneTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "LesserDeepOne",
+     "to": "HornedMagus",
+     "kind": "produces",
+     "via": "LesserDeepOneTrain,Train3",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "LesserDeepOne",
+     "to": "UnseenBeast",
+     "kind": "produces",
+     "via": "LesserDeepOneTrain,Train4",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "LesserDeepOne",
+     "to": "LesserDeepOneNoFootprint",
+     "kind": "morphs",
+     "via": "LesserDeepOne,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Plodder",
+     "to": "AscendedPlodder",
+     "kind": "morphs",
+     "via": "AscendedPlodder,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "Plodder",
+     "to": "DenizenoftheDeep",
+     "kind": "builds",
+     "via": "PlodderBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Plodder",
+     "to": "FrontierDeepOne",
+     "kind": "builds",
+     "via": "PlodderBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Plodder",
+     "to": "LesserDeepOne",
+     "kind": "builds",
+     "via": "PlodderBuild,Build3",
+     "on_card": true,
+     "requirement": "HaveFrontierDeepOne"
+    },
+    {
+     "from": "FrontierDeepOne",
+     "to": "LesserDeepOne",
+     "kind": "unlocks",
+     "via": "HaveFrontierDeepOne",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFrontierDeepOneCompleteOnly",
+     "command": "PlodderBuild,Build3"
+    },
+    {
+     "from": "Plodder",
+     "to": "GreaterDeepOne",
+     "kind": "builds",
+     "via": "PlodderBuild,Build4",
+     "on_card": true,
+     "requirement": "HaveLesserDeepOne"
+    },
+    {
+     "from": "LesserDeepOneNoFootprint",
+     "to": "GreaterDeepOne",
+     "kind": "unlocks",
+     "via": "HaveLesserDeepOne",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitLesserDeepOneNoFootprintCompleteOnly",
+     "command": "PlodderBuild,Build4"
+    },
+    {
+     "from": "Plodder",
+     "to": "ToweringDeepOne",
+     "kind": "builds",
+     "via": "PlodderBuild,Build5",
+     "on_card": true,
+     "requirement": "HaveLesserDeepOne"
+    },
+    {
+     "from": "LesserDeepOneNoFootprint",
+     "to": "ToweringDeepOne",
+     "kind": "unlocks",
+     "via": "HaveLesserDeepOne",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitLesserDeepOneNoFootprintCompleteOnly",
+     "command": "PlodderBuild,Build5"
+    },
+    {
+     "from": "Razorback",
+     "to": "RazorbackNoFootprint",
+     "kind": "morphs",
+     "via": "Razorback,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "RazorbackNoFootprint",
+     "to": "AscendedRazorback",
+     "kind": "morphs",
+     "via": "AscendedRazorback,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "Skyrazer",
+     "to": "AscendedSkyrazer",
+     "kind": "morphs",
+     "via": "AscendedSkyrazer,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "ToweringDeepOne",
+     "to": "GenesisPitTowering",
+     "kind": "builds",
+     "via": "ToweringDeepOneBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ToweringDeepOne",
+     "to": "AugmentationPitTowering",
+     "kind": "builds",
+     "via": "ToweringDeepOneBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ToweringDeepOne",
+     "to": "Fleshrender",
+     "kind": "produces",
+     "via": "ToweringDeepOneTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ToweringDeepOne",
+     "to": "AuroraConduit",
+     "kind": "produces",
+     "via": "ToweringDeepOneTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ToweringDeepOne",
+     "to": "Arkwyrm",
+     "kind": "produces",
+     "via": "ToweringDeepOneTrain,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ToweringDeepOne",
+     "to": "VolcanicHarbinger",
+     "kind": "produces",
+     "via": "ToweringDeepOneTrain,Train4",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "ToweringDeepOne",
+     "to": "GrimGlider",
+     "kind": "produces",
+     "via": "ToweringDeepOneTrain,Train5",
+     "on_card": true,
+     "requirement": "AugmentationPit"
+    },
+    {
+     "from": "ToweringDeepOne",
+     "to": "ToweringDeepOneNoFootprint",
+     "kind": "morphs",
+     "via": "ToweringDeepOne,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UnseenBeast",
+     "to": "AscendedUnseenBeast",
+     "kind": "morphs",
+     "via": "AscendedUnseenBeast,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    },
+    {
+     "from": "VolcanicHarbinger",
+     "to": "AscendedVolcanicHarbinger",
+     "kind": "morphs",
+     "via": "AscendedVolcanicHarbinger,Execute",
+     "on_card": true,
+     "requirement": "NotAscended"
+    }
+   ],
+   "start": [
+    {
+     "unit": "DenizenoftheDeep",
+     "count": "1"
+    },
+    {
+     "unit": "Plodder",
+     "count": "12"
+    },
+    {
+     "unit": "Razorback",
+     "count": "1"
+    }
+   ]
+  }
+ },
+ "requirements": {
+  "NotAscended": {
+   "Use": {
+    "op": "not",
+    "id": "NotCountBehaviorDragonAscendedCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorDragonAscendedCompleteOnlyAtUnit",
+      "link": "DragonAscended",
+      "state": "CompleteOnlyAtUnit"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountBehaviorDragonAscendedCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorDragonAscendedCompleteOnlyAtUnit",
+      "link": "DragonAscended",
+      "state": "CompleteOnlyAtUnit"
+     }
+    ]
+   }
+  },
+  "HandofPowerPortal": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeHandofPowerPortalCompleteOnly4045012870",
+    "link": "HandofPowerPortal",
+    "state": "CompleteOnly"
+   }
+  },
+  "HaveFrontierDeepOne": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitFrontierDeepOneCompleteOnly",
+    "link": "FrontierDeepOne",
+    "state": "CompleteOnly"
+   }
+  },
+  "HaveLesserDeepOne": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitLesserDeepOneNoFootprintCompleteOnly",
+    "link": "LesserDeepOneNoFootprint",
+    "state": "CompleteOnly"
+   }
+  },
+  "AugmentDragonMeleeAttacksLevel1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonMeleeAttacksLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonMeleeAttacksLevel1QueuedOrBetter",
+      "link": "DragonMeleeAttacksLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonMeleeAttacksLevel2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeDragonMeleeAttacksLevel1CompleteOnly",
+    "link": "DragonMeleeAttacksLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonMeleeAttacksLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonMeleeAttacksLevel2QueuedOrBetter",
+      "link": "DragonMeleeAttacksLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonMeleeAttacksLevel3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeDragonMeleeAttacksLevel2CompleteOnly",
+    "link": "DragonMeleeAttacksLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonMeleeAttacksLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonMeleeAttacksLevel3QueuedOrBetter",
+      "link": "DragonMeleeAttacksLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonFireAttacksLevel1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonFireAttacksLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonFireAttacksLevel1QueuedOrBetter",
+      "link": "DragonFireAttacksLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonFireAttacksLevel2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeDragonFireAttacksLevel1CompleteOnly",
+    "link": "DragonFireAttacksLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonFireAttacksLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonFireAttacksLevel2QueuedOrBetter",
+      "link": "DragonFireAttacksLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonFireAttacksLevel3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeDragonFireAttacksLevel2CompleteOnly",
+    "link": "DragonFireAttacksLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonFireAttacksLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonFireAttacksLevel3QueuedOrBetter",
+      "link": "DragonFireAttacksLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonScaleArmorLevel1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonScaleArmorLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonScaleArmorLevel1QueuedOrBetter",
+      "link": "DragonScaleArmorLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonScaleArmorLevel2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeDragonScaleArmorLevel1CompleteOnly",
+    "link": "DragonScaleArmorLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonScaleArmorLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonScaleArmorLevel2QueuedOrBetter",
+      "link": "DragonScaleArmorLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonScaleArmorLevel3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeDragonScaleArmorLevel2CompleteOnly",
+    "link": "DragonScaleArmorLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonScaleArmorLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonScaleArmorLevel3QueuedOrBetter",
+      "link": "DragonScaleArmorLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonPlateArmorLevel1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonPlateArmorLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonPlateArmorLevel1QueuedOrBetter",
+      "link": "DragonPlateArmorLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonPlateArmorLevel2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeDragonPlateArmorLevel1CompleteOnly",
+    "link": "DragonPlateArmorLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonPlateArmorLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonPlateArmorLevel2QueuedOrBetter",
+      "link": "DragonPlateArmorLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonPlateArmorLevel3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeDragonPlateArmorLevel2CompleteOnly",
+    "link": "DragonPlateArmorLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonPlateArmorLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonPlateArmorLevel3QueuedOrBetter",
+      "link": "DragonPlateArmorLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentMigratoryEndurance": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeRazorbackMigratoryEnduranceQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeRazorbackMigratoryEnduranceQueuedOrBetter",
+      "link": "RazorbackMigratoryEndurance",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentDragonLineage": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDragonLineageQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDragonLineageQueuedOrBetter",
+      "link": "DragonLineage",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentMadness": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeBerserkerMadnessQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeBerserkerMadnessQueuedOrBetter",
+      "link": "BerserkerMadness",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentEmberCore": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeSkyrazerEmberCoreQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSkyrazerEmberCoreQueuedOrBetter",
+      "link": "SkyrazerEmberCore",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentPortal": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeHandofPowerPortalQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeHandofPowerPortalQueuedOrBetter",
+      "link": "HandofPowerPortal",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentInfernalBreath": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeBrimstoneDemolisherInfernalBreathQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeBrimstoneDemolisherInfernalBreathQueuedOrBetter",
+      "link": "BrimstoneDemolisherInfernalBreath",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentFervidReconstitution": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeFlamespitterFervidReconstitutionQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeFlamespitterFervidReconstitutionQueuedOrBetter",
+      "link": "FlamespitterFervidReconstitution",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentWickedBarbs": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeHunterWickedBarbsQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeHunterWickedBarbsQueuedOrBetter",
+      "link": "HunterWickedBarbs",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentFrenzy": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeHornedMagusFrenzyQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeHornedMagusFrenzyQueuedOrBetter",
+      "link": "HornedMagusFrenzy",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentProwl": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUnseenBeastProwlQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUnseenBeastProwlQueuedOrBetter",
+      "link": "UnseenBeastProwl",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentProliferation": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeFleshrenderProliferationQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeFleshrenderProliferationQueuedOrBetter",
+      "link": "FleshrenderProliferation",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentConduction": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeAuroraConduitConductionQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeAuroraConduitConductionQueuedOrBetter",
+      "link": "AuroraConduitConduction",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentPlasmaCatalyst": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeVolcanicHarbingerPlasmaCatalystQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeVolcanicHarbingerPlasmaCatalystQueuedOrBetter",
+      "link": "VolcanicHarbingerPlasmaCatalyst",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "AugmentWraithNight": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeGrimGliderMortalitysEclipseQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeGrimGliderMortalitysEclipseQueuedOrBetter",
+      "link": "GrimGliderMortalitysEclipse",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnTerranVehicleAndShipArmor1": {
+   "external": true
+  },
+  "AugmentationPit": {
+   "Use": {
+    "op": "behavior",
+    "id": "CountBehaviorAugmentationPitCompleteOnlyAtUnit2977094741",
+    "link": "AugmentationPit",
+    "state": "CompleteOnlyAtUnit"
+   }
+  }
+ }
+}

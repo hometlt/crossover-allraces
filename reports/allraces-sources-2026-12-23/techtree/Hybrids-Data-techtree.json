@@ -1,0 +1,5215 @@
+{
+ "mod": "mods/Hybrids-Data.SC2Mod",
+ "races": {
+  "ZHBR": {
+   "units": {
+    "HybridPsyon@FragmentumCorrosionWeapon": {
+     "name": "Unit/Name/HybridPsyon@FragmentumCorrosionWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HybridSentinelPlaceholder": {
+     "name": "Unit/Name/HybridSentinelPlaceholder",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HybridSpiritSacificingReveal": {
+     "name": "Unit/Name/HybridSpiritSacificingReveal",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HybridVoidChazmBigForceField": {
+     "name": "Unit/Name/HybridVoidChazmBigForceField",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRAmplifier": {
+     "name": "Unit/Name/ZHBRAmplifier",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRAmplifier@PathingBlocker": {
+     "name": "Unit/Name/ZHBRAmplifier@PathingBlocker",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Shape,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRBehemoth": {
+     "name": "Unit/Name/ZHBRBehemoth",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "450",
+      "Vespene": "250"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRBehemothAdvanced": {
+     "name": "Unit/Name/ZHBRBehemothAdvanced",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "450",
+      "Vespene": "250"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRBehemothWeaponAntiAir@Missile": {
+     "name": "Unit/Name/ZHBRBehemothWeaponAntiAir@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRCapsule": {
+     "name": "Unit/Name/ZHBRCapsule",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRChimera": {
+     "name": "Unit/Name/ZHBRChimera",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "175",
+      "Vespene": "175"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRChimeraRangedWeapon@Missile": {
+     "name": "Unit/Name/ZHBRChimeraRangedWeapon@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRConductor": {
+     "name": "Unit/Name/ZHBRConductor",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "200"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRConstruct@AntiAir": {
+     "name": "Unit/Name/ZHBRConstruct@AntiAir",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRConstruct@AntiGround": {
+     "name": "Unit/Name/ZHBRConstruct@AntiGround",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRConstructWeaponAntiAir@Missile": {
+     "name": "Unit/Name/ZHBRConstructWeaponAntiAir@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRConsumeDNA@Missile": {
+     "name": "Unit/Name/ZHBRConsumeDNA@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRCrypt": {
+     "name": "Unit/Name/ZHBRCrypt",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRDeformer": {
+     "name": "Unit/Name/ZHBRDeformer",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRDestructionOrb@Missile": {
+     "name": "Unit/Name/ZHBRDestructionOrb@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRDominator": {
+     "name": "Unit/Name/ZHBRDominator",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "350",
+      "Vespene": "450"
+     },
+     "food": "-7",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRDominatorAdvanced": {
+     "name": "Unit/Name/ZHBRDominatorAdvanced",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "350",
+      "Vespene": "450"
+     },
+     "food": "-7",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRDreadnok": {
+     "name": "Unit/Name/ZHBRDreadnok",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "300"
+     },
+     "food": "-5",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRDreadnokWeapon@Missile": {
+     "name": "Unit/Name/ZHBRDreadnokWeapon@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBREnergator": {
+     "name": "Unit/Name/ZHBREnergator",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "75"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBREnergatorWeapon@Weapon": {
+     "name": "Unit/Name/ZHBREnergatorWeapon@Weapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRFlayer": {
+     "name": "Unit/Name/ZHBRFlayer",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "50"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRHarvester": {
+     "name": "Unit/Name/ZHBRHarvester",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRHarvesterRich": {
+     "name": "Unit/Name/ZHBRHarvesterRich",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRHoldingCell": {
+     "name": "Unit/Name/ZHBRHoldingCell",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRIonicCrystal": {
+     "name": "Unit/Name/ZHBRIonicCrystal",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRIonicCrystal@Moveable": {
+     "name": "Unit/Name/ZHBRIonicCrystal",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRKeystone": {
+     "name": "Unit/Name/ZHBRKeystone",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "125"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRMinion": {
+     "name": "Unit/Name/ZHBRMinion",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRNavigator": {
+     "name": "Unit/Name/ZHBRNavigator",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "100"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRNemesis": {
+     "name": "Unit/Name/ZHBRNemesis",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "450",
+      "Vespene": "350"
+     },
+     "food": "-7",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRNemesisAdvanced": {
+     "name": "Unit/Name/ZHBRNemesisAdvanced",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "450",
+      "Vespene": "350"
+     },
+     "food": "-7",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRPollinator": {
+     "name": "Unit/Name/ZHBRPollinator",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRPollinatorWeapon@Weapon": {
+     "name": "Unit/Name/ZHBRPollinatorWeapon@Weapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRPowerField@DummyUnit": {
+     "name": "Unit/Name/ZHBRPowerField@DummyUnit",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Other,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRProjector": {
+     "name": "Unit/Name/ZHBRProjector",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRProteus": {
+     "name": "Unit/Name/ZHBRProteus",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "75"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRPsionicTornado": {
+     "name": "Unit/Name/ZHBRPsionicTornado",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Spell,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRPsyon": {
+     "name": "Unit/Name/ZHBRPsyon",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "175",
+      "Vespene": "125"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRRaceControl": {
+     "name": "Unit/Name/ZHBRRaceControl",
+     "structure": true,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Character,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRSentinel": {
+     "name": "Unit/Name/ZHBRSentinel",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRShapeshifter": {
+     "name": "Unit/Name/ZHBRShapeshifter",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "250"
+     },
+     "food": "-5",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRShapeshifterWeapon2@Weapon": {
+     "name": "Unit/Name/ZHBRShapeshifterWeapon2@Weapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRShapeshifterWeapon@Weapon": {
+     "name": "Unit/Name/ZHBRShapeshifterWeapon@Weapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRSpirit": {
+     "name": "Unit/Name/ZHBRSpirit",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "25"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRSpirit@Phantasm": {
+     "name": "Unit/Name/ZHBRSpirit@Phantasm",
+     "structure": false,
+     "air": true,
+     "cost": {},
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRStasisCell": {
+     "name": "Unit/Name/ZHBRStasisCell",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRStrider": {
+     "name": "Unit/Name/ZHBRStrider",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "125"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRStriderCrawler": {
+     "name": "Unit/Name/ZHBRStriderCrawler",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRStriderWeapon@Missile": {
+     "name": "Unit/Name/ZHBRStriderWeapon@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRStriderWeapon@MissileEvaporator": {
+     "name": "Unit/Name/ZHBRStriderWeapon@MissileEvaporator",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRTemple": {
+     "name": "Unit/Name/ZHBRTemple",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "400"
+     },
+     "food": "15",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "ZHBRMinion"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRTomb": {
+     "name": "Unit/Name/ZHBRTomb",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "125"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRVespeneConcentrator": {
+     "name": "Unit/Name/ZHBRVespeneConcentrator",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "225"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRVoidForge": {
+     "name": "Unit/Name/ZHBRVoidForge",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "250"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRVoidRift": {
+     "name": "Unit/Name/ZHBRVoidRift",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "175"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "ZHBRWarrior",
+      "ZHBRFlayer",
+      "ZHBRSentinel",
+      "ZHBRWarbringer",
+      "ZHBRProteus",
+      "ZHBRStrider",
+      "ZHBRChimera",
+      "ZHBRDreadnok",
+      "ZHBRBehemoth",
+      "ZHBRDominator",
+      "ZHBREnergator",
+      "ZHBRNavigator",
+      "ZHBRConductor",
+      "ZHBRPsyon",
+      "ZHBRPollinator",
+      "ZHBRShapeshifter",
+      "ZHBRNemesis"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRVoidRiftTrain@Missile": {
+     "name": "Unit/Name/ZHBRVoidRiftTrain@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRVoidThrasher": {
+     "name": "Unit/Name/ZHBRVoidThrasher",
+     "structure": false,
+     "air": true,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Hero,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRWarbringer": {
+     "name": "Unit/Name/ZHBRWarbringer",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "175"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRWarbringerWeaponMaceCannon@Missile": {
+     "name": "Unit/Name/ZHBRWarbringerWeaponMaceCannon@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRWarrior": {
+     "name": "Unit/Name/ZHBRWarrior",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRWarrior@Changeling": {
+     "name": "Unit/Name/ZHBRWarrior@Changeling",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRWarriorWeapon@Missile": {
+     "name": "Unit/Name/ZHBRWarriorWeapon@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZHBRWarriorWeapon@MissileUpgraded": {
+     "name": "Unit/Name/ZHBRWarriorWeapon@MissileUpgraded",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    }
+   },
+   "commands": [
+    {
+     "source": "ZHBRAmplifier",
+     "abil": "ZHBRStructureTeleport@Amplifier",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRAmplifier",
+     "button": "ZHBRMinionBuild@SummonAmplifier",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRCapsule",
+     "abil": "ZHBRStructureTeleport@Capsule",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRCapsule",
+     "button": "ZHBRMinionBuild@SummonCapsule",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRCapsule",
+     "abil": "ZHBRCapsule@Research",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRUpgradeToAdvancedBehemoth",
+     "button": "ZHBRUpgradeToAdvancedBehemoth",
+     "on_card": true,
+     "requirement": "ZHBRUpgradeToAdvancedBehemoth@Show"
+    },
+    {
+     "source": "ZHBRCapsule",
+     "abil": "ZHBRCapsule@Research",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRUpgradeToAdvancedDominator",
+     "button": "ZHBRUpgradeToAdvancedDominator",
+     "on_card": true,
+     "requirement": "ZHBRUpgradeToAdvancedDominator@Show"
+    },
+    {
+     "source": "ZHBRCapsule",
+     "abil": "ZHBRCapsule@Research",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRAnnihilation",
+     "button": "ZHBRAnnihilation",
+     "on_card": true,
+     "requirement": "ZHBRDestructionOrb@Research"
+    },
+    {
+     "source": "ZHBRCapsule",
+     "abil": "ZHBRCapsule@Research",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRBrokenDNA",
+     "button": "ZHBRBrokenDNA",
+     "on_card": true,
+     "requirement": "ZHBRBrokenDNA@Research"
+    },
+    {
+     "source": "ZHBRConductor",
+     "abil": "ZHBRPowerField",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "ZHBRPowerField@DummyUnit",
+     "button": "ZHBRPowerField",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRConstruct@AntiAir",
+     "abil": "ZHBRStructureTeleport@ConstructAntiAir",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRConstruct@AntiAir",
+     "button": "ZHBRMinionBuild@ConstructAntiAir",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRConstruct@AntiAir",
+     "abil": "ZHBRConstruct@TransformToAntiGround",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "ZHBRConstruct@AntiGround",
+     "button": "ZHBRConstruct@TransformToConstructAntiGround",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRConstruct@AntiGround",
+     "abil": "ZHBRConstruct@TransformToAntiAir",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "ZHBRConstruct@AntiAir",
+     "button": "ZHBRConstruct@TransformToConstructAntiAir",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRConstruct@AntiGround",
+     "abil": "ZHBRStructureTeleport@ConstructAntiGround",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRConstruct@AntiGround",
+     "button": "ZHBRMinionBuild@ConstructAntiGround",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRCrypt",
+     "abil": "ZHBRStructureTeleport@Crypt",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRCrypt",
+     "button": "ZHBRMinionBuild@SummonCrypt",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRCrypt",
+     "abil": "ZHBRCrypt@Research",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRProtectionJump@ZHBRProtectionJump",
+     "button": "ZHBRProtectionJump",
+     "on_card": false,
+     "requirement": "ZHBRProtectionJump@Research"
+    },
+    {
+     "source": "ZHBRCrypt",
+     "abil": "ZHBRCrypt@Research",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRWarbringerOrbitalGuidance",
+     "button": "ZHBRWarbringerOrbitalGuidance",
+     "on_card": true,
+     "requirement": "ZHBRWarbringerOrbitalGuidance@OrbitalGuidance"
+    },
+    {
+     "source": "ZHBRCrypt",
+     "abil": "ZHBRCrypt@Research",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRUltimateUnitOfTransfusion",
+     "button": "ZHBRUltimateUnitOfTransfusion",
+     "on_card": true,
+     "requirement": "ZHBRUltimateUnitOfTransfusion@Research"
+    },
+    {
+     "source": "ZHBRCrypt",
+     "abil": "ZHBRCrypt@Research",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRIndestructible",
+     "button": "ZHBRIndestructible",
+     "on_card": true,
+     "requirement": "ZHBRIndestructible@Research"
+    },
+    {
+     "source": "ZHBRDeformer",
+     "abil": "ZHBRStructureTeleport@Deformer",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRDeformer",
+     "button": "ZHBRMinionBuild@SummonDeformer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRDreadnok",
+     "abil": "ZHBRPsionicTornado",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "ZHBRPsionicTornado",
+     "button": "ZHBRPsionicTornado",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRHarvester",
+     "abil": "ZHBRStructureTeleport@Harvester",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRHarvester",
+     "button": "ZHBRMinionBuild@SummonHarvester",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRHarvesterRich",
+     "abil": "ZHBRStructureTeleport@Harvester",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRHarvester",
+     "button": "ZHBRMinionBuild@SummonHarvester",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRStructureTeleport@HoldingCell",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRHoldingCell",
+     "button": "ZHBRMinionBuild@SummonHoldingCell",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRPrimeSummoning",
+     "button": "ZHBRPrimeSummoning@Research",
+     "on_card": false,
+     "requirement": "ZHBRPrimeSummoning@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRIonicField",
+     "button": "ZHBRIonicField",
+     "on_card": true,
+     "requirement": "ZHBRIonicField@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRRestorationHealth",
+     "button": "ZHBRRestorationShield",
+     "on_card": true,
+     "requirement": "ZHBRRestorationHealth@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRVoidShield",
+     "button": "ZHBRVoidShield",
+     "on_card": true,
+     "requirement": "ZHBRVoidShield@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRGroundWeaponUpgradeLevel1",
+     "button": "ZHBRGroundWeaponUpgradeLevel1",
+     "on_card": true,
+     "requirement": "ZHBRGroundWeaponUpgradeLevel1@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRGroundWeaponUpgradeLevel2",
+     "button": "ZHBRGroundWeaponUpgradeLevel2",
+     "on_card": true,
+     "requirement": "ZHBRGroundWeaponUpgradeLevel2@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRGroundWeaponUpgradeLevel3",
+     "button": "ZHBRGroundWeaponUpgradeLevel3",
+     "on_card": true,
+     "requirement": "ZHBRGroundWeaponUpgradeLevel3@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRAirWeaponUpgradeLevel1",
+     "button": "ZHBRAirWeaponUpgradeLevel1",
+     "on_card": true,
+     "requirement": "ZHBRAirWeaponUpgradeLevel1@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRAirWeaponUpgradeLevel2",
+     "button": "ZHBRAirWeaponUpgradeLevel2",
+     "on_card": true,
+     "requirement": "ZHBRAirWeaponUpgradeLevel2@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRAirWeaponUpgradeLevel3",
+     "button": "ZHBRAirWeaponUpgradeLevel3",
+     "on_card": true,
+     "requirement": "ZHBRAirWeaponUpgradeLevel3@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRGroundArmorUpgradeLevel1",
+     "button": "ZHBRGroundArmorUpgradeLevel1",
+     "on_card": true,
+     "requirement": "ZHBRGroundArmorUpgradeLevel1@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRGroundArmorUpgradeLevel2",
+     "button": "ZHBRGroundArmorUpgradeLevel2",
+     "on_card": true,
+     "requirement": "ZHBRGroundArmorUpgradeLevel2"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research13",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRGroundArmorUpgradeLevel3",
+     "button": "ZHBRGroundArmorUpgradeLevel3",
+     "on_card": true,
+     "requirement": "ZHBRGroundArmorUpgradeLevel3"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research14",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRAirArmorUpgradeLevel1",
+     "button": "ZHBRAirArmorUpgradeLevel1",
+     "on_card": true,
+     "requirement": "ZHBRAirArmorUpgradeLevel1@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research15",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRAirArmorUpgradeLevel2",
+     "button": "ZHBRAirArmorUpgradeLevel2",
+     "on_card": true,
+     "requirement": "ZHBRAirArmorUpgradeLevel2@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research16",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRAirArmorUpgradeLevel3",
+     "button": "ZHBRAirArmorUpgradeLevel3",
+     "on_card": true,
+     "requirement": "ZHBRAirArmorUpgradeLevel3@Research"
+    },
+    {
+     "source": "ZHBRHoldingCell",
+     "abil": "ZHBRHoldingCell@Research",
+     "cmd": "Research17",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRVoidBonus",
+     "button": "ZHBRVoidBonus@Research",
+     "on_card": true,
+     "requirement": "ZHBRVoidBonus@Research"
+    },
+    {
+     "source": "ZHBRIonicCrystal",
+     "abil": "ZHBRIonicCrystalMorph@TransfromToMoveableIonicCrystal",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "ZHBRIonicCrystal@Moveable",
+     "button": "ZHBRIonicCrystalMorph@TransformToMoveableIonicCrystal",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRIonicCrystal",
+     "abil": "ZHBRStructureTeleport@IonicCrystal",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRIonicCrystal",
+     "button": "ZHBRMinionBuild@SummonIonicCrystal",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRIonicCrystal@Moveable",
+     "abil": "ZHBRIonicCrystalMorph@TransformToStaticIonicCrystal",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": null,
+     "button": null,
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRIonicCrystal@Moveable",
+     "abil": "ZHBRStructureTeleport@IonicCrystal",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRIonicCrystal",
+     "button": "ZHBRMinionBuild@SummonIonicCrystal",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRKeystone",
+     "abil": "ZHBRStructureTeleport@Keystone",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRKeystone",
+     "button": "ZHBRMinionBuild@SummonKeystone",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRKeystone",
+     "abil": "ZHBRKeystone@Research",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRIndestructible",
+     "button": "ZHBRIndestructible",
+     "on_card": false,
+     "requirement": "ZHBRIndestructible@Research"
+    },
+    {
+     "source": "ZHBRKeystone",
+     "abil": "ZHBRKeystone@Research",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRDeepTunnel",
+     "button": "ZHBRDeepTunnel@Research",
+     "on_card": true,
+     "requirement": "ZHBRDeepTunnel@Research"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRTemple",
+     "button": "ZHBRMinionBuild@SummonTemple",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRIonicCrystal",
+     "button": "ZHBRMinionBuild@SummonIonicCrystal",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRHarvester",
+     "button": "ZHBRMinionBuild@SummonHarvester",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRDeformer",
+     "button": "ZHBRMinionBuild@SummonDeformer",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRStasisCell",
+     "button": "ZHBRMinionBuild@SummonStasisCell",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build6",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRVespeneConcentrator",
+     "button": "ZHBRMinionBuild@SummonVespeneConcentrator",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresHarvesterUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build7",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRVoidForge",
+     "button": "ZHBRMinionBuild@SummonVoidForge",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresProjectorUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build8",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRHoldingCell",
+     "button": "ZHBRMinionBuild@SummonHoldingCell",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresIonicCrystalUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build9",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRVoidRift",
+     "button": "ZHBRMinionBuild@SummonVoidRift",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresIonicCrystalUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build10",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRProjector",
+     "button": "ZHBRMinionBuild@SummonProjector",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCryptOrTombUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build15",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRCrypt",
+     "button": "ZHBRMinionBuild@SummonCrypt",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build16",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRTomb",
+     "button": "ZHBRMinionBuild@SummonTomb",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build17",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRConstruct@AntiGround",
+     "button": "ZHBRMinionBuild@SummonConstructAntiGround",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresHoldingCellUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build18",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRConstruct@AntiAir",
+     "button": "ZHBRMinionBuild@SummonConstructAntiAir",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresHoldingCellUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build19",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRCapsule",
+     "button": "ZHBRMinionBuild@SummonCapsule",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresKeystoneUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build21",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRAmplifier",
+     "button": "ZHBRMinionBuild@SummonAmplifier",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresHarvesterUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild",
+     "cmd": "Build22",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRKeystone",
+     "button": "ZHBRMinionBuild@SummonKeystone",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCryptOrTombUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRTemple",
+     "button": "ZHBRMinionBuild@SummonTemple",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRIonicCrystal",
+     "button": "ZHBRMinionBuild@SummonIonicCrystal",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRHarvester",
+     "button": "ZHBRMinionBuild@SummonHarvester",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRDeformer",
+     "button": "ZHBRMinionBuild@SummonDeformer",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRStasisCell",
+     "button": "ZHBRMinionBuild@SummonStasisCell",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build6",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRVespeneConcentrator",
+     "button": "ZHBRMinionBuild@SummonVespeneConcentrator",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresHarvesterUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build7",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRVoidForge",
+     "button": "ZHBRMinionBuild@SummonVoidForge",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresProjectorUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build8",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRHoldingCell",
+     "button": "ZHBRMinionBuild@SummonHoldingCell",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresIonicCrystalUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build9",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRVoidRift",
+     "button": "ZHBRMinionBuild@SummonVoidRift",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresIonicCrystalUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build10",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRProjector",
+     "button": "ZHBRMinionBuild@SummonProjector",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresCryptOrTombUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build15",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRCrypt",
+     "button": "ZHBRMinionBuild@SummonCrypt",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build16",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRTomb",
+     "button": "ZHBRMinionBuild@SummonTomb",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build17",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRConstruct@AntiGround",
+     "button": "ZHBRMinionBuild@SummonConstructAntiGround",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresHoldingCellUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build18",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRConstruct@AntiAir",
+     "button": "ZHBRMinionBuild@SummonConstructAntiAir",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresHoldingCellUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build19",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRCapsule",
+     "button": "ZHBRMinionBuild@SummonCapsule",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresKeystoneUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build21",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRAmplifier",
+     "button": "ZHBRMinionBuild@SummonAmplifier",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresHarvesterUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionBuild@Main",
+     "cmd": "Build22",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRKeystone",
+     "button": "ZHBRMinionBuild@SummonKeystone",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresCryptOrTombUse"
+    },
+    {
+     "source": "ZHBRMinion",
+     "abil": "ZHBRMinionMorph@MechanicalReincarnation",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "ZHBRSpirit",
+     "button": "ZHBRMinionMorph",
+     "on_card": true,
+     "requirement": "ZHBRMinionMorph@Research"
+    },
+    {
+     "source": "ZHBRProjector",
+     "abil": "ZHBRStructureTeleport@Projector",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRProjector",
+     "button": "ZHBRMinionBuild@SummonProjector",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRProjector",
+     "abil": "ZHBRProjector@Research",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRToxicity",
+     "button": "ZHBRToxicity@Research",
+     "on_card": false,
+     "requirement": "ZHBRToxicity@Research"
+    },
+    {
+     "source": "ZHBRProjector",
+     "abil": "ZHBRProjector@Research",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRAcceleration",
+     "button": "ZHBRAcceleration@Research",
+     "on_card": true,
+     "requirement": "ZHBRAcceleration@Research"
+    },
+    {
+     "source": "ZHBRShapeshifter",
+     "abil": "ZHBRVoidChasm",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "HybridVoidChazmBigForceField",
+     "button": "ZHBRVoidChasm",
+     "on_card": true,
+     "requirement": "ZHBRVoidChasm@Use"
+    },
+    {
+     "source": "ZHBRSpirit",
+     "abil": "ZHBRVoidPhantom",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "ZHBRSpirit@Phantasm",
+     "button": "ZHBRVoidPhantom",
+     "on_card": true,
+     "requirement": "ZHBRSpiritSiegeMod@IsSieged"
+    },
+    {
+     "source": "ZHBRStasisCell",
+     "abil": "ZHBRStructureTeleport@StasisCell",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRStasisCell",
+     "button": "ZHBRMinionBuild@SummonStasisCell",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRStasisCell",
+     "abil": "ZHBRStasisCell@Research",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRFlayerFury",
+     "button": "ZHBRFlayerFury@Research",
+     "on_card": true,
+     "requirement": "ZHBRFlayerFury@Research"
+    },
+    {
+     "source": "ZHBRStasisCell",
+     "abil": "ZHBRStasisCell@Research",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRProtectionJump@ZHBRProtectionJump",
+     "button": "ZHBRProtectionJump",
+     "on_card": false,
+     "requirement": "ZHBRProtectionJump@Research"
+    },
+    {
+     "source": "ZHBRStasisCell",
+     "abil": "ZHBRStasisCell@Research",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRWarriorDeconstruction@Deconstruction",
+     "button": "ZHBRWarriorDeconstruction",
+     "on_card": true,
+     "requirement": "ZHBRWarriorDeconstruction@Research"
+    },
+    {
+     "source": "ZHBRStasisCell",
+     "abil": "ZHBRStasisCell@Research",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRFlayerBerserker@Berserker",
+     "button": "ZHBRFlayerBerserker",
+     "on_card": true,
+     "requirement": "ZHBRFlayerBerserker@Research"
+    },
+    {
+     "source": "ZHBRStasisCell",
+     "abil": "ZHBRStasisCell@Research",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRSubjugationJump@ZHBRSubjugation",
+     "button": "ZHBRSentinelSubjugationResearch",
+     "on_card": true,
+     "requirement": "ZHBRSubjugationJump@Research"
+    },
+    {
+     "source": "ZHBRTemple",
+     "abil": "ZHBRStructureTeleport@Temple",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRTemple",
+     "button": "ZHBRMinionBuild@SummonTemple",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRTemple",
+     "abil": "ZHBRTempleTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRMinion",
+     "button": "ZHBRTempleTrain@SummonMinion",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRTomb",
+     "abil": "ZHBRStructureTeleport@Tomb",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRTomb",
+     "button": "ZHBRMinionBuild@SummonTomb",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRTomb",
+     "abil": "ZHBRTomb@Research",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRDisappearance",
+     "button": "ZHBRDisappearance@Research",
+     "on_card": true,
+     "requirement": "ZHBRDisappearance@Research"
+    },
+    {
+     "source": "ZHBRTomb",
+     "abil": "ZHBRTomb@Research",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRPhaseShift",
+     "button": "ConductorPhaseShiftResearch",
+     "on_card": true,
+     "requirement": "ZHBRPhaseShift@Research"
+    },
+    {
+     "source": "ZHBRTomb",
+     "abil": "ZHBRTomb@Research",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRMoveSpirit",
+     "button": "ZHBRMoveSpirit@Research",
+     "on_card": true,
+     "requirement": "ZHBRCloakedSpirit@Research"
+    },
+    {
+     "source": "ZHBRVespeneConcentrator",
+     "abil": "ZHBRStructureTeleport@VespeneConcentrator",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRVespeneConcentrator",
+     "button": "ZHBRMinionBuild@SummonVespeneConcentrator",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRVoidForge",
+     "abil": "ZHBRStructureTeleport@VoidForge",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRVoidForge",
+     "button": "ZHBRMinionBuild@SummonVoidForge",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRVoidForge",
+     "abil": "ZHBRVoidForge@Research",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBREnhancedArmor@Upgrade",
+     "button": "ZHBREnhancedArmor",
+     "on_card": false,
+     "requirement": "ZHBREnhancedArmor@Research"
+    },
+    {
+     "source": "ZHBRVoidForge",
+     "abil": "ZHBRVoidForge@Research",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRUpgradeToAdvancedNemesis",
+     "button": "ZHBRUpgradeToAdvancedNemesis",
+     "on_card": true,
+     "requirement": "ZHBRUpgradeToAdvancedNemesis@Research"
+    },
+    {
+     "source": "ZHBRVoidForge",
+     "abil": "ZHBRVoidForge@Research",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ZHBRVoidChasm",
+     "button": "ZHBRVoidChasm@Research",
+     "on_card": true,
+     "requirement": "ZHBRVoidChasm@Research"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRStructureTeleport@VoidRift",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ZHBRVoidRift",
+     "button": "ZHBRMinionBuild@SummonVoidRift",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRChimera",
+     "button": "ZHBRVoidRiftTrain@SummonChimera",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresKeystoneUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRWarrior",
+     "button": "ZHBRVoidRiftTrain@SummonWarrior",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRFlayer",
+     "button": "ZHBRVoidRiftTrain@SummonFlayer",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresStasisCellUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRWarbringer",
+     "button": "ZHBRVoidRiftTrain@SummonWarbringer",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCryptUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRSentinel",
+     "button": "ZHBRVoidRiftTrain@SummonSentinel",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresStasisCellUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRProteus",
+     "button": "ZHBRVoidRiftTrain@SummonProteus",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCryptUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRStrider",
+     "button": "ZHBRVoidRiftTrain@SummonStrider",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCryptUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRBehemoth",
+     "button": "ZHBRVoidRiftTrain@SummonBehemoth",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCapsuleUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRDominator",
+     "button": "ZHBRVoidRiftTrain@SummonDominator",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCapsuleUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRDreadnok",
+     "button": "ZHBRVoidRiftTrain@SummonDreadnok",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresKeystoneUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRNavigator",
+     "button": "ZHBRVoidRiftTrain@SummonNavigator",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresTombUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train16",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBREnergator",
+     "button": "ZHBRVoidRiftTrain@SummonEnergator",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresTombUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRPollinator",
+     "button": "ZHBRVoidRiftTrain@SummonPollinator",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresProjectorUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRShapeshifter",
+     "button": "ZHBRVoidRiftTrain@SummonShapeshifter",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidForgeUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train19",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRNemesis",
+     "button": "ZHBRVoidRiftTrain@SummonNemesis",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidForgeUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train20",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRConductor",
+     "button": "ZHBRVoidRiftTrain@SummonConductor",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresTombUse"
+    },
+    {
+     "source": "ZHBRVoidRift",
+     "abil": "ZHBRVoidRiftTrain",
+     "cmd": "Train21",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ZHBRPsyon",
+     "button": "ZHBRVoidRiftTrain@SummonPsyon",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresProjectorUse"
+    }
+   ],
+   "edges": [
+    {
+     "from": "ZHBRAmplifier",
+     "to": "ZHBRAmplifier",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@Amplifier,Build1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRCapsule",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@Capsule,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRUpgradeToAdvancedBehemoth",
+     "kind": "researches",
+     "via": "ZHBRCapsule@Research,Research1",
+     "on_card": true,
+     "requirement": "ZHBRUpgradeToAdvancedBehemoth@Show"
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRUpgradeToAdvancedDominator",
+     "kind": "researches",
+     "via": "ZHBRCapsule@Research,Research2",
+     "on_card": true,
+     "requirement": "ZHBRUpgradeToAdvancedDominator@Show"
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRAnnihilation",
+     "kind": "researches",
+     "via": "ZHBRCapsule@Research,Research3",
+     "on_card": true,
+     "requirement": "ZHBRDestructionOrb@Research"
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRBrokenDNA",
+     "kind": "researches",
+     "via": "ZHBRCapsule@Research,Research4",
+     "on_card": true,
+     "requirement": "ZHBRBrokenDNA@Research"
+    },
+    {
+     "from": "ZHBRConductor",
+     "to": "ZHBRPowerField@DummyUnit",
+     "kind": "spawns",
+     "via": "ZHBRPowerField,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRConstruct@AntiAir",
+     "to": "ZHBRConstruct@AntiAir",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@ConstructAntiAir,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRConstruct@AntiAir",
+     "to": "ZHBRConstruct@AntiGround",
+     "kind": "morphs",
+     "via": "ZHBRConstruct@TransformToAntiGround,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRConstruct@AntiGround",
+     "to": "ZHBRConstruct@AntiAir",
+     "kind": "morphs",
+     "via": "ZHBRConstruct@TransformToAntiAir,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRConstruct@AntiGround",
+     "to": "ZHBRConstruct@AntiGround",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@ConstructAntiGround,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRCrypt",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@Crypt,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRProtectionJump@ZHBRProtectionJump",
+     "kind": "researches",
+     "via": "ZHBRCrypt@Research,Research1",
+     "on_card": false,
+     "requirement": "ZHBRProtectionJump@Research"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRWarbringerOrbitalGuidance",
+     "kind": "researches",
+     "via": "ZHBRCrypt@Research,Research2",
+     "on_card": true,
+     "requirement": "ZHBRWarbringerOrbitalGuidance@OrbitalGuidance"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRWarbringerOrbitalGuidance",
+     "kind": "unlocks",
+     "via": "ZHBRWarbringerOrbitalGuidance@OrbitalGuidance",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRCrypt@Research,Research2"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRUltimateUnitOfTransfusion",
+     "kind": "researches",
+     "via": "ZHBRCrypt@Research,Research3",
+     "on_card": true,
+     "requirement": "ZHBRUltimateUnitOfTransfusion@Research"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRIndestructible",
+     "kind": "researches",
+     "via": "ZHBRCrypt@Research,Research4",
+     "on_card": true,
+     "requirement": "ZHBRIndestructible@Research"
+    },
+    {
+     "from": "ZHBRDeformer",
+     "to": "ZHBRDeformer",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@Deformer,Build1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRDreadnok",
+     "to": "ZHBRPsionicTornado",
+     "kind": "spawns",
+     "via": "ZHBRPsionicTornado,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRHarvester",
+     "to": "ZHBRHarvester",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@Harvester,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRHarvesterRich",
+     "to": "ZHBRHarvester",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@Harvester,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRHoldingCell",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@HoldingCell,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRPrimeSummoning",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research1",
+     "on_card": false,
+     "requirement": "ZHBRPrimeSummoning@Research"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRIonicField",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research2",
+     "on_card": true,
+     "requirement": "ZHBRIonicField@Research"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRRestorationHealth",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research3",
+     "on_card": true,
+     "requirement": "ZHBRRestorationHealth@Research"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRRestorationHealth",
+     "kind": "unlocks",
+     "via": "ZHBRRestorationHealth@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research3"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRRestorationHealth",
+     "kind": "unlocks",
+     "via": "ZHBRRestorationHealth@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research3"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRVoidShield",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research4",
+     "on_card": true,
+     "requirement": "ZHBRVoidShield@Research"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRGroundWeaponUpgradeLevel1",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research5",
+     "on_card": true,
+     "requirement": "ZHBRGroundWeaponUpgradeLevel1@Research"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRGroundWeaponUpgradeLevel2",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research6",
+     "on_card": true,
+     "requirement": "ZHBRGroundWeaponUpgradeLevel2@Research"
+    },
+    {
+     "from": "ZHBRGroundWeaponUpgradeLevel1",
+     "to": "ZHBRGroundWeaponUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRGroundWeaponUpgradeLevel2@Research",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeZHBRGroundWeaponUpgradeLevel1CompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research6"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRGroundWeaponUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRGroundWeaponUpgradeLevel2@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research6"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRGroundWeaponUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRGroundWeaponUpgradeLevel2@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research6"
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRGroundWeaponUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRGroundWeaponUpgradeLevel2@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCapsuleCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research6"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRGroundWeaponUpgradeLevel3",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research7",
+     "on_card": true,
+     "requirement": "ZHBRGroundWeaponUpgradeLevel3@Research"
+    },
+    {
+     "from": "ZHBRGroundWeaponUpgradeLevel2",
+     "to": "ZHBRGroundWeaponUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRGroundWeaponUpgradeLevel3@Research",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeZHBRGroundWeaponUpgradeLevel2CompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research7"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRGroundWeaponUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRGroundWeaponUpgradeLevel3@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research7"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRGroundWeaponUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRGroundWeaponUpgradeLevel3@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research7"
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRGroundWeaponUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRGroundWeaponUpgradeLevel3@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCapsuleCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research7"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRAirWeaponUpgradeLevel1",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research8",
+     "on_card": true,
+     "requirement": "ZHBRAirWeaponUpgradeLevel1@Research"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRAirWeaponUpgradeLevel2",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research9",
+     "on_card": true,
+     "requirement": "ZHBRAirWeaponUpgradeLevel2@Research"
+    },
+    {
+     "from": "ZHBRAirWeaponUpgradeLevel1",
+     "to": "ZHBRAirWeaponUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRAirWeaponUpgradeLevel2@Research",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeZHBRAirWeaponUpgradeLevel1CompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research9"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRAirWeaponUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRAirWeaponUpgradeLevel2@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research9"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRAirWeaponUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRAirWeaponUpgradeLevel2@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRProjectorCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research9"
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBRAirWeaponUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRAirWeaponUpgradeLevel2@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidForgeCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research9"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRAirWeaponUpgradeLevel3",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research10",
+     "on_card": true,
+     "requirement": "ZHBRAirWeaponUpgradeLevel3@Research"
+    },
+    {
+     "from": "ZHBRAirWeaponUpgradeLevel2",
+     "to": "ZHBRAirWeaponUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRAirWeaponUpgradeLevel3@Research",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeZHBRAirWeaponUpgradeLevel2CompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research10"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRAirWeaponUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRAirWeaponUpgradeLevel3@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research10"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRAirWeaponUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRAirWeaponUpgradeLevel3@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRProjectorCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research10"
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBRAirWeaponUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRAirWeaponUpgradeLevel3@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidForgeCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research10"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRGroundArmorUpgradeLevel1",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research11",
+     "on_card": true,
+     "requirement": "ZHBRGroundArmorUpgradeLevel1@Research"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRGroundArmorUpgradeLevel2",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research12",
+     "on_card": true,
+     "requirement": "ZHBRGroundArmorUpgradeLevel2"
+    },
+    {
+     "from": "ZHBRGroundArmorUpgradeLevel1",
+     "to": "ZHBRGroundArmorUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRGroundArmorUpgradeLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeZHBRGroundArmorUpgradeLevel1CompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research12"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRGroundArmorUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRGroundArmorUpgradeLevel2",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research12"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRGroundArmorUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRGroundArmorUpgradeLevel2",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research12"
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRGroundArmorUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRGroundArmorUpgradeLevel2",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCapsuleCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research12"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRGroundArmorUpgradeLevel3",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research13",
+     "on_card": true,
+     "requirement": "ZHBRGroundArmorUpgradeLevel3"
+    },
+    {
+     "from": "ZHBRGroundArmorUpgradeLevel2",
+     "to": "ZHBRGroundArmorUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRGroundArmorUpgradeLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeZHBRGroundArmorUpgradeLevel2CompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research13"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRGroundArmorUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRGroundArmorUpgradeLevel3",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research13"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRGroundArmorUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRGroundArmorUpgradeLevel3",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research13"
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRGroundArmorUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRGroundArmorUpgradeLevel3",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCapsuleCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research13"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRAirArmorUpgradeLevel1",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research14",
+     "on_card": true,
+     "requirement": "ZHBRAirArmorUpgradeLevel1@Research"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRAirArmorUpgradeLevel2",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research15",
+     "on_card": true,
+     "requirement": "ZHBRAirArmorUpgradeLevel2@Research"
+    },
+    {
+     "from": "ZHBRAirArmorUpgradeLevel1",
+     "to": "ZHBRAirArmorUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRAirArmorUpgradeLevel2@Research",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeZHBRAirArmorUpgradeLevel1CompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research15"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRAirArmorUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRAirArmorUpgradeLevel2@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research15"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRAirArmorUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRAirArmorUpgradeLevel2@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRProjectorCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research15"
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBRAirArmorUpgradeLevel2",
+     "kind": "unlocks",
+     "via": "ZHBRAirArmorUpgradeLevel2@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidForgeCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research15"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRAirArmorUpgradeLevel3",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research16",
+     "on_card": true,
+     "requirement": "ZHBRAirArmorUpgradeLevel3@Research"
+    },
+    {
+     "from": "ZHBRAirArmorUpgradeLevel2",
+     "to": "ZHBRAirArmorUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRAirArmorUpgradeLevel3@Research",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeZHBRAirArmorUpgradeLevel2CompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research16"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRAirArmorUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRAirArmorUpgradeLevel3@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research16"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRAirArmorUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRAirArmorUpgradeLevel3@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRProjectorCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research16"
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBRAirArmorUpgradeLevel3",
+     "kind": "unlocks",
+     "via": "ZHBRAirArmorUpgradeLevel3@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidForgeCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research16"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRVoidBonus",
+     "kind": "researches",
+     "via": "ZHBRHoldingCell@Research,Research17",
+     "on_card": true,
+     "requirement": "ZHBRVoidBonus@Research"
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBRVoidBonus",
+     "kind": "unlocks",
+     "via": "ZHBRVoidBonus@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidForgeCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research17"
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRVoidBonus",
+     "kind": "unlocks",
+     "via": "ZHBRVoidBonus@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCapsuleCompleteOnly",
+     "command": "ZHBRHoldingCell@Research,Research17"
+    },
+    {
+     "from": "ZHBRIonicCrystal",
+     "to": "ZHBRIonicCrystal@Moveable",
+     "kind": "morphs",
+     "via": "ZHBRIonicCrystalMorph@TransfromToMoveableIonicCrystal,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRIonicCrystal",
+     "to": "ZHBRIonicCrystal",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@IonicCrystal,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRIonicCrystal@Moveable",
+     "to": null,
+     "kind": "morphs",
+     "via": "ZHBRIonicCrystalMorph@TransformToStaticIonicCrystal,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRIonicCrystal@Moveable",
+     "to": "ZHBRIonicCrystal",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@IonicCrystal,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRKeystone",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@Keystone,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRIndestructible",
+     "kind": "researches",
+     "via": "ZHBRKeystone@Research,Research2",
+     "on_card": false,
+     "requirement": "ZHBRIndestructible@Research"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRDeepTunnel",
+     "kind": "researches",
+     "via": "ZHBRKeystone@Research,Research3",
+     "on_card": true,
+     "requirement": "ZHBRDeepTunnel@Research"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRTemple",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRIonicCrystal",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRHarvester",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRDeformer",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build4",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRDeformer",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresVoidRiftUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidRiftCompleteOnly",
+     "command": "ZHBRMinionBuild,Build4"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRStasisCell",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build5",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRStasisCell",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresVoidRiftUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidRiftCompleteOnly",
+     "command": "ZHBRMinionBuild,Build5"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRVespeneConcentrator",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build6",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresHarvesterUse"
+    },
+    {
+     "from": "TechAlias_ZHBR_Harvester",
+     "to": "ZHBRVespeneConcentrator",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresHarvesterUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTechAlias_ZHBR_HarvesterCompleteOnly4064654695",
+     "command": "ZHBRMinionBuild,Build6"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRVoidForge",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build7",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresProjectorUse"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRVoidForge",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresProjectorUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRProjectorCompleteOnly",
+     "command": "ZHBRMinionBuild,Build7"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRHoldingCell",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build8",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresIonicCrystalUse"
+    },
+    {
+     "from": "Alias_ZHBRIonicCrystal",
+     "to": "ZHBRHoldingCell",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresIonicCrystalUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_ZHBRIonicCrystalCompleteOnly2766371930TechTreeCheat",
+     "command": "ZHBRMinionBuild,Build8"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRVoidRift",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build9",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresIonicCrystalUse"
+    },
+    {
+     "from": "Alias_ZHBRIonicCrystal",
+     "to": "ZHBRVoidRift",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresIonicCrystalUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_ZHBRIonicCrystalCompleteOnly2766371930TechTreeCheat",
+     "command": "ZHBRMinionBuild,Build9"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRProjector",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build10",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCryptOrTombUse"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRProjector",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptOrTombUse",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRMinionBuild,Build10"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRProjector",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptOrTombUse",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRMinionBuild,Build10"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRCrypt",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build15",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRCrypt",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresVoidRiftUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidRiftCompleteOnly",
+     "command": "ZHBRMinionBuild,Build15"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRTomb",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build16",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRTomb",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresVoidRiftUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidRiftCompleteOnly",
+     "command": "ZHBRMinionBuild,Build16"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRConstruct@AntiGround",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build17",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresHoldingCellUse"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRConstruct@AntiGround",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresHoldingCellUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRHoldingCellCompleteOnly",
+     "command": "ZHBRMinionBuild,Build17"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRConstruct@AntiAir",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build18",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresHoldingCellUse"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRConstruct@AntiAir",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresHoldingCellUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRHoldingCellCompleteOnly",
+     "command": "ZHBRMinionBuild,Build18"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRCapsule",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build19",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresKeystoneUse"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRCapsule",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresKeystoneUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRMinionBuild,Build19"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRAmplifier",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build21",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresHarvesterUse"
+    },
+    {
+     "from": "TechAlias_ZHBR_Harvester",
+     "to": "ZHBRAmplifier",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresHarvesterUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTechAlias_ZHBR_HarvesterCompleteOnly4064654695",
+     "command": "ZHBRMinionBuild,Build21"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRKeystone",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild,Build22",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCryptOrTombUse"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRKeystone",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptOrTombUse",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRMinionBuild,Build22"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRKeystone",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptOrTombUse",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRMinionBuild,Build22"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRTemple",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRIonicCrystal",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRHarvester",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRDeformer",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build4",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRDeformer",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresVoidRiftUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidRiftCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build4"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRStasisCell",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build5",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRStasisCell",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresVoidRiftUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidRiftCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build5"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRVespeneConcentrator",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build6",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresHarvesterUse"
+    },
+    {
+     "from": "TechAlias_ZHBR_Harvester",
+     "to": "ZHBRVespeneConcentrator",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresHarvesterUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTechAlias_ZHBR_HarvesterCompleteOnly4064654695",
+     "command": "ZHBRMinionBuild@Main,Build6"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRVoidForge",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build7",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresProjectorUse"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRVoidForge",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresProjectorUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRProjectorCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build7"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRHoldingCell",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build8",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresIonicCrystalUse"
+    },
+    {
+     "from": "Alias_ZHBRIonicCrystal",
+     "to": "ZHBRHoldingCell",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresIonicCrystalUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_ZHBRIonicCrystalCompleteOnly2766371930TechTreeCheat",
+     "command": "ZHBRMinionBuild@Main,Build8"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRVoidRift",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build9",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresIonicCrystalUse"
+    },
+    {
+     "from": "Alias_ZHBRIonicCrystal",
+     "to": "ZHBRVoidRift",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresIonicCrystalUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_ZHBRIonicCrystalCompleteOnly2766371930TechTreeCheat",
+     "command": "ZHBRMinionBuild@Main,Build9"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRProjector",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build10",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresCryptOrTombUse"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRProjector",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptOrTombUse",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build10"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRProjector",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptOrTombUse",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build10"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRCrypt",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build15",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRCrypt",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresVoidRiftUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidRiftCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build15"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRTomb",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build16",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresVoidRiftUse"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRTomb",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresVoidRiftUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidRiftCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build16"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRConstruct@AntiGround",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build17",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresHoldingCellUse"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRConstruct@AntiGround",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresHoldingCellUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRHoldingCellCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build17"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRConstruct@AntiAir",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build18",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresHoldingCellUse"
+    },
+    {
+     "from": "ZHBRHoldingCell",
+     "to": "ZHBRConstruct@AntiAir",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresHoldingCellUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRHoldingCellCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build18"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRCapsule",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build19",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresKeystoneUse"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRCapsule",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresKeystoneUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build19"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRAmplifier",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build21",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresHarvesterUse"
+    },
+    {
+     "from": "TechAlias_ZHBR_Harvester",
+     "to": "ZHBRAmplifier",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresHarvesterUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTechAlias_ZHBR_HarvesterCompleteOnly4064654695",
+     "command": "ZHBRMinionBuild@Main,Build21"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRKeystone",
+     "kind": "builds",
+     "via": "ZHBRMinionBuild@Main,Build22",
+     "on_card": false,
+     "requirement": "ZHBRCommon@RequiresCryptOrTombUse"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRKeystone",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptOrTombUse",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build22"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRKeystone",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptOrTombUse",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRMinionBuild@Main,Build22"
+    },
+    {
+     "from": "ZHBRMinion",
+     "to": "ZHBRSpirit",
+     "kind": "morphs",
+     "via": "ZHBRMinionMorph@MechanicalReincarnation,Execute",
+     "on_card": true,
+     "requirement": "ZHBRMinionMorph@Research"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRSpirit",
+     "kind": "unlocks",
+     "via": "ZHBRMinionMorph@Research",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRMinionMorph@MechanicalReincarnation,Execute"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRProjector",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@Projector,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRToxicity",
+     "kind": "researches",
+     "via": "ZHBRProjector@Research,Research1",
+     "on_card": false,
+     "requirement": "ZHBRToxicity@Research"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRAcceleration",
+     "kind": "researches",
+     "via": "ZHBRProjector@Research,Research2",
+     "on_card": true,
+     "requirement": "ZHBRAcceleration@Research"
+    },
+    {
+     "from": "ZHBRShapeshifter",
+     "to": "HybridVoidChazmBigForceField",
+     "kind": "spawns",
+     "via": "ZHBRVoidChasm,Execute",
+     "on_card": true,
+     "requirement": "ZHBRVoidChasm@Use"
+    },
+    {
+     "from": "ZHBRVoidChasm",
+     "to": "HybridVoidChazmBigForceField",
+     "kind": "unlocks",
+     "via": "ZHBRVoidChasm@Use",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeZHBRVoidChasmCompleteOnly2054791450",
+     "command": "ZHBRVoidChasm,Execute"
+    },
+    {
+     "from": "ZHBRSpirit",
+     "to": "ZHBRSpirit@Phantasm",
+     "kind": "spawns",
+     "via": "ZHBRVoidPhantom,Execute",
+     "on_card": true,
+     "requirement": "ZHBRSpiritSiegeMod@IsSieged"
+    },
+    {
+     "from": "ZHBRStasisCell",
+     "to": "ZHBRStasisCell",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@StasisCell,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRStasisCell",
+     "to": "ZHBRFlayerFury",
+     "kind": "researches",
+     "via": "ZHBRStasisCell@Research,Research1",
+     "on_card": true,
+     "requirement": "ZHBRFlayerFury@Research"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRFlayerFury",
+     "kind": "unlocks",
+     "via": "ZHBRFlayerFury@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRStasisCell@Research,Research1"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRFlayerFury",
+     "kind": "unlocks",
+     "via": "ZHBRFlayerFury@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRStasisCell@Research,Research1"
+    },
+    {
+     "from": "ZHBRStasisCell",
+     "to": "ZHBRProtectionJump@ZHBRProtectionJump",
+     "kind": "researches",
+     "via": "ZHBRStasisCell@Research,Research2",
+     "on_card": false,
+     "requirement": "ZHBRProtectionJump@Research"
+    },
+    {
+     "from": "ZHBRStasisCell",
+     "to": "ZHBRWarriorDeconstruction@Deconstruction",
+     "kind": "researches",
+     "via": "ZHBRStasisCell@Research,Research3",
+     "on_card": true,
+     "requirement": "ZHBRWarriorDeconstruction@Research"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRWarriorDeconstruction@Deconstruction",
+     "kind": "unlocks",
+     "via": "ZHBRWarriorDeconstruction@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRStasisCell@Research,Research3"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRWarriorDeconstruction@Deconstruction",
+     "kind": "unlocks",
+     "via": "ZHBRWarriorDeconstruction@Research",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRStasisCell@Research,Research3"
+    },
+    {
+     "from": "ZHBRStasisCell",
+     "to": "ZHBRFlayerBerserker@Berserker",
+     "kind": "researches",
+     "via": "ZHBRStasisCell@Research,Research4",
+     "on_card": true,
+     "requirement": "ZHBRFlayerBerserker@Research"
+    },
+    {
+     "from": "ZHBRStasisCell",
+     "to": "ZHBRSubjugationJump@ZHBRSubjugation",
+     "kind": "researches",
+     "via": "ZHBRStasisCell@Research,Research5",
+     "on_card": true,
+     "requirement": "ZHBRSubjugationJump@Research"
+    },
+    {
+     "from": "ZHBRTemple",
+     "to": "ZHBRTemple",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@Temple,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRTemple",
+     "to": "ZHBRMinion",
+     "kind": "produces",
+     "via": "ZHBRTempleTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRTomb",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@Tomb,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRDisappearance",
+     "kind": "researches",
+     "via": "ZHBRTomb@Research,Research2",
+     "on_card": true,
+     "requirement": "ZHBRDisappearance@Research"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRDisappearance",
+     "kind": "unlocks",
+     "via": "ZHBRDisappearance@Research",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRProjectorCompleteOnly",
+     "command": "ZHBRTomb@Research,Research2"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRPhaseShift",
+     "kind": "researches",
+     "via": "ZHBRTomb@Research,Research3",
+     "on_card": true,
+     "requirement": "ZHBRPhaseShift@Research"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRMoveSpirit",
+     "kind": "researches",
+     "via": "ZHBRTomb@Research,Research4",
+     "on_card": true,
+     "requirement": "ZHBRCloakedSpirit@Research"
+    },
+    {
+     "from": "ZHBRVespeneConcentrator",
+     "to": "ZHBRVespeneConcentrator",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@VespeneConcentrator,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBRVoidForge",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@VoidForge,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBREnhancedArmor@Upgrade",
+     "kind": "researches",
+     "via": "ZHBRVoidForge@Research,Research1",
+     "on_card": false,
+     "requirement": "ZHBREnhancedArmor@Research"
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBRUpgradeToAdvancedNemesis",
+     "kind": "researches",
+     "via": "ZHBRVoidForge@Research,Research3",
+     "on_card": true,
+     "requirement": "ZHBRUpgradeToAdvancedNemesis@Research"
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBRVoidChasm",
+     "kind": "researches",
+     "via": "ZHBRVoidForge@Research,Research4",
+     "on_card": true,
+     "requirement": "ZHBRVoidChasm@Research"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRVoidRift",
+     "kind": "builds",
+     "via": "ZHBRStructureTeleport@VoidRift,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRChimera",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train1",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresKeystoneUse"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRChimera",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresKeystoneUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train1"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRWarrior",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRFlayer",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train3",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresStasisCellUse"
+    },
+    {
+     "from": "ZHBRStasisCell",
+     "to": "ZHBRFlayer",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresStasisCellUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRStasisCellCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train3"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRWarbringer",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train4",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCryptUse"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRWarbringer",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train4"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRSentinel",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train5",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresStasisCellUse"
+    },
+    {
+     "from": "ZHBRStasisCell",
+     "to": "ZHBRSentinel",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresStasisCellUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRStasisCellCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train5"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRProteus",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train6",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCryptUse"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRProteus",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train6"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRStrider",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train7",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCryptUse"
+    },
+    {
+     "from": "ZHBRCrypt",
+     "to": "ZHBRStrider",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCryptUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRCryptCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train7"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRBehemoth",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train8",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCapsuleUse"
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRBehemoth",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCapsuleUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRCapsuleCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train8"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRDominator",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train9",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresCapsuleUse"
+    },
+    {
+     "from": "ZHBRCapsule",
+     "to": "ZHBRDominator",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresCapsuleUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRCapsuleCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train9"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRDreadnok",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train10",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresKeystoneUse"
+    },
+    {
+     "from": "ZHBRKeystone",
+     "to": "ZHBRDreadnok",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresKeystoneUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRKeystoneCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train10"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRNavigator",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train15",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresTombUse"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRNavigator",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresTombUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train15"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBREnergator",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train16",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresTombUse"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBREnergator",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresTombUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train16"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRPollinator",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train17",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresProjectorUse"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRPollinator",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresProjectorUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRProjectorCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train17"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRShapeshifter",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train18",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidForgeUse"
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBRShapeshifter",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresVoidForgeUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidForgeCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train18"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRNemesis",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train19",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresVoidForgeUse"
+    },
+    {
+     "from": "ZHBRVoidForge",
+     "to": "ZHBRNemesis",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresVoidForgeUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRVoidForgeCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train19"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRConductor",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train20",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresTombUse"
+    },
+    {
+     "from": "ZHBRTomb",
+     "to": "ZHBRConductor",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresTombUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRTombCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train20"
+    },
+    {
+     "from": "ZHBRVoidRift",
+     "to": "ZHBRPsyon",
+     "kind": "produces",
+     "via": "ZHBRVoidRiftTrain,Train21",
+     "on_card": true,
+     "requirement": "ZHBRCommon@RequiresProjectorUse"
+    },
+    {
+     "from": "ZHBRProjector",
+     "to": "ZHBRPsyon",
+     "kind": "unlocks",
+     "via": "ZHBRCommon@RequiresProjectorUse",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitZHBRProjectorCompleteOnly",
+     "command": "ZHBRVoidRiftTrain,Train21"
+    }
+   ],
+   "start": [
+    {
+     "unit": "ZHBRTemple",
+     "count": "1"
+    },
+    {
+     "unit": "ZHBRMinion",
+     "count": "12"
+    }
+   ]
+  }
+ },
+ "requirements": {
+  "ZHBRUpgradeToAdvancedBehemoth@Show": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRUpgradeToAdvancedBehemothQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRUpgradeToAdvancedBehemothQueuedOrBetter",
+      "link": "ZHBRUpgradeToAdvancedBehemoth",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRUpgradeToAdvancedDominator@Show": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRUpgradeToAdvancedDominatorQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRUpgradeToAdvancedDominatorQueuedOrBetter",
+      "link": "ZHBRUpgradeToAdvancedDominator",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRDestructionOrb@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRAnnihilationQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAnnihilationQueuedOrBetter",
+      "link": "ZHBRAnnihilation",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRBrokenDNA@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRBrokenDNAQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRBrokenDNAQueuedOrBetter",
+      "link": "ZHBRBrokenDNA",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRProtectionJump@Research": {
+   "Show": {
+    "op": "lt",
+    "id": "LTCountUpgradeZHBRProtectionJump@ZHBRProtectionJumpQueuedOrBetter1",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRProtectionJump@ZHBRProtectionJumpQueuedOrBetter",
+      "link": "ZHBRProtectionJump@ZHBRProtectionJump",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "1"
+     }
+    ]
+   }
+  },
+  "ZHBRWarbringerOrbitalGuidance@OrbitalGuidance": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRKeystoneCompleteOnly",
+    "link": "ZHBRKeystone",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "lt",
+    "id": "LTCountUpgradeZHBRWarbringerOrbitalGuidanceQueuedOrBetter1",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRWarbringerOrbitalGuidanceQueuedOrBetter",
+      "link": "ZHBRWarbringerOrbitalGuidance",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "1"
+     }
+    ]
+   }
+  },
+  "ZHBRUltimateUnitOfTransfusion@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRUltimateUnitOfTransfusionQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRUltimateUnitOfTransfusionQueuedOrBetter",
+      "link": "ZHBRUltimateUnitOfTransfusion",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRIndestructible@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRIndestructibleQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRIndestructibleQueuedOrBetter",
+      "link": "ZHBRIndestructible",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRPrimeSummoning@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRPrimeSummoningQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRPrimeSummoningQueuedOrBetter",
+      "link": "ZHBRPrimeSummoning",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRIonicField@Research": {
+   "Show": {
+    "op": "lt",
+    "id": "LTCountUpgradeZHBRIonicFieldQueuedOrBetter1",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRIonicFieldQueuedOrBetter",
+      "link": "ZHBRIonicField",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "1"
+     }
+    ]
+   }
+  },
+  "ZHBRRestorationHealth@Research": {
+   "Use": {
+    "op": "or",
+    "id": "Or57773908CountUnitZHBRCryptCompleteOnlyCountUnitZHBRTombCompleteOnly",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitZHBRCryptCompleteOnly",
+      "link": "ZHBRCrypt",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitZHBRTombCompleteOnly",
+      "link": "ZHBRTomb",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRRestorationHealthQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRRestorationHealthQueuedOrBetter",
+      "link": "ZHBRRestorationHealth",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRVoidShield@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRVoidShieldQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRVoidShieldQueuedOrBetter",
+      "link": "ZHBRVoidShield",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRGroundWeaponUpgradeLevel1@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRGroundWeaponUpgradeLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRGroundWeaponUpgradeLevel1QueuedOrBetter",
+      "link": "ZHBRGroundWeaponUpgradeLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRGroundWeaponUpgradeLevel2@Research": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeZHBRGroundWeaponUpgradeLevel1CompleteOnlyOrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRKeystoneCompleteOnlyCountUnitZHBRCapsuleCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRGroundWeaponUpgradeLevel1CompleteOnly",
+      "link": "ZHBRGroundWeaponUpgradeLevel1",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "or",
+      "id": "OrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRKeystoneCompleteOnlyCountUnitZHBRCapsuleCompleteOnly",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRCryptCompleteOnly",
+        "link": "ZHBRCrypt",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRKeystoneCompleteOnly",
+        "link": "ZHBRKeystone",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRCapsuleCompleteOnly",
+        "link": "ZHBRCapsule",
+        "state": "CompleteOnly"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRGroundWeaponUpgradeLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRGroundWeaponUpgradeLevel2QueuedOrBetter",
+      "link": "ZHBRGroundWeaponUpgradeLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRGroundWeaponUpgradeLevel3@Research": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeZHBRGroundWeaponUpgradeLevel2CompleteOnlyOrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRKeystoneCompleteOnlyCountUnitZHBRCapsuleCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRGroundWeaponUpgradeLevel2CompleteOnly",
+      "link": "ZHBRGroundWeaponUpgradeLevel2",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "or",
+      "id": "OrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRKeystoneCompleteOnlyCountUnitZHBRCapsuleCompleteOnly",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRCryptCompleteOnly",
+        "link": "ZHBRCrypt",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRKeystoneCompleteOnly",
+        "link": "ZHBRKeystone",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRCapsuleCompleteOnly",
+        "link": "ZHBRCapsule",
+        "state": "CompleteOnly"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRGroundWeaponUpgradeLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRGroundWeaponUpgradeLevel3QueuedOrBetter",
+      "link": "ZHBRGroundWeaponUpgradeLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRAirWeaponUpgradeLevel1@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRAirWeaponUpgradeLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAirWeaponUpgradeLevel1QueuedOrBetter",
+      "link": "ZHBRAirWeaponUpgradeLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRAirWeaponUpgradeLevel2@Research": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeZHBRAirWeaponUpgradeLevel1CompleteOnlyOrCountUnitZHBRTombCompleteOnlyCountUnitZHBRProjectorCompleteOnlyCountUnitZHBRVoidForgeCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAirWeaponUpgradeLevel1CompleteOnly",
+      "link": "ZHBRAirWeaponUpgradeLevel1",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "or",
+      "id": "OrCountUnitZHBRTombCompleteOnlyCountUnitZHBRProjectorCompleteOnlyCountUnitZHBRVoidForgeCompleteOnly",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRTombCompleteOnly",
+        "link": "ZHBRTomb",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRProjectorCompleteOnly",
+        "link": "ZHBRProjector",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRVoidForgeCompleteOnly",
+        "link": "ZHBRVoidForge",
+        "state": "CompleteOnly"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRAirWeaponUpgradeLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAirWeaponUpgradeLevel2QueuedOrBetter",
+      "link": "ZHBRAirWeaponUpgradeLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRAirWeaponUpgradeLevel3@Research": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeZHBRAirWeaponUpgradeLevel2CompleteOnlyOrCountUnitZHBRTombCompleteOnlyCountUnitZHBRProjectorCompleteOnlyCountUnitZHBRVoidForgeCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAirWeaponUpgradeLevel2CompleteOnly",
+      "link": "ZHBRAirWeaponUpgradeLevel2",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "or",
+      "id": "OrCountUnitZHBRTombCompleteOnlyCountUnitZHBRProjectorCompleteOnlyCountUnitZHBRVoidForgeCompleteOnly",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRTombCompleteOnly",
+        "link": "ZHBRTomb",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRProjectorCompleteOnly",
+        "link": "ZHBRProjector",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRVoidForgeCompleteOnly",
+        "link": "ZHBRVoidForge",
+        "state": "CompleteOnly"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRAirWeaponUpgradeLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAirWeaponUpgradeLevel3QueuedOrBetter",
+      "link": "ZHBRAirWeaponUpgradeLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRGroundArmorUpgradeLevel1@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRGroundArmorUpgradeLevel1QueuedOrBetter5390442910",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRGroundArmorUpgradeLevel1QueuedOrBetter539044291",
+      "link": "ZHBRGroundArmorUpgradeLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRGroundArmorUpgradeLevel2": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeZHBRGroundArmorUpgradeLevel1CompleteOnlyOrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRKeystoneCompleteOnlyCountUnitZHBRCapsuleCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRGroundArmorUpgradeLevel1CompleteOnly",
+      "link": "ZHBRGroundArmorUpgradeLevel1",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "or",
+      "id": "OrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRKeystoneCompleteOnlyCountUnitZHBRCapsuleCompleteOnly",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRCryptCompleteOnly",
+        "link": "ZHBRCrypt",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRKeystoneCompleteOnly",
+        "link": "ZHBRKeystone",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRCapsuleCompleteOnly",
+        "link": "ZHBRCapsule",
+        "state": "CompleteOnly"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRGroundArmorUpgradeLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRGroundArmorUpgradeLevel2QueuedOrBetter",
+      "link": "ZHBRGroundArmorUpgradeLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRGroundArmorUpgradeLevel3": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeZHBRGroundArmorUpgradeLevel2CompleteOnlyOrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRKeystoneCompleteOnlyCountUnitZHBRCapsuleCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRGroundArmorUpgradeLevel2CompleteOnly",
+      "link": "ZHBRGroundArmorUpgradeLevel2",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "or",
+      "id": "OrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRKeystoneCompleteOnlyCountUnitZHBRCapsuleCompleteOnly",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRCryptCompleteOnly",
+        "link": "ZHBRCrypt",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRKeystoneCompleteOnly",
+        "link": "ZHBRKeystone",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRCapsuleCompleteOnly",
+        "link": "ZHBRCapsule",
+        "state": "CompleteOnly"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRGroundArmorUpgradeLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRGroundArmorUpgradeLevel3QueuedOrBetter",
+      "link": "ZHBRGroundArmorUpgradeLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRAirArmorUpgradeLevel1@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRAirArmorUpgradeLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAirArmorUpgradeLevel1QueuedOrBetter",
+      "link": "ZHBRAirArmorUpgradeLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRAirArmorUpgradeLevel2@Research": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeZHBRAirArmorUpgradeLevel1CompleteOnlyOrCountUnitZHBRTombCompleteOnlyCountUnitZHBRProjectorCompleteOnlyCountUnitZHBRVoidForgeCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAirArmorUpgradeLevel1CompleteOnly",
+      "link": "ZHBRAirArmorUpgradeLevel1",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "or",
+      "id": "OrCountUnitZHBRTombCompleteOnlyCountUnitZHBRProjectorCompleteOnlyCountUnitZHBRVoidForgeCompleteOnly",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRTombCompleteOnly",
+        "link": "ZHBRTomb",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRProjectorCompleteOnly",
+        "link": "ZHBRProjector",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRVoidForgeCompleteOnly",
+        "link": "ZHBRVoidForge",
+        "state": "CompleteOnly"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRAirArmorUpgradeLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAirArmorUpgradeLevel2QueuedOrBetter",
+      "link": "ZHBRAirArmorUpgradeLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRAirArmorUpgradeLevel3@Research": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeZHBRAirArmorUpgradeLevel2CompleteOnlyOrCountUnitZHBRTombCompleteOnlyCountUnitZHBRProjectorCompleteOnlyCountUnitZHBRVoidForgeCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAirArmorUpgradeLevel2CompleteOnly",
+      "link": "ZHBRAirArmorUpgradeLevel2",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "or",
+      "id": "OrCountUnitZHBRTombCompleteOnlyCountUnitZHBRProjectorCompleteOnlyCountUnitZHBRVoidForgeCompleteOnly",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRTombCompleteOnly",
+        "link": "ZHBRTomb",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRProjectorCompleteOnly",
+        "link": "ZHBRProjector",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "unit",
+        "id": "CountUnitZHBRVoidForgeCompleteOnly",
+        "link": "ZHBRVoidForge",
+        "state": "CompleteOnly"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRAirArmorUpgradeLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAirArmorUpgradeLevel3QueuedOrBetter",
+      "link": "ZHBRAirArmorUpgradeLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRVoidBonus@Research": {
+   "Use": {
+    "op": "or",
+    "id": "OrCountUnitZHBRVoidForgeCompleteOnlyCountUnitZHBRCapsuleCompleteOnly",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitZHBRVoidForgeCompleteOnly",
+      "link": "ZHBRVoidForge",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitZHBRCapsuleCompleteOnly",
+      "link": "ZHBRCapsule",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeZHBRVoidBonusQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRVoidBonusQueuedOrBetter",
+      "link": "ZHBRVoidBonus",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "ZHBRDeepTunnel@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRDeepTunnelQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRDeepTunnelQueuedOrBetter",
+      "link": "ZHBRDeepTunnel",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRCommon@RequiresVoidRiftUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRVoidRiftCompleteOnly",
+    "link": "ZHBRVoidRift",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRCommon@RequiresHarvesterUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTechAlias_ZHBR_HarvesterCompleteOnly4064654695",
+    "link": "TechAlias_ZHBR_Harvester",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRCommon@RequiresProjectorUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRProjectorCompleteOnly",
+    "link": "ZHBRProjector",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRCommon@RequiresIonicCrystalUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_ZHBRIonicCrystalCompleteOnly2766371930TechTreeCheat",
+    "link": "Alias_ZHBRIonicCrystal",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRCommon@RequiresCryptOrTombUse": {
+   "Use": {
+    "op": "or",
+    "id": "OrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRTombCompleteOnly",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitZHBRCryptCompleteOnly",
+      "link": "ZHBRCrypt",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitZHBRTombCompleteOnly",
+      "link": "ZHBRTomb",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "ZHBRCommon@RequiresHoldingCellUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRHoldingCellCompleteOnly",
+    "link": "ZHBRHoldingCell",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRCommon@RequiresKeystoneUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRKeystoneCompleteOnly",
+    "link": "ZHBRKeystone",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRMinionMorph@Research": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRCryptCompleteOnly",
+    "link": "ZHBRCrypt",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRToxicity@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRToxicityQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRToxicityQueuedOrBetter",
+      "link": "ZHBRToxicity",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRAcceleration@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRAccelerationQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRAccelerationQueuedOrBetter",
+      "link": "ZHBRAcceleration",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRVoidChasm@Use": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeZHBRVoidChasmCompleteOnly2054791450",
+    "link": "ZHBRVoidChasm",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRSpiritSiegeMod@IsSieged": {
+   "Use": {
+    "op": "behavior",
+    "id": "CountBehaviorZHBRSpiritSiegeModeCompleteOnlyAtUnit",
+    "link": "ZHBRSpiritSiegeMode",
+    "state": "CompleteOnlyAtUnit"
+   }
+  },
+  "ZHBRFlayerFury@Research": {
+   "Use": {
+    "op": "or",
+    "id": "OrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRKeystoneCompleteOnly",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitZHBRCryptCompleteOnly",
+      "link": "ZHBRCrypt",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitZHBRKeystoneCompleteOnly",
+      "link": "ZHBRKeystone",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "lt",
+    "id": "LTCountUpgradeZHBRFlayerFuryQueuedOrBetter1",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRFlayerFuryQueuedOrBetter",
+      "link": "ZHBRFlayerFury",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "1"
+     }
+    ]
+   }
+  },
+  "ZHBRWarriorDeconstruction@Research": {
+   "Use": {
+    "op": "or",
+    "id": "OrCountUnitZHBRCryptCompleteOnlyCountUnitZHBRKeystoneCompleteOnly",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitZHBRCryptCompleteOnly",
+      "link": "ZHBRCrypt",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitZHBRKeystoneCompleteOnly",
+      "link": "ZHBRKeystone",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "lt",
+    "id": "LTCountUpgradeZHBRWarriorDeconstruction@DeconstructionQueuedOrBetter1",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRWarriorDeconstruction@DeconstructionQueuedOrBetter",
+      "link": "ZHBRWarriorDeconstruction@Deconstruction",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "1"
+     }
+    ]
+   }
+  },
+  "ZHBRFlayerBerserker@Research": {
+   "Show": {
+    "op": "lt",
+    "id": "LTCountUpgradeZHBRFlayerBerserker@BerserkerQueuedOrBetter1",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRFlayerBerserker@BerserkerQueuedOrBetter",
+      "link": "ZHBRFlayerBerserker@Berserker",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "1"
+     }
+    ]
+   }
+  },
+  "ZHBRSubjugationJump@Research": {
+   "Show": {
+    "op": "lt",
+    "id": "LTCountUpgradeZHBRSubjugationJump@ZHBRSubjugationQueuedOrBetter1",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRSubjugationJump@ZHBRSubjugationQueuedOrBetter",
+      "link": "ZHBRSubjugationJump@ZHBRSubjugation",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "1"
+     }
+    ]
+   }
+  },
+  "ZHBRDisappearance@Research": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRProjectorCompleteOnly",
+    "link": "ZHBRProjector",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeZHBRDisappearanceQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRDisappearanceQueuedOrBetter",
+      "link": "ZHBRDisappearance",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "ZHBRPhaseShift@Research": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeZHBRPhaseShiftQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRPhaseShiftQueuedOrBetter",
+      "link": "ZHBRPhaseShift",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "ZHBRCloakedSpirit@Research": {
+   "Show": {
+    "op": "lt",
+    "id": "LTCountUpgradeZHBRMoveSpiritQueuedOrBetter1",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRMoveSpiritQueuedOrBetter",
+      "link": "ZHBRMoveSpirit",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "1"
+     }
+    ]
+   }
+  },
+  "ZHBREnhancedArmor@Research": {
+   "Show": {
+    "op": "lt",
+    "id": "LTCountUpgradeZHBREnhancedArmor@UpgradeQueuedOrBetter1",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBREnhancedArmor@UpgradeQueuedOrBetter",
+      "link": "ZHBREnhancedArmor@Upgrade",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "1"
+     }
+    ]
+   }
+  },
+  "ZHBRUpgradeToAdvancedNemesis@Research": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZHBRUpgradeToAdvancedNemesisQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRUpgradeToAdvancedNemesisQueuedOrBetter",
+      "link": "ZHBRUpgradeToAdvancedNemesis",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "ZHBRVoidChasm@Research": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeZHBRVoidChasmQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZHBRVoidChasmQueuedOrBetter",
+      "link": "ZHBRVoidChasm",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "ZHBRCommon@RequiresStasisCellUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRStasisCellCompleteOnly",
+    "link": "ZHBRStasisCell",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRCommon@RequiresCryptUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRCryptCompleteOnly",
+    "link": "ZHBRCrypt",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRCommon@RequiresCapsuleUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRCapsuleCompleteOnly",
+    "link": "ZHBRCapsule",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRCommon@RequiresTombUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRTombCompleteOnly",
+    "link": "ZHBRTomb",
+    "state": "CompleteOnly"
+   }
+  },
+  "ZHBRCommon@RequiresVoidForgeUse": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitZHBRVoidForgeCompleteOnly",
+    "link": "ZHBRVoidForge",
+    "state": "CompleteOnly"
+   }
+  }
+ }
+}
