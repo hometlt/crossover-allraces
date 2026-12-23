@@ -2,6 +2,7 @@ import { composeBroodWarScionAI } from './compose-broodwar-scion-ai.mjs'
 import { packCompressedMpq } from './pack-mpq.mjs'
 import { assetPackages, buildAssets, mechanicsDependency, sharedAssetDependency } from './build-assets.mjs'
 import { cncAssetGroups, cncExtraInputs } from './cnc-inputs.mjs'
+import { generateViseMods } from './vise-inputs.mjs'
 import { execFileSync } from 'node:child_process'
 import assert from 'node:assert/strict'
 import { createRequire } from 'node:module'
@@ -66,14 +67,7 @@ const extraInputs = new Map([
   ...(withTiberium ? [[tibName, 'crossover-tiberium']] : []),
   ...(cnc ? cncExtraInputs : []),
 ].map(([name, project]) => [name, path.join(install, 'Mods', project, 'mods')]))
-if (pvp2) {
-  const generator = path.join(install,'Mods','crossover-library','tools','ai','mods','make-ai-switch.mjs')
-  const env = {...process.env, MODKIT_ROOT: path.dirname(repo), MODKITX_SC2_ROOT: install}
-  for (const [name,option] of [['ViseAIData.SC2Mod','--vise-data'],[pvpAIName,'--vise']]) {
-    execFileSync(process.execPath,[generator,work,option],{stdio:'inherit',env})
-    extraInputs.set(name, work)
-  }
-}
+if (pvp2) for (const name of generateViseMods(install, path.dirname(repo), work)) extraInputs.set(name, work)
 else if (pvp) extraInputs.set(pvpAIName, path.join(install, 'Mods', 'all-races-pvp-2'))
 for (const name of sharedMods) extraInputs.set(name,libraryMods)
 // CROSSOVER_HYPERWAR_FOLDER=dist takes the renamed Hyperwar (crossover-warcraft/dist) instead of mods/.

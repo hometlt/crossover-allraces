@@ -11,6 +11,7 @@
 // of its four groups. Output: dist/PvP2-*.SC2Mod and dist/PvP2-Assets.build.json.
 import { cncExtraInputs, cncAssetGroups, cncDroppedAssetLayers, cncSharedAssetLayers } from './cnc-inputs.mjs'
 import { limitUnitTextures } from './limit-unit-textures.mjs'
+import { generateViseMods } from './vise-inputs.mjs'
 import { packCompressedMpq } from './pack-mpq.mjs'
 import { execFileSync } from 'node:child_process'
 import assert from 'node:assert/strict'
@@ -57,8 +58,10 @@ if (!process.env.CROSSOVER_ALLRACES_PREPARED_SCEVO)
 const extra = pvp2 ? [] : [['Hyperwar-Versus-Vise-Data.SC2Mod', 'crossover-warcraft'], ['tib-data.SC2Mod', 'crossover-tiberium'], ...cncExtraInputs]
 const mods = path.join(root, 'mods')
 const own = (await readdir(mods, { withFileTypes: true })).filter(e => e.isDirectory() && /\.SC2Mod$/i.test(e.name) && (!pvp2 || e.name !== 'AllRaces-Data.SC2Mod')).map(e => e.name).sort()
-const inputs = ['scevo-core.SC2Mod', 'scevo-multi.SC2Mod', ...own, ...extra.map(([name]) => name)]
-const folders = [prepared, ...new Set(extra.map(([, project]) => path.join(install, 'Mods', project, 'mods'))), mods, path.join(root, 'assets')]
+// UED and Dragon profiles depend on the generated schema.
+const viseData = pvp2 ? generateViseMods(install, path.dirname(repo), work, ['ViseAIData.SC2Mod']) : []
+const inputs = ['scevo-core.SC2Mod', 'scevo-multi.SC2Mod', ...viseData, ...own, ...extra.map(([name]) => name)]
+const folders = [prepared, ...(viseData.length ? [work] : []), ...new Set(extra.map(([, project]) => path.join(install, 'Mods', project, 'mods'))), mods, path.join(root, 'assets')]
 const sources = new Sc2DesktopContentSources({ installationDirectory: install, sources: folders.map(p => ({ type: 'mods', path: p })),
   catalogMaxEntities: 250_000, cascOnline: false, cachedMods: [], indexCaches: { s2: { data: false } },
   cacheDirectory: path.join(work, 'cache'), indexCacheDirectory: path.join(work, 'index') })
