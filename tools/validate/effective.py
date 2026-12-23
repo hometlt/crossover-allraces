@@ -50,6 +50,10 @@ ARRAYS = {'CardLayouts', 'LayoutButtons', 'On', 'Offset', 'Resource', 'Attribute
           'VitalRegenArray', 'InfoArray', 'CmdButtonArray', 'StartingUnitArray',
           'SoundArray', 'GroupSoundArray', 'DeathCustoms', 'Aliases',
           'CaseArray', 'StageArray', 'VeterancyLevelArray', 'LevelArray'}
+# Tags written more than once without ``index`` inside one record (``BuiltOn``,
+# ``PlaneArray``-style lists) are arrays in SC2; they are collected from the loaded
+# catalogs before merging so that a parent link does not collapse them.
+REPEATED = set()
 RESERVED = {'id', 'parent', 'default'}
 TOKEN = re.compile(r'##([A-Za-z0-9_]+)##')
 TOKEN_ATTR = re.compile(r'(\w+)="([^"]*)"')
@@ -67,7 +71,7 @@ def cat(tag):
 
 
 def is_array(child, parent):
-    return (child.tag in ARRAYS or child.tag.endswith('Array') or 'index' in child.attrib
+    return (child.tag in ARRAYS or child.tag in REPEATED or child.tag.endswith('Array') or 'index' in child.attrib
             or (child.tag == 'Unit' and parent.tag == 'InfoArray'))
 
 
@@ -224,7 +228,18 @@ class Effective:
         self.sequence = []          # (position, key, parent) in load order
         self.loaded, self.missing = dependencies(mod, library)
 
+    def scan_repeated(self, packages):
+        for package in packages:
+            for path in catalog_files(package):
+                for node in parse_catalog(path).iter():
+                    tags = defaultdict(int)
+                    for child in node:
+                        if isinstance(child.tag, str) and 'index' not in child.attrib:
+                            tags[child.tag] += 1
+                    REPEATED.update(t for t, n in tags.items() if n > 1)
+
     def load(self):
+        self.scan_repeated([p for p in self.loaded] + [self.mod])
         position = 0
         for package, islocal in [(p, False) for p in self.loaded] + [(self.mod, True)]:
             for path in catalog_files(package):
