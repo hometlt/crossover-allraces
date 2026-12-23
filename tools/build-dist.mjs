@@ -193,6 +193,11 @@ try {
   }
   else {
     const files = merged.map(file => ({path:file.path, bytes:Buffer.from(file.content)}))
+    // SC2 silently rejects the whole map script, and melee starts empty, when a file that is followed
+    // by another include ends with an include directive without a line break.
+    const unterminated = files.filter(file=>/\.galaxy$/i.test(file.path) &&
+      /(?:^|\n)[ \t]*include[ \t]+"[^"\r\n]*"[^\r\n]*$/.test(file.bytes.toString('utf8'))).map(file=>file.path)
+    assert.deepEqual(unterminated,[],'Galaxy files end with an include without a line break')
     if (pvp2) {
       const expected = ['Esch','LuxoriaCoop']
       const removed = []
