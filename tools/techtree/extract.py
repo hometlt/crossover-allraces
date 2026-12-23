@@ -65,7 +65,7 @@ class Audit:
 def val(node, tag, default=None):
     found = node.find(tag)
     return found.get('value', default) if found is not None else default
-COMMAND_KINDS = {'CAbilBuild': 'builds', 'CAbilTrain': 'produces', 'CAbilMorph': 'morphs',
+COMMAND_KINDS = {'CAbilBuild': 'builds', 'CAbilTrain': 'produces', 'CAbilWarpTrain': 'produces', 'CAbilMorph': 'morphs',
                  'CAbilMorphPlacement': 'morphs', 'CAbilResearch': 'researches'}
 
 
@@ -148,6 +148,16 @@ class Graph:
     def commands(self, uid, unit):
         on_card = self.card_commands(unit)
         out = []
+        # CBehaviorSpawn on the unit (Xayid larvae): automatic, no button, counted as reachable
+        for link in [n.get('Link') for n in unit.findall('BehaviorArray')]:
+            key = ('Behavior', link)
+            if key in self.a.records:
+                beh = self.a.resolve(key)
+                if beh.tag == 'CBehaviorSpawn':
+                    for target in dict.fromkeys(u.get('value') for u in beh.findall('.//Unit') if u.get('value')):
+                        out.append({'source': uid, 'abil': link, 'cmd': 'Behavior', 'kind': 'spawns',
+                                    'target_kind': 'Unit', 'target': target, 'button': None,
+                                    'on_card': True, 'behavior': True, 'requirement': None})
         for link in [n.get('Link') for n in unit.findall('AbilArray')]:
             key = ('Abil', link)
             if key not in self.a.records:

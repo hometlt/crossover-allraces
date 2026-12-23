@@ -1052,6 +1052,7 @@
     "cards": 15,
     "structures": 16,
     "reachable_structures": [
+     "AcidNest",
      "AvianNest",
      "BilePit",
      "BiomassCavern",
@@ -1059,18 +1060,20 @@
      "CasnoliskDen",
      "CatalystPit",
      "FeedingPool",
+     "MassaliskHunkered",
      "MutagenChamber",
      "ScavengerNest",
      "Siphoner",
      "SunkenWarren",
+     "VolatileDischarge",
      "XayidDen"
     ],
-    "missing_cards": [],
-    "unreachable_cards": [
-     "Grub",
-     "Wasp",
-     "Worm"
+    "missing_cards": [
+     "AcidNest",
+     "MassaliskHunkered",
+     "VolatileDischarge"
     ],
+    "unreachable_cards": [],
     "production_template_without_train": [
      "AvianNest",
      "BiomassHatchery",
@@ -1119,11 +1122,13 @@
      "Pantheon",
      "Reliquary",
      "Sanctum",
+     "ShellDome",
      "Stratus",
      "Zenith"
     ],
     "missing_cards": [
-     "Aegis"
+     "Aegis",
+     "ShellDome"
     ],
     "unreachable_cards": [],
     "production_template_without_train": [
@@ -1157,7 +1162,24 @@
       ],
       "train_commands": [
        "Converter",
-       "Aegis"
+       "Aegis",
+       "Pariah",
+       "Volt",
+       "Pulsar",
+       "Cataract",
+       "Crux",
+       "Umbra",
+       "Inducer",
+       "Myriad",
+       "Titan",
+       "Echo",
+       "Aurora",
+       "Aperture",
+       "Harbinger",
+       "Gyre",
+       "Paragon",
+       "Fuse",
+       "Ward"
       ]
      },
      "CitadelCharged": {
@@ -1184,7 +1206,24 @@
       ],
       "train_commands": [
        "Converter",
-       "Aegis"
+       "Aegis",
+       "Pariah",
+       "Volt",
+       "Pulsar",
+       "Cataract",
+       "Crux",
+       "Umbra",
+       "Inducer",
+       "Myriad",
+       "Titan",
+       "Echo",
+       "Aurora",
+       "Aperture",
+       "Harbinger",
+       "Gyre",
+       "Paragon",
+       "Fuse",
+       "Ward"
       ]
      }
     }

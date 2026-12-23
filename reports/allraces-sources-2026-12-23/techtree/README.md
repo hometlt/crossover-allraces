@@ -15,7 +15,8 @@ python tools/techtree/layout_audit.py --graphs reports/allraces-sources-2026-12-
 `extract.py` — порт crossover-generals PR #1 на 9 пакетов и 12 рас (Eschata отдельно). Рёбра: Train
 (`produces`), Build (`builds`), Morph (`morphs`), Research (`researches`), открытие по ветви `Use` требования
 (`unlocks`, с группой AND/OR) и новое `spawns` — команда эффект-способности, ведущая к `CEffectCreateUnit`
-(так UED ставит маяк, а маяк строит здания). Достижимость — от стартовых юнитов расы по командам, кнопка
+(так UED ставит маяк, а маяк строит здания), и поведение `CBehaviorSpawn` (личинки Xayid). `CAbilWarpTrain`
+считается выпуском (материализация армии Keiron в Цитадели). Достижимость — от стартовых юнитов расы по командам, кнопка
 которых есть на `CardLayouts`.
 
 ## Сверка
@@ -32,8 +33,8 @@ python tools/techtree/layout_audit.py --graphs reports/allraces-sources-2026-12-
 | UPLL | LotC_Techtree | CategoryFrame_UPLL | 12 | 12 | — | — | — | 7 | 4 |
 | TerU | TechTreePanel_ARC_TerU | CategoryFrame_TerU | 14 | 26 | 13 (барьер, генератор, научные центры, турели, призраки варпа) | UmojanScienceFacilityBase | UmojanCommandCenter | 4 | 4 |
 | Gen | TechTreePanel_Scion | CategoryFrame_Gen_Void | 16 | 18 | InterdictorBurrowed, RepulsorBurrowed | — | — | 1 | 3 |
-| Xayi | TechTreePanel_Scion | CategoryFrame_Xayi_Void | 15 | 12 | — | Grub, Wasp, Worm | — | 3 | 3 |
-| Keir | TechTreePanel_Scion | CategoryFrame_Keir_Void | 16 | 17 | Aegis | — | — | 3 | 2 |
+| Xayi | TechTreePanel_Scion | CategoryFrame_Xayi_Void | 15 | 15 | AcidNest, MassaliskHunkered, VolatileDischarge | — | — | 3 | 3 |
+| Keir | TechTreePanel_Scion | CategoryFrame_Keir_Void | 16 | 18 | Aegis, ShellDome | — | — | 3 | 2 |
 
 Подробные списки по каждой расе — в `layout-audit.json`. Как читать:
 
@@ -43,9 +44,9 @@ python tools/techtree/layout_audit.py --graphs reports/allraces-sources-2026-12-
   возможно, пустые ячейки. Требует рендера: часть таких зданий выпускает через эффект или Galaxy.
 - «Нет карточки» у форм (`*Burrowed`, `*Lowered`, `ZHBRIonicCrystal@Moveable`, призраки варпа Umojan) —
   обычно так и задумано; решение владельца.
-- Xayi: личинки `Grub`, `Wasp`, `Worm` появляются от инкубаторов не командой (недостижимы в графе), их
-  мутации — команды (`MutateXayidUnits` и др.). Keiron выпускает армию не командами Train (только
-  преобразователь и Эгида); механизм — Galaxy/поведение, в графе не виден.
+- Xayi: личинки `Grub`, `Wasp`, `Worm` порождают поведения `CBehaviorSpawn` Инкубатора биомассы, Птичьего
+  гнезда и Логова ксайидов; армия — их мутации (`MutateXayidUnits` и др.). Keiron: армия из 17 юнитов —
+  `KeironCitadelMaterialize` (`CAbilWarpTrain`) Цитадели.
 - Luxoria: `TechTreeProducedUnitArray` у зданий есть, Layout нет. Новое дерево Luxoria и категория Eschata —
   предложение на следующий шаг, после решения по Eschata и с рендером.
 

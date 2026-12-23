@@ -3319,6 +3319,18 @@
    },
    "commands": [
     {
+     "source": "AvianNest",
+     "abil": "AvianNestSpawnWasp",
+     "cmd": "Behavior",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "Wasp",
+     "button": null,
+     "on_card": true,
+     "behavior": true,
+     "requirement": null
+    },
+    {
      "source": "BiomassCavern",
      "abil": "BiomassCavernResearch",
      "cmd": "Research1",
@@ -3361,6 +3373,18 @@
      "button": "MutateHunker",
      "on_card": false,
      "requirement": "LearnHunker"
+    },
+    {
+     "source": "BiomassHatchery",
+     "abil": "BiomassHatcherySpawnGrub",
+     "cmd": "Behavior",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "Grub",
+     "button": null,
+     "on_card": true,
+     "behavior": true,
+     "requirement": null
     },
     {
      "source": "CasnoliskDen",
@@ -4012,6 +4036,18 @@
      "requirement": "HaveMutagenChamber"
     },
     {
+     "source": "XayidDen",
+     "abil": "XayidDenSpawnWorm",
+     "cmd": "Behavior",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "Worm",
+     "button": null,
+     "on_card": true,
+     "behavior": true,
+     "requirement": null
+    },
+    {
      "source": "Xayithoan",
      "abil": "XayithoanWatcher",
      "cmd": "Execute",
@@ -4024,6 +4060,14 @@
     }
    ],
    "edges": [
+    {
+     "from": "AvianNest",
+     "to": "Wasp",
+     "kind": "spawns",
+     "via": "AvianNestSpawnWasp,Behavior",
+     "on_card": true,
+     "requirement": null
+    },
     {
      "from": "BiomassCavern",
      "to": "BattleFrenzy",
@@ -4055,6 +4099,14 @@
      "via": "BiomassCavernResearch,Research4",
      "on_card": false,
      "requirement": "LearnHunker"
+    },
+    {
+     "from": "BiomassHatchery",
+     "to": "Grub",
+     "kind": "spawns",
+     "via": "BiomassHatcherySpawnGrub,Behavior",
+     "on_card": true,
+     "requirement": null
     },
     {
      "from": "CasnoliskDen",
@@ -4787,6 +4839,14 @@
      "requires": "unit",
      "node": "CountUnitMutagenChamberCompleteOnlyTechTreeCheat",
      "command": "MutateXayidUnits,Train8"
+    },
+    {
+     "from": "XayidDen",
+     "to": "Worm",
+     "kind": "spawns",
+     "via": "XayidDenSpawnWorm,Behavior",
+     "on_card": true,
+     "requirement": null
     },
     {
      "from": "Xayithoan",
@@ -5624,6 +5684,193 @@
    "commands": [
     {
      "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Atrium",
      "abil": "AtriumResearch",
      "cmd": "Research1",
      "kind": "researches",
@@ -5667,6 +5914,193 @@
      "requirement": "AegisRequirements"
     },
     {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Citadel",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": true,
+     "requirement": null
+    },
+    {
      "source": "CitadelCharged",
      "abil": "KeironCitadelTrain",
      "cmd": "Train1",
@@ -5687,6 +6121,380 @@
      "button": "Aegis",
      "on_card": true,
      "requirement": "AegisRequirements"
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CitadelCharged",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Conduit",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
     },
     {
      "source": "Conduit",
@@ -5975,6 +6783,380 @@
      "requirement": "LearnModifiedGait"
     },
     {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Edifice",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Elysium",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
+    },
+    {
      "source": "Elysium",
      "abil": "ElysiumResearch",
      "cmd": "Research1",
@@ -5984,6 +7166,754 @@
      "button": "DevelopConvergence",
      "on_card": true,
      "requirement": "LearnConvergence"
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Empyrean",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Formulator",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "FormulatorRich",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Foundry",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
     },
     {
      "source": "Foundry",
@@ -6009,6 +7939,193 @@
     },
     {
      "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Outlet",
      "abil": "OutletResearch",
      "cmd": "Research1",
      "kind": "researches",
@@ -6017,6 +8134,193 @@
      "button": "DevelopKeyhole",
      "on_card": false,
      "requirement": "LearnKeyhole"
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Pantheon",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
     },
     {
      "source": "Reliquary",
@@ -6184,6 +8488,380 @@
      "requirement": "LearnKeironShieldsLevel3"
     },
     {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Reliquary",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Sanctum",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
+    },
+    {
      "source": "Sanctum",
      "abil": "SanctumResearch",
      "cmd": "Research1",
@@ -6215,9 +8893,332 @@
      "button": "ShellDome",
      "on_card": true,
      "requirement": "WardShellDome"
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pariah",
+     "button": "MaterializePariah",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Volt",
+     "button": "MaterializeVolt",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Pulsar",
+     "button": "MaterializePulsar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cataract",
+     "button": "MaterializeCataract",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Crux",
+     "button": "MaterializeCrux",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Umbra",
+     "button": "MaterializeUmbra",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Inducer",
+     "button": "MaterializeInducer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Myriad",
+     "button": "MaterializeMyriad",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Titan",
+     "button": "MaterializeTitan",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Echo",
+     "button": "MaterializeEcho",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aurora",
+     "button": "MaterializeAurora",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Aperture",
+     "button": "MaterializeAperture",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Harbinger",
+     "button": "MaterializeHarbinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Gyre",
+     "button": "MaterializeGyre",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Paragon",
+     "button": "MaterializeParagon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Fuse",
+     "button": "MaterializeFuse",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Zenith",
+     "abil": "KeironCitadelMaterialize",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Ward",
+     "button": "MaterializeWard",
+     "on_card": false,
+     "requirement": null
     }
    ],
    "edges": [
+    {
+     "from": "Atrium",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Atrium",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
+    },
     {
      "from": "Atrium",
      "to": "AnisopteraWings",
@@ -6271,6 +9272,142 @@
      "command": "KeironCitadelAegisTrain,Train1"
     },
     {
+     "from": "Citadel",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Citadel",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": true,
+     "requirement": null
+    },
+    {
      "from": "CitadelCharged",
      "to": "Converter",
      "kind": "produces",
@@ -6305,6 +9442,278 @@
      "requires": "unit",
      "node": "CountUnitZenithCompleteOnlyTechTreeCheat",
      "command": "KeironCitadelAegisTrain,Train1"
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CitadelCharged",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Conduit",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
     },
     {
      "from": "Conduit",
@@ -6675,12 +10084,828 @@
      "requirement": "LearnModifiedGait"
     },
     {
+     "from": "Edifice",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Edifice",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Elysium",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
+    },
+    {
      "from": "Elysium",
      "to": "CruxConvergence",
      "kind": "researches",
      "via": "ElysiumResearch,Research1",
      "on_card": true,
      "requirement": "LearnConvergence"
+    },
+    {
+     "from": "Empyrean",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Empyrean",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Formulator",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "FormulatorRich",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Foundry",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
     },
     {
      "from": "Foundry",
@@ -6700,11 +10925,283 @@
     },
     {
      "from": "Outlet",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Outlet",
      "to": "ApertureKeyhole",
      "kind": "researches",
      "via": "OutletResearch,Research1",
      "on_card": false,
      "requirement": "LearnKeyhole"
+    },
+    {
+     "from": "Pantheon",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Pantheon",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
     },
     {
      "from": "Reliquary",
@@ -7007,6 +11504,278 @@
      "command": "ReliquaryResearch,Research15"
     },
     {
+     "from": "Reliquary",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Reliquary",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Sanctum",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
+    },
+    {
      "from": "Sanctum",
      "to": "AmplifiedSphere",
      "kind": "researches",
@@ -7039,6 +11808,142 @@
      "via": "WardShellDome,Execute",
      "on_card": true,
      "requirement": "WardShellDome"
+    },
+    {
+     "from": "Zenith",
+     "to": "Pariah",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Volt",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Pulsar",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Cataract",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Crux",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Umbra",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Inducer",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Myriad",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Titan",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Echo",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Aurora",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Aperture",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train12",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Harbinger",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train13",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Gyre",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train14",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Paragon",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train15",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Fuse",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Zenith",
+     "to": "Ward",
+     "kind": "produces",
+     "via": "KeironCitadelMaterialize,Train18",
+     "on_card": false,
+     "requirement": null
     }
    ],
    "start": [
