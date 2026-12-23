@@ -1,10 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Catalog>
-  <CUnit id="DuneMawLU">
+  <CUnit default="1" id="ARLuxoriaDataLuxoriaUnit">
     <Race value="Luxoria" />
     <Mob value="Multiplayer" />
-    <FlagArray index="PreventDestroy" value="1" />
     <FlagArray index="UseLineOfSight" value="1" />
+  </CUnit>
+  <CUnit id="DuneMawLU" parent="ARLuxoriaDataLuxoriaUnit">
+    <FlagArray index="PreventDestroy" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <FlagArray index="AIThreatAir" value="1" />
     <FlagArray index="ArmySelect" value="1" />
@@ -65,16 +67,13 @@
     <ScoreKill value="200" />
     <ScoreResult value="BuildOrder" />
   </CUnit>
-  <CUnit id="CatacombsLU">
+  <CUnit id="CatacombsLU" parent="ARLuxoriaDataLuxoriaUnit">
     <Description value="Unit/Description/CatacombsLU" />
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Turnable" value="0" />
     <FlagArray index="PreventDefeat" value="1" />
     <FlagArray index="PreventDestroy" value="1" />
     <FlagArray index="PenaltyRevealed" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TownAlert" value="1" />
     <FlagArray index="NoPortraitTalk" value="1" />
     <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
@@ -138,11 +137,9 @@
     <TechTreeProducedUnitArray value="WaterElementalLU" />
     <TechTreeProducedUnitArray value="SandstoneGiantLU" />
   </CUnit>
-  <CUnit id="TowerLU">
+  <CUnit id="TowerLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
     <Facing value="45" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FogVisibility value="Snapshot" />
     <LifeStart value="600" />
     <LifeMax value="600" />
@@ -164,7 +161,6 @@
     <FlagArray index="PreventDefeat" value="1" />
     <FlagArray index="PreventDestroy" value="1" />
     <FlagArray index="PenaltyRevealed" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TownAlert" value="1" />
     <FlagArray index="NoPortraitTalk" value="1" />
     <FlagArray index="AIDefense" value="1" />
@@ -220,11 +216,8 @@
     <Mover value="MissileDefault" />
     <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee" />
   </CUnit>
-  <CUnit id="TombshellLU">
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
+  <CUnit id="TombshellLU" parent="ARLuxoriaDataLuxoriaUnit">
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -279,12 +272,9 @@
     <GlossaryPriority value="150" />
     <HotkeyCategory value="Unit/Category/ProtossUnits" />
   </CUnit>
-  <CUnit id="DuneSovereignLU">
+  <CUnit id="DuneSovereignLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <FlagArray index="AIThreatAir" value="1" />
     <FlagArray index="AISplash" value="1" />
@@ -351,13 +341,10 @@
     <GlossaryPriority value="200" />
     <HotkeyCategory value="Unit/Category/ProtossUnits" />
   </CUnit>
-  <CUnit id="SandstoneGiantLU">
+  <CUnit id="SandstoneGiantLU" parent="ARLuxoriaDataLuxoriaUnit">
     <Description value="Unit/Description/SandstoneGiantLU" />
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="AISplash" value="1" />
     <FlagArray index="AIHighPrioTarget" value="1" />
     <FlagArray index="ArmySelect" value="1" />
@@ -427,16 +414,13 @@
   <CUnit id="SandstoneGiantBoulderMissileLU" parent="MISSILE_INVULNERABLE">
     <Race value="Luxoria" />
   </CUnit>
-  <CUnit id="TempleLU">
+  <CUnit id="TempleLU" parent="ARLuxoriaDataLuxoriaUnit">
     <Description value="Unit/Description/TempleLU" />
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Turnable" value="0" />
     <FlagArray index="PreventDefeat" value="1" />
     <FlagArray index="PreventDestroy" value="1" />
     <FlagArray index="PenaltyRevealed" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TownAlert" value="1" />
     <FlagArray index="NoPortraitTalk" value="1" />
     <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
@@ -511,12 +495,9 @@
     <Mover value="MissileDefault" />
     <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee" />
   </CUnit>
-  <CUnit id="JackalGuardianLU">
+  <CUnit id="JackalGuardianLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
     <Collide index="Ground" value="1" />
@@ -585,13 +566,10 @@
     <TauntDuration index="Cheer" value="5" />
     <TauntDuration index="Dance" value="5" />
   </CUnit>
-  <CUnit id="TempleGuardLU">
+  <CUnit id="TempleGuardLU" parent="ARLuxoriaDataLuxoriaUnit">
     <Description value="Unit/Description/TempleGuardLU" />
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
     <Collide index="Ground" value="1" />
@@ -650,13 +628,10 @@
     <TauntDuration index="Cheer" value="5" />
     <TauntDuration index="Dance" value="5" />
   </CUnit>
-  <CUnit id="SandSharkLU">
+  <CUnit id="SandSharkLU" parent="ARLuxoriaDataLuxoriaUnit">
     <Description value="Unit/Description/SandSharkLU" />
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TurnBeforeMove" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -785,12 +760,9 @@
     <RankDisplay value="Always" />
     <AIEvaluateAlias value="SandSharkLU" />
   </CUnit>
-  <CUnit id="Arachnatidlu">
+  <CUnit id="Arachnatidlu" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TurnBeforeMove" value="1" />
     <FlagArray index="AISplash" value="1" />
     <FlagArray index="ArmySelect" value="1" />
@@ -871,17 +843,14 @@
     <Mover value="CatapultMoverLU" />
     <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee" />
   </CUnit>
-  <CUnit id="KeepLU">
+  <CUnit id="KeepLU" parent="ARLuxoriaDataLuxoriaUnit">
     <Name value="Unit/Name/KeepLU" />
     <DeathRevealRadius value="3" />
     <Facing value="315" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Turnable" value="0" />
     <FlagArray index="PreventDefeat" value="1" />
     <FlagArray index="PreventDestroy" value="1" />
     <FlagArray index="PenaltyRevealed" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TownAlert" value="1" />
     <FlagArray index="NoPortraitTalk" value="1" />
     <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
@@ -960,16 +929,13 @@
     <Mover value="EnergyLashLUMover" />
     <EditorCategories value="ObjectType:Projectile,ObjectFamily:Campaign" />
   </CUnit>
-  <CUnit id="PyramidLU">
+  <CUnit id="PyramidLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
     <Facing value="315" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Turnable" value="0" />
     <FlagArray index="PreventDefeat" value="1" />
     <FlagArray index="PreventDestroy" value="1" />
     <FlagArray index="PenaltyRevealed" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TownAlert" value="1" />
     <FlagArray index="NoPortraitTalk" value="1" />
     <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
@@ -1026,12 +992,9 @@
     <GlossaryPriority value="244" />
     <HotkeyCategory value="Unit/Category/TerranUnits" />
   </CUnit>
-  <CUnit id="SolarPrismLU">
+  <CUnit id="SolarPrismLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="AlwaysThreatens" value="1" />
     <FlagArray index="AIHighPrioTarget" value="1" />
     <FlagArray index="AICaster" value="1" />
@@ -1115,16 +1078,13 @@
     <Mover value="CatapultMoverLU" />
     <EditorCategories value="ObjectType:Projectile,ObjectFamily:Campaign" />
   </CUnit>
-  <CUnit id="MysticWellLU">
+  <CUnit id="MysticWellLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
     <Facing value="315" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Turnable" value="0" />
     <FlagArray index="PreventDefeat" value="1" />
     <FlagArray index="PreventDestroy" value="1" />
     <FlagArray index="PenaltyRevealed" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TownAlert" value="1" />
     <FlagArray index="NoPortraitTalk" value="1" />
     <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
@@ -1199,16 +1159,13 @@
     <EditorCategories value="ObjectType:Projectile,ObjectFamily:Campaign" />
     <BehaviorArray Link="SunBlessingLU" />
   </CUnit>
-  <CUnit id="SerpentBrazierLU">
+  <CUnit id="SerpentBrazierLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
     <Facing value="315" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Turnable" value="0" />
     <FlagArray index="PreventDefeat" value="1" />
     <FlagArray index="PreventDestroy" value="1" />
     <FlagArray index="PenaltyRevealed" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TownAlert" value="1" />
     <FlagArray index="NoPortraitTalk" value="1" />
     <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
@@ -1277,13 +1234,10 @@
     <Mover value="ScorchingSandLUMover" />
     <EditorCategories value="ObjectType:Projectile,ObjectFamily:Campaign" />
   </CUnit>
-  <CUnit id="DesertMonkey">
+  <CUnit id="DesertMonkey" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Worker" value="1" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <PlaneArray index="Ground" value="1" />
     <Collide index="Ground" value="1" />
     <Collide index="ForceField" value="1" />
@@ -1346,12 +1300,9 @@
     <BehaviorArray Link="ReaperJump" />
     <Mover value="CliffJumper" />
   </CUnit>
-  <CUnit id="PhoenixLU">
+  <CUnit id="PhoenixLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Air" value="1" />
     <Collide index="Flying" value="1" />
@@ -1426,12 +1377,9 @@
     <BehaviorArray Link="PhoenixEggHatchTimerLU" />
     <EditorCategories value="ObjectType:Unit,ObjectFamily:Campaign" />
   </CUnit>
-  <CUnit id="SaberLU">
+  <CUnit id="SaberLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
     <Collide index="Ground" value="1" />
@@ -1501,12 +1449,9 @@
     <LifeRegenRate value="3" />
     <BehaviorArray Link="IntimidatingAuraSaber" />
   </CUnit>
-  <CUnit id="CatapultLU">
+  <CUnit id="CatapultLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
     <Collide index="Ground" value="1" />
@@ -1579,13 +1524,10 @@
     <EnergyMax value="100" />
     <LifeArmor value="1" />
   </CUnit>
-  <CUnit id="SorcererLU">
+  <CUnit id="SorcererLU" parent="ARLuxoriaDataLuxoriaUnit">
     <Description value="Unit/Description/SorcererLU" />
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <FlagArray index="AIThreatAir" value="1" />
     <FlagArray index="AIHighPrioTarget" value="1" />
@@ -1734,12 +1676,9 @@
   <CUnit id="SorcererAttackMissileLU" parent="StalkerWeapon">
     <Race value="Luxoria" />
   </CUnit>
-  <CUnit id="SkirmisherLU">
+  <CUnit id="SkirmisherLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
     <Collide index="Ground" value="1" />
@@ -1807,12 +1746,9 @@
     <TauntDuration index="Cheer" value="5" />
     <TauntDuration index="Dance" value="5" />
   </CUnit>
-  <CUnit id="ShieldBearerLU">
+  <CUnit id="ShieldBearerLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
     <Collide index="Ground" value="1" />
@@ -1885,12 +1821,9 @@
     <BehaviorArray Link="ArcaneSigilsLU" />
     <LifeArmor value="1" />
   </CUnit>
-  <CUnit id="AcolyteLU">
+  <CUnit id="AcolyteLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
     <Collide index="Ground" value="1" />
@@ -1977,12 +1910,9 @@
     <TauntDuration index="Dance" value="5" />
     <AbilArray Link="AcolyteArmyExcludeLU" />
   </CUnit>
-  <CUnit id="AcolyteArmyExcludedLU">
+  <CUnit id="AcolyteArmyExcludedLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="0" />
     <FlagArray index="Worker" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -2075,15 +2005,12 @@
     <AIEvaluateAlias value="AcolyteLU" />
     <AbilArray Link="AcolyteArmyIncludeLU" />
   </CUnit>
-  <CUnit id="GlobeLU">
+  <CUnit id="GlobeLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
     <Facing value="315" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Turnable" value="0" />
     <FlagArray index="PreventDefeat" value="1" />
     <FlagArray index="PenaltyRevealed" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TownAlert" value="1" />
     <FlagArray index="NoPortraitTalk" value="1" />
     <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
@@ -2137,12 +2064,9 @@
     <EnergyMax value="100" />
     <BehaviorArray Link="LuxoriaLivingNetworkAuraDriver" />
   </CUnit>
-  <CUnit id="WaterElementalLU">
+  <CUnit id="WaterElementalLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
     <Collide index="Burrow" value="1" />
@@ -2207,13 +2131,10 @@
     <BehaviorArray Link="MysticWellGlobePowerSourceLU" />
     <BehaviorArray Link="WaterElementalOasisConduitReceiverLU" />
   </CUnit>
-  <CUnit id="SunstoneBastion">
+  <CUnit id="SunstoneBastion" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Turnable" value="0" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <PlaneArray index="Ground" value="1" />
     <Collide index="Ground" value="1" />
@@ -2280,12 +2201,9 @@
     </Fidget>
     <TauntDuration index="Dance" value="5" />
   </CUnit>
-  <CUnit id="SunOrb">
+  <CUnit id="SunOrb" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="AlwaysThreatens" value="1" />
     <FlagArray index="AIHighPrioTarget" value="1" />
     <FlagArray index="AICaster" value="1" />
@@ -2365,16 +2283,13 @@
     <KillDisplay value="Always" />
     <RankDisplay value="Always" />
   </CUnit>
-  <CUnit id="SerpentCore">
+  <CUnit id="SerpentCore" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
     <Facing value="315" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Turnable" value="0" />
     <FlagArray index="PreventReveal" value="1" />
     <FlagArray index="PreventDefeat" value="1" />
     <FlagArray index="PreventDestroy" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TownAlert" value="1" />
     <FlagArray index="NoPortraitTalk" value="1" />
     <FlagArray index="TownCamera" value="1" />
@@ -2461,9 +2376,7 @@
       <LayoutButtons Face="LuxoriaGrandConfluence" Type="AbilCmd" AbilCmd="LuxoriaGrandConfluence,Execute" Row="0" Column="3" />
     </CardLayouts>
   </CUnit>
-  <CUnit id="SunforgedUshabtiLU">
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
+  <CUnit id="SunforgedUshabtiLU" parent="ARLuxoriaDataLuxoriaUnit">
     <LifeStart value="240" />
     <LifeMax value="240" />
     <LifeArmor value="2" />
@@ -2486,7 +2399,6 @@
     <Mass value="2" />
     <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
     <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -2512,9 +2424,7 @@
     </CardLayouts>
   </CUnit>
   <CUnit id="SolarHierophantMissileLU" parent="SorcererAttackMissileLU" />
-  <CUnit id="SolarHierophantLU">
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
+  <CUnit id="SolarHierophantLU" parent="ARLuxoriaDataLuxoriaUnit">
     <LifeStart value="150" />
     <LifeMax value="150" />
     <LifeArmor value="1" />
@@ -2537,7 +2447,6 @@
     <Mass value="1" />
     <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
     <EditorCategories value="ObjectType:Unit,ObjectFamily:Ranged" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -2566,9 +2475,7 @@
       <LayoutButtons Face="SolarBenedictionLU" Type="AbilCmd" AbilCmd="SolarBenedictionLU,Execute" Row="2" Column="0" />
     </CardLayouts>
   </CUnit>
-  <CUnit id="SobekTempleGuardLU">
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
+  <CUnit id="SobekTempleGuardLU" parent="ARLuxoriaDataLuxoriaUnit">
     <LifeStart value="300" />
     <LifeMax value="300" />
     <LifeArmor value="2" />
@@ -2591,7 +2498,6 @@
     <Mass value="2" />
     <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
     <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -2616,9 +2522,7 @@
     </CardLayouts>
   </CUnit>
   <CUnit id="SobekRiverOracleMissileLU" parent="SorcererAttackMissileLU" />
-  <CUnit id="SobekRiverOracleLU">
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
+  <CUnit id="SobekRiverOracleLU" parent="ARLuxoriaDataLuxoriaUnit">
     <LifeStart value="160" />
     <LifeMax value="160" />
     <LifeArmor value="0" />
@@ -2641,7 +2545,6 @@
     <Mass value="1" />
     <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
     <EditorCategories value="ObjectType:Unit,ObjectFamily:Ranged" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -2670,16 +2573,13 @@
       <LayoutButtons Face="SobekHealingWatersLU" Type="AbilCmd" AbilCmd="SobekHealingWatersLU,Execute" Row="2" Column="0" />
     </CardLayouts>
   </CUnit>
-  <CUnit id="SobekRiverSanctumLU">
+  <CUnit id="SobekRiverSanctumLU" parent="ARLuxoriaDataLuxoriaUnit">
     <Description value="Unit/Description/TempleLU" />
     <DeathRevealRadius value="3" />
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
     <FlagArray index="Turnable" value="0" />
     <FlagArray index="PreventDefeat" value="1" />
     <FlagArray index="PreventDestroy" value="1" />
     <FlagArray index="PenaltyRevealed" value="1" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="TownAlert" value="1" />
     <FlagArray index="NoPortraitTalk" value="1" />
     <FlagArray index="ArmorDisabledWhileConstructing" value="1" />
@@ -2740,9 +2640,7 @@
     <TechTreeProducedUnitArray value="SobekMarshCrocodileLU" />
     <TechTreeProducedUnitArray value="SobekScaledSentinelLU" />
   </CUnit>
-  <CUnit id="SobekNileCrocodileLU">
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
+  <CUnit id="SobekNileCrocodileLU" parent="ARLuxoriaDataLuxoriaUnit">
     <LifeStart value="150" />
     <LifeMax value="150" />
     <LifeArmor value="1" />
@@ -2765,7 +2663,6 @@
     <Mass value="2" />
     <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
     <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -2792,9 +2689,7 @@
     <WeaponArray Link="SobekNileCrocodileWeaponLU" />
   </CUnit>
   <CUnit id="SobekPetsuchosMissileLU" parent="SorcererAttackMissileLU" />
-  <CUnit id="SobekPetsuchosLU">
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
+  <CUnit id="SobekPetsuchosLU" parent="ARLuxoriaDataLuxoriaUnit">
     <LifeStart value="330" />
     <LifeMax value="330" />
     <LifeArmor value="2" />
@@ -2817,7 +2712,6 @@
     <Mass value="1" />
     <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
     <EditorCategories value="ObjectType:Unit,ObjectFamily:Ranged" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -2845,9 +2739,7 @@
     <WeaponArray Link="SobekPetsuchosWeaponLU" />
   </CUnit>
   <CUnit id="SobekPetsuchosAscendantMissileLU" parent="SorcererAttackMissileLU" />
-  <CUnit id="SobekPetsuchosAscendantLU">
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
+  <CUnit id="SobekPetsuchosAscendantLU" parent="ARLuxoriaDataLuxoriaUnit">
     <LifeStart value="440" />
     <LifeMax value="440" />
     <LifeArmor value="3" />
@@ -2870,7 +2762,6 @@
     <Mass value="1" />
     <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
     <EditorCategories value="ObjectType:Unit,ObjectFamily:Ranged" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -2897,9 +2788,7 @@
     </CardLayouts>
     <WeaponArray Link="SobekPetsuchosAscendantWeaponLU" />
   </CUnit>
-  <CUnit id="SobekMarshCrocodileLU">
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
+  <CUnit id="SobekMarshCrocodileLU" parent="ARLuxoriaDataLuxoriaUnit">
     <LifeStart value="280" />
     <LifeMax value="280" />
     <LifeArmor value="2" />
@@ -2922,7 +2811,6 @@
     <Mass value="2" />
     <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
     <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <PlaneArray index="Ground" value="1" />
@@ -2948,9 +2836,7 @@
     </CardLayouts>
     <WeaponArray Link="SobekMarshCrocodileWeaponLU" />
   </CUnit>
-  <CUnit id="SobekScaledSentinelLU">
-    <Race value="Luxoria" />
-    <Mob value="Multiplayer" />
+  <CUnit id="SobekScaledSentinelLU" parent="ARLuxoriaDataLuxoriaUnit">
     <LifeStart value="200" />
     <LifeMax value="200" />
     <LifeArmor value="1" />
@@ -2973,7 +2859,6 @@
     <Mass value="2" />
     <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor" />
     <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee" />
-    <FlagArray index="UseLineOfSight" value="1" />
     <FlagArray index="ArmySelect" value="1" />
     <FlagArray index="AIThreatGround" value="1" />
     <PlaneArray index="Ground" value="1" />
