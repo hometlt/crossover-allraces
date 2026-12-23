@@ -7,11 +7,13 @@ Install Node.js 24 or newer, PowerShell 7 and Git on the build machine. Provide 
 | Project | Build input |
 | --- | --- |
 | crossover-allraces | Faction data, author assets, `tools/build-pvp2.ps1` |
-| crossover-library | Shared data, assets and the extension generator |
+| crossover-library | Shared data, assets, the extension generator and the ViseAI sources |
+| all-races-pvp-2 | Git checkout; its revision is recorded in the manifest |
 | crossover-broodwar | SC Evo data, assets and its preparation script |
-| all-races-pvp-2 | `AllRaces2-AI.SC2Mod` |
 
-Provision any locally maintained assets, prepared SC Evo or AI inputs that are outside Git. Keep the ModKit archive and its `.sha256` file together. The build script verifies the digest and extracts the archive with its symlinks. The archive supplies built ModKit modules, the resolved Node dependencies and Linux x64 esbuild. The runner needs no `pnpm install` or ModKit build.
+Every build generates `ViseAI.SC2Mod` and `ViseAIData.SC2Mod` from `crossover-library/tools/ai` inside its work folder. Computers of the custom races play ViseAI. Terran, Zerg and Protoss computers keep the game's own AI. The extension depends on Void (Multi), and every race starts with 12 workers.
+
+Provision any locally maintained assets or prepared SC Evo inputs that are outside Git. Keep the ModKit archive and its `.sha256` file together. The build script verifies the digest and extracts the archive with its symlinks. The archive supplies built ModKit modules, the resolved Node dependencies and Linux x64 esbuild. The runner needs no `pnpm install` or ModKit build.
 
 Download both files from the [PvP 2 ModKit runtime release](https://github.com/hometlt/modkit-extensions-blizzard/releases/tag/pvp2-modkit-linux-20261214.1). Sign in to GitHub with access to the private ModKit Blizzard repository.
 
@@ -31,6 +33,8 @@ Use Python 3.12 or newer on a packaging machine with a built ModKit workspace an
 npm pack @esbuild/linux-x64@0.28.2 --ignore-scripts
 python tools/package-pvp2-modkit.py /path/to/ModKit esbuild-linux-x64-0.28.2.tgz pvp2-modkit-linux-x64.tar.gz
 ```
+
+The ViseAI generator wraps the stock melee scripts, so the workspace needs `references/SC2GameData/mods/void.sc2mod/base.sc2data/TriggerLibs`. Archives made before 23.12.2026 lack these files and cannot build PvP 2.
 
 The packer writes a SHA-256 sidecar and records the source revisions and tracked changes in the runtime manifest. Supply CASC and the SC2 inputs separately.
 

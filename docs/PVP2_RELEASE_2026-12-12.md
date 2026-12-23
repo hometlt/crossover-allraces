@@ -1,8 +1,24 @@
 # All Races PvP 2 · проверка кандидата 12.12.2026
 
 Релизный кандидат находится в `crossover-library/dist/AllRaces2-Extension-PvP2-Candidate.SC2Mod`.
-Он подключает `dist/AllRaces-PvP2-Data.SC2Mod`. Выпуск блокирует пустой
-старт melee в SC2 5.0.17.98745.
+Он подключает `dist/AllRaces-PvP2-Data.SC2Mod`. Пустой старт melee в SC2
+5.0.17.98745, который блокировал этот кандидат, устранён 23.12.2026.
+
+## Пустой старт melee: причина и исправление
+
+- `TriggerLibs/meleeai.galaxy` и `TriggerLibs/Tactical/TacticalAI.galaxy` в
+  `all-races-pvp-2/AllRaces2-AI.SC2Mod` заканчивались строкой `include` без
+  перевода строки. Скрипт компьютера компилируется вместе с картой, поэтому
+  ошибка молча отключала весь MapScript. Исправлено в all-races-pvp-2 `6e15805`.
+- `build-dist.mjs` отказывает, если любой файл Galaxy заканчивается
+  незавершённым `include` (`03d3653`).
+- Слой AllRaces2-AI в профиле PvP 2 заменён на ViseAI из crossover-library
+  (`cabf710`, `3deeaf7`). Скрипты melee Scion и Brood War исключаются из
+  слияния, так как их точки входа обходят ViseAI.
+- Стартовые типы юнитов в ViseAI хранились общим списком, и его затирал ИИ,
+  который начал последним: у остальных была экономика без армии. Исправлено в
+  crossover-library `b70e1f33`.
+- Все 17 рас начинают с 12 рабочими (crossover-library `29449f20`).
 
 ## Состав кандидата
 

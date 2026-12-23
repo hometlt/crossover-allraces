@@ -66,7 +66,10 @@ RTSShared и RTSPower в промежуточном Data-моде. Для сбо
 Четыре пакета `PvP2-Integrated-*` подключаются к расширению.
 
 Профиль использует девять модов фракций (включая Luxoria), подготовленные
-`scevo-core` и `scevo-multi` и AllRaces2-AI. Общий слой переправ
+`scevo-core` и `scevo-multi` и ViseAI. ViseAI и схема его профилей ViseAIData
+генерируются из `crossover-library/tools/ai` при каждой сборке. Компьютером
+нештатных рас управляет ViseAI, Terran, Zerg и Protoss играет штатный ИИ.
+Общий слой переправ
 `AllRaces-Data.SC2Mod` зависит от Tiberium и относится к сборке кроссоверов.
 Сборка PvP 2 исключает Eschata (`Esch`) и `LuxoriaCoop` из каталога рас.
 Обычная `Luxoria` и `Synd` доступны в меню фракций.

@@ -14,6 +14,9 @@ CORE = 'modkit-core/apps/mcp'
 BLIZZARD = 'modkit-extensions-blizzard'
 ESBUILD = '@esbuild/linux-x64'
 GENERATED_GALAXY = Path(BLIZZARD) / 'starcraft2/modules/galaxy/language/native-api.generated.js'
+# The ViseAI generator wraps the stock melee scripts of these races.
+STOCK_AI = [Path('references/SC2GameData/mods/void.sc2mod/base.sc2data/TriggerLibs') / race / f'{race}.galaxy'
+            for race in ('Terran', 'Zerg', 'Protoss')]
 EXCLUDED_DIRS = {'node_modules', '.git', '.tmp', '.temp', 'MKTEMP', '.cache', 'target',
                  'test', 'tests', 'test-e2e', 'coverage', '__pycache__', 'vendor'}
 EXCLUDED_SUFFIXES = {'.tsbuildinfo', '.pyc', '.log', '.map', '.key', '.pem', '.pfx',
@@ -111,6 +114,9 @@ def add_data(archive, path, data, mode=0o644):
 def package_runtime(workspace, binary_package, output):
     if not (workspace / GENERATED_GALAXY).is_file():
         raise FileNotFoundError('Build the Blizzard extension to generate the Galaxy native API before packaging')
+    missing = [str(path) for path in STOCK_AI if not (workspace / path).is_file()]
+    if missing:
+        raise FileNotFoundError('Missing stock melee scripts: ' + ', '.join(missing))
     packages, links, esbuild = dependency_graph(workspace)
     esbuild_version = packages[esbuild]['version']
     with tarfile.open(binary_package, 'r:gz') as native:
@@ -140,6 +146,8 @@ def package_runtime(workspace, binary_package, output):
             add_tree(archive, package / 'dist', rel / 'dist', seen)
         add_file(archive, workspace / BLIZZARD / 'package.json', Path(BLIZZARD) / 'package.json', seen)
         add_file(archive, workspace / GENERATED_GALAXY, GENERATED_GALAXY, seen)
+        for path in STOCK_AI:
+            add_file(archive, workspace / path, path, seen)
         runtime = Path(BLIZZARD) / 'starcraft2/modules/game/battlenet/native-runtime'
         add_file(archive, workspace / runtime / 'content_login_headless.py', runtime / 'content_login_headless.py', seen)
         platform = esbuild.relative_to(workspace) / 'node_modules' / ESBUILD
