@@ -215,7 +215,12 @@ def audit(pkg, race, producer, worker):
     res['race_parent'] = pkg.eff.records[('Race', race)].get('parent')
     res['race_external_root'] = pkg.external_root('Race', race)
     sel = [f.get('value') for f in race_tree.findall('Flags') if f.get('index') == 'Selectable']
-    res['selectable'] = sel[0] if sel else ('external' if res['race_external_root'] else 'default')
+    if sel:
+        res['selectable'] = sel[0]
+    elif res['race_parent']:
+        res['selectable'] = f"inherited from {res['race_parent']}"   # Prot/Terr: Liberty, Selectable there
+    else:
+        res['selectable'] = 'unset (class default 0)'
     res['starting_units'] = [{'index': s.get('index'), 'unit': s.get('Unit'), 'count': s.get('Count') or '1'}
                              for s in race_tree.findall('StartingUnitArray')]
     start_ids = [s['unit'] for s in res['starting_units']]

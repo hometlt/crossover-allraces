@@ -1,0 +1,333 @@
+[
+ {
+  "file": "mods/Dragons-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml",
+  "template": "DragonArmyAirArmored",
+  "existing": true,
+  "members": [
+   "AuroraConduit",
+   "Arkwyrm",
+   "VolcanicHarbinger"
+  ],
+  "member_files": [
+   "mods/Dragons-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml"
+  ],
+  "fields": [
+   "KillXP value=\"15\"",
+   "EditorCategories value=\"ObjectType:Unit,ObjectFamily:Melee\""
+  ],
+  "package": "Dragons-Data.SC2Mod"
+ },
+ {
+  "file": "mods/Dragons-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml",
+  "template": "DragonArmyGroundArmored",
+  "existing": true,
+  "members": [
+   "DragonHunter",
+   "BrimstoneDemolisher",
+   "Skyrazer",
+   "HandofPower"
+  ],
+  "member_files": [
+   "mods/Dragons-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml"
+  ],
+  "fields": [
+   "Sight value=\"11\"",
+   "EditorCategories value=\"ObjectType:Unit,ObjectFamily:Melee\""
+  ],
+  "package": "Dragons-Data.SC2Mod"
+ },
+ {
+  "file": "mods/Dragons-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml",
+  "template": "DragonArmyGroundLight",
+  "existing": true,
+  "members": [
+   "UnseenBeast",
+   "Flamespitter",
+   "HornedMagus",
+   "Berserker"
+  ],
+  "member_files": [
+   "mods/Dragons-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml"
+  ],
+  "fields": [
+   "ScoreMake value=\"100\"",
+   "ScoreKill value=\"100\"",
+   "EditorCategories value=\"ObjectType:Unit,ObjectFamily:Melee\""
+  ],
+  "package": "Dragons-Data.SC2Mod"
+ },
+ {
+  "file": "mods/Hybrids-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml",
+  "template": "DefaultSettingsZHBRGroundUnitExtendedCC",
+  "existing": true,
+  "members": [
+   "ZHBRProteus",
+   "ZHBRStriderCrawler",
+   "ZHBRChimera",
+   "ZHBRDominatorAdvanced",
+   "ZHBRDominator",
+   "ZHBRDreadnok",
+   "ZHBRFlayer",
+   "ZHBRWarrior@Changeling",
+   "ZHBRBehemoth",
+   "ZHBRBehemothAdvanced",
+   "ZHBRSentinel",
+   "ZHBRStrider",
+   "ZHBRWarbringer",
+   "ZHBRWarrior"
+  ],
+  "member_files": [
+   "mods/Hybrids-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml"
+  ],
+  "fields": [
+   "CostCategory value=\"Army\""
+  ],
+  "package": "Hybrids-Data.SC2Mod"
+ },
+ {
+  "file": "mods/Hybrids-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml",
+  "template": "DefaultSettingsZHBRAirUnitExtendedCC",
+  "existing": true,
+  "members": [
+   "ZHBRConductor",
+   "ZHBRShapeshifter",
+   "ZHBRPsyon",
+   "ZHBRNavigator",
+   "ZHBRNemesisAdvanced",
+   "ZHBRNemesis",
+   "ZHBRPollinator",
+   "ZHBREnergator",
+   "ZHBRSpirit"
+  ],
+  "member_files": [
+   "mods/Hybrids-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml"
+  ],
+  "fields": [
+   "VisionHeight value=\"4\"",
+   "CostCategory value=\"Army\""
+  ],
+  "package": "Hybrids-Data.SC2Mod"
+ },
+ {
+  "file": "mods/Luxoria-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml",
+  "race": "Luxoria",
+  "parent": null,
+  "template": "ARLuxoriaDataLuxoriaUnit",
+  "members": [
+   "DuneMawLU",
+   "CatacombsLU",
+   "TowerLU",
+   "TombshellLU",
+   "DuneSovereignLU",
+   "SandstoneGiantLU",
+   "TempleLU",
+   "JackalGuardianLU",
+   "TempleGuardLU",
+   "SandSharkLU",
+   "Arachnatidlu",
+   "KeepLU",
+   "PyramidLU",
+   "SolarPrismLU",
+   "MysticWellLU",
+   "SerpentBrazierLU",
+   "DesertMonkey",
+   "PhoenixLU",
+   "SaberLU",
+   "CatapultLU",
+   "SorcererLU",
+   "SkirmisherLU",
+   "ShieldBearerLU",
+   "AcolyteLU",
+   "AcolyteArmyExcludedLU",
+   "GlobeLU",
+   "WaterElementalLU",
+   "SunstoneBastion",
+   "SunOrb",
+   "SerpentCore",
+   "SunforgedUshabtiLU",
+   "SolarHierophantLU",
+   "SobekTempleGuardLU",
+   "SobekRiverOracleLU",
+   "SobekRiverSanctumLU",
+   "SobekNileCrocodileLU",
+   "SobekPetsuchosLU",
+   "SobekPetsuchosAscendantLU",
+   "SobekMarshCrocodileLU",
+   "SobekScaledSentinelLU"
+  ],
+  "fields": [
+   "Race value=\"Luxoria\"",
+   "Mob value=\"Multiplayer\"",
+   "FlagArray index=\"UseLineOfSight\" value=\"1\""
+  ],
+  "package": "Luxoria-Data.SC2Mod"
+ },
+ {
+  "file": "mods/Synoid-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml",
+  "race": "Synd",
+  "parent": null,
+  "template": "ARSynoidDataSyndUnit",
+  "members": [
+   "Atrocity",
+   "SynoidChargedIronFletcher",
+   "SynoidChargingIronFletcher",
+   "SynoidBuoyCharging",
+   "Chopper",
+   "SynoidBuoyCharged",
+   "SynoidMindControlTower",
+   "MediTruck",
+   "MagMineSynoid",
+   "RailCannonWalker",
+   "Cremator",
+   "SynoidWarDrone2",
+   "SuperHangar",
+   "SuperAssembly",
+   "SuperGarrison",
+   "BlimpSynoid",
+   "BomberBot",
+   "HealEmitter",
+   "GreaterProcessor",
+   "InterceptorDrone",
+   "PowerMatrixAmplifier",
+   "MidasIgniter",
+   "Assembly",
+   "IronFletcher",
+   "HailfireMortar",
+   "MunitionsDepot",
+   "EMPEmitter",
+   "MycoProcessor",
+   "WarDrone",
+   "EnthralledSynoid",
+   "PsiIndoctrinatorSynoid",
+   "Bloodletter",
+   "Hangar",
+   "SynoidGriffon",
+   "NOMAD",
+   "Buoy",
+   "SynoidNukePack",
+   "SatComTower",
+   "SateliteUplink",
+   "Garrison",
+   "MycoChoir",
+   "HellstormTurret",
+   "Prospector",
+   "Servitor",
+   "BioSynthFacility",
+   "UmpireCraft",
+   "RancorSynoid",
+   "ARESSynoid",
+   "WalkerBeacon",
+   "WalkerBeaconBurrowed",
+   "ZerglingHolo"
+  ],
+  "fields": [
+   "Race value=\"Synd\"",
+   "FlagArray index=\"UseLineOfSight\" value=\"1\""
+  ],
+  "package": "Synoid-Data.SC2Mod"
+ },
+ {
+  "file": "mods/TalDarim-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml",
+  "race": "PrTD",
+  "parent": null,
+  "template": "ARTalDarimDataPrTDUnit",
+  "members": [
+   "TalDarimAutomationFacility",
+   "TalDarimStararch",
+   "TalDarimFracturerRich",
+   "TalDarimCyberneticsKernel",
+   "TalDarimBloodShrine",
+   "TalDarimFleetLodestar",
+   "TalDarimDuplicator",
+   "TalDarimAutomationBay",
+   "TalDarimFracturer",
+   "TalDarimPeristyle",
+   "TalDarimArchway",
+   "TalDarimWarmistress",
+   "TalDarimCustodes",
+   "TalDarimMonitor",
+   "TalDarimDreadnought",
+   "TalDarimLocust",
+   "TalDarimRiddlerPlasmaBomb",
+   "TalDarimRiddler",
+   "TalDarimOutrider",
+   "TalDarimSlayer",
+   "TalDarimChampion",
+   "TalDarimSupplicant",
+   "TalDarimWarPrism",
+   "TalDarimAscendantArchives",
+   "TalDarimDeathCouncil",
+   "TalDarimCynosure",
+   "TalDarimReliquaryofSouls",
+   "TalDarimBloodHunter",
+   "TalDarimWrathwalker",
+   "TalDarimHavoc",
+   "TalDarimPariah",
+   "TalDarimDestroyer",
+   "TalDarimDeathStar",
+   "TalDarimVanguard",
+   "TalDarimParticleCannon",
+   "TalDarimPrismaticTower",
+   "TalDarimAscendant"
+  ],
+  "fields": [
+   "Race value=\"PrTD\"",
+   "ShieldRegenDelay value=\"10\"",
+   "ShieldArmorName value=\"Unit/ShieldArmorName/ProtossPlasmaShields\""
+  ],
+  "package": "TalDarim-Data.SC2Mod"
+ },
+ {
+  "file": "mods/UED-Data.SC2Mod/Base.SC2Data/GameData/UnitData.xml",
+  "race": "UED",
+  "parent": null,
+  "template": "ARUEDDataUEDUnit",
+  "members": [
+   "Arsenal",
+   "ArsenalHelpDrop",
+   "CitadelAAT",
+   "DrakkarAPC",
+   "UEDUnitSpartan",
+   "GarmrDownUED",
+   "Huracan",
+   "PoliticalAdvisor",
+   "Lazarus",
+   "Garmr",
+   "SuppressionTower",
+   "PeenemundeMRLS",
+   "EnrichmentTower",
+   "HonorguardCruiser",
+   "HeavyTower",
+   "Taranis",
+   "SupportShuttle",
+   "TransportShuttle",
+   "MissileTower",
+   "Napoleon",
+   "CrimsonEye",
+   "TachyonRelay",
+   "MunitionsFactory",
+   "Strikefighter",
+   "BeaconUED",
+   "MilitaryResearchStation",
+   "StarshipMaintenancePlant",
+   "TacticsAcademy",
+   "FieldBureau",
+   "TeleportationNode",
+   "ALLRACE2UEDValkyrie",
+   "OperationHeadquarters",
+   "VespenePurificationPlant",
+   "VespenePurificationPlantRich",
+   "StrikeTrooper",
+   "InfusionTower",
+   "Typhoon"
+  ],
+  "fields": [
+   "Race value=\"UED\"",
+   "Mob value=\"Multiplayer\"",
+   "FlagArray index=\"PreventDestroy\" value=\"1\"",
+   "FlagArray index=\"UseLineOfSight\" value=\"1\"",
+   "HotkeyCategory value=\"Unit/Category/UEDUnits\""
+  ],
+  "package": "UED-Data.SC2Mod"
+ }
+]
