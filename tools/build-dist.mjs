@@ -57,7 +57,8 @@ const withTiberium = cnc || legacyTiberium
 const withBroodWar = !assetsOnly && (explicitBroodWar || !legacyTiberium || cnc)
 const tibExportPageBytes = 32 * 1024 * 1024
 const tibName = 'tib-data.SC2Mod'
-const pvpAIName = 'AllRaces2-AI.SC2Mod'
+// PvP 2 computers are played by ViseAI, generated from its sources for every build.
+const pvpAIName = pvp2 ? 'ViseAI.SC2Mod' : 'AllRaces2-AI.SC2Mod'
 const sharedMods = integratedPvp2 ? ['RTSNaval.SC2Mod','RTSShared.SC2Mod','RTSPower.SC2Mod'] : []
 const libraryMods = path.join(install,'Mods','crossover-library','mods')
 const extraInputs = new Map([
@@ -65,7 +66,15 @@ const extraInputs = new Map([
   ...(withTiberium ? [[tibName, 'crossover-tiberium']] : []),
   ...(cnc ? cncExtraInputs : []),
 ].map(([name, project]) => [name, path.join(install, 'Mods', project, 'mods')]))
-if (pvp) extraInputs.set(pvpAIName, path.join(install, 'Mods', 'all-races-pvp-2'))
+if (pvp2) {
+  const generator = path.join(install,'Mods','crossover-library','tools','ai','mods','make-ai-switch.mjs')
+  const env = {...process.env, MODKIT_ROOT: path.dirname(repo), MODKITX_SC2_ROOT: install}
+  for (const [name,option] of [['ViseAIData.SC2Mod','--vise-data'],[pvpAIName,'--vise']]) {
+    execFileSync(process.execPath,[generator,work,option],{stdio:'inherit',env})
+    extraInputs.set(name, work)
+  }
+}
+else if (pvp) extraInputs.set(pvpAIName, path.join(install, 'Mods', 'all-races-pvp-2'))
 for (const name of sharedMods) extraInputs.set(name,libraryMods)
 // CROSSOVER_HYPERWAR_FOLDER=dist takes the renamed Hyperwar (crossover-warcraft/dist) instead of mods/.
 if (extraInputs.has('Hyperwar-Versus-Vise-Data.SC2Mod') && process.env.CROSSOVER_HYPERWAR_FOLDER)
@@ -112,8 +121,8 @@ try {
   const query = (request,signal) => context.query({kind:'catalog.page',...request,
     ...(!assetsOnly && request.question.kind==='sc2.mod.export' && request.question.action===undefined
       ? {maxOutputBytes: tibExportPageBytes} : {})},signal)
-  const componentOverrides = []
-  // AllRaces2-AI ships its own switcher and legacy callbacks. Keep these files together.
+  const componentOverrides = [], replacedAI = []
+  // The AI layer ships its own switcher and callbacks. Keep these files together.
   const combinedAI = prepared && !pvp && await composeBroodWarScionAI({work,prepared,mods})
   const {files: exportedFiles, ...report} = await exportRetainedChain(
     {query: async (request,signal) => {
@@ -130,6 +139,11 @@ try {
           const file = path.join(entry.parentPath,entry.name)
           const relative = path.relative(folder,file).replaceAll('\\','/')
           if (!PACKAGE_COMPONENT_PATH.test(relative) || /^PreloadAssetDB\.txt$/i.test(relative)) continue
+          // A race with its own melee entry points never reaches ViseAI. VoidMultiLib is a data library, not an AI.
+          if (pvp2 && layer !== aiLayer && /^Base\.SC2Data\/TriggerLibs\/(?!VoidMultiLib(?:_h)?\.galaxy$).+\.galaxy$/i.test(relative)) {
+            replacedAI.push(name + '/' + relative)
+            continue
+          }
           const bytes = await readFile(file)
           const item = {layerId:layer.id,path:relative,
             ...(/\.(version|dds|tga|png|m3|ogg|wav)$/i.test(relative) ? {bytes:[...bytes]} : {text:bytes.toString('utf8')})}
@@ -154,6 +168,10 @@ try {
     resolved ? 'keep' : 'clear',
   )
   let merged = exportedFiles
+  if (pvp2) {
+    assert(exportedFiles.some(file=>/^Base\.SC2Data\/TriggerLibs\/Vise\/Vise\.galaxy$/i.test(file.path)),'ViseAI is missing from the merge')
+    report.replacedAI = replacedAI
+  }
   if (resolved) {
     // Preserve native actor inheritance in compact builds. Evo needs more authored catalogs.
     const authored = prepared ? ['Actor','Effect','Mover','Requirement','RequirementNode','Turret','Validator','Weapon'] : compactResolved ? ['Actor'] : []
@@ -360,7 +378,7 @@ try {
     const dataLayers = new Map(selected.map(layer=>[path.basename(layer.sourcePath).toLowerCase(),layer.id]))
     const dependencies = new Set()
     function isLibraryDependency(dependency) {
-      return /(?:^|,)file:Mods\/crossover-library\/(?:mods\/|dist\/)?(?:RTSNaval|RTSShared|RTSPower)(?:-PvP2)?\.SC2Mod$/i.test(dependency.replaceAll('\\','/'))
+      return /(?:^|,)file:Mods\/crossover-library\/(?:mods\/|dist\/)?(?:RTSNaval|RTSShared|RTSPower|ViseAIData)(?:-PvP2)?\.SC2Mod$/i.test(dependency.replaceAll('\\','/'))
     }
     async function retain(reference, chain = new Set()) {
       const local = reference.match(/(?:^|,)file:(.+)$/i)?.[1]?.replaceAll('\\','/')
