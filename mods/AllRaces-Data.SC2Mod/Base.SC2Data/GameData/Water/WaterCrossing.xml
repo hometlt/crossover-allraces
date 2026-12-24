@@ -14,7 +14,7 @@
         <BehaviorArray Link="RTSAmphibious"/>
         <BehaviorArray Link="RTSShoreWaterForm"/>
     </CUnit>
-    <CActorUnit id="ReaperRTSWater" parent="Reaper" unitName="ReaperRTSWater"/>
+    <CActorMissile id="ReaperRTSWater" parent="Reaper" unitName="ReaperRTSWater"/>
     <CValidatorUnitType id="RTSShoreIsReaper" parent="RTSShoreUnitType"><Value value="Reaper"/></CValidatorUnitType>
     <CValidatorUnitType id="RTSShoreIsReaperRTSWater" parent="RTSShoreUnitType"><Value value="ReaperRTSWater"/></CValidatorUnitType>
     <CEffectMorph id="RTSShoreToWaterReaper" parent="RTSShoreMorphTemplate"><ValidatorArray value="RTSShoreIsReaper"/><MorphUnit value="ReaperRTSWater"/></CEffectMorph>
