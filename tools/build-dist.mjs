@@ -374,8 +374,15 @@ try {
     function isLibraryDependency(dependency) {
       return /(?:^|,)file:Mods\/crossover-library\/(?:mods\/|dist\/)?(?:RTSNaval|RTSShared|RTSPower|ViseAIData)(?:-PvP2)?\.SC2Mod$/i.test(dependency.replaceAll('\\','/'))
     }
+    // The export names a package of a mods folder source `Mods/<name>`: the game needs its real path.
+    const realPaths = new Map()
+    for (const folder of sourceFolders) for (const entry of await readdir(folder)) {
+      if (/\.SC2Mod$/i.test(entry) && !realPaths.has(entry.toLowerCase()))
+        realPaths.set(entry.toLowerCase(), path.relative(install,path.join(folder,entry)).replaceAll(path.sep,'/'))
+    }
     async function retain(reference, chain = new Set()) {
-      const local = reference.match(/(?:^|,)file:(.+)$/i)?.[1]?.replaceAll('\\','/')
+      const named = reference.match(/(?:^|,)file:(.+)$/i)?.[1]?.replaceAll('\\','/')
+      const local = realPaths.get(named?.match(/^Mods\/([^/]+)$/i)?.[1].toLowerCase()) ?? named
       if (integratedPvp2 && isLibraryDependency(reference)) return
       if (prepared && local && /(?:^|\/)scevo-(?:core|multi)\.sc2mod$/i.test(local)) return
       if (local && cncReplaced(local)) return
