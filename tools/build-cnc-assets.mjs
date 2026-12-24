@@ -74,8 +74,11 @@ const ctx = await openLocale(LOCALES[0])
 
 const slash = value => value.split(String.fromCharCode(92)).join('/')
 const lower = value => slash(value).replace(/^\/+/, '').toLowerCase()
+// The loader names a package of a mods folder source `Mods/<name>`; packages of this project's assets folder keep their real path.
+const assetsSource = `local:mods:${folders.length - 1}`
+const sourceOf = layer => layer.sourceId === assetsSource ? `Mods/${path.basename(root)}/assets/${path.basename(slash(layer.sourcePath))}` : slash(layer.sourcePath ?? '')
 const stem = layer => path.basename(slash(layer.sourcePath)).replace(/\.sc2mod$/i, '').toLowerCase()
-const assetLayers = ctx.layers.filter(layer => layer.role === 'dependency' && /\/crossover-[^/]+\/assets\//i.test(slash(layer.sourcePath ?? '')))
+const assetLayers = ctx.layers.filter(layer => layer.role === 'dependency' && /\/crossover-[^/]+\/assets\//i.test(sourceOf(layer)))
 const known = new Set([...cncAssetGroups.flatMap(group => group.layers), ...cncDroppedAssetLayers, ...cncSharedAssetLayers].map(name => name.toLowerCase()))
 const unknown = assetLayers.filter(layer => !known.has(stem(layer)))
 assert.deepEqual(unknown.map(layer => layer.sourcePath), [], 'Asset mods without a CNC archive group')
@@ -169,7 +172,7 @@ async function groupFiles(group) {
       const locale = /^([a-z]{4})\.sc2(assets|data)\//i.exec(member)
       if (locale && locale[1].toLowerCase() !== 'base' && !keptLocales.has(locale[1].toLowerCase())) continue
       if (group.member && !group.member(slash(member))) continue
-      if (!pvp2 && checked.test(member) && !used.has(usedKey(layer, member))) { note(slash(layer.sourcePath)); continue }
+      if (!pvp2 && checked.test(member) && !used.has(usedKey(layer, member))) { note(sourceOf(layer)); continue }
       files.set(key, { path: slash(member), layer, member })
     }
   }
@@ -182,7 +185,7 @@ async function groupFiles(group) {
       file.bytes = Buffer.from(await ctx.read(file.layer.id, file.member, 256 * 1024 ** 2))
     }
   }))
-  return { layers, files: pending.map(({ path, bytes, layer }) => ({ path, bytes, layer: layer.sourcePath })) }
+  return { layers, files: pending.map(({ path, bytes, layer }) => ({ path, bytes, layer: sourceOf(layer) })) }
 }
 
 // DocumentInfo/Header/ComponentList of the first source, with the sources' non-local dependencies.
@@ -252,18 +255,22 @@ process.on('unhandledRejection', error => { console.error('FAILED', error?.stack
 for (const group of groups) {
   console.log('Group', group.name)
   const { layers, files } = await groupFiles(group)
-  if (!files.length) { console.log(group.name, 'no files'); continue }
+  if (!files.length) {
+    assert(!pvp2, group.name + ' has no files')
+    console.log(group.name, 'no files')
+    continue
+  }
   const limited = await limitUnitTextures(files, repo, { models: /\.m3$/i })
   unitTextures.push({ group: group.name, resized: limited.resized.length, skipped: limited.skipped.length,
     bytesSaved: limited.resized.reduce((sum, entry) => sum + entry.before - entry.after, 0) })
   const parts = await pack(group.name, await documentFiles(layers), files)
-  for (const part of parts) packages.push({ ...part, sources: layers.map(layer => slash(layer.sourcePath)) })
+  for (const part of parts) packages.push({ ...part, sources: layers.map(sourceOf) })
   console.log(group.name, parts.map(part => part.name + ' ' + (part.bytes / 1_000_000).toFixed(1) + ' MB').join(', '))
 }
 for (const { name, stage } of packages) await rename(stage, path.join(dist, name))
 await writeFile(path.join(dist, pvp2 ? pvp2Prefix+'Assets.build.json' : 'CNC-Assets.build.json'), JSON.stringify({
   packages: packages.map(({ stage, ...entry }) => entry),
-  bundledSources: assetLayers.map(layer => slash(layer.sourcePath)),
+  bundledSources: assetLayers.map(sourceOf),
   droppedSources: cncDroppedAssetLayers,
   ...(!integratedPvp2 ? {sharedDependency:'file:Mods/crossover-library/dist/RTSShared.SC2Mod'} : {}),
   removedUnreferencedFiles: Object.fromEntries(removed),
