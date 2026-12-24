@@ -1,0 +1,5413 @@
+{
+ "mod": "mods/UPL-Data.SC2Mod",
+ "races": {
+  "UPLL": {
+   "units": {
+    "A6": {
+     "name": "Unit/Name/A6",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "50"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "APCSmokeGrenadeMissile": {
+     "name": "Unit/Name/APCSmokeGrenadeMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "BehemothBomb": {
+     "name": "Unit/Name/BehemothBomb",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/BehemothBomb.xml"
+    },
+    "BehemothDefenseGunMissile": {
+     "name": "Unit/Name/BehemothDefenseGunMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/Behemoth.xml"
+    },
+    "CARR": {
+     "name": "Unit/Name/CARR",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "400",
+      "Vespene": "150"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_CARR.xml"
+    },
+    "CARRGrenadeLauncherBoss@Missile": {
+     "name": "Unit/Name/CARRGrenadeLauncherBoss@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_CARR.xml"
+    },
+    "CARRGrenadeLauncherMissile": {
+     "name": "Unit/Name/CARRGrenadeLauncherMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_CARR.xml"
+    },
+    "CARRIlluminationMissile": {
+     "name": "Unit/Name/CARRIlluminationMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_CARR.xml"
+    },
+    "CARRRocketMissile": {
+     "name": "Unit/Name/CARRRocketMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_CARR.xml"
+    },
+    "CSV": {
+     "name": "Unit/Name/CSV",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "100"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "CSVDeployed": {
+     "name": "Unit/Name/CSV",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "100"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "ClaymoreMine": {
+     "name": "Unit/Name/ClaymoreMine",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "25"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/ClaymoreMine.xml"
+    },
+    "ClaymoreMineDummy": {
+     "name": "Unit/Name/ClaymoreMineDummy",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Other,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/ClaymoreMine.xml"
+    },
+    "Condor": {
+     "name": "Unit/Name/Condor",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "50"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "CondorLanded": {
+     "name": "Unit/Name/CondorLanded",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "50"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "Incinerator": {
+     "name": "Unit/Name/Incinerator",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "25"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Units.xml"
+    },
+    "InfantryHeavy": {
+     "name": "Unit/Name/InfantryHeavy",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/HeavyGunner.xml"
+    },
+    "InfantryHeavySieged": {
+     "name": "Unit/Name/InfantryHeavySieged",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/HeavyGunner.xml"
+    },
+    "InfantryMortar": {
+     "name": "Unit/Name/InfantryMortar",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Units.xml"
+    },
+    "InfantryMortarMissile": {
+     "name": "Unit/Name/InfantryMortarMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Units.xml"
+    },
+    "InfantryOfficer": {
+     "name": "Unit/Name/InfantryOfficer",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "175",
+      "Vespene": "75"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Units.xml"
+    },
+    "InfantryRifle": {
+     "name": "Unit/Name/InfantryRifle",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Units.xml"
+    },
+    "InfantryRocketMissile": {
+     "name": "Unit/Name/InfantryRocketMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Units.xml"
+    },
+    "MiningDrone": {
+     "name": "Unit/Name/MiningDrone",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Units.xml"
+    },
+    "MiningDroneWeapon": {
+     "name": "Unit/Name/MiningDroneWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Units.xml"
+    },
+    "Osprey": {
+     "name": "Unit/Name/Osprey",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "275",
+      "Vespene": "125"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "OspreyAirMissile": {
+     "name": "Unit/Name/OspreyAirMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "OspreyLanded": {
+     "name": "Unit/Name/OspreyLanded",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "275",
+      "Vespene": "125"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "RaptorAirMissile": {
+     "name": "Unit/Name/RaptorAirMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "RaptorGroundMainMissile": {
+     "name": "Unit/Name/RaptorGroundMainMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "RaptorGroundSecondaryMissile": {
+     "name": "Unit/Name/RaptorGroundSecondaryMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "RaptorJet": {
+     "name": "Unit/Name/RaptorJet",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "125"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "RoutheTank": {
+     "name": "Unit/Name/RoutheTank",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "50"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "StingerMissileWeapon@Missile": {
+     "name": "Unit/Name/StingerMissileWeapon@Missile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/Stinger.xml"
+    },
+    "TR17": {
+     "name": "Unit/Name/TR17",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "TR17StarburstMissile": {
+     "name": "Unit/Name/TR17StarburstMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "UPLAirstrip": {
+     "name": "Unit/Name/UPLAirstrip",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "UPLSeekerDrone",
+      "RaptorJet",
+      "Osprey",
+      "Condor",
+      "UPLBehemoth"
+     ],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLBattleStation": {
+     "name": "Unit/Name/UPLBattleStation",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "RaptorJet",
+      "Osprey",
+      "Condor"
+     ],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLBehemoth": {
+     "name": "Unit/Name/UPLBehemoth",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "400",
+      "Vespene": "300"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/Behemoth.xml"
+    },
+    "UPLBehemothBombStructureWeapon2": {
+     "name": "Unit/Name/UPLBehemothBombStructureWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/Behemoth.xml"
+    },
+    "UPLBehemothBombWeapon2": {
+     "name": "Unit/Name/UPLBehemothBombWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/Behemoth.xml"
+    },
+    "UPLBehemothRevenantBombLMWeapon": {
+     "name": "Unit/Name/UPLBehemothRevenantBombLMWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/BehemothJupiterBomb.xml"
+    },
+    "UPLBillet": {
+     "name": "Unit/Name/UPLBillet",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "UPLInfantryGuardian",
+      "InfantryHeavy",
+      "Incinerator",
+      "UPLSpecOps",
+      "InfantryMortar"
+     ],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLCommStation": {
+     "name": "Unit/Name/UPLCommStation",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLDestructibleDebris4x4": {
+     "name": "Unit/Name/UPLDestructibleDebris4x4",
+     "structure": true,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Destructible,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UPLElectrostaticDefenseTower": {
+     "name": "Unit/Name/UPLElectrostaticDefenseTower",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLExhumer": {
+     "name": "Unit/Name/UPLExhumer",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLExhumerRich": {
+     "name": "Unit/Name/UPLExhumer",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLForwardOperatingBase": {
+     "name": "Unit/Name/UPLForwardOperatingBase",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "InfantryOfficer",
+      "UPLScout",
+      "CSV",
+      "UPLZ2"
+     ],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLGenerator": {
+     "name": "Unit/Name/UPLGenerator",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLGuardianFlameGrenadeMissile": {
+     "name": "Unit/Name/UPLGuardianFlameGrenadeMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/UPLGuardian.xml"
+    },
+    "UPLGuardianFlashBangGrenadeMissile": {
+     "name": "Unit/Name/UPLGuardianFlashBangGrenadeMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/UPLGuardian.xml"
+    },
+    "UPLHeadquarters": {
+     "name": "Unit/Name/UPLHeadquarters",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "350"
+     },
+     "food": "15",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "MiningDrone",
+      "CARR"
+     ],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLInfantryGuardian": {
+     "name": "Unit/Name/UPLInfantryGuardian",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameStoryData/DarrenRodgers.xml"
+    },
+    "UPLInfantryGuardianSieged": {
+     "name": "Unit/Name/UPLInfantryGuardianSieged",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameStoryData/DarrenRodgers.xml"
+    },
+    "UPLInfantrySniper": {
+     "name": "Unit/Name/UPLInfantrySniper",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Units.xml"
+    },
+    "UPLManufacturingFacility": {
+     "name": "Unit/Name/UPLManufacturingFacility",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "UPLStinger",
+      "Z1",
+      "RoutheTank",
+      "A6",
+      "TR17"
+     ],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLNightjar": {
+     "name": "Unit/Name/UPLNightjar",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLRnDFacility": {
+     "name": "Unit/Name/UPLRnDFacility",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLScout": {
+     "name": "Unit/Name/UPLScout",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "25"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameStoryData/UPL_Heroes.xml"
+    },
+    "UPLScoutFlameGrenadeMissile": {
+     "name": "Unit/Name/UPLScoutFlameGrenadeMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameStoryData/UPL_Heroes.xml"
+    },
+    "UPLScoutGrenadeMissile": {
+     "name": "Unit/Name/UPLScoutGrenadeMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameStoryData/UPL_Heroes.xml"
+    },
+    "UPLSeekerDrone": {
+     "name": "Unit/Name/UPLSeekerDrone",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "100"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/BehemothSeekerDrones.xml"
+    },
+    "UPLSolitaire": {
+     "name": "Unit/Name/UPLSolitaire",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Buildings.xml"
+    },
+    "UPLSpecOps": {
+     "name": "Unit/Name/UPLSpecOps",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "25"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/HeavyGunner.xml"
+    },
+    "UPLSpecOpsAttackMissile": {
+     "name": "Unit/Name/UPLSpecOpsAttackMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Units.xml"
+    },
+    "UPLStinger": {
+     "name": "Unit/Name/UPLStinger",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/Stinger.xml"
+    },
+    "UPLZ2": {
+     "name": "Unit/Name/UPLZ2",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "300"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/Z2.xml"
+    },
+    "Z1": {
+     "name": "Unit/Name/Z1",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "175",
+      "Vespene": "125"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "Z1BadgerBomb": {
+     "name": "Unit/Name/Z1BadgerBomb",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "25"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Other,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "Z1FreezeMissile": {
+     "name": "Unit/Name/Z1FreezeMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameLotcData/UPL_Vehicles.xml"
+    },
+    "Z2JumpJetPH": {
+     "name": "Unit/Name/Z2JumpJetPH",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Other,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameUnitData/Z2.xml"
+    }
+   },
+   "commands": [
+    {
+     "source": "CSV",
+     "abil": "CSVDeploy",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "CSVDeployed",
+     "button": "CSVDeploy",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CSVDeployed",
+     "abil": "CSVUndeploy",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "CSV",
+     "button": "CSVUndeploy",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Condor",
+     "abil": "CondorLand",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "CondorLanded",
+     "button": "CondorLand",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Condor",
+     "abil": "CondorLandCinematicInstantMorph",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "CondorLanded",
+     "button": "CondorLand",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "CondorLanded",
+     "abil": "CondorFly",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "Condor",
+     "button": "CondorLift",
+     "on_card": true,
+     "requirement": "UseCondorFlyMode"
+    },
+    {
+     "source": "InfantryHeavy",
+     "abil": "MorphToInfantryHeavySieged",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "InfantryHeavySieged",
+     "button": "UPLHeavyGunnerSiege",
+     "on_card": true,
+     "requirement": "HeavyGunnerSiegeMode2"
+    },
+    {
+     "source": "InfantryHeavySieged",
+     "abil": "MorphToInfantryHeavy",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "InfantryHeavy",
+     "button": "UPLHeavyGunnerUnsiege",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLHeadquarters",
+     "button": "UPLHeadquarters",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLGenerator",
+     "button": "UPLGenerator",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLExhumer",
+     "button": "UPLExhumer",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLBillet",
+     "button": "UPLBillet",
+     "on_card": true,
+     "requirement": "HaveUPLGenerator"
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLRnDFacility",
+     "button": "UPLRnDFacility",
+     "on_card": true,
+     "requirement": "HaveUPLBilletAndUPLManufacturingFacility"
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build6",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLElectrostaticDefenseTower",
+     "button": "UPLElectrostaticDefenseTower",
+     "on_card": true,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build7",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLNightjar",
+     "button": "UPLNightjar",
+     "on_card": true,
+     "requirement": "HaveUPLHeadquartersAndUPLManufacturingFacility"
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build8",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "RefineryRich",
+     "button": "UPLExhumer",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build9",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLCommStation",
+     "button": "UPLCommStation",
+     "on_card": true,
+     "requirement": "UnknownRequirement3"
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build10",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLForwardOperatingBase",
+     "button": "UPLForwardOperatingBase",
+     "on_card": true,
+     "requirement": "HaveUPLBillet"
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build11",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLManufacturingFacility",
+     "button": "UPLManufacturingFacility",
+     "on_card": true,
+     "requirement": "HaveUPLBillet"
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build12",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLAirstrip",
+     "button": "UPLAirstrip",
+     "on_card": true,
+     "requirement": "HaveUPLBillet"
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build13",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLBattleStation",
+     "button": "CreateBattleStation",
+     "on_card": false,
+     "requirement": "UnknownRequirement2"
+    },
+    {
+     "source": "MiningDrone",
+     "abil": "UPLBuild",
+     "cmd": "Build14",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UPLSolitaire",
+     "button": "UPLSolitaire",
+     "on_card": true,
+     "requirement": "HaveUPLHeadquartersAndUPLManufacturingFacility"
+    },
+    {
+     "source": "Osprey",
+     "abil": "OspreyLand",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "OspreyLanded",
+     "button": "OspreyLand",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "OspreyLanded",
+     "abil": "OspreyFly",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "Osprey",
+     "button": "OspreyLiftOff",
+     "on_card": true,
+     "requirement": "UseOspreyFlyMode"
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "RaptorJet",
+     "button": "UPLTrainRaptorJet",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Osprey",
+     "button": "UPLTrainOsprey",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Condor",
+     "button": "UPLTrainCondor",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLBehemoth",
+     "button": "UPLTrainBehemoth",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLSeekerDrone",
+     "button": "UPLSeekerDrone",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RaptorCloakAbilUpgrade",
+     "button": "RaptorCloakAbilUpgrade",
+     "on_card": true,
+     "requirement": "LearnRaptorCloakAbilUpgrade"
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FrancineFuelInjection",
+     "button": "FrancineFuelInjection",
+     "on_card": true,
+     "requirement": "LearnFrancineFuelInjection"
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CondorEnhancedCargo",
+     "button": "ResearchCondorEnhancedCargo",
+     "on_card": false,
+     "requirement": "LearnCondorCargo"
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLRaptorIncendiary",
+     "button": "ResearchRaptorIncendiary",
+     "on_card": true,
+     "requirement": "LearnRaptorIncendiary"
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SeekerShell",
+     "button": "SeekerShell",
+     "on_card": true,
+     "requirement": "LearnSeekerShell"
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StarArmor",
+     "button": "StarArmor",
+     "on_card": true,
+     "requirement": "LotCUPLStarArmorQueued"
+    },
+    {
+     "source": "UPLAirstrip",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StarMecha",
+     "button": "StarMecha",
+     "on_card": false,
+     "requirement": "LotCUPLStarMechaQueued"
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "RaptorJet",
+     "button": "UPLTrainRaptorJet",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Osprey",
+     "button": "UPLTrainOsprey",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Condor",
+     "button": "UPLTrainCondor",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLBehemoth",
+     "button": "UPLTrainBehemoth",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLSeekerDrone",
+     "button": "UPLSeekerDrone",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RaptorCloakAbilUpgrade",
+     "button": "RaptorCloakAbilUpgrade",
+     "on_card": false,
+     "requirement": "LearnRaptorCloakAbilUpgrade"
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FrancineFuelInjection",
+     "button": "FrancineFuelInjection",
+     "on_card": false,
+     "requirement": "LearnFrancineFuelInjection"
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CondorEnhancedCargo",
+     "button": "ResearchCondorEnhancedCargo",
+     "on_card": false,
+     "requirement": "LearnCondorCargo"
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLRaptorIncendiary",
+     "button": "ResearchRaptorIncendiary",
+     "on_card": false,
+     "requirement": "LearnRaptorIncendiary"
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SeekerShell",
+     "button": "SeekerShell",
+     "on_card": false,
+     "requirement": "LearnSeekerShell"
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StarArmor",
+     "button": "StarArmor",
+     "on_card": true,
+     "requirement": "LotCUPLStarArmorQueued"
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLAirstripResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StarMecha",
+     "button": "StarMecha",
+     "on_card": true,
+     "requirement": "LotCUPLStarMechaQueued"
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "RoutheTank",
+     "button": "UPLTrainRoutheTank",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "A6",
+     "button": "UPLTrainA6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TR17",
+     "button": "UPLTrainTR17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CSV",
+     "button": "UPLTrainCSV",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLStinger",
+     "button": "UPLTrainStinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train21",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Z1",
+     "button": "UPLTrainZ1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train22",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLZ2",
+     "button": "UPLTrainZ2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLBattleStation",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train23",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CARR",
+     "button": "UPLTrainCARR",
+     "on_card": false,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "InfantryHeavy",
+     "button": "InfantryHeavy",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLSpecOps",
+     "button": "InfantryRocket",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Incinerator",
+     "button": "UPLTrainInfantryFlamethrower",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "InfantryMortar",
+     "button": "InfantryMortar",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLGuardian",
+     "button": "UPLTrainGuardian",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "InfantryOfficer",
+     "button": "InfantryOfficer",
+     "on_card": false,
+     "requirement": "InfantryOfficerRequirement"
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLScout",
+     "button": "UPLScout",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLInfantrySniper",
+     "button": "UPLTrainInfantrySniper",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLInfantryGuardian",
+     "button": "UPLTrainGuardian",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryRifleRangeUpgrade",
+     "button": "ResearchInfantryRifleRangeUpgrade",
+     "on_card": true,
+     "requirement": "LearnInfantryRifleRangeUpgrade"
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryMortarRangeUpgrade",
+     "button": "ResearchInfantryMortarRangeUpgrade",
+     "on_card": false,
+     "requirement": "LearnInfantryMortarRangeUpgrade"
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryMedkit",
+     "button": "InfantryMedkit@Research",
+     "on_card": false,
+     "requirement": "InfantryMedkit@Learn"
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryFlamethrower3xBurning",
+     "button": "InfantryFlamethrowerBurningUpgraded",
+     "on_card": true,
+     "requirement": "LearnInfantryFlamethrower3xBurning"
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryRocketAOE",
+     "button": "ResearchInfantryRocketAOE",
+     "on_card": true,
+     "requirement": "LearnInfantryRocketAOE"
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RiotOfficerShield",
+     "button": "ResearchRiotOfficerShield",
+     "on_card": true,
+     "requirement": "UseSwaptoShield"
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SpaceSandbag",
+     "button": "SpaceSandbag",
+     "on_card": true,
+     "requirement": "HeavyGunnerSiegeMode"
+    },
+    {
+     "source": "UPLBillet",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RiotTrooperBlastShotgun",
+     "button": "AdvancePoliceSecurity",
+     "on_card": true,
+     "requirement": "LotCUPLRiotTrooperBlastShotgunQueued"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "InfantryHeavy",
+     "button": "InfantryHeavy",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLSpecOps",
+     "button": "InfantryRocket",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Incinerator",
+     "button": "UPLTrainInfantryFlamethrower",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "InfantryMortar",
+     "button": "InfantryMortar",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLGuardian",
+     "button": "UPLTrainGuardian",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "InfantryOfficer",
+     "button": "InfantryOfficer",
+     "on_card": true,
+     "requirement": "InfantryOfficerRequirement"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLScout",
+     "button": "UPLScout",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLInfantrySniper",
+     "button": "UPLTrainInfantrySniper",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletTrain",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLInfantryGuardian",
+     "button": "UPLTrainGuardian",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryOfficerAuraUpgrade",
+     "button": "ResearchInfantryOfficerAuraUpgrade",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CSVSupplyLineManagement",
+     "button": "ResearchCSVSupplyLineManagement",
+     "on_card": false,
+     "requirement": "LearnCSVSupplyLineManagement"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CSVPersonnelCarrier",
+     "button": "ResearchCSVPersonnelCarrier",
+     "on_card": false,
+     "requirement": "LearnCSVPersonnelCarrier"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryOfficerAuraUpgrade",
+     "button": "OfficerAuraUpgrade",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLMiningDronesGrenadeLauncher",
+     "button": "ResearchMiningDroneGrenadeLauncher",
+     "on_card": false,
+     "requirement": "LearnMinigDronesGrenadeLauncher2"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RiotTrooperBlastShotgun",
+     "button": "AdvancePoliceSecurity",
+     "on_card": false,
+     "requirement": "LotCUPLRiotTrooperBlastShotgunQueued"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StarMecha",
+     "button": "StarMecha",
+     "on_card": true,
+     "requirement": "LotCUPLStarMechaQueued"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StarArmor",
+     "button": "StarArmor",
+     "on_card": false,
+     "requirement": "LotCUPLStarArmorQueued"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLSurvivabilityTraining",
+     "button": "UPLSurvivabilityTraining",
+     "on_card": true,
+     "requirement": "UPLSurvivabilityTrainingRequirement"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryRifleRangeUpgrade",
+     "button": "ResearchInfantryRifleRangeUpgrade",
+     "on_card": false,
+     "requirement": "LearnInfantryRifleRangeUpgrade"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryMortarRangeUpgrade",
+     "button": "ResearchInfantryMortarRangeUpgrade",
+     "on_card": false,
+     "requirement": "LearnInfantryMortarRangeUpgrade"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryMedkit",
+     "button": "InfantryMedkit@Research",
+     "on_card": true,
+     "requirement": "InfantryMedkit@Learn"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryFlamethrower3xBurning",
+     "button": "InfantryFlamethrowerBurningUpgraded",
+     "on_card": false,
+     "requirement": "LearnInfantryFlamethrower3xBurning"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryRocketAOE",
+     "button": "ResearchInfantryRocketAOE",
+     "on_card": false,
+     "requirement": "LearnInfantryRocketAOE"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RiotOfficerShield",
+     "button": "ResearchRiotOfficerShield",
+     "on_card": false,
+     "requirement": "UseSwaptoShield"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SpaceSandbag",
+     "button": "SpaceSandbag",
+     "on_card": false,
+     "requirement": "HeavyGunnerSiegeMode"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLBilletResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RiotTrooperBlastShotgun",
+     "button": "AdvancePoliceSecurity",
+     "on_card": false,
+     "requirement": "LotCUPLRiotTrooperBlastShotgunQueued"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "RoutheTank",
+     "button": "UPLTrainRoutheTank",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "A6",
+     "button": "UPLTrainA6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TR17",
+     "button": "UPLTrainTR17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CSV",
+     "button": "UPLTrainCSV",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLStinger",
+     "button": "UPLTrainStinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train21",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Z1",
+     "button": "UPLTrainZ1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train22",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLZ2",
+     "button": "UPLTrainZ2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train23",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CARR",
+     "button": "UPLTrainCARR",
+     "on_card": false,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "Z1SpeedUpgrade",
+     "button": "Z1SpeedUpgrade",
+     "on_card": false,
+     "requirement": "LearnZ1SpeedUpgrade"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RoutheTankExplosiveShells",
+     "button": "ResearchRoutheTankExplosiveShells",
+     "on_card": false,
+     "requirement": "LearnRoutheTankExplosiveShells"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RoutheTankArmorPlating",
+     "button": "ResearchRoutheTankArmorPlating",
+     "on_card": false,
+     "requirement": "LearnRoutheTankArmorPlating"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "A6ExplosiveRounds",
+     "button": "ResearchA6ExplosiveRounds",
+     "on_card": false,
+     "requirement": "LearnA6ExplosiveRounds"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "Z1EnergyUpgrade",
+     "button": "ResearchZ1EnergyUpgrade",
+     "on_card": false,
+     "requirement": "LearnZ1EnergyUpgrade222"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "HornetRacing",
+     "button": "ResearchHornetRacing",
+     "on_card": false,
+     "requirement": "HornetRacing"
+    },
+    {
+     "source": "UPLForwardOperatingBase",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLResearchMaterialAbsorptionArmor",
+     "button": "UPLResearchMaterialAbsorbptionArmor",
+     "on_card": false,
+     "requirement": "LotCUPLLearnMaterialAbsorptionArmor"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLHeadquartersTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "MiningDrone",
+     "button": "MiningDrone",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLHeadquartersTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Z1",
+     "button": "UPLTrainZ1",
+     "on_card": false,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLHeadquartersTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CARR",
+     "button": "UPLTrainCARR",
+     "on_card": false,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryOfficerAuraUpgrade",
+     "button": "ResearchInfantryOfficerAuraUpgrade",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CSVSupplyLineManagement",
+     "button": "ResearchCSVSupplyLineManagement",
+     "on_card": false,
+     "requirement": "LearnCSVSupplyLineManagement"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CSVPersonnelCarrier",
+     "button": "ResearchCSVPersonnelCarrier",
+     "on_card": false,
+     "requirement": "LearnCSVPersonnelCarrier"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryOfficerAuraUpgrade",
+     "button": "OfficerAuraUpgrade",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLMiningDronesGrenadeLauncher",
+     "button": "ResearchMiningDroneGrenadeLauncher",
+     "on_card": true,
+     "requirement": "LearnMinigDronesGrenadeLauncher2"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RiotTrooperBlastShotgun",
+     "button": "AdvancePoliceSecurity",
+     "on_card": false,
+     "requirement": "LotCUPLRiotTrooperBlastShotgunQueued"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StarMecha",
+     "button": "StarMecha",
+     "on_card": false,
+     "requirement": "LotCUPLStarMechaQueued"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StarArmor",
+     "button": "StarArmor",
+     "on_card": false,
+     "requirement": "LotCUPLStarArmorQueued"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLSurvivabilityTraining",
+     "button": "UPLSurvivabilityTraining",
+     "on_card": false,
+     "requirement": "UPLSurvivabilityTrainingRequirement"
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "RoutheTank",
+     "button": "UPLTrainRoutheTank",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "A6",
+     "button": "UPLTrainA6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TR17",
+     "button": "UPLTrainTR17",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CSV",
+     "button": "UPLTrainCSV",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLStinger",
+     "button": "UPLTrainStinger",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train21",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Z1",
+     "button": "UPLTrainZ1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train22",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLZ2",
+     "button": "UPLTrainZ2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLHeadquarters",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train23",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CARR",
+     "button": "UPLTrainCARR",
+     "on_card": true,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "source": "UPLInfantryGuardian",
+     "abil": "MorphToInfantryGuardian",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UPLInfantryGuardian",
+     "button": "MyraDavisSwapToShotgun",
+     "on_card": true,
+     "requirement": "HasNotDarrenRodgersShotgun"
+    },
+    {
+     "source": "UPLInfantryGuardian",
+     "abil": "MorphToInfantryGuardianSieged",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UPLInfantryGuardianSieged",
+     "button": "DarrenRodgersShield",
+     "on_card": true,
+     "requirement": "HasNotDarrenRodgersShield"
+    },
+    {
+     "source": "UPLInfantryGuardianSieged",
+     "abil": "MorphToInfantryGuardian",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UPLInfantryGuardian",
+     "button": "MyraDavisSwapToShotgun",
+     "on_card": true,
+     "requirement": "HasNotDarrenRodgersShotgun"
+    },
+    {
+     "source": "UPLInfantryGuardianSieged",
+     "abil": "MorphToInfantryGuardianSieged",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UPLInfantryGuardianSieged",
+     "button": "DarrenRodgersShield",
+     "on_card": true,
+     "requirement": "HasNotDarrenRodgersShield"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "RoutheTank",
+     "button": "UPLTrainRoutheTank",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "A6",
+     "button": "UPLTrainA6",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TR17",
+     "button": "UPLTrainTR17",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CSV",
+     "button": "UPLTrainCSV",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLStinger",
+     "button": "UPLTrainStinger",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train21",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Z1",
+     "button": "UPLTrainZ1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train22",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UPLZ2",
+     "button": "UPLTrainZ2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityTrain",
+     "cmd": "Train23",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CARR",
+     "button": "UPLTrainCARR",
+     "on_card": false,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "Z1SpeedUpgrade",
+     "button": "Z1SpeedUpgrade",
+     "on_card": false,
+     "requirement": "LearnZ1SpeedUpgrade"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RoutheTankExplosiveShells",
+     "button": "ResearchRoutheTankExplosiveShells",
+     "on_card": false,
+     "requirement": "LearnRoutheTankExplosiveShells"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RoutheTankArmorPlating",
+     "button": "ResearchRoutheTankArmorPlating",
+     "on_card": true,
+     "requirement": "LearnRoutheTankArmorPlating"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "A6ExplosiveRounds",
+     "button": "ResearchA6ExplosiveRounds",
+     "on_card": true,
+     "requirement": "LearnA6ExplosiveRounds"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "Z1EnergyUpgrade",
+     "button": "ResearchZ1EnergyUpgrade",
+     "on_card": true,
+     "requirement": "LearnZ1EnergyUpgrade222"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "HornetRacing",
+     "button": "ResearchHornetRacing",
+     "on_card": true,
+     "requirement": "HornetRacing"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLManufacturingFacilityResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLResearchMaterialAbsorptionArmor",
+     "button": "UPLResearchMaterialAbsorbptionArmor",
+     "on_card": true,
+     "requirement": "LotCUPLLearnMaterialAbsorptionArmor"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryOfficerAuraUpgrade",
+     "button": "ResearchInfantryOfficerAuraUpgrade",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CSVSupplyLineManagement",
+     "button": "ResearchCSVSupplyLineManagement",
+     "on_card": false,
+     "requirement": "LearnCSVSupplyLineManagement"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CSVPersonnelCarrier",
+     "button": "ResearchCSVPersonnelCarrier",
+     "on_card": true,
+     "requirement": "LearnCSVPersonnelCarrier"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "InfantryOfficerAuraUpgrade",
+     "button": "OfficerAuraUpgrade",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLMiningDronesGrenadeLauncher",
+     "button": "ResearchMiningDroneGrenadeLauncher",
+     "on_card": false,
+     "requirement": "LearnMinigDronesGrenadeLauncher2"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RiotTrooperBlastShotgun",
+     "button": "AdvancePoliceSecurity",
+     "on_card": false,
+     "requirement": "LotCUPLRiotTrooperBlastShotgunQueued"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StarMecha",
+     "button": "StarMecha",
+     "on_card": false,
+     "requirement": "LotCUPLStarMechaQueued"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StarArmor",
+     "button": "StarArmor",
+     "on_card": false,
+     "requirement": "LotCUPLStarArmorQueued"
+    },
+    {
+     "source": "UPLManufacturingFacility",
+     "abil": "UPLForwardOperatingBaseResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLSurvivabilityTraining",
+     "button": "UPLSurvivabilityTraining",
+     "on_card": false,
+     "requirement": "UPLSurvivabilityTrainingRequirement"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLInfantryWeaponsLevel1",
+     "button": "UPLInfantryWeaponsLevel1",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryWeapon1"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLInfantryWeaponsLevel2",
+     "button": "UPLInfantryWeaponsLevel2",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryWeapon2"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLInfantryWeaponsLevel3",
+     "button": "UPLInfantryWeaponsLevel3",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryWeapon3"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLInfantryArmorLevel1",
+     "button": "UPLInfantryArmorLevel1",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryArmor1"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLInfantryArmorLevel2",
+     "button": "UPLInfantryArmorLevel2",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryArmor2"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLInfantryArmorLevel3",
+     "button": "UPLInfantryArmorLevel3",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryArmor3"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLVehiclePlatingLevel1",
+     "button": "UPLVehiclePlatingLevel1",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleArmor1"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLVehiclePlatingLevel2",
+     "button": "UPLVehiclePlatingLevel2",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleArmor2"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLVehiclePlatingLevel3",
+     "button": "UPLVehiclePlatingLevel3",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleArmor3"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLVehicleWeaponsLevel1",
+     "button": "UPLVehicleWeaponsLevel1",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleWeapon1"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLVehicleWeaponsLevel2",
+     "button": "UPLVehicleWeaponsLevel2",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleWeapon2"
+    },
+    {
+     "source": "UPLRnDFacility",
+     "abil": "UPLRnDFacilityResearch",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UPLVehicleWeaponsLevel3",
+     "button": "UPLVehicleWeaponsLevel3",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleWeapon3"
+    },
+    {
+     "source": "UPLZ2",
+     "abil": "Z2JumpJet",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "Z2JumpJetPH",
+     "button": "Z2JumpJet",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UPLZ2",
+     "abil": "Z2BadgerBomb",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "Z1BadgerBomb",
+     "button": "Z2BadgerBomb",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Z1",
+     "abil": "Z1BadgerBomb",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "Z1BadgerBomb",
+     "button": "Z1BadgerBomb",
+     "on_card": true,
+     "requirement": null
+    }
+   ],
+   "edges": [
+    {
+     "from": "CSV",
+     "to": "CSVDeployed",
+     "kind": "morphs",
+     "via": "CSVDeploy,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CSVDeployed",
+     "to": "CSV",
+     "kind": "morphs",
+     "via": "CSVUndeploy,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Condor",
+     "to": "CondorLanded",
+     "kind": "morphs",
+     "via": "CondorLand,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Condor",
+     "to": "CondorLanded",
+     "kind": "morphs",
+     "via": "CondorLandCinematicInstantMorph,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "CondorLanded",
+     "to": "Condor",
+     "kind": "morphs",
+     "via": "CondorFly,Execute",
+     "on_card": true,
+     "requirement": "UseCondorFlyMode"
+    },
+    {
+     "from": "InfantryHeavy",
+     "to": "InfantryHeavySieged",
+     "kind": "morphs",
+     "via": "MorphToInfantryHeavySieged,Execute",
+     "on_card": true,
+     "requirement": "HeavyGunnerSiegeMode2"
+    },
+    {
+     "from": "SpaceSandbag",
+     "to": "InfantryHeavySieged",
+     "kind": "unlocks",
+     "via": "HeavyGunnerSiegeMode2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeSpaceSandbagCompleteOnly2111242140TechTreeCheat",
+     "command": "MorphToInfantryHeavySieged,Execute"
+    },
+    {
+     "from": "InfantryHeavySieged",
+     "to": "InfantryHeavy",
+     "kind": "morphs",
+     "via": "MorphToInfantryHeavy,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLHeadquarters",
+     "kind": "builds",
+     "via": "UPLBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLGenerator",
+     "kind": "builds",
+     "via": "UPLBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLExhumer",
+     "kind": "builds",
+     "via": "UPLBuild,Build3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLBillet",
+     "kind": "builds",
+     "via": "UPLBuild,Build4",
+     "on_card": true,
+     "requirement": "HaveUPLGenerator"
+    },
+    {
+     "from": "Alias_UPLGenerator",
+     "to": "UPLBillet",
+     "kind": "unlocks",
+     "via": "HaveUPLGenerator",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLGeneratorCompleteOnly1820555286TechTreeCheat",
+     "command": "UPLBuild,Build4"
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLRnDFacility",
+     "kind": "builds",
+     "via": "UPLBuild,Build5",
+     "on_card": true,
+     "requirement": "HaveUPLBilletAndUPLManufacturingFacility"
+    },
+    {
+     "from": "Alias_UPLBillet",
+     "to": "UPLRnDFacility",
+     "kind": "unlocks",
+     "via": "HaveUPLBilletAndUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLBilletCompleteOnly3427997209",
+     "command": "UPLBuild,Build5"
+    },
+    {
+     "from": "Alias_UPLManufacturingFacility",
+     "to": "UPLRnDFacility",
+     "kind": "unlocks",
+     "via": "HaveUPLBilletAndUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925",
+     "command": "UPLBuild,Build5"
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLElectrostaticDefenseTower",
+     "kind": "builds",
+     "via": "UPLBuild,Build6",
+     "on_card": true,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "from": "Alias_UPLManufacturingFacility",
+     "to": "UPLElectrostaticDefenseTower",
+     "kind": "unlocks",
+     "via": "HaveUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925TechTreeCheat",
+     "command": "UPLBuild,Build6"
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLNightjar",
+     "kind": "builds",
+     "via": "UPLBuild,Build7",
+     "on_card": true,
+     "requirement": "HaveUPLHeadquartersAndUPLManufacturingFacility"
+    },
+    {
+     "from": "Alias_UPLHeadquarters",
+     "to": "UPLNightjar",
+     "kind": "unlocks",
+     "via": "HaveUPLHeadquartersAndUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLHeadquartersCompleteOnly2633655336",
+     "command": "UPLBuild,Build7"
+    },
+    {
+     "from": "Alias_UPLManufacturingFacility",
+     "to": "UPLNightjar",
+     "kind": "unlocks",
+     "via": "HaveUPLHeadquartersAndUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925",
+     "command": "UPLBuild,Build7"
+    },
+    {
+     "from": "MiningDrone",
+     "to": "RefineryRich",
+     "kind": "builds",
+     "via": "UPLBuild,Build8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLCommStation",
+     "kind": "builds",
+     "via": "UPLBuild,Build9",
+     "on_card": true,
+     "requirement": "UnknownRequirement3"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "UPLCommStation",
+     "kind": "unlocks",
+     "via": "UnknownRequirement3",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitUPLManufacturingFacilityCompleteOnly829831931TechTreeCheat",
+     "command": "UPLBuild,Build9"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLCommStation",
+     "kind": "unlocks",
+     "via": "UnknownRequirement3",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitUPLForwardOperatingBaseCompleteOnly829831931TechTreeCheat",
+     "command": "UPLBuild,Build9"
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "UPLCommStation",
+     "kind": "unlocks",
+     "via": "UnknownRequirement3",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitUPLAirstripCompleteOnly829831931TechTreeCheat",
+     "command": "UPLBuild,Build9"
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLForwardOperatingBase",
+     "kind": "builds",
+     "via": "UPLBuild,Build10",
+     "on_card": true,
+     "requirement": "HaveUPLBillet"
+    },
+    {
+     "from": "Alias_UPLBillet",
+     "to": "UPLForwardOperatingBase",
+     "kind": "unlocks",
+     "via": "HaveUPLBillet",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLBilletCompleteOnly3427997209TechTreeCheat",
+     "command": "UPLBuild,Build10"
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLManufacturingFacility",
+     "kind": "builds",
+     "via": "UPLBuild,Build11",
+     "on_card": true,
+     "requirement": "HaveUPLBillet"
+    },
+    {
+     "from": "Alias_UPLBillet",
+     "to": "UPLManufacturingFacility",
+     "kind": "unlocks",
+     "via": "HaveUPLBillet",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLBilletCompleteOnly3427997209TechTreeCheat",
+     "command": "UPLBuild,Build11"
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLAirstrip",
+     "kind": "builds",
+     "via": "UPLBuild,Build12",
+     "on_card": true,
+     "requirement": "HaveUPLBillet"
+    },
+    {
+     "from": "Alias_UPLBillet",
+     "to": "UPLAirstrip",
+     "kind": "unlocks",
+     "via": "HaveUPLBillet",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLBilletCompleteOnly3427997209TechTreeCheat",
+     "command": "UPLBuild,Build12"
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLBattleStation",
+     "kind": "builds",
+     "via": "UPLBuild,Build13",
+     "on_card": false,
+     "requirement": "UnknownRequirement2"
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "UPLBattleStation",
+     "kind": "unlocks",
+     "via": "UnknownRequirement2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUPLAirstripCompleteOnly881126796TechTreeCheat",
+     "command": "UPLBuild,Build13"
+    },
+    {
+     "from": "MiningDrone",
+     "to": "UPLSolitaire",
+     "kind": "builds",
+     "via": "UPLBuild,Build14",
+     "on_card": true,
+     "requirement": "HaveUPLHeadquartersAndUPLManufacturingFacility"
+    },
+    {
+     "from": "Alias_UPLHeadquarters",
+     "to": "UPLSolitaire",
+     "kind": "unlocks",
+     "via": "HaveUPLHeadquartersAndUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLHeadquartersCompleteOnly2633655336",
+     "command": "UPLBuild,Build14"
+    },
+    {
+     "from": "Alias_UPLManufacturingFacility",
+     "to": "UPLSolitaire",
+     "kind": "unlocks",
+     "via": "HaveUPLHeadquartersAndUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925",
+     "command": "UPLBuild,Build14"
+    },
+    {
+     "from": "Osprey",
+     "to": "OspreyLanded",
+     "kind": "morphs",
+     "via": "OspreyLand,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "OspreyLanded",
+     "to": "Osprey",
+     "kind": "morphs",
+     "via": "OspreyFly,Execute",
+     "on_card": true,
+     "requirement": "UseOspreyFlyMode"
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "RaptorJet",
+     "kind": "produces",
+     "via": "UPLAirstripTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "Osprey",
+     "kind": "produces",
+     "via": "UPLAirstripTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "Condor",
+     "kind": "produces",
+     "via": "UPLAirstripTrain,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "UPLBehemoth",
+     "kind": "produces",
+     "via": "UPLAirstripTrain,Train4",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "UPLSeekerDrone",
+     "kind": "produces",
+     "via": "UPLAirstripTrain,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "RaptorCloakAbilUpgrade",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research1",
+     "on_card": true,
+     "requirement": "LearnRaptorCloakAbilUpgrade"
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "FrancineFuelInjection",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research2",
+     "on_card": true,
+     "requirement": "LearnFrancineFuelInjection"
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "CondorEnhancedCargo",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research3",
+     "on_card": false,
+     "requirement": "LearnCondorCargo"
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "UPLRaptorIncendiary",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research4",
+     "on_card": true,
+     "requirement": "LearnRaptorIncendiary"
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "SeekerShell",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research5",
+     "on_card": true,
+     "requirement": "LearnSeekerShell"
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "StarArmor",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research6",
+     "on_card": true,
+     "requirement": "LotCUPLStarArmorQueued"
+    },
+    {
+     "from": "UPLAirstrip",
+     "to": "StarMecha",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research7",
+     "on_card": false,
+     "requirement": "LotCUPLStarMechaQueued"
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "RaptorJet",
+     "kind": "produces",
+     "via": "UPLAirstripTrain,Train1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "Osprey",
+     "kind": "produces",
+     "via": "UPLAirstripTrain,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "Condor",
+     "kind": "produces",
+     "via": "UPLAirstripTrain,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "UPLBehemoth",
+     "kind": "produces",
+     "via": "UPLAirstripTrain,Train4",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "UPLSeekerDrone",
+     "kind": "produces",
+     "via": "UPLAirstripTrain,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "RaptorCloakAbilUpgrade",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnRaptorCloakAbilUpgrade"
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "FrancineFuelInjection",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research2",
+     "on_card": false,
+     "requirement": "LearnFrancineFuelInjection"
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "CondorEnhancedCargo",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research3",
+     "on_card": false,
+     "requirement": "LearnCondorCargo"
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "UPLRaptorIncendiary",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnRaptorIncendiary"
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "SeekerShell",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research5",
+     "on_card": false,
+     "requirement": "LearnSeekerShell"
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "StarArmor",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research6",
+     "on_card": true,
+     "requirement": "LotCUPLStarArmorQueued"
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "StarMecha",
+     "kind": "researches",
+     "via": "UPLAirstripResearch,Research7",
+     "on_card": true,
+     "requirement": "LotCUPLStarMechaQueued"
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "RoutheTank",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "A6",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "TR17",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "CSV",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "UPLStinger",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "Z1",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train21",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "UPLZ2",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train22",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLBattleStation",
+     "to": "CARR",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train23",
+     "on_card": false,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "from": "Alias_UPLManufacturingFacility",
+     "to": "CARR",
+     "kind": "unlocks",
+     "via": "HaveUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925TechTreeCheat",
+     "command": "UPLManufacturingFacilityTrain,Train23"
+    },
+    {
+     "from": "UPLBillet",
+     "to": "InfantryHeavy",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLBillet",
+     "to": "UPLSpecOps",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLBillet",
+     "to": "Incinerator",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train4",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLBillet",
+     "to": "InfantryMortar",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLBillet",
+     "to": "UPLGuardian",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBillet",
+     "to": "InfantryOfficer",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train7",
+     "on_card": false,
+     "requirement": "InfantryOfficerRequirement"
+    },
+    {
+     "from": "UPLBillet",
+     "to": "UPLScout",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBillet",
+     "to": "UPLInfantrySniper",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLBillet",
+     "to": "UPLInfantryGuardian",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train11",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLBillet",
+     "to": "InfantryRifleRangeUpgrade",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research1",
+     "on_card": true,
+     "requirement": "LearnInfantryRifleRangeUpgrade"
+    },
+    {
+     "from": "UPLBillet",
+     "to": "InfantryMortarRangeUpgrade",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research2",
+     "on_card": false,
+     "requirement": "LearnInfantryMortarRangeUpgrade"
+    },
+    {
+     "from": "UPLBillet",
+     "to": "InfantryMedkit",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research3",
+     "on_card": false,
+     "requirement": "InfantryMedkit@Learn"
+    },
+    {
+     "from": "UPLBillet",
+     "to": "InfantryFlamethrower3xBurning",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research4",
+     "on_card": true,
+     "requirement": "LearnInfantryFlamethrower3xBurning"
+    },
+    {
+     "from": "UPLBillet",
+     "to": "InfantryRocketAOE",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research5",
+     "on_card": true,
+     "requirement": "LearnInfantryRocketAOE"
+    },
+    {
+     "from": "UPLBillet",
+     "to": "RiotOfficerShield",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research6",
+     "on_card": true,
+     "requirement": "UseSwaptoShield"
+    },
+    {
+     "from": "UPLBillet",
+     "to": "SpaceSandbag",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research7",
+     "on_card": true,
+     "requirement": "HeavyGunnerSiegeMode"
+    },
+    {
+     "from": "UPLBillet",
+     "to": "RiotTrooperBlastShotgun",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research8",
+     "on_card": true,
+     "requirement": "LotCUPLRiotTrooperBlastShotgunQueued"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "InfantryHeavy",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLSpecOps",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "Incinerator",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "InfantryMortar",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLGuardian",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train6",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "InfantryOfficer",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train7",
+     "on_card": true,
+     "requirement": "InfantryOfficerRequirement"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLScout",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train9",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLInfantrySniper",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train10",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLInfantryGuardian",
+     "kind": "produces",
+     "via": "UPLBilletTrain,Train11",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "InfantryOfficerAuraUpgrade",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "CSVSupplyLineManagement",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research2",
+     "on_card": false,
+     "requirement": "LearnCSVSupplyLineManagement"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "CSVPersonnelCarrier",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research3",
+     "on_card": false,
+     "requirement": "LearnCSVPersonnelCarrier"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "InfantryOfficerAuraUpgrade",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLMiningDronesGrenadeLauncher",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research5",
+     "on_card": false,
+     "requirement": "LearnMinigDronesGrenadeLauncher2"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "RiotTrooperBlastShotgun",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research6",
+     "on_card": false,
+     "requirement": "LotCUPLRiotTrooperBlastShotgunQueued"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "StarMecha",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research7",
+     "on_card": true,
+     "requirement": "LotCUPLStarMechaQueued"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "StarArmor",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research8",
+     "on_card": false,
+     "requirement": "LotCUPLStarArmorQueued"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLSurvivabilityTraining",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research9",
+     "on_card": true,
+     "requirement": "UPLSurvivabilityTrainingRequirement"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "InfantryRifleRangeUpgrade",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnInfantryRifleRangeUpgrade"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "InfantryMortarRangeUpgrade",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research2",
+     "on_card": false,
+     "requirement": "LearnInfantryMortarRangeUpgrade"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "InfantryMedkit",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research3",
+     "on_card": true,
+     "requirement": "InfantryMedkit@Learn"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "InfantryFlamethrower3xBurning",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnInfantryFlamethrower3xBurning"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "InfantryRocketAOE",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research5",
+     "on_card": false,
+     "requirement": "LearnInfantryRocketAOE"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "RiotOfficerShield",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research6",
+     "on_card": false,
+     "requirement": "UseSwaptoShield"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "SpaceSandbag",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research7",
+     "on_card": false,
+     "requirement": "HeavyGunnerSiegeMode"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "RiotTrooperBlastShotgun",
+     "kind": "researches",
+     "via": "UPLBilletResearch,Research8",
+     "on_card": false,
+     "requirement": "LotCUPLRiotTrooperBlastShotgunQueued"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "RoutheTank",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "A6",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "TR17",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "CSV",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLStinger",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "Z1",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train21",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLZ2",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train22",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "CARR",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train23",
+     "on_card": false,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "from": "Alias_UPLManufacturingFacility",
+     "to": "CARR",
+     "kind": "unlocks",
+     "via": "HaveUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925TechTreeCheat",
+     "command": "UPLManufacturingFacilityTrain,Train23"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "Z1SpeedUpgrade",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnZ1SpeedUpgrade"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "RoutheTankExplosiveShells",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research2",
+     "on_card": false,
+     "requirement": "LearnRoutheTankExplosiveShells"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "RoutheTankArmorPlating",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research3",
+     "on_card": false,
+     "requirement": "LearnRoutheTankArmorPlating"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "A6ExplosiveRounds",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnA6ExplosiveRounds"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "Z1EnergyUpgrade",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research5",
+     "on_card": false,
+     "requirement": "LearnZ1EnergyUpgrade222"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "HornetRacing",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research6",
+     "on_card": false,
+     "requirement": "HornetRacing"
+    },
+    {
+     "from": "UPLForwardOperatingBase",
+     "to": "UPLResearchMaterialAbsorptionArmor",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research7",
+     "on_card": false,
+     "requirement": "LotCUPLLearnMaterialAbsorptionArmor"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "MiningDrone",
+     "kind": "produces",
+     "via": "UPLHeadquartersTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "Z1",
+     "kind": "produces",
+     "via": "UPLHeadquartersTrain,Train2",
+     "on_card": false,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "from": "Alias_UPLManufacturingFacility",
+     "to": "Z1",
+     "kind": "unlocks",
+     "via": "HaveUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925TechTreeCheat",
+     "command": "UPLHeadquartersTrain,Train2"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "CARR",
+     "kind": "produces",
+     "via": "UPLHeadquartersTrain,Train3",
+     "on_card": false,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "from": "Alias_UPLManufacturingFacility",
+     "to": "CARR",
+     "kind": "unlocks",
+     "via": "HaveUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925TechTreeCheat",
+     "command": "UPLHeadquartersTrain,Train3"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "InfantryOfficerAuraUpgrade",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "CSVSupplyLineManagement",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research2",
+     "on_card": false,
+     "requirement": "LearnCSVSupplyLineManagement"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "CSVPersonnelCarrier",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research3",
+     "on_card": false,
+     "requirement": "LearnCSVPersonnelCarrier"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "InfantryOfficerAuraUpgrade",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "UPLMiningDronesGrenadeLauncher",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research5",
+     "on_card": true,
+     "requirement": "LearnMinigDronesGrenadeLauncher2"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "RiotTrooperBlastShotgun",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research6",
+     "on_card": false,
+     "requirement": "LotCUPLRiotTrooperBlastShotgunQueued"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "StarMecha",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research7",
+     "on_card": false,
+     "requirement": "LotCUPLStarMechaQueued"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "StarArmor",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research8",
+     "on_card": false,
+     "requirement": "LotCUPLStarArmorQueued"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "UPLSurvivabilityTraining",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research9",
+     "on_card": false,
+     "requirement": "UPLSurvivabilityTrainingRequirement"
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "RoutheTank",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "A6",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train3",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "TR17",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train4",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "CSV",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "UPLStinger",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "Z1",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train21",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "UPLZ2",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train22",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLHeadquarters",
+     "to": "CARR",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train23",
+     "on_card": true,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "from": "Alias_UPLManufacturingFacility",
+     "to": "CARR",
+     "kind": "unlocks",
+     "via": "HaveUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925TechTreeCheat",
+     "command": "UPLManufacturingFacilityTrain,Train23"
+    },
+    {
+     "from": "UPLInfantryGuardian",
+     "to": "UPLInfantryGuardian",
+     "kind": "morphs",
+     "via": "MorphToInfantryGuardian,Execute",
+     "on_card": true,
+     "requirement": "HasNotDarrenRodgersShotgun"
+    },
+    {
+     "from": "UPLInfantryGuardian",
+     "to": "UPLInfantryGuardianSieged",
+     "kind": "morphs",
+     "via": "MorphToInfantryGuardianSieged,Execute",
+     "on_card": true,
+     "requirement": "HasNotDarrenRodgersShield"
+    },
+    {
+     "from": "RiotOfficerShield",
+     "to": "UPLInfantryGuardianSieged",
+     "kind": "unlocks",
+     "via": "HasNotDarrenRodgersShield",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeRiotOfficerShieldCompleteOnly3245113607TechTreeCheat",
+     "command": "MorphToInfantryGuardianSieged,Execute"
+    },
+    {
+     "from": "UPLInfantryGuardianSieged",
+     "to": "UPLInfantryGuardian",
+     "kind": "morphs",
+     "via": "MorphToInfantryGuardian,Execute",
+     "on_card": true,
+     "requirement": "HasNotDarrenRodgersShotgun"
+    },
+    {
+     "from": "UPLInfantryGuardianSieged",
+     "to": "UPLInfantryGuardianSieged",
+     "kind": "morphs",
+     "via": "MorphToInfantryGuardianSieged,Execute",
+     "on_card": true,
+     "requirement": "HasNotDarrenRodgersShield"
+    },
+    {
+     "from": "RiotOfficerShield",
+     "to": "UPLInfantryGuardianSieged",
+     "kind": "unlocks",
+     "via": "HasNotDarrenRodgersShield",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeRiotOfficerShieldCompleteOnly3245113607TechTreeCheat",
+     "command": "MorphToInfantryGuardianSieged,Execute"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "RoutheTank",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "A6",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "TR17",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train4",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "CSV",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train5",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "UPLStinger",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train7",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "Z1",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train21",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "UPLZ2",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train22",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "CARR",
+     "kind": "produces",
+     "via": "UPLManufacturingFacilityTrain,Train23",
+     "on_card": false,
+     "requirement": "HaveUPLManufacturingFacility"
+    },
+    {
+     "from": "Alias_UPLManufacturingFacility",
+     "to": "CARR",
+     "kind": "unlocks",
+     "via": "HaveUPLManufacturingFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925TechTreeCheat",
+     "command": "UPLManufacturingFacilityTrain,Train23"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "Z1SpeedUpgrade",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnZ1SpeedUpgrade"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "RoutheTankExplosiveShells",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research2",
+     "on_card": false,
+     "requirement": "LearnRoutheTankExplosiveShells"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "RoutheTankArmorPlating",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research3",
+     "on_card": true,
+     "requirement": "LearnRoutheTankArmorPlating"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "A6ExplosiveRounds",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research4",
+     "on_card": true,
+     "requirement": "LearnA6ExplosiveRounds"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "Z1EnergyUpgrade",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research5",
+     "on_card": true,
+     "requirement": "LearnZ1EnergyUpgrade222"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "HornetRacing",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research6",
+     "on_card": true,
+     "requirement": "HornetRacing"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "UPLResearchMaterialAbsorptionArmor",
+     "kind": "researches",
+     "via": "UPLManufacturingFacilityResearch,Research7",
+     "on_card": true,
+     "requirement": "LotCUPLLearnMaterialAbsorptionArmor"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "InfantryOfficerAuraUpgrade",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "CSVSupplyLineManagement",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research2",
+     "on_card": false,
+     "requirement": "LearnCSVSupplyLineManagement"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "CSVPersonnelCarrier",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research3",
+     "on_card": true,
+     "requirement": "LearnCSVPersonnelCarrier"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "InfantryOfficerAuraUpgrade",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnInfantryOfficerAuraUpgrade"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "UPLMiningDronesGrenadeLauncher",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research5",
+     "on_card": false,
+     "requirement": "LearnMinigDronesGrenadeLauncher2"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "RiotTrooperBlastShotgun",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research6",
+     "on_card": false,
+     "requirement": "LotCUPLRiotTrooperBlastShotgunQueued"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "StarMecha",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research7",
+     "on_card": false,
+     "requirement": "LotCUPLStarMechaQueued"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "StarArmor",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research8",
+     "on_card": false,
+     "requirement": "LotCUPLStarArmorQueued"
+    },
+    {
+     "from": "UPLManufacturingFacility",
+     "to": "UPLSurvivabilityTraining",
+     "kind": "researches",
+     "via": "UPLForwardOperatingBaseResearch,Research9",
+     "on_card": false,
+     "requirement": "UPLSurvivabilityTrainingRequirement"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLInfantryWeaponsLevel1",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research1",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryWeapon1"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLInfantryWeaponsLevel2",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research2",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryWeapon2"
+    },
+    {
+     "from": "UPLInfantryWeaponsLevel1",
+     "to": "UPLInfantryWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUPLInfantryWeapon2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUPLInfantryWeaponsLevel1CompleteOnly110573997",
+     "command": "UPLRnDFacilityResearch,Research2"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLInfantryWeaponsLevel3",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research3",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryWeapon3"
+    },
+    {
+     "from": "UPLInfantryWeaponsLevel2",
+     "to": "UPLInfantryWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUPLInfantryWeapon3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUPLInfantryWeaponsLevel2CompleteOnly3026372026",
+     "command": "UPLRnDFacilityResearch,Research3"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLInfantryArmorLevel1",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research4",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryArmor1"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLInfantryArmorLevel2",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research5",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryArmor2"
+    },
+    {
+     "from": "UPLInfantryArmorLevel1",
+     "to": "UPLInfantryArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnUPLInfantryArmor2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUPLInfantryArmorLevel1CompleteOnly2109062568",
+     "command": "UPLRnDFacilityResearch,Research5"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLInfantryArmorLevel3",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research6",
+     "on_card": true,
+     "requirement": "LearnUPLInfantryArmor3"
+    },
+    {
+     "from": "UPLInfantryArmorLevel2",
+     "to": "UPLInfantryArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnUPLInfantryArmor3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUPLInfantryArmorLevel2CompleteOnly1071480283",
+     "command": "UPLRnDFacilityResearch,Research6"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLVehiclePlatingLevel1",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research7",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleArmor1"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLVehiclePlatingLevel2",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research8",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleArmor2"
+    },
+    {
+     "from": "UPLVehiclePlatingLevel1",
+     "to": "UPLVehiclePlatingLevel2",
+     "kind": "unlocks",
+     "via": "LearnUPLVehicleArmor2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUPLVehiclePlatingLevel1CompleteOnly1589203668",
+     "command": "UPLRnDFacilityResearch,Research8"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLVehiclePlatingLevel3",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research9",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleArmor3"
+    },
+    {
+     "from": "UPLVehiclePlatingLevel2",
+     "to": "UPLVehiclePlatingLevel3",
+     "kind": "unlocks",
+     "via": "LearnUPLVehicleArmor3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUPLVehiclePlatingLevel2CompleteOnly59055549",
+     "command": "UPLRnDFacilityResearch,Research9"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLVehicleWeaponsLevel1",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research10",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleWeapon1"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLVehicleWeaponsLevel2",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research11",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleWeapon2"
+    },
+    {
+     "from": "UPLVehicleWeaponsLevel1",
+     "to": "UPLVehicleWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUPLVehicleWeapon2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUPLVehicleWeaponsLevel1CompleteOnly677039730",
+     "command": "UPLRnDFacilityResearch,Research11"
+    },
+    {
+     "from": "UPLRnDFacility",
+     "to": "UPLVehicleWeaponsLevel3",
+     "kind": "researches",
+     "via": "UPLRnDFacilityResearch,Research12",
+     "on_card": true,
+     "requirement": "LearnUPLVehicleWeapon3"
+    },
+    {
+     "from": "UPLVehicleWeaponsLevel2",
+     "to": "UPLVehicleWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUPLVehicleWeapon3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUPLVehicleWeaponsLevel2CompleteOnly1722642490",
+     "command": "UPLRnDFacilityResearch,Research12"
+    },
+    {
+     "from": "UPLZ2",
+     "to": "Z2JumpJetPH",
+     "kind": "spawns",
+     "via": "Z2JumpJet,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UPLZ2",
+     "to": "Z1BadgerBomb",
+     "kind": "spawns",
+     "via": "Z2BadgerBomb,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Z1",
+     "to": "Z1BadgerBomb",
+     "kind": "spawns",
+     "via": "Z1BadgerBomb,Execute",
+     "on_card": true,
+     "requirement": null
+    }
+   ],
+   "start": [
+    {
+     "unit": "UPLHeadquarters",
+     "count": "1"
+    },
+    {
+     "unit": "MiningDrone",
+     "count": "12"
+    }
+   ]
+  }
+ },
+ "requirements": {
+  "UseCondorFlyMode": {
+   "external": true
+  },
+  "HeavyGunnerSiegeMode2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeSpaceSandbagCompleteOnly2111242140TechTreeCheat",
+    "link": "SpaceSandbag",
+    "state": "CompleteOnly"
+   }
+  },
+  "HaveUPLGenerator": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_UPLGeneratorCompleteOnly1820555286TechTreeCheat",
+    "link": "Alias_UPLGenerator",
+    "state": "CompleteOnly"
+   }
+  },
+  "HaveUPLBilletAndUPLManufacturingFacility": {
+   "Use": {
+    "op": "and",
+    "id": "AndTechTreeCheatCountUnitAlias_UPLBilletCompleteOnly3427997209CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitAlias_UPLBilletCompleteOnly3427997209",
+      "link": "Alias_UPLBillet",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925",
+      "link": "Alias_UPLManufacturingFacility",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "HaveUPLManufacturingFacility": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925TechTreeCheat",
+    "link": "Alias_UPLManufacturingFacility",
+    "state": "CompleteOnly"
+   }
+  },
+  "HaveUPLHeadquartersAndUPLManufacturingFacility": {
+   "Use": {
+    "op": "and",
+    "id": "AndTechTreeCheatCountUnitAlias_UPLHeadquartersCompleteOnly2633655336CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitAlias_UPLHeadquartersCompleteOnly2633655336",
+      "link": "Alias_UPLHeadquarters",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitAlias_UPLManufacturingFacilityCompleteOnly1433472925",
+      "link": "Alias_UPLManufacturingFacility",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "UnknownRequirement3": {
+   "Use": {
+    "op": "or",
+    "id": "Or2501910096TechTreeCheatCountUnitUPLManufacturingFacilityCompleteOnly829831931TechTreeCheatCountUnitUPLForwardOperatingBaseCompleteOnly829831931TechTreeCheatCountUnitUPLAirstripCompleteOnly829831931TechTreeCheat",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitUPLManufacturingFacilityCompleteOnly829831931TechTreeCheat",
+      "link": "UPLManufacturingFacility",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUPLForwardOperatingBaseCompleteOnly829831931TechTreeCheat",
+      "link": "UPLForwardOperatingBase",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUPLAirstripCompleteOnly829831931TechTreeCheat",
+      "link": "UPLAirstrip",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "HaveUPLBillet": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_UPLBilletCompleteOnly3427997209TechTreeCheat",
+    "link": "Alias_UPLBillet",
+    "state": "CompleteOnly"
+   }
+  },
+  "UnknownRequirement2": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitUPLAirstripCompleteOnly881126796TechTreeCheat",
+    "link": "UPLAirstrip",
+    "state": "CompleteOnly"
+   }
+  },
+  "UseOspreyFlyMode": {
+   "external": true
+  },
+  "LearnRaptorCloakAbilUpgrade": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitRaptorJetNotCountUpgradeRaptorCloakAbilUpgradeQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitRaptorJet",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeRaptorCloakAbilUpgradeQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeRaptorCloakAbilUpgradeQueuedOrBetter",
+        "link": "RaptorCloakAbilUpgrade",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnFrancineFuelInjection": {
+   "Show": {
+    "op": "and",
+    "id": "AndOrAllowUnitOspreyAllowUnitCondorNotCountUpgradeFrancineFuelInjectionQueuedOrBetter",
+    "args": [
+     {
+      "op": "or",
+      "id": "OrAllowUnitOspreyAllowUnitCondor",
+      "args": [
+       {
+        "op": "CRequirementAllowUnit",
+        "id": "AllowUnitOsprey",
+        "args": []
+       },
+       {
+        "op": "CRequirementAllowUnit",
+        "id": "AllowUnitCondor",
+        "args": []
+       }
+      ]
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeFrancineFuelInjectionQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeFrancineFuelInjectionQueuedOrBetter",
+        "link": "FrancineFuelInjection",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnCondorCargo": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitCondorNotCountUpgradeCondorEnhancedCargoQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitCondor",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeCondorEnhancedCargoQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeCondorEnhancedCargoQueuedOrBetter",
+        "link": "CondorEnhancedCargo",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnRaptorIncendiary": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLRaptorIncendiaryQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLRaptorIncendiaryQueuedOrBetter",
+      "link": "UPLRaptorIncendiary",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnSeekerShell": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeSeekerShellQueuedOrBetterTechTreeCheat",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSeekerShellQueuedOrBetterTechTreeCheat",
+      "link": "SeekerShell",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LotCUPLStarArmorQueued": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeStarArmorQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeStarArmorQueuedOrBetter",
+      "link": "StarArmor",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LotCUPLStarMechaQueued": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeStarMechaQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeStarMechaQueuedOrBetter",
+      "link": "StarMecha",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "InfantryOfficerRequirement": {
+   "Use": {
+    "op": "lt",
+    "id": "LT2761806941CountUnitCommentatorBot1QueuedOnly200",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitCommentatorBot1QueuedOnly",
+      "link": "CommentatorBot1",
+      "state": null
+     },
+     {
+      "op": "CRequirementConst",
+      "id": "200",
+      "args": []
+     }
+    ]
+   }
+  },
+  "LearnInfantryRifleRangeUpgrade": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeInfantryRifleRangeUpgradeQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeInfantryRifleRangeUpgradeQueuedOrBetter",
+      "link": "InfantryRifleRangeUpgrade",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnInfantryMortarRangeUpgrade": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitInfantryMortarNotCountUpgradeInfantryMortarRangeUpgradeQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitInfantryMortar",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeInfantryMortarRangeUpgradeQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeInfantryMortarRangeUpgradeQueuedOrBetter",
+        "link": "InfantryMortarRangeUpgrade",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "InfantryMedkit@Learn": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeInfantryMedkitQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeInfantryMedkitQueuedOrBetter",
+      "link": "InfantryMedkit",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnInfantryFlamethrower3xBurning": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeInfantryFlamethrower3xBurningQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeInfantryFlamethrower3xBurningQueuedOrBetter",
+      "link": "InfantryFlamethrower3xBurning",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnInfantryRocketAOE": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeInfantryRocketAOEQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeInfantryRocketAOEQueuedOrBetter",
+      "link": "InfantryRocketAOE",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "UseSwaptoShield": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeRiotOfficerShieldQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeRiotOfficerShieldQueuedOrBetter",
+      "link": "RiotOfficerShield",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "HeavyGunnerSiegeMode": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeSpaceSandbagQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSpaceSandbagQueuedOrBetter",
+      "link": "SpaceSandbag",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LotCUPLRiotTrooperBlastShotgunQueued": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeRiotTrooperBlastShotgunQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeRiotTrooperBlastShotgunQueuedOrBetter",
+      "link": "RiotTrooperBlastShotgun",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnInfantryOfficerAuraUpgrade": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitInfantryOfficerNotCountUpgradeInfantryOfficerAuraUpgradeQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitInfantryOfficer",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeInfantryOfficerAuraUpgradeQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeInfantryOfficerAuraUpgradeQueuedOrBetter",
+        "link": "InfantryOfficerAuraUpgrade",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnCSVSupplyLineManagement": {
+   "external": true
+  },
+  "LearnCSVPersonnelCarrier": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitCSVNotCountUpgradeCSVPersonnelCarrierQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitCSV",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeCSVPersonnelCarrierQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeCSVPersonnelCarrierQueuedOrBetter",
+        "link": "CSVPersonnelCarrier",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnMinigDronesGrenadeLauncher2": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLMiningDronesGrenadeLauncherQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLMiningDronesGrenadeLauncherQueuedOrBetter",
+      "link": "UPLMiningDronesGrenadeLauncher",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "UPLSurvivabilityTrainingRequirement": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLSurvivabilityTrainingQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLSurvivabilityTrainingQueuedOrBetter",
+      "link": "UPLSurvivabilityTraining",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnZ1SpeedUpgrade": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeZ1SpeedUpgradeQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZ1SpeedUpgradeQueuedOrBetter",
+      "link": "Z1SpeedUpgrade",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnRoutheTankExplosiveShells": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeRoutheTankExplosiveShellsQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeRoutheTankExplosiveShellsQueuedOrBetter",
+      "link": "RoutheTankExplosiveShells",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnRoutheTankArmorPlating": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitRoutheTankNotCountUpgradeRoutheTankArmorPlatingQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitRoutheTank",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeRoutheTankArmorPlatingQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeRoutheTankArmorPlatingQueuedOrBetter",
+        "link": "RoutheTankArmorPlating",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnA6ExplosiveRounds": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitA6NotCountUpgradeA6ExplosiveRoundsQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitA6",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeA6ExplosiveRoundsQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeA6ExplosiveRoundsQueuedOrBetter",
+        "link": "A6ExplosiveRounds",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnZ1EnergyUpgrade222": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeZ1EnergyUpgradeQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeZ1EnergyUpgradeQueuedOrBetter",
+      "link": "Z1EnergyUpgrade",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "HornetRacing": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeHornetRacingQueuedOrBetterTechTreeCheat",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeHornetRacingQueuedOrBetterTechTreeCheat",
+      "link": "HornetRacing",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LotCUPLLearnMaterialAbsorptionArmor": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLResearchMaterialAbsorptionArmorQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLResearchMaterialAbsorptionArmorQueuedOrBetter",
+      "link": "UPLResearchMaterialAbsorptionArmor",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "HasNotDarrenRodgersShotgun": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountBehaviorUPLRiotOfficerShotgunCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorUPLRiotOfficerShotgunCompleteOnlyAtUnit",
+      "link": "UPLRiotOfficerShotgun",
+      "state": "CompleteOnlyAtUnit"
+     }
+    ]
+   }
+  },
+  "HasNotDarrenRodgersShield": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeRiotOfficerShieldCompleteOnly3245113607TechTreeCheat",
+    "link": "RiotOfficerShield",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountBehaviorDarrenRodgersShieldCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorDarrenRodgersShieldCompleteOnlyAtUnit",
+      "link": "DarrenRodgersShield",
+      "state": "CompleteOnlyAtUnit"
+     }
+    ]
+   }
+  },
+  "LearnUPLInfantryWeapon1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLInfantryWeaponsLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLInfantryWeaponsLevel1QueuedOrBetter",
+      "link": "UPLInfantryWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLInfantryWeapon2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUPLInfantryWeaponsLevel1CompleteOnly110573997",
+    "link": "UPLInfantryWeaponsLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLInfantryWeaponsLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLInfantryWeaponsLevel2QueuedOrBetter",
+      "link": "UPLInfantryWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLInfantryWeapon3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUPLInfantryWeaponsLevel2CompleteOnly3026372026",
+    "link": "UPLInfantryWeaponsLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLInfantryWeaponsLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLInfantryWeaponsLevel3QueuedOrBetter",
+      "link": "UPLInfantryWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLInfantryArmor1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLInfantryArmorLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLInfantryArmorLevel1QueuedOrBetter",
+      "link": "UPLInfantryArmorLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLInfantryArmor2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUPLInfantryArmorLevel1CompleteOnly2109062568",
+    "link": "UPLInfantryArmorLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLInfantryArmorLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLInfantryArmorLevel2QueuedOrBetter",
+      "link": "UPLInfantryArmorLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLInfantryArmor3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUPLInfantryArmorLevel2CompleteOnly1071480283",
+    "link": "UPLInfantryArmorLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLInfantryArmorLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLInfantryArmorLevel3QueuedOrBetter",
+      "link": "UPLInfantryArmorLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLVehicleArmor1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLVehiclePlatingLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLVehiclePlatingLevel1QueuedOrBetter",
+      "link": "UPLVehiclePlatingLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLVehicleArmor2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUPLVehiclePlatingLevel1CompleteOnly1589203668",
+    "link": "UPLVehiclePlatingLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLVehiclePlatingLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLVehiclePlatingLevel2QueuedOrBetter",
+      "link": "UPLVehiclePlatingLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLVehicleArmor3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUPLVehiclePlatingLevel2CompleteOnly59055549",
+    "link": "UPLVehiclePlatingLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLVehiclePlatingLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLVehiclePlatingLevel3QueuedOrBetter",
+      "link": "UPLVehiclePlatingLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLVehicleWeapon1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLVehicleWeaponsLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLVehicleWeaponsLevel1QueuedOrBetter",
+      "link": "UPLVehicleWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLVehicleWeapon2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUPLVehicleWeaponsLevel1CompleteOnly677039730",
+    "link": "UPLVehicleWeaponsLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLVehicleWeaponsLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLVehicleWeaponsLevel2QueuedOrBetter",
+      "link": "UPLVehicleWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUPLVehicleWeapon3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUPLVehicleWeaponsLevel2CompleteOnly1722642490",
+    "link": "UPLVehicleWeaponsLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUPLVehicleWeaponsLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUPLVehicleWeaponsLevel3QueuedOrBetter",
+      "link": "UPLVehicleWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  }
+ }
+}

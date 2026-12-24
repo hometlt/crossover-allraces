@@ -1,0 +1,3821 @@
+{
+ "mod": "mods/TalDarim-Data.SC2Mod",
+ "races": {
+  "PrTD": {
+   "units": {
+    "TalDarimArchway": {
+     "name": "Unit/Name/TalDarimArchway",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "WarpGate",
+      "Zealot",
+      "Sentry",
+      "Stalker",
+      "Adept",
+      "HighTemplar",
+      "DarkTemplar"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimAscendant": {
+     "name": "Unit/Name/TalDarimAscendant",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "150"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimAscendantArchives": {
+     "name": "Unit/Name/TalDarimAscendantArchives",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "200"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimAutomationBay": {
+     "name": "Unit/Name/TalDarimAutomationBay",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "200"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimAutomationFacility": {
+     "name": "Unit/Name/TalDarimAutomationFacility",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Observer",
+      "WarpPrism",
+      "Immortal",
+      "Colossus",
+      "Disruptor"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimBloodHunter": {
+     "name": "Unit/Name/TalDarimBloodHunter",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimBloodShrine": {
+     "name": "Unit/Name/TalDarimBloodShrine",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimChampion": {
+     "name": "Unit/Name/TalDarimChampion",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "25"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimCustodes": {
+     "name": "Unit/Name/TalDarimCustodes",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "300"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimCyberneticsKernel": {
+     "name": "Unit/Name/TalDarimCyberneticsKernel",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimCynosure": {
+     "name": "Unit/Name/TalDarimCynosure",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "400"
+     },
+     "food": "15",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Probe",
+      "MothershipCore"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimDeathCouncil": {
+     "name": "Unit/Name/TalDarimDeathCouncil",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimDeathStar": {
+     "name": "Unit/Name/TalDarimDeathStar",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimDestroyer": {
+     "name": "Unit/Name/TalDarimDestroyer",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "150"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimDreadnought": {
+     "name": "Unit/Name/TalDarimDreadnought",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "350",
+      "Vespene": "250"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimDreadnoughtBeetleWeapon": {
+     "name": "Unit/Name/TalDarimDreadnoughtBeetleWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimDuplicator": {
+     "name": "Unit/Name/TalDarimDuplicator",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimFleetLodestar": {
+     "name": "Unit/Name/TalDarimFleetLodestar",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimFracturer": {
+     "name": "Unit/Name/TalDarimFracturer",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimFracturerRich": {
+     "name": "Unit/Name/TalDarimFracturerRich",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimHavoc": {
+     "name": "Unit/Name/TalDarimHavoc",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "100"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimLitany": {
+     "name": "Unit/Name/TalDarimLitany",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "0"
+     },
+     "food": "0",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimLocust": {
+     "name": "Unit/Name/TalDarimLocust",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimMonitor": {
+     "name": "Unit/Name/TalDarimMonitor",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "35",
+      "Vespene": "75"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimOutrider": {
+     "name": "Unit/Name/TalDarimOutrider",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "125"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimOutriderGroundWeaponLeft": {
+     "name": "Unit/Name/TalDarimOutriderGroundWeaponLeft",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimOutriderGroundWeaponRight": {
+     "name": "Unit/Name/TalDarimOutriderGroundWeaponRight",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimPariah": {
+     "name": "Unit/Name/TalDarimPariah",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimParticleCannon": {
+     "name": "Unit/Name/TalDarimParticleCannon",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "250"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimPeristyle": {
+     "name": "Unit/Name/TalDarimPeristyle",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimPhotonicBarrageWeapon": {
+     "name": "Unit/Name/TalDarimPhotonicBarrageWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimPrismaticTower": {
+     "name": "Unit/Name/TalDarimPrismaticTower",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimReliquaryofSouls": {
+     "name": "Unit/Name/TalDarimReliquaryofSouls",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimRiddler": {
+     "name": "Unit/Name/TalDarimRiddler",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimRiddlerPlasmaBomb": {
+     "name": "Unit/Name/TalDarimRiddlerPlasmaBomb",
+     "structure": true,
+     "air": true,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimSlayer": {
+     "name": "Unit/Name/TalDarimSlayer",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "50"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimSlayerWeapon": {
+     "name": "Unit/Name/TalDarimSlayerWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimStararch": {
+     "name": "Unit/Name/TalDarimStararch",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Phoenix",
+      "VoidRay",
+      "Carrier"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimSupplicant": {
+     "name": "Unit/Name/TalDarimSupplicant",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": "-1.5",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimSupplicantVoidShard": {
+     "name": "Unit/Name/TalDarimSupplicantVoidShard",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": "-1.5",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimSupplicantWeapon": {
+     "name": "Unit/Name/TalDarimSupplicantWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimUnitAscendantPsiOrbMissile": {
+     "name": "Unit/Name/TalDarimUnitAscendantPsiOrbMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimUnitAscendantWeapon": {
+     "name": "Unit/Name/TalDarimUnitAscendantWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimUnitDeathStarWeapon1": {
+     "name": "Unit/Name/TalDarimUnitDeathStarWeapon1",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimUnitDeathStarWeapon2": {
+     "name": "Unit/Name/TalDarimUnitDeathStarWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimUnitDeathStarWeapon3": {
+     "name": "Unit/Name/TalDarimUnitDeathStarWeapon3",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimUnitDeathStarWeapon4": {
+     "name": "Unit/Name/TalDarimUnitDeathStarWeapon4",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimUnitDeathStarWeapon5": {
+     "name": "Unit/Name/TalDarimUnitDeathStarWeapon5",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimUnitDeathStarWeapon6": {
+     "name": "Unit/Name/TalDarimUnitDeathStarWeapon6",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimUnitVanguardWeapon": {
+     "name": "Unit/Name/TalDarimUnitVanguardWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimUnitWrathwalkerWeapon": {
+     "name": "Unit/Name/TalDarimUnitWrathwalkerWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimVanguard": {
+     "name": "Unit/Name/TalDarimVanguard",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimWarPrism": {
+     "name": "Unit/Name/TalDarimWarPrism",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "50"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimWarPrismTurret": {
+     "name": "Unit/Name/TalDarimWarPrismTurret",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "50"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimWarmistress": {
+     "name": "Unit/Name/TalDarimWarmistress",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "1000",
+      "Vespene": "1000"
+     },
+     "food": "-10",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TalDarimWrathwalker": {
+     "name": "Unit/Name/TalDarimWrathwalker",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    }
+   },
+   "commands": [
+    {
+     "source": "TalDarimArchway",
+     "abil": "TalDarimArchwayTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimSupplicant",
+     "button": "TalDarimSupplicant",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimArchway",
+     "abil": "TalDarimArchwayTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimSlayer",
+     "button": "TalDarimSlayer",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "source": "TalDarimArchway",
+     "abil": "TalDarimArchwayTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimSupplicant",
+     "button": "TalDarimWarpInTwoSupplicant",
+     "on_card": true,
+     "requirement": "TalDarimHaveDeathCouncil"
+    },
+    {
+     "source": "TalDarimArchway",
+     "abil": "TalDarimArchwayTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimSupplicant",
+     "button": "TalDarimWarpInTwoSupplicant",
+     "on_card": true,
+     "requirement": "TalDarimHaveDeathCouncil"
+    },
+    {
+     "source": "TalDarimArchway",
+     "abil": "TalDarimArchwayTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimAscendant",
+     "button": "TalDarimAscendant",
+     "on_card": true,
+     "requirement": "TalDarimHaveAscendantArchives"
+    },
+    {
+     "source": "TalDarimArchway",
+     "abil": "TalDarimArchwayTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimBloodHunter",
+     "button": "TalDarimBloodHunter",
+     "on_card": true,
+     "requirement": "TalDarimHaveBloodShrine"
+    },
+    {
+     "source": "TalDarimArchway",
+     "abil": "TalDarimArchwayTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimHavoc",
+     "button": "TalDarimHavoc",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "source": "TalDarimArchway",
+     "abil": "TalDarimArchwayTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimChampion",
+     "button": "TalDarimChampion",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "source": "TalDarimAscendant",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimAscendantArchives",
+     "abil": "TalDarimAscendantArchivesResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimAscendantArchivesAscendantMindBlast",
+     "button": "TalDarimAscendantArchivesAscendantResearchMindBlast",
+     "on_card": true,
+     "requirement": "TalDarimAscendantArchivesAscendantLearnMindBlast"
+    },
+    {
+     "source": "TalDarimAutomationBay",
+     "abil": "TalDarimAutomationBayResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimAutomationBayWarPrismGraviticDrive",
+     "button": "TalDarimAutomationBayWarPrismResearchGraviticDrive",
+     "on_card": true,
+     "requirement": "TalDarimAutomationBayWarPrismLearnGraviticDrive"
+    },
+    {
+     "source": "TalDarimAutomationBay",
+     "abil": "TalDarimAutomationBayResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimAutomationBayWrathwalkerAirTargeting",
+     "button": "TalDarimAutomationBayWrathwalkerResearchAirTargeting",
+     "on_card": true,
+     "requirement": "TalDarimAutomationBayWrathwalkerLearnAirTargeting"
+    },
+    {
+     "source": "TalDarimAutomationBay",
+     "abil": "TalDarimAutomationBayResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimAutomationBayVanguardMatterDispersion",
+     "button": "TalDarimAutomationBayVanguardResearchMatterDispersion",
+     "on_card": true,
+     "requirement": "TalDarimAutomationBayVanguardLearnMatterDispersion"
+    },
+    {
+     "source": "TalDarimAutomationFacility",
+     "abil": "TalDarimAutomationFacilityTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimWarPrism",
+     "button": "TalDarimWarPrism",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimAutomationFacility",
+     "abil": "TalDarimAutomationFacilityTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimMonitor",
+     "button": "TalDarimMonitor",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimAutomationFacility",
+     "abil": "TalDarimAutomationFacilityTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimReliquaryofSouls",
+     "button": "TalDarimReliquaryofSouls",
+     "on_card": true,
+     "requirement": "TalDarimHaveAutomationBay"
+    },
+    {
+     "source": "TalDarimAutomationFacility",
+     "abil": "TalDarimAutomationFacilityTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimVanguard",
+     "button": "TalDarimVanguard",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimAutomationFacility",
+     "abil": "TalDarimAutomationFacilityTrain",
+     "cmd": "Train19",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimWrathwalker",
+     "button": "TalDarimWrathwalker",
+     "on_card": true,
+     "requirement": "TalDarimHaveAutomationBay"
+    },
+    {
+     "source": "TalDarimBloodHunter",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimChampion",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimCustodes",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimCyberneticsKernel",
+     "abil": "TalDarimCyberneticsKernelResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimAirWeaponsLevel1",
+     "button": "TalDarimUpgradeAirWeaponsLevel1",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirWeapon1"
+    },
+    {
+     "source": "TalDarimCyberneticsKernel",
+     "abil": "TalDarimCyberneticsKernelResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimAirWeaponsLevel2",
+     "button": "TalDarimUpgradeAirWeaponsLevel2",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirWeapon2"
+    },
+    {
+     "source": "TalDarimCyberneticsKernel",
+     "abil": "TalDarimCyberneticsKernelResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimAirWeaponsLevel3",
+     "button": "TalDarimUpgradeAirWeaponsLevel3",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirWeapon3"
+    },
+    {
+     "source": "TalDarimCyberneticsKernel",
+     "abil": "TalDarimCyberneticsKernelResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimAirArmorsLevel1",
+     "button": "TalDarimUpgradeAirArmorLevel1",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirArmor1"
+    },
+    {
+     "source": "TalDarimCyberneticsKernel",
+     "abil": "TalDarimCyberneticsKernelResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimAirArmorsLevel2",
+     "button": "TalDarimUpgradeAirArmorLevel2",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirArmor2"
+    },
+    {
+     "source": "TalDarimCyberneticsKernel",
+     "abil": "TalDarimCyberneticsKernelResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimAirArmorsLevel3",
+     "button": "TalDarimUpgradeAirArmorLevel3",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirArmor3"
+    },
+    {
+     "source": "TalDarimCyberneticsKernel",
+     "abil": "TalDarimCyberneticsKernelResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimCyberneticKernelHavocCloakingModule",
+     "button": "TalDarimCyberneticsKernelResearchCloakingModule",
+     "on_card": true,
+     "requirement": "TalDarimCyberneticKernelHavocLearnCloakingModule"
+    },
+    {
+     "source": "TalDarimCynosure",
+     "abil": "TalDarimCynosureTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimLocust",
+     "button": "TalDarimLocust",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimCynosure",
+     "abil": "TalDarimCynosureTrainWarmistress",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimWarmistress",
+     "button": "TalDarimWarmistress",
+     "on_card": true,
+     "requirement": "TalDarimWarmistressRequirements"
+    },
+    {
+     "source": "TalDarimDeathCouncil",
+     "abil": "TalDarimDeathCouncilResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimDeathCouncilSupplicantBloodShields",
+     "button": "TalDarimDeathCouncilSupplicantResearchBloodShields",
+     "on_card": true,
+     "requirement": "TalDarimDeathCouncilSupplicantLearnBloodShields"
+    },
+    {
+     "source": "TalDarimDeathCouncil",
+     "abil": "TalDarimDeathCouncilResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimDeathCouncilSupplicantSoulAugmentation",
+     "button": "TalDarimDeathCouncilSupplicantResearchSoulAugmentation",
+     "on_card": true,
+     "requirement": "TalDarimDeathCouncilSupplicantLearnSoulAugmentation"
+    },
+    {
+     "source": "TalDarimDeathCouncil",
+     "abil": "TalDarimDeathCouncilResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimDeathCouncilSlayerFrameEnhancement",
+     "button": "TalDarimDeathCouncilSlayerResearchEnhancedFrame",
+     "on_card": true,
+     "requirement": "TalDarimDeathCouncilSlayerLearnEnhancedFrame"
+    },
+    {
+     "source": "TalDarimDeathCouncil",
+     "abil": "TalDarimDeathCouncilResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimDeathCouncilChampionHegemony",
+     "button": "TalDarimDeathCouncilChampionResearchHegemonie",
+     "on_card": true,
+     "requirement": "TalDarimDeathCouncilChampionLearnHegemony"
+    },
+    {
+     "source": "TalDarimDeathStar",
+     "abil": "TalDarimDrainSupplicantDeathStar",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimDeathStar",
+     "abil": "TalDarimDeathStarReleaseCommand",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimDestroyer",
+     "button": "TalDarimDeathStarReleaseCommand",
+     "on_card": true,
+     "requirement": "TalDarimDeathStarGotEscort"
+    },
+    {
+     "source": "TalDarimDestroyer",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimDreadnought",
+     "abil": "TalDarimDrainSupplicantDreadnought",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimDreadnought",
+     "abil": "TalDarimDreadnoughtTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimSupplicant",
+     "button": "TalDarimSupplicant",
+     "on_card": true,
+     "requirement": "TalDarimFleetLodestarDreadnoughLearnedCloningVat"
+    },
+    {
+     "source": "TalDarimDuplicator",
+     "abil": "TalDarimDuplicatorResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimGroundWeaponsLevel1",
+     "button": "TalDarimUpgradeGroundWeaponsLevel1",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundWeapon1"
+    },
+    {
+     "source": "TalDarimDuplicator",
+     "abil": "TalDarimDuplicatorResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimGroundWeaponsLevel2",
+     "button": "TalDarimUpgradeGroundWeaponsLevel2",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundWeapon2"
+    },
+    {
+     "source": "TalDarimDuplicator",
+     "abil": "TalDarimDuplicatorResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimGroundWeaponsLevel3",
+     "button": "TalDarimUpgradeGroundWeaponsLevel3",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundWeapon3"
+    },
+    {
+     "source": "TalDarimDuplicator",
+     "abil": "TalDarimDuplicatorResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimGroundArmorsLevel1",
+     "button": "TalDarimUpgradeGroundArmorLevel1",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundArmor1"
+    },
+    {
+     "source": "TalDarimDuplicator",
+     "abil": "TalDarimDuplicatorResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimGroundArmorsLevel2",
+     "button": "TalDarimUpgradeGroundArmorLevel2",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundArmor2"
+    },
+    {
+     "source": "TalDarimDuplicator",
+     "abil": "TalDarimDuplicatorResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimGroundArmorsLevel3",
+     "button": "TalDarimUpgradeGroundArmorLevel3",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundArmor3"
+    },
+    {
+     "source": "TalDarimDuplicator",
+     "abil": "TalDarimDuplicatorResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimShieldsLevel1",
+     "button": "TalDarimUpgradeShieldsLevel1",
+     "on_card": true,
+     "requirement": "TalDarimLearnShield1"
+    },
+    {
+     "source": "TalDarimDuplicator",
+     "abil": "TalDarimDuplicatorResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimShieldsLevel2",
+     "button": "TalDarimUpgradeShieldsLevel2",
+     "on_card": true,
+     "requirement": "TalDarimLearnShield2"
+    },
+    {
+     "source": "TalDarimDuplicator",
+     "abil": "TalDarimDuplicatorResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimShieldsLevel3",
+     "button": "TalDarimUpgradeShieldsLevel3",
+     "on_card": true,
+     "requirement": "TalDarimLearnShield3"
+    },
+    {
+     "source": "TalDarimFleetLodestar",
+     "abil": "TalDarimFleetLodestarResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimFleetLodestarDreadnoughCloningVat",
+     "button": "TalDarimFleetLodestarDreadnoughResearchCloningVat",
+     "on_card": true,
+     "requirement": "TalDarimFleetLodestarDreadnoughLearnCloningVat"
+    },
+    {
+     "source": "TalDarimFleetLodestar",
+     "abil": "TalDarimFleetLodestarResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimFleetLodestarOutriderGoliarPulseCrystal",
+     "button": "TalDarimFleetLodestarOutriderResearchGoliarPulseCrystal",
+     "on_card": true,
+     "requirement": "TalDarimFleetLodestarOutriderLearnGoliarPulseCrystal"
+    },
+    {
+     "source": "TalDarimFleetLodestar",
+     "abil": "TalDarimFleetLodestarResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TalDarimFleetLodestarDestroyerVoidAmplifier",
+     "button": "TalDarimFleetLodestarDestroyerResearchVoidAmplifier",
+     "on_card": true,
+     "requirement": "TalDarimFleetLodestarDestroyerLearnVoidAmplifier"
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardBloodHunter",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimBloodHunter",
+     "button": "TalDarimBloodHunter",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardChampion",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimChampion",
+     "button": "TalDarimChampion",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardLocust",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimLocust",
+     "button": "TalDarimLocust",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardDestroyer",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimDestroyer",
+     "button": "TalDarimDestroyer",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardDreadnought",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimDreadnought",
+     "button": "TalDarimDreadnought",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardOutrider",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimOutrider",
+     "button": "TalDarimOutrider",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardRiddler",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimRiddler",
+     "button": "TalDarimRiddler",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardSlayer",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimSlayer",
+     "button": "TalDarimSlayer",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimSupplicantVoidShard",
+     "button": "TalDarimSupplicant",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardVanguard",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimVanguard",
+     "button": "TalDarimVanguard",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimHavoc",
+     "abil": "TalDarimHavocVoidShardWrathwalker",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimWrathwalker",
+     "button": "TalDarimWrathwalker",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimCynosure",
+     "button": "TalDarimCynosure",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimPeristyle",
+     "button": "TalDarimPeristyle",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimFracturer",
+     "button": "TalDarimFracturer",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimArchway",
+     "button": "TalDarimArchway",
+     "on_card": true,
+     "requirement": "TalDarimHaveCynosure"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimDuplicator",
+     "button": "TalDarimDuplicator",
+     "on_card": true,
+     "requirement": "TalDarimHaveCynosure"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build6",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimFleetLodestar",
+     "button": "TalDarimFleetLodestar",
+     "on_card": true,
+     "requirement": "TalDarimHaveStararch"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build7",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimDeathCouncil",
+     "button": "TalDarimDeathCouncil",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build10",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimStararch",
+     "button": "TalDarimStararch",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build11",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimAscendantArchives",
+     "button": "TalDarimAscendantArchive",
+     "on_card": true,
+     "requirement": "TalDarimHaveDeathCouncil"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build12",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimBloodShrine",
+     "button": "TalDarimBloodShrine",
+     "on_card": true,
+     "requirement": "TalDarimHaveDeathCouncil"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build13",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimAutomationBay",
+     "button": "TalDarimAutomationBay",
+     "on_card": true,
+     "requirement": "TalDarimHaveAutomationFacility"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build14",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimAutomationFacility",
+     "button": "TalDarimAutomationFacility",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuild",
+     "cmd": "Build15",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimCyberneticsKernel",
+     "button": "TalDarimCyberneticsKernel",
+     "on_card": true,
+     "requirement": "TalDarimHaveArchway"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuildDef",
+     "cmd": "Build8",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimParticleCannon",
+     "button": "TalDarimParticleCannon",
+     "on_card": true,
+     "requirement": "TalDarimHaveDuplicator"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimBuildDef",
+     "cmd": "Build9",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimPrismaticTower",
+     "button": "TalDarimPrismaticTower",
+     "on_card": true,
+     "requirement": "TalDarimHaveDuplicator"
+    },
+    {
+     "source": "TalDarimLocust",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimMonitor",
+     "abil": "TalDarimDrainSupplicantMonitor",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": "TalDarimMonitorHaveNoDetonationCharge"
+    },
+    {
+     "source": "TalDarimOutrider",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimPariah",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimRiddler",
+     "abil": "TalDarimRiddlerBuildPlasmaBomb",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TalDarimRiddlerPlasmaBomb",
+     "button": "TalDarimRiddlerPlasmaBomb",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimRiddler",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimSlayer",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimStararch",
+     "abil": "TalDarimStararchTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimOutrider",
+     "button": "TalDarimOutrider",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimStararch",
+     "abil": "TalDarimStararchTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimDreadnought",
+     "button": "TalDarimDreadnought",
+     "on_card": true,
+     "requirement": "TalDarimHaveFleetLodestar"
+    },
+    {
+     "source": "TalDarimStararch",
+     "abil": "TalDarimStararchTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimDestroyer",
+     "button": "TalDarimDestroyer",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimStararch",
+     "abil": "TalDarimStararchTrain",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimRiddler",
+     "button": "TalDarimRiddler",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimStararch",
+     "abil": "TalDarimStararchTrain",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TalDarimDeathStar",
+     "button": "TalDarimDeathStar",
+     "on_card": true,
+     "requirement": "TalDarimDeathStarRequirements"
+    },
+    {
+     "source": "TalDarimSupplicant",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimSupplicantVoidShard",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimVanguard",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimWarPrism",
+     "abil": "TalDarimWarPrismTurretMode",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "TalDarimWarPrismTurret",
+     "button": "TalDarimWarPrismTurretMode",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimWarPrism",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimWarPrismTurret",
+     "abil": "TalDarimWarPrismTransportMode",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "TalDarimWarPrism",
+     "button": "TalDarimWarPrismTransportMode",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimWarPrismTurret",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimWarmistress",
+     "abil": "TalDarimDrainSupplicantWarmistress",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TalDarimWrathwalker",
+     "abil": "TalDarimDrainSupplicant",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "TalDarimPariah",
+     "button": "TalDarimDrainSupplicantGeneric1",
+     "on_card": true,
+     "requirement": null
+    }
+   ],
+   "edges": [
+    {
+     "from": "TalDarimArchway",
+     "to": "TalDarimSupplicant",
+     "kind": "produces",
+     "via": "TalDarimArchwayTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimArchway",
+     "to": "TalDarimSlayer",
+     "kind": "produces",
+     "via": "TalDarimArchwayTrain,Train2",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimSlayer",
+     "kind": "unlocks",
+     "via": "TalDarimHaveCyberneticsKernel",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimCyberneticsKernelCompleteOnlyTechTreeCheat",
+     "command": "TalDarimArchwayTrain,Train2"
+    },
+    {
+     "from": "TalDarimArchway",
+     "to": "TalDarimSupplicant",
+     "kind": "produces",
+     "via": "TalDarimArchwayTrain,Train3",
+     "on_card": true,
+     "requirement": "TalDarimHaveDeathCouncil"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimSupplicant",
+     "kind": "unlocks",
+     "via": "TalDarimHaveDeathCouncil",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimArchwayTrain,Train3"
+    },
+    {
+     "from": "TalDarimArchway",
+     "to": "TalDarimSupplicant",
+     "kind": "produces",
+     "via": "TalDarimArchwayTrain,Train3",
+     "on_card": true,
+     "requirement": "TalDarimHaveDeathCouncil"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimSupplicant",
+     "kind": "unlocks",
+     "via": "TalDarimHaveDeathCouncil",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimArchwayTrain,Train3"
+    },
+    {
+     "from": "TalDarimArchway",
+     "to": "TalDarimAscendant",
+     "kind": "produces",
+     "via": "TalDarimArchwayTrain,Train4",
+     "on_card": true,
+     "requirement": "TalDarimHaveAscendantArchives"
+    },
+    {
+     "from": "TalDarimAscendantArchives",
+     "to": "TalDarimAscendant",
+     "kind": "unlocks",
+     "via": "TalDarimHaveAscendantArchives",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimAscendantArchivesCompleteOnlyTechTreeCheat",
+     "command": "TalDarimArchwayTrain,Train4"
+    },
+    {
+     "from": "TalDarimArchway",
+     "to": "TalDarimBloodHunter",
+     "kind": "produces",
+     "via": "TalDarimArchwayTrain,Train5",
+     "on_card": true,
+     "requirement": "TalDarimHaveBloodShrine"
+    },
+    {
+     "from": "TalDarimBloodShrine",
+     "to": "TalDarimBloodHunter",
+     "kind": "unlocks",
+     "via": "TalDarimHaveBloodShrine",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimBloodShrineCompleteOnlyTechTreeCheat",
+     "command": "TalDarimArchwayTrain,Train5"
+    },
+    {
+     "from": "TalDarimArchway",
+     "to": "TalDarimHavoc",
+     "kind": "produces",
+     "via": "TalDarimArchwayTrain,Train6",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimHavoc",
+     "kind": "unlocks",
+     "via": "TalDarimHaveCyberneticsKernel",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimCyberneticsKernelCompleteOnlyTechTreeCheat",
+     "command": "TalDarimArchwayTrain,Train6"
+    },
+    {
+     "from": "TalDarimArchway",
+     "to": "TalDarimChampion",
+     "kind": "produces",
+     "via": "TalDarimArchwayTrain,Train7",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimChampion",
+     "kind": "unlocks",
+     "via": "TalDarimHaveCyberneticsKernel",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimCyberneticsKernelCompleteOnlyTechTreeCheat",
+     "command": "TalDarimArchwayTrain,Train7"
+    },
+    {
+     "from": "TalDarimAscendant",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimAscendantArchives",
+     "to": "TalDarimAscendantArchivesAscendantMindBlast",
+     "kind": "researches",
+     "via": "TalDarimAscendantArchivesResearch,Research5",
+     "on_card": true,
+     "requirement": "TalDarimAscendantArchivesAscendantLearnMindBlast"
+    },
+    {
+     "from": "TalDarimAutomationBay",
+     "to": "TalDarimAutomationBayWarPrismGraviticDrive",
+     "kind": "researches",
+     "via": "TalDarimAutomationBayResearch,Research2",
+     "on_card": true,
+     "requirement": "TalDarimAutomationBayWarPrismLearnGraviticDrive"
+    },
+    {
+     "from": "TalDarimAutomationBay",
+     "to": "TalDarimAutomationBayWrathwalkerAirTargeting",
+     "kind": "researches",
+     "via": "TalDarimAutomationBayResearch,Research3",
+     "on_card": true,
+     "requirement": "TalDarimAutomationBayWrathwalkerLearnAirTargeting"
+    },
+    {
+     "from": "TalDarimAutomationBay",
+     "to": "TalDarimAutomationBayVanguardMatterDispersion",
+     "kind": "researches",
+     "via": "TalDarimAutomationBayResearch,Research6",
+     "on_card": true,
+     "requirement": "TalDarimAutomationBayVanguardLearnMatterDispersion"
+    },
+    {
+     "from": "TalDarimAutomationFacility",
+     "to": "TalDarimWarPrism",
+     "kind": "produces",
+     "via": "TalDarimAutomationFacilityTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimAutomationFacility",
+     "to": "TalDarimMonitor",
+     "kind": "produces",
+     "via": "TalDarimAutomationFacilityTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimAutomationFacility",
+     "to": "TalDarimReliquaryofSouls",
+     "kind": "produces",
+     "via": "TalDarimAutomationFacilityTrain,Train3",
+     "on_card": true,
+     "requirement": "TalDarimHaveAutomationBay"
+    },
+    {
+     "from": "TalDarimAutomationBay",
+     "to": "TalDarimReliquaryofSouls",
+     "kind": "unlocks",
+     "via": "TalDarimHaveAutomationBay",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimAutomationBayCompleteOnlyTechTreeCheat",
+     "command": "TalDarimAutomationFacilityTrain,Train3"
+    },
+    {
+     "from": "TalDarimAutomationFacility",
+     "to": "TalDarimVanguard",
+     "kind": "produces",
+     "via": "TalDarimAutomationFacilityTrain,Train4",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimAutomationFacility",
+     "to": "TalDarimWrathwalker",
+     "kind": "produces",
+     "via": "TalDarimAutomationFacilityTrain,Train19",
+     "on_card": true,
+     "requirement": "TalDarimHaveAutomationBay"
+    },
+    {
+     "from": "TalDarimAutomationBay",
+     "to": "TalDarimWrathwalker",
+     "kind": "unlocks",
+     "via": "TalDarimHaveAutomationBay",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimAutomationBayCompleteOnlyTechTreeCheat",
+     "command": "TalDarimAutomationFacilityTrain,Train19"
+    },
+    {
+     "from": "TalDarimBloodHunter",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimChampion",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimCustodes",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimAirWeaponsLevel1",
+     "kind": "researches",
+     "via": "TalDarimCyberneticsKernelResearch,Research1",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirWeapon1"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimAirWeaponsLevel2",
+     "kind": "researches",
+     "via": "TalDarimCyberneticsKernelResearch,Research2",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirWeapon2"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimAirWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "TalDarimLearnAirWeapon2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimCyberneticsKernelResearch,Research2"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimAirWeaponsLevel3",
+     "kind": "researches",
+     "via": "TalDarimCyberneticsKernelResearch,Research3",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirWeapon3"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimAirWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "TalDarimLearnAirWeapon3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimCyberneticsKernelResearch,Research3"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimAirArmorsLevel1",
+     "kind": "researches",
+     "via": "TalDarimCyberneticsKernelResearch,Research4",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirArmor1"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimAirArmorsLevel2",
+     "kind": "researches",
+     "via": "TalDarimCyberneticsKernelResearch,Research5",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirArmor2"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimAirArmorsLevel2",
+     "kind": "unlocks",
+     "via": "TalDarimLearnAirArmor2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimCyberneticsKernelResearch,Research5"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimAirArmorsLevel3",
+     "kind": "researches",
+     "via": "TalDarimCyberneticsKernelResearch,Research6",
+     "on_card": true,
+     "requirement": "TalDarimLearnAirArmor3"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimAirArmorsLevel3",
+     "kind": "unlocks",
+     "via": "TalDarimLearnAirArmor3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimCyberneticsKernelResearch,Research6"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimCyberneticKernelHavocCloakingModule",
+     "kind": "researches",
+     "via": "TalDarimCyberneticsKernelResearch,Research7",
+     "on_card": true,
+     "requirement": "TalDarimCyberneticKernelHavocLearnCloakingModule"
+    },
+    {
+     "from": "TalDarimCynosure",
+     "to": "TalDarimLocust",
+     "kind": "produces",
+     "via": "TalDarimCynosureTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimCynosure",
+     "to": "TalDarimWarmistress",
+     "kind": "produces",
+     "via": "TalDarimCynosureTrainWarmistress,Train1",
+     "on_card": true,
+     "requirement": "TalDarimWarmistressRequirements"
+    },
+    {
+     "from": "TalDarimFleetLodestar",
+     "to": "TalDarimWarmistress",
+     "kind": "unlocks",
+     "via": "TalDarimWarmistressRequirements",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimFleetLodestarCompleteOnlyTechTreeCheat",
+     "command": "TalDarimCynosureTrainWarmistress,Train1"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimDeathCouncilSupplicantBloodShields",
+     "kind": "researches",
+     "via": "TalDarimDeathCouncilResearch,Research1",
+     "on_card": true,
+     "requirement": "TalDarimDeathCouncilSupplicantLearnBloodShields"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimDeathCouncilSupplicantSoulAugmentation",
+     "kind": "researches",
+     "via": "TalDarimDeathCouncilResearch,Research2",
+     "on_card": true,
+     "requirement": "TalDarimDeathCouncilSupplicantLearnSoulAugmentation"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimDeathCouncilSlayerFrameEnhancement",
+     "kind": "researches",
+     "via": "TalDarimDeathCouncilResearch,Research3",
+     "on_card": true,
+     "requirement": "TalDarimDeathCouncilSlayerLearnEnhancedFrame"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimDeathCouncilChampionHegemony",
+     "kind": "researches",
+     "via": "TalDarimDeathCouncilResearch,Research4",
+     "on_card": true,
+     "requirement": "TalDarimDeathCouncilChampionLearnHegemony"
+    },
+    {
+     "from": "TalDarimDeathStar",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicantDeathStar,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimDeathStar",
+     "to": "TalDarimDestroyer",
+     "kind": "spawns",
+     "via": "TalDarimDeathStarReleaseCommand,Execute",
+     "on_card": true,
+     "requirement": "TalDarimDeathStarGotEscort"
+    },
+    {
+     "from": "TalDarimDestroyer",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimDreadnought",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicantDreadnought,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimDreadnought",
+     "to": "TalDarimSupplicant",
+     "kind": "produces",
+     "via": "TalDarimDreadnoughtTrain,Train1",
+     "on_card": true,
+     "requirement": "TalDarimFleetLodestarDreadnoughLearnedCloningVat"
+    },
+    {
+     "from": "TalDarimFleetLodestarDreadnoughCloningVat",
+     "to": "TalDarimSupplicant",
+     "kind": "unlocks",
+     "via": "TalDarimFleetLodestarDreadnoughLearnedCloningVat",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeTalDarimFleetLodestarDreadnoughCloningVatCompleteOnly1805613357",
+     "command": "TalDarimDreadnoughtTrain,Train1"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimGroundWeaponsLevel1",
+     "kind": "researches",
+     "via": "TalDarimDuplicatorResearch,Research1",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundWeapon1"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimGroundWeaponsLevel2",
+     "kind": "researches",
+     "via": "TalDarimDuplicatorResearch,Research2",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundWeapon2"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimGroundWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "TalDarimLearnGroundWeapon2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimDuplicatorResearch,Research2"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimGroundWeaponsLevel3",
+     "kind": "researches",
+     "via": "TalDarimDuplicatorResearch,Research3",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundWeapon3"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimGroundWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "TalDarimLearnGroundWeapon3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimDuplicatorResearch,Research3"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimGroundArmorsLevel1",
+     "kind": "researches",
+     "via": "TalDarimDuplicatorResearch,Research4",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundArmor1"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimGroundArmorsLevel2",
+     "kind": "researches",
+     "via": "TalDarimDuplicatorResearch,Research5",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundArmor2"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimGroundArmorsLevel2",
+     "kind": "unlocks",
+     "via": "TalDarimLearnGroundArmor2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimDuplicatorResearch,Research5"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimGroundArmorsLevel3",
+     "kind": "researches",
+     "via": "TalDarimDuplicatorResearch,Research6",
+     "on_card": true,
+     "requirement": "TalDarimLearnGroundArmor3"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimGroundArmorsLevel3",
+     "kind": "unlocks",
+     "via": "TalDarimLearnGroundArmor3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimDuplicatorResearch,Research6"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimShieldsLevel1",
+     "kind": "researches",
+     "via": "TalDarimDuplicatorResearch,Research7",
+     "on_card": true,
+     "requirement": "TalDarimLearnShield1"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimShieldsLevel2",
+     "kind": "researches",
+     "via": "TalDarimDuplicatorResearch,Research8",
+     "on_card": true,
+     "requirement": "TalDarimLearnShield2"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimShieldsLevel2",
+     "kind": "unlocks",
+     "via": "TalDarimLearnShield2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimDuplicatorResearch,Research8"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimShieldsLevel3",
+     "kind": "researches",
+     "via": "TalDarimDuplicatorResearch,Research9",
+     "on_card": true,
+     "requirement": "TalDarimLearnShield3"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimShieldsLevel3",
+     "kind": "unlocks",
+     "via": "TalDarimLearnShield3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimDuplicatorResearch,Research9"
+    },
+    {
+     "from": "TalDarimFleetLodestar",
+     "to": "TalDarimFleetLodestarDreadnoughCloningVat",
+     "kind": "researches",
+     "via": "TalDarimFleetLodestarResearch,Research2",
+     "on_card": true,
+     "requirement": "TalDarimFleetLodestarDreadnoughLearnCloningVat"
+    },
+    {
+     "from": "TalDarimFleetLodestar",
+     "to": "TalDarimFleetLodestarOutriderGoliarPulseCrystal",
+     "kind": "researches",
+     "via": "TalDarimFleetLodestarResearch,Research3",
+     "on_card": true,
+     "requirement": "TalDarimFleetLodestarOutriderLearnGoliarPulseCrystal"
+    },
+    {
+     "from": "TalDarimFleetLodestar",
+     "to": "TalDarimFleetLodestarDestroyerVoidAmplifier",
+     "kind": "researches",
+     "via": "TalDarimFleetLodestarResearch,Research4",
+     "on_card": true,
+     "requirement": "TalDarimFleetLodestarDestroyerLearnVoidAmplifier"
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimBloodHunter",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardBloodHunter,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimChampion",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardChampion,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimLocust",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardLocust,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimDestroyer",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardDestroyer,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimDreadnought",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardDreadnought,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimOutrider",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardOutrider,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimRiddler",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardRiddler,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimSlayer",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardSlayer,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimSupplicantVoidShard",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimVanguard",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardVanguard,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimHavoc",
+     "to": "TalDarimWrathwalker",
+     "kind": "spawns",
+     "via": "TalDarimHavocVoidShardWrathwalker,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimCynosure",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimPeristyle",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimFracturer",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimArchway",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build4",
+     "on_card": true,
+     "requirement": "TalDarimHaveCynosure"
+    },
+    {
+     "from": "TalDarimCynosure",
+     "to": "TalDarimArchway",
+     "kind": "unlocks",
+     "via": "TalDarimHaveCynosure",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimCynosureCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuild,Build4"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimDuplicator",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build5",
+     "on_card": true,
+     "requirement": "TalDarimHaveCynosure"
+    },
+    {
+     "from": "TalDarimCynosure",
+     "to": "TalDarimDuplicator",
+     "kind": "unlocks",
+     "via": "TalDarimHaveCynosure",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimCynosureCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuild,Build5"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimFleetLodestar",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build6",
+     "on_card": true,
+     "requirement": "TalDarimHaveStararch"
+    },
+    {
+     "from": "TalDarimStararch",
+     "to": "TalDarimFleetLodestar",
+     "kind": "unlocks",
+     "via": "TalDarimHaveStararch",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimStararchCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuild,Build6"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimDeathCouncil",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build7",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimDeathCouncil",
+     "kind": "unlocks",
+     "via": "TalDarimHaveCyberneticsKernel",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimCyberneticsKernelCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuild,Build7"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimStararch",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build10",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimStararch",
+     "kind": "unlocks",
+     "via": "TalDarimHaveCyberneticsKernel",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimCyberneticsKernelCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuild,Build10"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimAscendantArchives",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build11",
+     "on_card": true,
+     "requirement": "TalDarimHaveDeathCouncil"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimAscendantArchives",
+     "kind": "unlocks",
+     "via": "TalDarimHaveDeathCouncil",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuild,Build11"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimBloodShrine",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build12",
+     "on_card": true,
+     "requirement": "TalDarimHaveDeathCouncil"
+    },
+    {
+     "from": "TalDarimDeathCouncil",
+     "to": "TalDarimBloodShrine",
+     "kind": "unlocks",
+     "via": "TalDarimHaveDeathCouncil",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuild,Build12"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimAutomationBay",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build13",
+     "on_card": true,
+     "requirement": "TalDarimHaveAutomationFacility"
+    },
+    {
+     "from": "TalDarimAutomationFacility",
+     "to": "TalDarimAutomationBay",
+     "kind": "unlocks",
+     "via": "TalDarimHaveAutomationFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimAutomationFacilityCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuild,Build13"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimAutomationFacility",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build14",
+     "on_card": true,
+     "requirement": "TalDarimHaveCyberneticsKernel"
+    },
+    {
+     "from": "TalDarimCyberneticsKernel",
+     "to": "TalDarimAutomationFacility",
+     "kind": "unlocks",
+     "via": "TalDarimHaveCyberneticsKernel",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimCyberneticsKernelCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuild,Build14"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimCyberneticsKernel",
+     "kind": "builds",
+     "via": "TalDarimBuild,Build15",
+     "on_card": true,
+     "requirement": "TalDarimHaveArchway"
+    },
+    {
+     "from": "TalDarimArchway",
+     "to": "TalDarimCyberneticsKernel",
+     "kind": "unlocks",
+     "via": "TalDarimHaveArchway",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimArchwayCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuild,Build15"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimParticleCannon",
+     "kind": "builds",
+     "via": "TalDarimBuildDef,Build8",
+     "on_card": true,
+     "requirement": "TalDarimHaveDuplicator"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimParticleCannon",
+     "kind": "unlocks",
+     "via": "TalDarimHaveDuplicator",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDuplicatorCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuildDef,Build8"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimPrismaticTower",
+     "kind": "builds",
+     "via": "TalDarimBuildDef,Build9",
+     "on_card": true,
+     "requirement": "TalDarimHaveDuplicator"
+    },
+    {
+     "from": "TalDarimDuplicator",
+     "to": "TalDarimPrismaticTower",
+     "kind": "unlocks",
+     "via": "TalDarimHaveDuplicator",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimDuplicatorCompleteOnlyTechTreeCheat",
+     "command": "TalDarimBuildDef,Build9"
+    },
+    {
+     "from": "TalDarimLocust",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimMonitor",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicantMonitor,Execute",
+     "on_card": true,
+     "requirement": "TalDarimMonitorHaveNoDetonationCharge"
+    },
+    {
+     "from": "TalDarimOutrider",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimPariah",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimRiddler",
+     "to": "TalDarimRiddlerPlasmaBomb",
+     "kind": "builds",
+     "via": "TalDarimRiddlerBuildPlasmaBomb,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimRiddler",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimSlayer",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimStararch",
+     "to": "TalDarimOutrider",
+     "kind": "produces",
+     "via": "TalDarimStararchTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimStararch",
+     "to": "TalDarimDreadnought",
+     "kind": "produces",
+     "via": "TalDarimStararchTrain,Train3",
+     "on_card": true,
+     "requirement": "TalDarimHaveFleetLodestar"
+    },
+    {
+     "from": "TalDarimFleetLodestar",
+     "to": "TalDarimDreadnought",
+     "kind": "unlocks",
+     "via": "TalDarimHaveFleetLodestar",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimFleetLodestarCompleteOnlyTechTreeCheat",
+     "command": "TalDarimStararchTrain,Train3"
+    },
+    {
+     "from": "TalDarimStararch",
+     "to": "TalDarimDestroyer",
+     "kind": "produces",
+     "via": "TalDarimStararchTrain,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimStararch",
+     "to": "TalDarimRiddler",
+     "kind": "produces",
+     "via": "TalDarimStararchTrain,Train9",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimStararch",
+     "to": "TalDarimDeathStar",
+     "kind": "produces",
+     "via": "TalDarimStararchTrain,Train10",
+     "on_card": true,
+     "requirement": "TalDarimDeathStarRequirements"
+    },
+    {
+     "from": "TalDarimFleetLodestar",
+     "to": "TalDarimDeathStar",
+     "kind": "unlocks",
+     "via": "TalDarimDeathStarRequirements",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTalDarimFleetLodestarCompleteOnlyTechTreeCheat",
+     "command": "TalDarimStararchTrain,Train10"
+    },
+    {
+     "from": "TalDarimSupplicant",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimSupplicantVoidShard",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimVanguard",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimWarPrism",
+     "to": "TalDarimWarPrismTurret",
+     "kind": "morphs",
+     "via": "TalDarimWarPrismTurretMode,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimWarPrism",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimWarPrismTurret",
+     "to": "TalDarimWarPrism",
+     "kind": "morphs",
+     "via": "TalDarimWarPrismTransportMode,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimWarPrismTurret",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimWarmistress",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicantWarmistress,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TalDarimWrathwalker",
+     "to": "TalDarimPariah",
+     "kind": "spawns",
+     "via": "TalDarimDrainSupplicant,Execute",
+     "on_card": true,
+     "requirement": null
+    }
+   ],
+   "start": [
+    {
+     "unit": "TalDarimCynosure",
+     "count": "1"
+    },
+    {
+     "unit": "TalDarimLocust",
+     "count": "12"
+    }
+   ]
+  }
+ },
+ "requirements": {
+  "TalDarimHaveCyberneticsKernel": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimCyberneticsKernelCompleteOnlyTechTreeCheat",
+    "link": "TalDarimCyberneticsKernel",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimHaveDeathCouncil": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "link": "TalDarimDeathCouncil",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimHaveAscendantArchives": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimAscendantArchivesCompleteOnlyTechTreeCheat",
+    "link": "TalDarimAscendantArchives",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimHaveBloodShrine": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimBloodShrineCompleteOnlyTechTreeCheat",
+    "link": "TalDarimBloodShrine",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimAscendantArchivesAscendantLearnMindBlast": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimAscendantArchivesAscendantMindBlastQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimAscendantArchivesAscendantMindBlastQueuedOrBetter",
+      "link": "TalDarimAscendantArchivesAscendantMindBlast",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimAutomationBayWarPrismLearnGraviticDrive": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimAutomationBayWarPrismGraviticDriveQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimAutomationBayWarPrismGraviticDriveQueuedOrBetter",
+      "link": "TalDarimAutomationBayWarPrismGraviticDrive",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimAutomationBayWrathwalkerLearnAirTargeting": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimAutomationBayWrathwalkerAirTargetingQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimAutomationBayWrathwalkerAirTargetingQueuedOrBetter",
+      "link": "TalDarimAutomationBayWrathwalkerAirTargeting",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimAutomationBayVanguardLearnMatterDispersion": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimAutomationBayVanguardMatterDispersionQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimAutomationBayVanguardMatterDispersionQueuedOrBetter",
+      "link": "TalDarimAutomationBayVanguardMatterDispersion",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimHaveAutomationBay": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimAutomationBayCompleteOnlyTechTreeCheat",
+    "link": "TalDarimAutomationBay",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimLearnAirWeapon1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimAirWeaponsLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimAirWeaponsLevel1QueuedOrBetter",
+      "link": "TalDarimAirWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnAirWeapon2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq785678381CountUpgradeTalDarimAirWeaponsLevel1CompleteOnly1CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq785678381CountUpgradeTalDarimAirWeaponsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTalDarimAirWeaponsLevel1CompleteOnly",
+        "link": "TalDarimAirWeaponsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+      "link": "TalDarimDeathCouncil",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimAirWeaponsLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimAirWeaponsLevel2QueuedOrBetter",
+      "link": "TalDarimAirWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnAirWeapon3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq1434375792CountUpgradeTalDarimAirWeaponsLevel2CompleteOnly1CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq1434375792CountUpgradeTalDarimAirWeaponsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTalDarimAirWeaponsLevel2CompleteOnly",
+        "link": "TalDarimAirWeaponsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+      "link": "TalDarimDeathCouncil",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimAirWeaponsLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimAirWeaponsLevel3QueuedOrBetter",
+      "link": "TalDarimAirWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnAirArmor1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimAirArmorsLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimAirArmorsLevel1QueuedOrBetter",
+      "link": "TalDarimAirArmorsLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnAirArmor2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq841426029CountUpgradeTalDarimAirArmorsLevel1CompleteOnly1CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq841426029CountUpgradeTalDarimAirArmorsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTalDarimAirArmorsLevel1CompleteOnly",
+        "link": "TalDarimAirArmorsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+      "link": "TalDarimDeathCouncil",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimAirArmorsLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimAirArmorsLevel2QueuedOrBetter",
+      "link": "TalDarimAirArmorsLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnAirArmor3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq2343560081CountUpgradeTalDarimAirArmorsLevel2CompleteOnly1CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq2343560081CountUpgradeTalDarimAirArmorsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTalDarimAirArmorsLevel2CompleteOnly",
+        "link": "TalDarimAirArmorsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+      "link": "TalDarimDeathCouncil",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimAirArmorsLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimAirArmorsLevel3QueuedOrBetter",
+      "link": "TalDarimAirArmorsLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimCyberneticKernelHavocLearnCloakingModule": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimCyberneticKernelHavocCloakingModuleQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimCyberneticKernelHavocCloakingModuleQueuedOrBetter",
+      "link": "TalDarimCyberneticKernelHavocCloakingModule",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimWarmistressRequirements": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUnitTalDarimFleetLodestarCompleteOnlyTechTreeCheatEq1638404485CountUnitTalDarimWarmistressQueuedOrBetter0",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimFleetLodestarCompleteOnlyTechTreeCheat",
+      "link": "TalDarimFleetLodestar",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "eq",
+      "id": "Eq1638404485CountUnitTalDarimWarmistressQueuedOrBetter0",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitTalDarimWarmistressQueuedOrBetter",
+        "link": "TalDarimWarmistress",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "TalDarimDeathCouncilSupplicantLearnBloodShields": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimDeathCouncilSupplicantBloodShieldsQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimDeathCouncilSupplicantBloodShieldsQueuedOrBetter",
+      "link": "TalDarimDeathCouncilSupplicantBloodShields",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimDeathCouncilSupplicantLearnSoulAugmentation": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimDeathCouncilSupplicantSoulAugmentationQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimDeathCouncilSupplicantSoulAugmentationQueuedOrBetter",
+      "link": "TalDarimDeathCouncilSupplicantSoulAugmentation",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimDeathCouncilSlayerLearnEnhancedFrame": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimDeathCouncilSlayerFrameEnhancementQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimDeathCouncilSlayerFrameEnhancementQueuedOrBetter",
+      "link": "TalDarimDeathCouncilSlayerFrameEnhancement",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimDeathCouncilChampionLearnHegemony": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimDeathCouncilChampionHegemonyQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimDeathCouncilChampionHegemonyQueuedOrBetter",
+      "link": "TalDarimDeathCouncilChampionHegemony",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimDeathStarGotEscort": {
+   "Use": {
+    "op": "gt",
+    "id": "GT1926611650CountUnitTalDarimDestroyerQueuedOrBetterAtUnit0",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDestroyerQueuedOrBetterAtUnit",
+      "link": "TalDarimDestroyer",
+      "state": "QueuedOrBetterAtUnit"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "TalDarimFleetLodestarDreadnoughLearnedCloningVat": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeTalDarimFleetLodestarDreadnoughCloningVatCompleteOnly1805613357",
+    "link": "TalDarimFleetLodestarDreadnoughCloningVat",
+    "state": "CompleteOnly"
+   }
+  },
+  "TalDarimLearnGroundWeapon1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimGroundWeaponsLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimGroundWeaponsLevel1QueuedOrBetter",
+      "link": "TalDarimGroundWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnGroundWeapon2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq94940388CountUpgradeTalDarimGroundWeaponsLevel1CompleteOnly1CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq94940388CountUpgradeTalDarimGroundWeaponsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTalDarimGroundWeaponsLevel1CompleteOnly",
+        "link": "TalDarimGroundWeaponsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+      "link": "TalDarimDeathCouncil",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimGroundWeaponsLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimGroundWeaponsLevel2QueuedOrBetter",
+      "link": "TalDarimGroundWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnGroundWeapon3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq140474246CountUpgradeTalDarimGroundWeaponsLevel2CompleteOnly1CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq140474246CountUpgradeTalDarimGroundWeaponsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTalDarimGroundWeaponsLevel2CompleteOnly",
+        "link": "TalDarimGroundWeaponsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+      "link": "TalDarimDeathCouncil",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimGroundWeaponsLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimGroundWeaponsLevel3QueuedOrBetter",
+      "link": "TalDarimGroundWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnGroundArmor1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimGroundArmorsLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimGroundArmorsLevel1QueuedOrBetter",
+      "link": "TalDarimGroundArmorsLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnGroundArmor2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq3042748322CountUpgradeTalDarimGroundArmorsLevel1CompleteOnly1CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq3042748322CountUpgradeTalDarimGroundArmorsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTalDarimGroundArmorsLevel1CompleteOnly",
+        "link": "TalDarimGroundArmorsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+      "link": "TalDarimDeathCouncil",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimGroundArmorsLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimGroundArmorsLevel2QueuedOrBetter",
+      "link": "TalDarimGroundArmorsLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnGroundArmor3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq1297184705CountUpgradeTalDarimGroundArmorsLevel2CompleteOnly1CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq1297184705CountUpgradeTalDarimGroundArmorsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTalDarimGroundArmorsLevel2CompleteOnly",
+        "link": "TalDarimGroundArmorsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+      "link": "TalDarimDeathCouncil",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimGroundArmorsLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimGroundArmorsLevel3QueuedOrBetter",
+      "link": "TalDarimGroundArmorsLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnShield1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimShieldsLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimShieldsLevel1QueuedOrBetter",
+      "link": "TalDarimShieldsLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnShield2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq3109251884CountUpgradeTalDarimShieldsLevel1CompleteOnly1CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq3109251884CountUpgradeTalDarimShieldsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTalDarimShieldsLevel1CompleteOnly",
+        "link": "TalDarimShieldsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+      "link": "TalDarimDeathCouncil",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimShieldsLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimShieldsLevel2QueuedOrBetter",
+      "link": "TalDarimShieldsLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimLearnShield3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq1014989270CountUpgradeTalDarimShieldsLevel2CompleteOnly1CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq1014989270CountUpgradeTalDarimShieldsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTalDarimShieldsLevel2CompleteOnly",
+        "link": "TalDarimShieldsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimDeathCouncilCompleteOnlyTechTreeCheat",
+      "link": "TalDarimDeathCouncil",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimShieldsLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimShieldsLevel3QueuedOrBetter",
+      "link": "TalDarimShieldsLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimFleetLodestarDreadnoughLearnCloningVat": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimFleetLodestarDreadnoughCloningVatQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimFleetLodestarDreadnoughCloningVatQueuedOrBetter",
+      "link": "TalDarimFleetLodestarDreadnoughCloningVat",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimFleetLodestarOutriderLearnGoliarPulseCrystal": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimFleetLodestarOutriderGoliarPulseCrystalQueuedOrBetterTechTreeCheat",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimFleetLodestarOutriderGoliarPulseCrystalQueuedOrBetterTechTreeCheat",
+      "link": "TalDarimFleetLodestarOutriderGoliarPulseCrystal",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimFleetLodestarDestroyerLearnVoidAmplifier": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeTalDarimFleetLodestarDestroyerVoidAmplifierQueuedOrBetterTechTreeCheat",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeTalDarimFleetLodestarDestroyerVoidAmplifierQueuedOrBetterTechTreeCheat",
+      "link": "TalDarimFleetLodestarDestroyerVoidAmplifier",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "TalDarimHaveCynosure": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimCynosureCompleteOnlyTechTreeCheat",
+    "link": "TalDarimCynosure",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimHaveStararch": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimStararchCompleteOnlyTechTreeCheat",
+    "link": "TalDarimStararch",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimHaveAutomationFacility": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimAutomationFacilityCompleteOnlyTechTreeCheat",
+    "link": "TalDarimAutomationFacility",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimHaveArchway": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimArchwayCompleteOnlyTechTreeCheat",
+    "link": "TalDarimArchway",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimHaveDuplicator": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimDuplicatorCompleteOnlyTechTreeCheat",
+    "link": "TalDarimDuplicator",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimMonitorHaveNoDetonationCharge": {
+   "Use": {
+    "op": "eq",
+    "id": "Eq3740906089CountBehaviorTalDarimMonitorDetonationChargeCompleteOnlyAtUnit0",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorTalDarimMonitorDetonationChargeCompleteOnlyAtUnit",
+      "link": "TalDarimMonitorDetonationCharge",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "TalDarimHaveFleetLodestar": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTalDarimFleetLodestarCompleteOnlyTechTreeCheat",
+    "link": "TalDarimFleetLodestar",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "TalDarimDeathStarRequirements": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUnitTalDarimFleetLodestarCompleteOnlyTechTreeCheatEq1251210394CountUnitTalDarimDeathStarQueuedOrBetter0",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitTalDarimFleetLodestarCompleteOnlyTechTreeCheat",
+      "link": "TalDarimFleetLodestar",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "eq",
+      "id": "Eq1251210394CountUnitTalDarimDeathStarQueuedOrBetter0",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitTalDarimDeathStarQueuedOrBetter",
+        "link": "TalDarimDeathStar",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

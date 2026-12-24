@@ -1,0 +1,6497 @@
+{
+ "mod": "mods/Umojan-Data.SC2Mod",
+ "races": {
+  "TerU": {
+   "units": {
+    "UmojanAATurret": {
+     "name": "Unit/Name/UmojanAATurret",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanATAPlasmaBatteryLMWeapon": {
+     "name": "Unit/Name/UmojanATAPlasmaBatteryLMWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanATSPlasmaBatteryLMWeapon": {
+     "name": "Unit/Name/UmojanATSPlasmaBatteryLMWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanAloeAGMissile": {
+     "name": "Unit/Name/UmojanAloeAGMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanAloeDamageMissile": {
+     "name": "Unit/Name/UmojanAloeDamageMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanArmory": {
+     "name": "Unit/Name/UmojanArmory",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanBarracks": {
+     "name": "Unit/Name/UmojanBarracks",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "UmojanMarine",
+      "UmojanPlasmabat",
+      "UmojanDisruptor",
+      "UmojanCommando",
+      "UmojanShadowguard"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanBattleTank": {
+     "name": "Unit/Name/UmojanBattleTank",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "250"
+     },
+     "food": "-5",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanBattleTankAA": {
+     "name": "Unit/Name/BattleTank",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "250"
+     },
+     "food": "-5",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanBattlecat": {
+     "name": "Unit/Name/UmojanBattlecat",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "175",
+      "Vespene": "75"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanBattlecatCuirassier": {
+     "name": "Unit/Name/UmojanBattlecatCuirassier",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "305",
+      "Vespene": "160"
+     },
+     "food": "-7",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanBattlecatLancer": {
+     "name": "Unit/Name/UmojanBattlecatLancer",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "450",
+      "Vespene": "300"
+     },
+     "food": "-8",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanBattlecatSpahi": {
+     "name": "Unit/Name/UmojanBattlecatSpahi",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "275",
+      "Vespene": "100"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanBattleship": {
+     "name": "Unit/Name/UmojanBattleship",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "1000",
+      "Vespene": "800"
+     },
+     "food": "-10",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanBunker": {
+     "name": "Unit/Name/UmojanBunker",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanCommandCenter": {
+     "name": "Unit/Name/UmojanCommandCenter",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "400"
+     },
+     "food": "15",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "UmojanMCS",
+      "UmojanFrenrir",
+      "UmojanBattleship"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanCommando": {
+     "name": "Unit/Name/UmojanCommando",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "75"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanCrow": {
+     "name": "Unit/Name/UmojanCrow",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "300"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanD8ChargeWeapon": {
+     "name": "Unit/Name/UmojanD8ChargeWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanDira": {
+     "name": "Unit/Name/UmojanDira",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "300"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanDiraeAttackWeapon": {
+     "name": "Unit/Name/UmojanDiraeAttackWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanEnergyBarricade": {
+     "name": "Unit/Name/UmojanEnergyBarricade",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "10"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanEnergyBarricadePassthrough": {
+     "name": "Unit/Name/UmojanEnergyBarricadePassthrough",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "10"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanEnergyGenerator": {
+     "name": "Unit/Name/UmojanEnergyGenerator",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "25"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanEngineeringBay": {
+     "name": "Unit/Name/UmojanEngineeringBay",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanEngineeringTower": {
+     "name": "Unit/Name/UmojanEngineeringTower",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanFactory": {
+     "name": "Unit/Name/UmojanFactory",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "UmojanBattlecat",
+      "UmojanMoira",
+      "UmojanSpySatellite",
+      "UmojanBattleTankAA",
+      "UmojanWhirlwind",
+      "UmojanPathfinder"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanFakeUnitCHPowerGenerator": {
+     "name": "Unit/Name/UmojanFakeUnitCHPowerGenerator",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Unit",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanFrenrir": {
+     "name": "Unit/Name/UmojanFrenrir",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "1000",
+      "Vespene": "800"
+     },
+     "food": "-10",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanFrenrirFortress": {
+     "name": "Unit/Name/UmojanFrenrirFortress",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "1000",
+      "Vespene": "800"
+     },
+     "food": "-10",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanFusionCore": {
+     "name": "Unit/Name/UmojanFusionCore",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanGhostAcademy": {
+     "name": "Unit/Name/UmojanGhostAcademy",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanGroundSensor": {
+     "name": "Unit/Name/UmojanGroundSensor",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "10"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanGroundSensorBurrowed": {
+     "name": "Unit/Name/UmojanGroundSensorBurrowed",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "10"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanHexareme": {
+     "name": "Unit/Name/UmojanHexareme",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "400",
+      "Vespene": "300"
+     },
+     "food": "-8",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanHexaremeAG": {
+     "name": "Unit/Name/UmojanHexaremeAG",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "400",
+      "Vespene": "300"
+     },
+     "food": "-8",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanLockdownWeapon": {
+     "name": "Unit/Name/UmojanLockdownWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanMCS": {
+     "name": "Unit/Name/UmojanMCS",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanMarine": {
+     "name": "Unit/Name/UmojanMarine",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanMedic": {
+     "name": "Unit/Name/UmojanMedic",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "75"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanMist": {
+     "name": "Unit/Name/UmojanMist",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "200"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanMistAirLeft": {
+     "name": "Unit/Name/UmojanMistAirLeft",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanMistAirWeaponRight": {
+     "name": "Unit/Name/UmojanMistAirWeaponRight",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanMoira": {
+     "name": "Unit/Name/UmojanMoira",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "80"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanNightwish": {
+     "name": "Unit/Name/UmojanNightwish",
+     "structure": false,
+     "air": true,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanPathfinder": {
+     "name": "Unit/Name/UmojanPathfinder",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanPlasmabat": {
+     "name": "Unit/Name/UmojanPlasmabat",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "130",
+      "Vespene": "60"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanPlasmabatCorrosiveBlastMissile": {
+     "name": "Unit/Name/UmojanPlasmabatCorrosiveBlastMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanRaptor": {
+     "name": "Unit/Name/UmojanRaptor",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "15"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanRefinery": {
+     "name": "Unit/Name/UmojanRefinery",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanRefineryRich": {
+     "name": "Unit/Name/UmojanRefineryRich",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanScienceFacilityBase": {
+     "name": "Unit/Name/UmojanScienceFacilityBase",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "40"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanScienceFacilityBlue": {
+     "name": "Unit/Name/UmojanScienceFacilityBlue",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "40"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanScienceFacilityGreen": {
+     "name": "Unit/Name/UmojanScienceFacilityGreen2",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "40"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanScienceFacilityRed": {
+     "name": "Unit/Name/UmojanScienceFacilityRed2",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "40"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanSentryGun": {
+     "name": "Unit/Name/UmojanSentryGun",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanSentryGunUnderground": {
+     "name": "Unit/Name/UmojanSentryGunUnderground",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanShadowguard": {
+     "name": "Unit/Name/UmojanShadowguard",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "275",
+      "Vespene": "250"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanSpecOpsDropship": {
+     "name": "Unit/Name/UmojanSpecOpsDropship",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanSpySatellite": {
+     "name": "Unit/Name/UmojanSpySatellite",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "35",
+      "Vespene": "75"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanStarport": {
+     "name": "Unit/Name/UmojanStarport",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "UmojanMist",
+      "UmojanDira",
+      "UmojanHexareme",
+      "UmojanCrow"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanStasisFieldWeapon": {
+     "name": "Unit/Name/UmojanStasisFieldWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanStasisMine": {
+     "name": "Unit/Name/UmojanStasisMine",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "10"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanStasisMineBurrowed": {
+     "name": "Unit/Name/UmojanStasisMineBurrowed",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "10"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanStrikefox": {
+     "name": "Unit/Name/UmojanStrikefox",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "125"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Unit",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanSupplyCache": {
+     "name": "Unit/Name/UmojanSupplyCache",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanSupplyCacheLowered": {
+     "name": "Unit/Name/UmojanSupplyCacheLowered",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanThunderbird": {
+     "name": "Unit/Name/UmojanThunderbird",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "15"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWarpingSignatureAcademy": {
+     "name": "Unit/Name/UmojanWarpingSignatureAcademy",
+     "structure": true,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWarpingSignatureBunker": {
+     "name": "Unit/Name/UmojanWarpingSignatureBunker",
+     "structure": true,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWarpingSignatureCommandHub": {
+     "name": "Unit/Name/UmojanWarpingSignatureCommandHub",
+     "structure": true,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWarpingSignatureShipyard": {
+     "name": "Unit/Name/UmojanWarpingSignatureShipyard",
+     "structure": true,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWarpingSignatureWorkshop": {
+     "name": "Unit/Name/UmojanWarpingSignatureWorkshop",
+     "structure": true,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponAloeThunderbirdDropBomb": {
+     "name": "Unit/Name/UmojanWeaponAloeThunderbirdDropBomb",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponCrowWeaponMissile": {
+     "name": "Unit/Name/UmojanWeaponCrowWeaponMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponFlashGrenadeWeapon": {
+     "name": "Unit/Name/UmojanWeaponFlashGrenadeWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponGladiusMissile": {
+     "name": "Unit/Name/UmojanWeaponGladiusMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponGroundSensor": {
+     "name": "Unit/Name/UmojanWeaponGroundSensor",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponMoiraAirWeapon": {
+     "name": "Unit/Name/UmojanWeaponMoiraAirWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponStasisMine": {
+     "name": "Unit/Name/UmojanWeaponStasisMine",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponStrikefoxMissile": {
+     "name": "Unit/Name/UmojanWeaponStrikefoxMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponUnitWhirlwindMissileTargetImmobile": {
+     "name": "Unit/Name/UmojanWeaponUnitWhirlwindMissileTargetImmobile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Unit",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponUnitWhirlwindMissileTargetMobile": {
+     "name": "Unit/Name/UmojanWeaponUnitWhirlwindMissileTargetMobile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Unit",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWeaponUnitWhirlwindSpot": {
+     "name": "Unit/Name/UmojanWeaponUnitWhirlwindSpot",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Unit",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWhirlwind": {
+     "name": "Unit/Name/UmojanWhirlwind",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "350",
+      "Vespene": "200"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmojanWhirlwindMissile": {
+     "name": "Unit/Name/UmojanWhirlwindMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Projectile",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    }
+   },
+   "commands": [
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanVehiclePlatingLevel1",
+     "button": "UmojanVehiclePlatingLevel1",
+     "on_card": false,
+     "requirement": "LearnUmojanVehicleArmor1"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanVehiclePlatingLevel2",
+     "button": "UmojanVehiclePlatingLevel2",
+     "on_card": false,
+     "requirement": "LearnUmojanVehicleArmor2"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanVehiclePlatingLevel3",
+     "button": "UmojanVehiclePlatingLevel3",
+     "on_card": false,
+     "requirement": "LearnUmojanVehicleArmor3"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanVehicleWeaponsLevel1",
+     "button": "UmojanVehicleWeaponsLevel1",
+     "on_card": true,
+     "requirement": "LearnUmojanVehicleWeapon1"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanVehicleWeaponsLevel2",
+     "button": "UmojanVehicleWeaponsLevel2",
+     "on_card": true,
+     "requirement": "LearnUmojanVehicleWeapon2"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanVehicleWeaponsLevel3",
+     "button": "UmojanVehicleWeaponsLevel3",
+     "on_card": true,
+     "requirement": "LearnUmojanVehicleWeapon3"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShipPlatingLevel1",
+     "button": "UmojanShipPlatingLevel1",
+     "on_card": false,
+     "requirement": "LearnUmojanShipArmor1"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShipPlatingLevel2",
+     "button": "UmojanShipPlatingLevel2",
+     "on_card": false,
+     "requirement": "LearnUmojanShipArmor2"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShipPlatingLevel3",
+     "button": "UmojanShipPlatingLevel3",
+     "on_card": false,
+     "requirement": "LearnUmojanShipArmor3"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShipWeaponsLevel1",
+     "button": "UmojanShipWeaponsLevel1",
+     "on_card": true,
+     "requirement": "LearnUmojanShipWeapon1"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research13",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShipWeaponsLevel2",
+     "button": "UmojanShipWeaponsLevel2",
+     "on_card": true,
+     "requirement": "LearnUmojanShipWeapon2"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research14",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShipWeaponsLevel3",
+     "button": "UmojanShipWeaponsLevel3",
+     "on_card": true,
+     "requirement": "LearnUmojanShipWeapon3"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research15",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanVehicleandShipPlatingLevel1",
+     "button": "UmojanVehicleandShipPlatingLevel1",
+     "on_card": true,
+     "requirement": "LearnUmojanShipandVehiclePlating1"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research16",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanVehicleandShipPlatingLevel2",
+     "button": "UmojanVehicleandShipPlatingLevel2",
+     "on_card": true,
+     "requirement": "LearnUmojanShipandVehiclePlating2"
+    },
+    {
+     "source": "UmojanArmory",
+     "abil": "UmojanResearchArmory",
+     "cmd": "Research17",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanVehicleandShipPlatingLevel3",
+     "button": "UmojanVehicleandShipPlatingLevel3",
+     "on_card": true,
+     "requirement": "LearnUmojanShipandVehiclePlating3"
+    },
+    {
+     "source": "UmojanBarracks",
+     "abil": "UmojanBarracksTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanMarine",
+     "button": "UmojanMarine",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanBarracks",
+     "abil": "UmojanBarracksTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanCommando",
+     "button": "UmojanReaper",
+     "on_card": true,
+     "requirement": "UmojanScienceRedBuild"
+    },
+    {
+     "source": "UmojanBarracks",
+     "abil": "UmojanBarracksTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanShadowguard",
+     "button": "UmojanGhost",
+     "on_card": true,
+     "requirement": "UmojanScienceRedBuildShadowOps"
+    },
+    {
+     "source": "UmojanBarracks",
+     "abil": "UmojanBarracksTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanPlasmabat",
+     "button": "UmojanPlasmabat",
+     "on_card": true,
+     "requirement": "UmojanScienceRedBuild"
+    },
+    {
+     "source": "UmojanBarracks",
+     "abil": "UmojanBarracksTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanMedic",
+     "button": "UmojanMedic",
+     "on_card": true,
+     "requirement": "UmojanScienceRedBuild"
+    },
+    {
+     "source": "UmojanBarracks",
+     "abil": "UmojanWarpAcademy",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanWarpingSignatureAcademy",
+     "button": "UmojanWarptoLocation",
+     "on_card": true,
+     "requirement": "UmojanPowerLevel2Show"
+    },
+    {
+     "source": "UmojanBattleTank",
+     "abil": "UmojanDeployFlak",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanBattleTankAA",
+     "button": "UmojanDeployAntiAerospace",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanBattleTankAA",
+     "abil": "UmojanRetractFlak",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanBattleTank",
+     "button": "UmojanUnsiege",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanBattlecat",
+     "abil": "UmojanSearchPretorian",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanBattlecatSpahi",
+     "button": "UmojanGetPretorian",
+     "on_card": true,
+     "requirement": "UmojanResearchBattlelinkSystem"
+    },
+    {
+     "source": "UmojanBattlecat",
+     "abil": "UmojanSearchPlasmabat",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanBattlecatCuirassier",
+     "button": "UmojanGetPlasmabat",
+     "on_card": true,
+     "requirement": "UmojanResearchBattlelinkSystem"
+    },
+    {
+     "source": "UmojanBattlecat",
+     "abil": "UmojanSearchShadowguard",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanBattlecatLancer",
+     "button": "UmojanGetShadowguard",
+     "on_card": true,
+     "requirement": "UmojanResearchBattlelinkSystem"
+    },
+    {
+     "source": "UmojanBattlecatCuirassier",
+     "abil": "UmojanDismountPlasmabat",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanBattlecat",
+     "button": "UmojanDismountPlasmabat",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanBattlecatCuirassier",
+     "abil": "UmojanDismountPlasmabat",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanPlasmabat",
+     "button": "UmojanDismountPlasmabat",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanBattlecatLancer",
+     "abil": "UmojanDismountShadowguard",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanBattlecat",
+     "button": "UmojanDismountShadowguard",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanBattlecatLancer",
+     "abil": "UmojanDismountShadowguard",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanShadowguard",
+     "button": "UmojanDismountShadowguard",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanBattlecatSpahi",
+     "abil": "UmojanDismountPretorian",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanBattlecat",
+     "button": "UmojanDismountPretorian",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanBattlecatSpahi",
+     "abil": "UmojanDismountPretorian",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanMarine",
+     "button": "UmojanDismountPretorian",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanBattleship",
+     "abil": "UmojanHyperjump",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanBattleship",
+     "button": "UmojanHyperjump",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanBunker",
+     "abil": "UmojanWarpBunker",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanWarpingSignatureBunker",
+     "button": "UmojanWarptoLocation",
+     "on_card": true,
+     "requirement": "UmojanPowerLevel2Show"
+    },
+    {
+     "source": "UmojanCommandCenter",
+     "abil": "UmojanCommandCenterTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanMCS",
+     "button": "UmojanTrainMCS",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanCommandCenter",
+     "abil": "UmojanCommandCenterTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanFakeUnitCHPowerGenerator",
+     "button": "UmojanBuildAuxiliaryGenerator",
+     "on_card": true,
+     "requirement": "UmojanNoCHPowerGenerator"
+    },
+    {
+     "source": "UmojanCommandCenter",
+     "abil": "UmojanCommandCenterTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanBattleship",
+     "button": "UmojanBattleship",
+     "on_card": true,
+     "requirement": "UmojanHaveFleetCoreandNoBattleship"
+    },
+    {
+     "source": "UmojanCommandCenter",
+     "abil": "UmojanWarpCommandHub",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanWarpingSignatureCommandHub",
+     "button": "UmojanWarptoLocation",
+     "on_card": true,
+     "requirement": "UmojanPowerLevel2Show"
+    },
+    {
+     "source": "UmojanCrow",
+     "abil": "UmojanSendTimeBomber",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanThunderbird",
+     "button": "UmojanSendTimeBombers",
+     "on_card": true,
+     "requirement": "UmojanResearchSecondaryHangar"
+    },
+    {
+     "source": "UmojanEnergyBarricade",
+     "abil": "UmojanEnergyBarricadeAutoMorphON",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanEnergyBarricadePassthrough",
+     "button": null,
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UmojanEnergyBarricadePassthrough",
+     "abil": "UmojanEnergyBarricadeAutoMorphOFF",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanEnergyBarricade",
+     "button": null,
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UmojanEngineeringBay",
+     "abil": "UmojanResearchEngineeringBay",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanHiSecAutoTracking",
+     "button": "UmojanResearchHiSecAutoTracking",
+     "on_card": true,
+     "requirement": "LearnUmojanHiSecAutoTracking"
+    },
+    {
+     "source": "UmojanEngineeringBay",
+     "abil": "UmojanResearchEngineeringBay",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanInfantryWeaponsLevel1",
+     "button": "UmojanInfantryWeaponsLevel1",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryWeapon1"
+    },
+    {
+     "source": "UmojanEngineeringBay",
+     "abil": "UmojanResearchEngineeringBay",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanInfantryWeaponsLevel2",
+     "button": "UmojanInfantryWeaponsLevel2",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryWeapon2"
+    },
+    {
+     "source": "UmojanEngineeringBay",
+     "abil": "UmojanResearchEngineeringBay",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanInfantryWeaponsLevel3",
+     "button": "UmojanInfantryWeaponsLevel3",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryWeapon3"
+    },
+    {
+     "source": "UmojanEngineeringBay",
+     "abil": "UmojanResearchEngineeringBay",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanVigilantTurret",
+     "button": "UmojanResearchVigilantTurret",
+     "on_card": true,
+     "requirement": "LearnUmojanVigilantTurret"
+    },
+    {
+     "source": "UmojanEngineeringBay",
+     "abil": "UmojanResearchEngineeringBay",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanInfantryArmorLevel1",
+     "button": "UmojanInfantryArmorLevel1",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryArmor1"
+    },
+    {
+     "source": "UmojanEngineeringBay",
+     "abil": "UmojanResearchEngineeringBay",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanInfantryArmorLevel2",
+     "button": "UmojanInfantryArmorLevel2",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryArmor2"
+    },
+    {
+     "source": "UmojanEngineeringBay",
+     "abil": "UmojanResearchEngineeringBay",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanInfantryArmorLevel3",
+     "button": "UmojanInfantryArmorLevel3",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryArmor3"
+    },
+    {
+     "source": "UmojanEngineeringTower",
+     "abil": "UmojanBuildTower",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanEnergyBarricade",
+     "button": "UmojanEnergyBarricade",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanEngineeringTower",
+     "abil": "UmojanBuildTower",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanSentryGun",
+     "button": "UmojanSentryGun",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanEngineeringTower",
+     "abil": "UmojanBuildTower",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanBunker",
+     "button": "UmojanBunker",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "source": "UmojanEngineeringTower",
+     "abil": "UmojanBuildTower",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanEngineeringTower",
+     "button": "UmojanEngineeringTower",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "source": "UmojanEngineeringTower",
+     "abil": "UmojanBuildTower",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanAATurret",
+     "button": "UmojanMissileTurret",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "source": "UmojanFactory",
+     "abil": "UmojanFactoryTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanPathfinder",
+     "button": "UmojanPathfinder",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanFactory",
+     "abil": "UmojanFactoryTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanMoira",
+     "button": "UmojanMoira",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanFactory",
+     "abil": "UmojanFactoryTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanBattlecat",
+     "button": "UmojanBattlecat",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanFactory",
+     "abil": "UmojanFactoryTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanBattleTank",
+     "button": "UmojanBattleTank",
+     "on_card": true,
+     "requirement": "UmojanScienceBlueBuildFoundry"
+    },
+    {
+     "source": "UmojanFactory",
+     "abil": "UmojanFactoryTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanSpySatellite",
+     "button": "UmojanSpySatellite",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanFactory",
+     "abil": "UmojanFactoryTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanWhirlwind",
+     "button": "UmojanWhirlwind",
+     "on_card": true,
+     "requirement": "UmojanScienceBlueBuildFoundry"
+    },
+    {
+     "source": "UmojanFactory",
+     "abil": "UmojanFactoryTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanStrikefox",
+     "button": "UmojanStrikefox",
+     "on_card": true,
+     "requirement": "UmojanScienceBlueBuild"
+    },
+    {
+     "source": "UmojanFactory",
+     "abil": "UmojanWarpWorkshop",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanWarpingSignatureWorkshop",
+     "button": "UmojanWarptoLocation",
+     "on_card": true,
+     "requirement": "UmojanPowerLevel2Show"
+    },
+    {
+     "source": "UmojanFrenrir",
+     "abil": "UmojanFrenrirSiegeMode",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanFrenrirFortress",
+     "button": "UmojanTyphonAntiAerospaceMode",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanFrenrirFortress",
+     "abil": "UmojanFrenrirNormalMode",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanFrenrir",
+     "button": "UmojanTyphonHighExplosiveMode",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanFusionCore",
+     "abil": "UmojanResearchFleetCore",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanStasisGun",
+     "button": "UmojanResearchStasisGun",
+     "on_card": false,
+     "requirement": "LearnUmojanStasisGun"
+    },
+    {
+     "source": "UmojanFusionCore",
+     "abil": "UmojanResearchFleetCore",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanSelfGuidedMissile",
+     "button": "UmojanResearchSelfGuidedMissile",
+     "on_card": true,
+     "requirement": "LearnUmojanSelfGuidedMissile"
+    },
+    {
+     "source": "UmojanFusionCore",
+     "abil": "UmojanResearchFleetCore",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanWarpBattletank",
+     "button": "UmojanResearchBattletankWarp",
+     "on_card": true,
+     "requirement": "LearnUmojanBattleTankWarp"
+    },
+    {
+     "source": "UmojanFusionCore",
+     "abil": "UmojanResearchFleetCore",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanSecondaryHangar",
+     "button": "UmojanResearchSecondaryHangar",
+     "on_card": true,
+     "requirement": "LearnUmojanSecondaryHangar"
+    },
+    {
+     "source": "UmojanGhostAcademy",
+     "abil": "UmojanResearchShadowOps",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanPersonalCloaking",
+     "button": "UmojanResearchPersonalCloaking",
+     "on_card": true,
+     "requirement": "LearnUmojanPersonalCloaking"
+    },
+    {
+     "source": "UmojanGhostAcademy",
+     "abil": "UmojanResearchShadowOps",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanLockdown",
+     "button": "UmojanResearchLockdown",
+     "on_card": true,
+     "requirement": "LearnUmojanLockdown"
+    },
+    {
+     "source": "UmojanGroundSensor",
+     "abil": "UmojanGroundDetectorBurrow",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanGroundSensorBurrowed",
+     "button": null,
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UmojanGroundSensorBurrowed",
+     "abil": "UmojanGroundDetectorUnburrow",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanGroundSensor",
+     "button": null,
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UmojanHexaremeAG",
+     "abil": "UmojanHexaremeMorphtoAA",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanHexareme",
+     "button": "UmojanAloeAAMode",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanCommandCenter",
+     "button": "UmojanCommandCenter",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanSupplyCache",
+     "button": "UmojanSupplyDepot",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanRefinery",
+     "button": "UmojanRefinery",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanBarracks",
+     "button": "UmojanBarracks",
+     "on_card": true,
+     "requirement": "UmojanHaveSupplyCache"
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanEngineeringBay",
+     "button": "UmojanEngineeringBay",
+     "on_card": true,
+     "requirement": "UmojanHaveCommandHub"
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build6",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanAATurret",
+     "button": "UmojanMissileTurret",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build7",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanBunker",
+     "button": "UmojanBunker",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build8",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanRefineryRich",
+     "button": "UmojanRefinery",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build9",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanScienceFacilityRed",
+     "button": "UmojanScienceFacilityBase",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build10",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanGhostAcademy",
+     "button": "UmojanGhostAcademy",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build11",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanFactory",
+     "button": "UmojanFactory",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build12",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanStarport",
+     "button": "UmojanStarport",
+     "on_card": true,
+     "requirement": "UmojanHaveWorkshop"
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build14",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanArmory",
+     "button": "UmojanArmory",
+     "on_card": true,
+     "requirement": "UmojanHaveWorkshop"
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build16",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanFusionCore",
+     "button": "UmojanFusionCore",
+     "on_card": true,
+     "requirement": "UmojanHaveShipyard"
+    },
+    {
+     "source": "UmojanMCS",
+     "abil": "UmojanBuild",
+     "cmd": "Build17",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanEngineeringTower",
+     "button": "UmojanEngineeringTower",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "source": "UmojanMoira",
+     "abil": "UmojanBuildNorns",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanEnergyBarricade",
+     "button": "UmojanEnergyBarricade",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanMoira",
+     "abil": "UmojanBuildNorns",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanSentryGun",
+     "button": "UmojanSentryGun",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanMoira",
+     "abil": "UmojanBuildNorns",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanBunker",
+     "button": "UmojanBunker",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "source": "UmojanMoira",
+     "abil": "UmojanBuildNorns",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanEngineeringTower",
+     "button": "UmojanEngineeringTower",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "source": "UmojanMoira",
+     "abil": "UmojanBuildNorns",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmojanAATurret",
+     "button": "UmojanMissileTurret",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "source": "UmojanPathfinder",
+     "abil": "UmojanDeployStrikeMines",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanStasisMine",
+     "button": "UmojanDeployStasisMine",
+     "on_card": true,
+     "requirement": "UmojanResearchStrikeMineReserve"
+    },
+    {
+     "source": "UmojanPathfinder",
+     "abil": "UmojanDeployGroundSensor",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanGroundSensor",
+     "button": "UmojanDeployGroundSensor",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel1",
+     "button": "UmojanShieldsLevel1",
+     "on_card": true,
+     "requirement": "LearnUmojanShield1"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel2",
+     "button": "UmojanShieldsLevel2",
+     "on_card": true,
+     "requirement": "LearnUmojanShield2"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel3",
+     "button": "UmojanShieldsLevel3",
+     "on_card": true,
+     "requirement": "LearnUmojanShield3"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanOverchargeGenerator",
+     "button": "UmojanBuildAuxiliaryGenerator",
+     "on_card": false,
+     "requirement": "LearnUmojanOverchargeGenerator"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceBlue",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanBlink",
+     "button": "UmojanResearchBlink",
+     "on_card": true,
+     "requirement": "LearnUmojanBlink"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceBlue",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanStrikeMineReserve",
+     "button": "UmojanResearchStasisMineReserve",
+     "on_card": true,
+     "requirement": "LearnUmojanStrikeMineReserve"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceBlue",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanBattlelinkSystem",
+     "button": "UmojanResearchBattlelinkSystem",
+     "on_card": true,
+     "requirement": "LearnUmojanBattlelinkSystem"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceBlue",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanEngineeringSuit",
+     "button": "UmojanResearchEngineeringSuit",
+     "on_card": true,
+     "requirement": "LearnUmojanEngineeringSuit"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceBlue",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanMobileTargeting",
+     "button": "UmojanResearchMobileTargeting",
+     "on_card": true,
+     "requirement": "LearnUmojanMobileTargeting"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceGreen",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanCloakingField",
+     "button": "UmojanResearchCloak",
+     "on_card": true,
+     "requirement": "LearnUmojanCloakingField"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceGreen",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanHighOutputThruster",
+     "button": "UmojanResearchHighOutputThruster",
+     "on_card": true,
+     "requirement": "LearnUmojanHighOutputReactor"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceGreen",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanOverloadWeapons",
+     "button": "UmojanResearchOverloadWeapons",
+     "on_card": true,
+     "requirement": "LearnUmojanOverloadWeapons"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceGreen",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanCorvidReactor",
+     "button": "UmojanResearchRavenEnergyUpgrade",
+     "on_card": true,
+     "requirement": "LearnUmojanCorvidReactor"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceRed",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanWeaponPowerAccumulator",
+     "button": "UmojanResearchWeaponPowerAccumulator",
+     "on_card": true,
+     "requirement": "LearnUmojanWeaponPowerAccumulator"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceRed",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanPlasmaRecycler",
+     "button": "UmojanResearchPlasmaRecycler",
+     "on_card": true,
+     "requirement": "LearnUmojanPlasmaRecycler"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceRed",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanCombatShield",
+     "button": "UmojanResearchCombatShield",
+     "on_card": true,
+     "requirement": "LearnUmojanCombatShield"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanResearchScienceRed",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanRangeFinder",
+     "button": "UmojanResearchRangeFinder",
+     "on_card": true,
+     "requirement": "LearnUmojanDisruptionWeb"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanScienceBlue",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanScienceFacilityBlue",
+     "button": "UmojanScienceBlue",
+     "on_card": true,
+     "requirement": "UmojanHaveWorkshop"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanScienceGreen",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanScienceFacilityGreen",
+     "button": "UmojanScienceGreen",
+     "on_card": true,
+     "requirement": "UmojanHaveShipyard"
+    },
+    {
+     "source": "UmojanScienceFacilityBase",
+     "abil": "UmojanScienceRed",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanScienceFacilityRed",
+     "button": "UmojanScienceRed",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel1",
+     "button": "UmojanShieldsLevel1",
+     "on_card": true,
+     "requirement": "LearnUmojanShield1"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel2",
+     "button": "UmojanShieldsLevel2",
+     "on_card": true,
+     "requirement": "LearnUmojanShield2"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel3",
+     "button": "UmojanShieldsLevel3",
+     "on_card": true,
+     "requirement": "LearnUmojanShield3"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanOverchargeGenerator",
+     "button": "UmojanBuildAuxiliaryGenerator",
+     "on_card": false,
+     "requirement": "LearnUmojanOverchargeGenerator"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanResearchScienceBlue",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanBlink",
+     "button": "UmojanResearchBlink",
+     "on_card": true,
+     "requirement": "LearnUmojanBlink"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanResearchScienceBlue",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanStrikeMineReserve",
+     "button": "UmojanResearchStasisMineReserve",
+     "on_card": true,
+     "requirement": "LearnUmojanStrikeMineReserve"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanResearchScienceBlue",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanBattlelinkSystem",
+     "button": "UmojanResearchBattlelinkSystem",
+     "on_card": true,
+     "requirement": "LearnUmojanBattlelinkSystem"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanResearchScienceBlue",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanEngineeringSuit",
+     "button": "UmojanResearchEngineeringSuit",
+     "on_card": true,
+     "requirement": "LearnUmojanEngineeringSuit"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanResearchScienceBlue",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanMobileTargeting",
+     "button": "UmojanResearchMobileTargeting",
+     "on_card": true,
+     "requirement": "LearnUmojanMobileTargeting"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanScienceGreen",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanScienceFacilityGreen",
+     "button": "UmojanScienceGreen",
+     "on_card": true,
+     "requirement": "UmojanHaveShipyard"
+    },
+    {
+     "source": "UmojanScienceFacilityBlue",
+     "abil": "UmojanScienceRed",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanScienceFacilityRed",
+     "button": "UmojanScienceRed",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "source": "UmojanScienceFacilityGreen",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel1",
+     "button": "UmojanShieldsLevel1",
+     "on_card": true,
+     "requirement": "LearnUmojanShield1"
+    },
+    {
+     "source": "UmojanScienceFacilityGreen",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel2",
+     "button": "UmojanShieldsLevel2",
+     "on_card": true,
+     "requirement": "LearnUmojanShield2"
+    },
+    {
+     "source": "UmojanScienceFacilityGreen",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel3",
+     "button": "UmojanShieldsLevel3",
+     "on_card": true,
+     "requirement": "LearnUmojanShield3"
+    },
+    {
+     "source": "UmojanScienceFacilityGreen",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanOverchargeGenerator",
+     "button": "UmojanBuildAuxiliaryGenerator",
+     "on_card": false,
+     "requirement": "LearnUmojanOverchargeGenerator"
+    },
+    {
+     "source": "UmojanScienceFacilityGreen",
+     "abil": "UmojanResearchScienceGreen",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanCloakingField",
+     "button": "UmojanResearchCloak",
+     "on_card": true,
+     "requirement": "LearnUmojanCloakingField"
+    },
+    {
+     "source": "UmojanScienceFacilityGreen",
+     "abil": "UmojanResearchScienceGreen",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanHighOutputThruster",
+     "button": "UmojanResearchHighOutputThruster",
+     "on_card": true,
+     "requirement": "LearnUmojanHighOutputReactor"
+    },
+    {
+     "source": "UmojanScienceFacilityGreen",
+     "abil": "UmojanResearchScienceGreen",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanOverloadWeapons",
+     "button": "UmojanResearchOverloadWeapons",
+     "on_card": true,
+     "requirement": "LearnUmojanOverloadWeapons"
+    },
+    {
+     "source": "UmojanScienceFacilityGreen",
+     "abil": "UmojanResearchScienceGreen",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanCorvidReactor",
+     "button": "UmojanResearchRavenEnergyUpgrade",
+     "on_card": true,
+     "requirement": "LearnUmojanCorvidReactor"
+    },
+    {
+     "source": "UmojanScienceFacilityGreen",
+     "abil": "UmojanScienceBlue",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanScienceFacilityBlue",
+     "button": "UmojanScienceBlue",
+     "on_card": true,
+     "requirement": "UmojanHaveWorkshop"
+    },
+    {
+     "source": "UmojanScienceFacilityGreen",
+     "abil": "UmojanScienceRed",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanScienceFacilityRed",
+     "button": "UmojanScienceRed",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "source": "UmojanScienceFacilityRed",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel1",
+     "button": "UmojanShieldsLevel1",
+     "on_card": true,
+     "requirement": "LearnUmojanShield1"
+    },
+    {
+     "source": "UmojanScienceFacilityRed",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel2",
+     "button": "UmojanShieldsLevel2",
+     "on_card": true,
+     "requirement": "LearnUmojanShield2"
+    },
+    {
+     "source": "UmojanScienceFacilityRed",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanShieldsLevel3",
+     "button": "UmojanShieldsLevel3",
+     "on_card": true,
+     "requirement": "LearnUmojanShield3"
+    },
+    {
+     "source": "UmojanScienceFacilityRed",
+     "abil": "UmojanResearchScienceAll",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanOverchargeGenerator",
+     "button": "UmojanBuildAuxiliaryGenerator",
+     "on_card": false,
+     "requirement": "LearnUmojanOverchargeGenerator"
+    },
+    {
+     "source": "UmojanScienceFacilityRed",
+     "abil": "UmojanResearchScienceRed",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanWeaponPowerAccumulator",
+     "button": "UmojanResearchWeaponPowerAccumulator",
+     "on_card": true,
+     "requirement": "LearnUmojanWeaponPowerAccumulator"
+    },
+    {
+     "source": "UmojanScienceFacilityRed",
+     "abil": "UmojanResearchScienceRed",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanPlasmaRecycler",
+     "button": "UmojanResearchPlasmaRecycler",
+     "on_card": true,
+     "requirement": "LearnUmojanPlasmaRecycler"
+    },
+    {
+     "source": "UmojanScienceFacilityRed",
+     "abil": "UmojanResearchScienceRed",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanCombatShield",
+     "button": "UmojanResearchCombatShield",
+     "on_card": true,
+     "requirement": "LearnUmojanCombatShield"
+    },
+    {
+     "source": "UmojanScienceFacilityRed",
+     "abil": "UmojanResearchScienceRed",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmojanRangeFinder",
+     "button": "UmojanResearchRangeFinder",
+     "on_card": true,
+     "requirement": "LearnUmojanDisruptionWeb"
+    },
+    {
+     "source": "UmojanScienceFacilityRed",
+     "abil": "UmojanScienceBlue",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanScienceFacilityBlue",
+     "button": "UmojanScienceBlue",
+     "on_card": true,
+     "requirement": "UmojanHaveWorkshop"
+    },
+    {
+     "source": "UmojanScienceFacilityRed",
+     "abil": "UmojanScienceGreen",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanScienceFacilityGreen",
+     "button": "UmojanScienceGreen",
+     "on_card": true,
+     "requirement": "UmojanHaveShipyard"
+    },
+    {
+     "source": "UmojanSentryGun",
+     "abil": "UmojanSentryGunBurrow",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanSentryGunUnderground",
+     "button": "UmojanBurrowTurret",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanSentryGunUnderground",
+     "abil": "UmojanSentryGunUnburrow",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanSentryGun",
+     "button": "UmojanUnburrowTurret",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanStarport",
+     "abil": "UmojanStarportTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanSpecOpsDropship",
+     "button": "UmojanSpecOpsDropship",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanStarport",
+     "abil": "UmojanStarportTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanDira",
+     "button": "UmojanDira",
+     "on_card": true,
+     "requirement": "UmojanScienceGreenBuild"
+    },
+    {
+     "source": "UmojanStarport",
+     "abil": "UmojanStarportTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanCrow",
+     "button": "UmojanCrow",
+     "on_card": true,
+     "requirement": "UmojanScienceGreenBuildFleetCore"
+    },
+    {
+     "source": "UmojanStarport",
+     "abil": "UmojanStarportTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanMist",
+     "button": "UmojanMist",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanStarport",
+     "abil": "UmojanStarportTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmojanHexareme",
+     "button": "UmojanHexareme",
+     "on_card": true,
+     "requirement": "UmojanScienceGreenBuildFleetCore"
+    },
+    {
+     "source": "UmojanStarport",
+     "abil": "UmojanWarpShipyard",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanWarpingSignatureShipyard",
+     "button": "UmojanWarptoLocation",
+     "on_card": true,
+     "requirement": "UmojanPowerLevel2Show"
+    },
+    {
+     "source": "UmojanStasisMine",
+     "abil": "UmojanStrikeMineBurrow",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanStasisMineBurrowed",
+     "button": null,
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UmojanStasisMineBurrowed",
+     "abil": "UmojanStrikeMineUnburrow",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanStasisMine",
+     "button": null,
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UmojanSupplyCache",
+     "abil": "UmojanSupplyCacheLower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanSupplyCacheLowered",
+     "button": "UmojanLower",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanSupplyCache",
+     "abil": "UmojanUpgradetoEnergyGenerator",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanEnergyGenerator",
+     "button": "UmojanUpgradetoEnergyGenerator",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "source": "UmojanSupplyCacheLowered",
+     "abil": "UmojanSupplyCacheRaise",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "UmojanSupplyCache",
+     "button": "UmojanRaise",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "UmojanWhirlwind",
+     "abil": "UmojanMissileStrike",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanWeaponUnitWhirlwindMissileTargetImmobile",
+     "button": "UmojanMissileStrike",
+     "on_card": true,
+     "requirement": "UmojanHaveActiveReconLight"
+    },
+    {
+     "source": "UmojanWhirlwind",
+     "abil": "UmojanMissileStrike",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanWeaponUnitWhirlwindMissileTargetMobile",
+     "button": "UmojanMissileStrike",
+     "on_card": true,
+     "requirement": "UmojanHaveActiveReconLight"
+    },
+    {
+     "source": "UmojanWhirlwind",
+     "abil": "UmojanMissileBarrage",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanWeaponUnitWhirlwindMissileTargetImmobile",
+     "button": "UmojanMissileBarrage",
+     "on_card": true,
+     "requirement": "UmojanHaveActiveReconLight"
+    },
+    {
+     "source": "UmojanWhirlwind",
+     "abil": "UmojanMissileBarrage",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanWeaponUnitWhirlwindMissileTargetMobile",
+     "button": "UmojanMissileBarrage",
+     "on_card": true,
+     "requirement": "UmojanHaveActiveReconLight"
+    },
+    {
+     "source": "UmojanWhirlwind",
+     "abil": "UmojanSendSpotter",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanNightwish",
+     "button": "UmojanSendSpotter",
+     "on_card": true,
+     "requirement": "UmojanHaveNoActiveRecon"
+    },
+    {
+     "source": "UmojanWhirlwind",
+     "abil": "UmojanSendSpotter",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "UmojanWeaponUnitWhirlwindSpot",
+     "button": "UmojanSendSpotter",
+     "on_card": true,
+     "requirement": "UmojanHaveNoActiveRecon"
+    }
+   ],
+   "edges": [
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanVehiclePlatingLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research3",
+     "on_card": false,
+     "requirement": "LearnUmojanVehicleArmor1"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanVehiclePlatingLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research4",
+     "on_card": false,
+     "requirement": "LearnUmojanVehicleArmor2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanVehiclePlatingLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research5",
+     "on_card": false,
+     "requirement": "LearnUmojanVehicleArmor3"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanVehicleWeaponsLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research6",
+     "on_card": true,
+     "requirement": "LearnUmojanVehicleWeapon1"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanVehicleWeaponsLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research7",
+     "on_card": true,
+     "requirement": "LearnUmojanVehicleWeapon2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanVehicleWeaponsLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research8",
+     "on_card": true,
+     "requirement": "LearnUmojanVehicleWeapon3"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShipPlatingLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research9",
+     "on_card": false,
+     "requirement": "LearnUmojanShipArmor1"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShipPlatingLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research10",
+     "on_card": false,
+     "requirement": "LearnUmojanShipArmor2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShipPlatingLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research11",
+     "on_card": false,
+     "requirement": "LearnUmojanShipArmor3"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShipWeaponsLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research12",
+     "on_card": true,
+     "requirement": "LearnUmojanShipWeapon1"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShipWeaponsLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research13",
+     "on_card": true,
+     "requirement": "LearnUmojanShipWeapon2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShipWeaponsLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research14",
+     "on_card": true,
+     "requirement": "LearnUmojanShipWeapon3"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanVehicleandShipPlatingLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research15",
+     "on_card": true,
+     "requirement": "LearnUmojanShipandVehiclePlating1"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanVehicleandShipPlatingLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research16",
+     "on_card": true,
+     "requirement": "LearnUmojanShipandVehiclePlating2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanVehicleandShipPlatingLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchArmory,Research17",
+     "on_card": true,
+     "requirement": "LearnUmojanShipandVehiclePlating3"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanMarine",
+     "kind": "produces",
+     "via": "UmojanBarracksTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanCommando",
+     "kind": "produces",
+     "via": "UmojanBarracksTrain,Train2",
+     "on_card": true,
+     "requirement": "UmojanScienceRedBuild"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanShadowguard",
+     "kind": "produces",
+     "via": "UmojanBarracksTrain,Train3",
+     "on_card": true,
+     "requirement": "UmojanScienceRedBuildShadowOps"
+    },
+    {
+     "from": "UmojanGhostAcademy",
+     "to": "UmojanShadowguard",
+     "kind": "unlocks",
+     "via": "UmojanScienceRedBuildShadowOps",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanGhostAcademyCompleteOnlyTechTreeCheat",
+     "command": "UmojanBarracksTrain,Train3"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanPlasmabat",
+     "kind": "produces",
+     "via": "UmojanBarracksTrain,Train4",
+     "on_card": true,
+     "requirement": "UmojanScienceRedBuild"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanMedic",
+     "kind": "produces",
+     "via": "UmojanBarracksTrain,Train5",
+     "on_card": true,
+     "requirement": "UmojanScienceRedBuild"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanWarpingSignatureAcademy",
+     "kind": "spawns",
+     "via": "UmojanWarpAcademy,Execute",
+     "on_card": true,
+     "requirement": "UmojanPowerLevel2Show"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanWarpingSignatureAcademy",
+     "kind": "unlocks",
+     "via": "UmojanPowerLevel2Show",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnly",
+     "command": "UmojanWarpAcademy,Execute"
+    },
+    {
+     "from": "UmojanBattleTank",
+     "to": "UmojanBattleTankAA",
+     "kind": "morphs",
+     "via": "UmojanDeployFlak,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanBattleTankAA",
+     "to": "UmojanBattleTank",
+     "kind": "morphs",
+     "via": "UmojanRetractFlak,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanBattlecat",
+     "to": "UmojanBattlecatSpahi",
+     "kind": "spawns",
+     "via": "UmojanSearchPretorian,Execute",
+     "on_card": true,
+     "requirement": "UmojanResearchBattlelinkSystem"
+    },
+    {
+     "from": "UmojanBattlelinkSystem",
+     "to": "UmojanBattlecatSpahi",
+     "kind": "unlocks",
+     "via": "UmojanResearchBattlelinkSystem",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUmojanBattlelinkSystemCompleteOnly4198994775",
+     "command": "UmojanSearchPretorian,Execute"
+    },
+    {
+     "from": "UmojanBattlecat",
+     "to": "UmojanBattlecatCuirassier",
+     "kind": "spawns",
+     "via": "UmojanSearchPlasmabat,Execute",
+     "on_card": true,
+     "requirement": "UmojanResearchBattlelinkSystem"
+    },
+    {
+     "from": "UmojanBattlelinkSystem",
+     "to": "UmojanBattlecatCuirassier",
+     "kind": "unlocks",
+     "via": "UmojanResearchBattlelinkSystem",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUmojanBattlelinkSystemCompleteOnly4198994775",
+     "command": "UmojanSearchPlasmabat,Execute"
+    },
+    {
+     "from": "UmojanBattlecat",
+     "to": "UmojanBattlecatLancer",
+     "kind": "spawns",
+     "via": "UmojanSearchShadowguard,Execute",
+     "on_card": true,
+     "requirement": "UmojanResearchBattlelinkSystem"
+    },
+    {
+     "from": "UmojanBattlelinkSystem",
+     "to": "UmojanBattlecatLancer",
+     "kind": "unlocks",
+     "via": "UmojanResearchBattlelinkSystem",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUmojanBattlelinkSystemCompleteOnly4198994775",
+     "command": "UmojanSearchShadowguard,Execute"
+    },
+    {
+     "from": "UmojanBattlecatCuirassier",
+     "to": "UmojanBattlecat",
+     "kind": "spawns",
+     "via": "UmojanDismountPlasmabat,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanBattlecatCuirassier",
+     "to": "UmojanPlasmabat",
+     "kind": "spawns",
+     "via": "UmojanDismountPlasmabat,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanBattlecatLancer",
+     "to": "UmojanBattlecat",
+     "kind": "spawns",
+     "via": "UmojanDismountShadowguard,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanBattlecatLancer",
+     "to": "UmojanShadowguard",
+     "kind": "spawns",
+     "via": "UmojanDismountShadowguard,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanBattlecatSpahi",
+     "to": "UmojanBattlecat",
+     "kind": "spawns",
+     "via": "UmojanDismountPretorian,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanBattlecatSpahi",
+     "to": "UmojanMarine",
+     "kind": "spawns",
+     "via": "UmojanDismountPretorian,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanBattleship",
+     "to": "UmojanBattleship",
+     "kind": "spawns",
+     "via": "UmojanHyperjump,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanBunker",
+     "to": "UmojanWarpingSignatureBunker",
+     "kind": "spawns",
+     "via": "UmojanWarpBunker,Execute",
+     "on_card": true,
+     "requirement": "UmojanPowerLevel2Show"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanWarpingSignatureBunker",
+     "kind": "unlocks",
+     "via": "UmojanPowerLevel2Show",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnly",
+     "command": "UmojanWarpBunker,Execute"
+    },
+    {
+     "from": "UmojanCommandCenter",
+     "to": "UmojanMCS",
+     "kind": "produces",
+     "via": "UmojanCommandCenterTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanCommandCenter",
+     "to": "UmojanFakeUnitCHPowerGenerator",
+     "kind": "produces",
+     "via": "UmojanCommandCenterTrain,Train2",
+     "on_card": true,
+     "requirement": "UmojanNoCHPowerGenerator"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanFakeUnitCHPowerGenerator",
+     "kind": "unlocks",
+     "via": "UmojanNoCHPowerGenerator",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanCommandCenterTrain,Train2"
+    },
+    {
+     "from": "UmojanCommandCenter",
+     "to": "UmojanBattleship",
+     "kind": "produces",
+     "via": "UmojanCommandCenterTrain,Train4",
+     "on_card": true,
+     "requirement": "UmojanHaveFleetCoreandNoBattleship"
+    },
+    {
+     "from": "UmojanFusionCore",
+     "to": "UmojanBattleship",
+     "kind": "unlocks",
+     "via": "UmojanHaveFleetCoreandNoBattleship",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanFusionCoreCompleteOnlyTechTreeCheat",
+     "command": "UmojanCommandCenterTrain,Train4"
+    },
+    {
+     "from": "UmojanCommandCenter",
+     "to": "UmojanWarpingSignatureCommandHub",
+     "kind": "spawns",
+     "via": "UmojanWarpCommandHub,Execute",
+     "on_card": true,
+     "requirement": "UmojanPowerLevel2Show"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanWarpingSignatureCommandHub",
+     "kind": "unlocks",
+     "via": "UmojanPowerLevel2Show",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnly",
+     "command": "UmojanWarpCommandHub,Execute"
+    },
+    {
+     "from": "UmojanCrow",
+     "to": "UmojanThunderbird",
+     "kind": "spawns",
+     "via": "UmojanSendTimeBomber,Execute",
+     "on_card": true,
+     "requirement": "UmojanResearchSecondaryHangar"
+    },
+    {
+     "from": "UmojanSecondaryHangar",
+     "to": "UmojanThunderbird",
+     "kind": "unlocks",
+     "via": "UmojanResearchSecondaryHangar",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUmojanSecondaryHangarCompleteOnly205992868",
+     "command": "UmojanSendTimeBomber,Execute"
+    },
+    {
+     "from": "UmojanEnergyBarricade",
+     "to": "UmojanEnergyBarricadePassthrough",
+     "kind": "morphs",
+     "via": "UmojanEnergyBarricadeAutoMorphON,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UmojanEnergyBarricadePassthrough",
+     "to": "UmojanEnergyBarricade",
+     "kind": "morphs",
+     "via": "UmojanEnergyBarricadeAutoMorphOFF,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanHiSecAutoTracking",
+     "kind": "researches",
+     "via": "UmojanResearchEngineeringBay,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanHiSecAutoTracking"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanInfantryWeaponsLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchEngineeringBay,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryWeapon1"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanInfantryWeaponsLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchEngineeringBay,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryWeapon2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanInfantryWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUmojanInfantryWeapon2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchEngineeringBay,Research3"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanInfantryWeaponsLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchEngineeringBay,Research4",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryWeapon3"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanInfantryWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUmojanInfantryWeapon3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchEngineeringBay,Research4"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanVigilantTurret",
+     "kind": "researches",
+     "via": "UmojanResearchEngineeringBay,Research5",
+     "on_card": true,
+     "requirement": "LearnUmojanVigilantTurret"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanInfantryArmorLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchEngineeringBay,Research6",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryArmor1"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanInfantryArmorLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchEngineeringBay,Research7",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryArmor2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanInfantryArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnUmojanInfantryArmor2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchEngineeringBay,Research7"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanInfantryArmorLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchEngineeringBay,Research8",
+     "on_card": true,
+     "requirement": "LearnUmojanInfantryArmor3"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanInfantryArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnUmojanInfantryArmor3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchEngineeringBay,Research8"
+    },
+    {
+     "from": "UmojanEngineeringTower",
+     "to": "UmojanEnergyBarricade",
+     "kind": "builds",
+     "via": "UmojanBuildTower,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanEngineeringTower",
+     "to": "UmojanSentryGun",
+     "kind": "builds",
+     "via": "UmojanBuildTower,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanEngineeringTower",
+     "to": "UmojanBunker",
+     "kind": "builds",
+     "via": "UmojanBuildTower,Build3",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanBunker",
+     "kind": "unlocks",
+     "via": "UmojanHaveAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuildTower,Build3"
+    },
+    {
+     "from": "UmojanEngineeringTower",
+     "to": "UmojanEngineeringTower",
+     "kind": "builds",
+     "via": "UmojanBuildTower,Build4",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanEngineeringTower",
+     "kind": "unlocks",
+     "via": "UmojanHaveMechanicsBay",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanEngineeringBayCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuildTower,Build4"
+    },
+    {
+     "from": "UmojanEngineeringTower",
+     "to": "UmojanAATurret",
+     "kind": "builds",
+     "via": "UmojanBuildTower,Build5",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanAATurret",
+     "kind": "unlocks",
+     "via": "UmojanHaveMechanicsBay",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanEngineeringBayCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuildTower,Build5"
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanPathfinder",
+     "kind": "produces",
+     "via": "UmojanFactoryTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanMoira",
+     "kind": "produces",
+     "via": "UmojanFactoryTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanBattlecat",
+     "kind": "produces",
+     "via": "UmojanFactoryTrain,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanBattleTank",
+     "kind": "produces",
+     "via": "UmojanFactoryTrain,Train4",
+     "on_card": true,
+     "requirement": "UmojanScienceBlueBuildFoundry"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanBattleTank",
+     "kind": "unlocks",
+     "via": "UmojanScienceBlueBuildFoundry",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanFactoryTrain,Train4"
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanSpySatellite",
+     "kind": "produces",
+     "via": "UmojanFactoryTrain,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanWhirlwind",
+     "kind": "produces",
+     "via": "UmojanFactoryTrain,Train6",
+     "on_card": true,
+     "requirement": "UmojanScienceBlueBuildFoundry"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanWhirlwind",
+     "kind": "unlocks",
+     "via": "UmojanScienceBlueBuildFoundry",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanFactoryTrain,Train6"
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanStrikefox",
+     "kind": "produces",
+     "via": "UmojanFactoryTrain,Train7",
+     "on_card": true,
+     "requirement": "UmojanScienceBlueBuild"
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanWarpingSignatureWorkshop",
+     "kind": "spawns",
+     "via": "UmojanWarpWorkshop,Execute",
+     "on_card": true,
+     "requirement": "UmojanPowerLevel2Show"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanWarpingSignatureWorkshop",
+     "kind": "unlocks",
+     "via": "UmojanPowerLevel2Show",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnly",
+     "command": "UmojanWarpWorkshop,Execute"
+    },
+    {
+     "from": "UmojanFrenrir",
+     "to": "UmojanFrenrirFortress",
+     "kind": "morphs",
+     "via": "UmojanFrenrirSiegeMode,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanFrenrirFortress",
+     "to": "UmojanFrenrir",
+     "kind": "morphs",
+     "via": "UmojanFrenrirNormalMode,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanFusionCore",
+     "to": "UmojanStasisGun",
+     "kind": "researches",
+     "via": "UmojanResearchFleetCore,Research1",
+     "on_card": false,
+     "requirement": "LearnUmojanStasisGun"
+    },
+    {
+     "from": "UmojanFusionCore",
+     "to": "UmojanSelfGuidedMissile",
+     "kind": "researches",
+     "via": "UmojanResearchFleetCore,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanSelfGuidedMissile"
+    },
+    {
+     "from": "UmojanFusionCore",
+     "to": "UmojanWarpBattletank",
+     "kind": "researches",
+     "via": "UmojanResearchFleetCore,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanBattleTankWarp"
+    },
+    {
+     "from": "UmojanFusionCore",
+     "to": "UmojanSecondaryHangar",
+     "kind": "researches",
+     "via": "UmojanResearchFleetCore,Research4",
+     "on_card": true,
+     "requirement": "LearnUmojanSecondaryHangar"
+    },
+    {
+     "from": "UmojanGhostAcademy",
+     "to": "UmojanPersonalCloaking",
+     "kind": "researches",
+     "via": "UmojanResearchShadowOps,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanPersonalCloaking"
+    },
+    {
+     "from": "UmojanGhostAcademy",
+     "to": "UmojanLockdown",
+     "kind": "researches",
+     "via": "UmojanResearchShadowOps,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanLockdown"
+    },
+    {
+     "from": "UmojanGroundSensor",
+     "to": "UmojanGroundSensorBurrowed",
+     "kind": "morphs",
+     "via": "UmojanGroundDetectorBurrow,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UmojanGroundSensorBurrowed",
+     "to": "UmojanGroundSensor",
+     "kind": "morphs",
+     "via": "UmojanGroundDetectorUnburrow,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UmojanHexaremeAG",
+     "to": "UmojanHexareme",
+     "kind": "morphs",
+     "via": "UmojanHexaremeMorphtoAA,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanCommandCenter",
+     "kind": "builds",
+     "via": "UmojanBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanSupplyCache",
+     "kind": "builds",
+     "via": "UmojanBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanRefinery",
+     "kind": "builds",
+     "via": "UmojanBuild,Build3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanBarracks",
+     "kind": "builds",
+     "via": "UmojanBuild,Build4",
+     "on_card": true,
+     "requirement": "UmojanHaveSupplyCache"
+    },
+    {
+     "from": "Alias_Umojan_SupplyCache",
+     "to": "UmojanBarracks",
+     "kind": "unlocks",
+     "via": "UmojanHaveSupplyCache",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_Umojan_SupplyCacheCompleteOnly1812716294TechTreeCheat",
+     "command": "UmojanBuild,Build4"
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanEngineeringBay",
+     "kind": "builds",
+     "via": "UmojanBuild,Build5",
+     "on_card": true,
+     "requirement": "UmojanHaveCommandHub"
+    },
+    {
+     "from": "UmojanCommandCenter",
+     "to": "UmojanEngineeringBay",
+     "kind": "unlocks",
+     "via": "UmojanHaveCommandHub",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanCommandCenterCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuild,Build5"
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanAATurret",
+     "kind": "builds",
+     "via": "UmojanBuild,Build6",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanAATurret",
+     "kind": "unlocks",
+     "via": "UmojanHaveMechanicsBay",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanEngineeringBayCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuild,Build6"
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanBunker",
+     "kind": "builds",
+     "via": "UmojanBuild,Build7",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanBunker",
+     "kind": "unlocks",
+     "via": "UmojanHaveAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuild,Build7"
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanRefineryRich",
+     "kind": "builds",
+     "via": "UmojanBuild,Build8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanScienceFacilityRed",
+     "kind": "builds",
+     "via": "UmojanBuild,Build9",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanScienceFacilityRed",
+     "kind": "unlocks",
+     "via": "UmojanHaveAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuild,Build9"
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanGhostAcademy",
+     "kind": "builds",
+     "via": "UmojanBuild,Build10",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanGhostAcademy",
+     "kind": "unlocks",
+     "via": "UmojanHaveAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuild,Build10"
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanFactory",
+     "kind": "builds",
+     "via": "UmojanBuild,Build11",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanFactory",
+     "kind": "unlocks",
+     "via": "UmojanHaveAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuild,Build11"
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanStarport",
+     "kind": "builds",
+     "via": "UmojanBuild,Build12",
+     "on_card": true,
+     "requirement": "UmojanHaveWorkshop"
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanStarport",
+     "kind": "unlocks",
+     "via": "UmojanHaveWorkshop",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanFactoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuild,Build12"
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanArmory",
+     "kind": "builds",
+     "via": "UmojanBuild,Build14",
+     "on_card": true,
+     "requirement": "UmojanHaveWorkshop"
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanArmory",
+     "kind": "unlocks",
+     "via": "UmojanHaveWorkshop",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanFactoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuild,Build14"
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanFusionCore",
+     "kind": "builds",
+     "via": "UmojanBuild,Build16",
+     "on_card": true,
+     "requirement": "UmojanHaveShipyard"
+    },
+    {
+     "from": "UmojanStarport",
+     "to": "UmojanFusionCore",
+     "kind": "unlocks",
+     "via": "UmojanHaveShipyard",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanStarportCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuild,Build16"
+    },
+    {
+     "from": "UmojanMCS",
+     "to": "UmojanEngineeringTower",
+     "kind": "builds",
+     "via": "UmojanBuild,Build17",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanEngineeringTower",
+     "kind": "unlocks",
+     "via": "UmojanHaveMechanicsBay",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanEngineeringBayCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuild,Build17"
+    },
+    {
+     "from": "UmojanMoira",
+     "to": "UmojanEnergyBarricade",
+     "kind": "builds",
+     "via": "UmojanBuildNorns,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanMoira",
+     "to": "UmojanSentryGun",
+     "kind": "builds",
+     "via": "UmojanBuildNorns,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanMoira",
+     "to": "UmojanBunker",
+     "kind": "builds",
+     "via": "UmojanBuildNorns,Build3",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanBunker",
+     "kind": "unlocks",
+     "via": "UmojanHaveAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuildNorns,Build3"
+    },
+    {
+     "from": "UmojanMoira",
+     "to": "UmojanEngineeringTower",
+     "kind": "builds",
+     "via": "UmojanBuildNorns,Build4",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanEngineeringTower",
+     "kind": "unlocks",
+     "via": "UmojanHaveMechanicsBay",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanEngineeringBayCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuildNorns,Build4"
+    },
+    {
+     "from": "UmojanMoira",
+     "to": "UmojanAATurret",
+     "kind": "builds",
+     "via": "UmojanBuildNorns,Build5",
+     "on_card": true,
+     "requirement": "UmojanHaveMechanicsBay"
+    },
+    {
+     "from": "UmojanEngineeringBay",
+     "to": "UmojanAATurret",
+     "kind": "unlocks",
+     "via": "UmojanHaveMechanicsBay",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanEngineeringBayCompleteOnlyTechTreeCheat",
+     "command": "UmojanBuildNorns,Build5"
+    },
+    {
+     "from": "UmojanPathfinder",
+     "to": "UmojanStasisMine",
+     "kind": "spawns",
+     "via": "UmojanDeployStrikeMines,Execute",
+     "on_card": true,
+     "requirement": "UmojanResearchStrikeMineReserve"
+    },
+    {
+     "from": "UmojanStrikeMineReserve",
+     "to": "UmojanStasisMine",
+     "kind": "unlocks",
+     "via": "UmojanResearchStrikeMineReserve",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUmojanStrikeMineReserveCompleteOnly2331502941",
+     "command": "UmojanDeployStrikeMines,Execute"
+    },
+    {
+     "from": "UmojanPathfinder",
+     "to": "UmojanGroundSensor",
+     "kind": "spawns",
+     "via": "UmojanDeployGroundSensor,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanShieldsLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanShield1"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanShieldsLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanShield2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShieldsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUmojanShield2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchScienceAll,Research2"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanShieldsLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanShield3"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShieldsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUmojanShield3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchScienceAll,Research3"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanOverchargeGenerator",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research4",
+     "on_card": false,
+     "requirement": "LearnUmojanOverchargeGenerator"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanBlink",
+     "kind": "researches",
+     "via": "UmojanResearchScienceBlue,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanBlink"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanStrikeMineReserve",
+     "kind": "researches",
+     "via": "UmojanResearchScienceBlue,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanStrikeMineReserve"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanBattlelinkSystem",
+     "kind": "researches",
+     "via": "UmojanResearchScienceBlue,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanBattlelinkSystem"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanEngineeringSuit",
+     "kind": "researches",
+     "via": "UmojanResearchScienceBlue,Research4",
+     "on_card": true,
+     "requirement": "LearnUmojanEngineeringSuit"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanMobileTargeting",
+     "kind": "researches",
+     "via": "UmojanResearchScienceBlue,Research5",
+     "on_card": true,
+     "requirement": "LearnUmojanMobileTargeting"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanCloakingField",
+     "kind": "researches",
+     "via": "UmojanResearchScienceGreen,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanCloakingField"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanHighOutputThruster",
+     "kind": "researches",
+     "via": "UmojanResearchScienceGreen,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanHighOutputReactor"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanOverloadWeapons",
+     "kind": "researches",
+     "via": "UmojanResearchScienceGreen,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanOverloadWeapons"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanCorvidReactor",
+     "kind": "researches",
+     "via": "UmojanResearchScienceGreen,Research4",
+     "on_card": true,
+     "requirement": "LearnUmojanCorvidReactor"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanWeaponPowerAccumulator",
+     "kind": "researches",
+     "via": "UmojanResearchScienceRed,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanWeaponPowerAccumulator"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanPlasmaRecycler",
+     "kind": "researches",
+     "via": "UmojanResearchScienceRed,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanPlasmaRecycler"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanCombatShield",
+     "kind": "researches",
+     "via": "UmojanResearchScienceRed,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanCombatShield"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanRangeFinder",
+     "kind": "researches",
+     "via": "UmojanResearchScienceRed,Research4",
+     "on_card": true,
+     "requirement": "LearnUmojanDisruptionWeb"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanScienceFacilityBlue",
+     "kind": "morphs",
+     "via": "UmojanScienceBlue,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveWorkshop"
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanScienceFacilityBlue",
+     "kind": "unlocks",
+     "via": "UmojanHaveWorkshop",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanFactoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanScienceBlue,Execute"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanScienceFacilityGreen",
+     "kind": "morphs",
+     "via": "UmojanScienceGreen,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveShipyard"
+    },
+    {
+     "from": "UmojanStarport",
+     "to": "UmojanScienceFacilityGreen",
+     "kind": "unlocks",
+     "via": "UmojanHaveShipyard",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanStarportCompleteOnlyTechTreeCheat",
+     "command": "UmojanScienceGreen,Execute"
+    },
+    {
+     "from": "UmojanScienceFacilityBase",
+     "to": "UmojanScienceFacilityRed",
+     "kind": "morphs",
+     "via": "UmojanScienceRed,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanScienceFacilityRed",
+     "kind": "unlocks",
+     "via": "UmojanHaveAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanScienceRed,Execute"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanShieldsLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanShield1"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanShieldsLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanShield2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShieldsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUmojanShield2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchScienceAll,Research2"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanShieldsLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanShield3"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShieldsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUmojanShield3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchScienceAll,Research3"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanOverchargeGenerator",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research4",
+     "on_card": false,
+     "requirement": "LearnUmojanOverchargeGenerator"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanBlink",
+     "kind": "researches",
+     "via": "UmojanResearchScienceBlue,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanBlink"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanStrikeMineReserve",
+     "kind": "researches",
+     "via": "UmojanResearchScienceBlue,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanStrikeMineReserve"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanBattlelinkSystem",
+     "kind": "researches",
+     "via": "UmojanResearchScienceBlue,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanBattlelinkSystem"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanEngineeringSuit",
+     "kind": "researches",
+     "via": "UmojanResearchScienceBlue,Research4",
+     "on_card": true,
+     "requirement": "LearnUmojanEngineeringSuit"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanMobileTargeting",
+     "kind": "researches",
+     "via": "UmojanResearchScienceBlue,Research5",
+     "on_card": true,
+     "requirement": "LearnUmojanMobileTargeting"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanScienceFacilityGreen",
+     "kind": "morphs",
+     "via": "UmojanScienceGreen,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveShipyard"
+    },
+    {
+     "from": "UmojanStarport",
+     "to": "UmojanScienceFacilityGreen",
+     "kind": "unlocks",
+     "via": "UmojanHaveShipyard",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanStarportCompleteOnlyTechTreeCheat",
+     "command": "UmojanScienceGreen,Execute"
+    },
+    {
+     "from": "UmojanScienceFacilityBlue",
+     "to": "UmojanScienceFacilityRed",
+     "kind": "morphs",
+     "via": "UmojanScienceRed,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanScienceFacilityRed",
+     "kind": "unlocks",
+     "via": "UmojanHaveAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanScienceRed,Execute"
+    },
+    {
+     "from": "UmojanScienceFacilityGreen",
+     "to": "UmojanShieldsLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanShield1"
+    },
+    {
+     "from": "UmojanScienceFacilityGreen",
+     "to": "UmojanShieldsLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanShield2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShieldsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUmojanShield2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchScienceAll,Research2"
+    },
+    {
+     "from": "UmojanScienceFacilityGreen",
+     "to": "UmojanShieldsLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanShield3"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShieldsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUmojanShield3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchScienceAll,Research3"
+    },
+    {
+     "from": "UmojanScienceFacilityGreen",
+     "to": "UmojanOverchargeGenerator",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research4",
+     "on_card": false,
+     "requirement": "LearnUmojanOverchargeGenerator"
+    },
+    {
+     "from": "UmojanScienceFacilityGreen",
+     "to": "UmojanCloakingField",
+     "kind": "researches",
+     "via": "UmojanResearchScienceGreen,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanCloakingField"
+    },
+    {
+     "from": "UmojanScienceFacilityGreen",
+     "to": "UmojanHighOutputThruster",
+     "kind": "researches",
+     "via": "UmojanResearchScienceGreen,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanHighOutputReactor"
+    },
+    {
+     "from": "UmojanScienceFacilityGreen",
+     "to": "UmojanOverloadWeapons",
+     "kind": "researches",
+     "via": "UmojanResearchScienceGreen,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanOverloadWeapons"
+    },
+    {
+     "from": "UmojanScienceFacilityGreen",
+     "to": "UmojanCorvidReactor",
+     "kind": "researches",
+     "via": "UmojanResearchScienceGreen,Research4",
+     "on_card": true,
+     "requirement": "LearnUmojanCorvidReactor"
+    },
+    {
+     "from": "UmojanScienceFacilityGreen",
+     "to": "UmojanScienceFacilityBlue",
+     "kind": "morphs",
+     "via": "UmojanScienceBlue,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveWorkshop"
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanScienceFacilityBlue",
+     "kind": "unlocks",
+     "via": "UmojanHaveWorkshop",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanFactoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanScienceBlue,Execute"
+    },
+    {
+     "from": "UmojanScienceFacilityGreen",
+     "to": "UmojanScienceFacilityRed",
+     "kind": "morphs",
+     "via": "UmojanScienceRed,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanScienceFacilityRed",
+     "kind": "unlocks",
+     "via": "UmojanHaveAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanScienceRed,Execute"
+    },
+    {
+     "from": "UmojanScienceFacilityRed",
+     "to": "UmojanShieldsLevel1",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanShield1"
+    },
+    {
+     "from": "UmojanScienceFacilityRed",
+     "to": "UmojanShieldsLevel2",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanShield2"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShieldsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUmojanShield2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchScienceAll,Research2"
+    },
+    {
+     "from": "UmojanScienceFacilityRed",
+     "to": "UmojanShieldsLevel3",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanShield3"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanShieldsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUmojanShield3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanResearchScienceAll,Research3"
+    },
+    {
+     "from": "UmojanScienceFacilityRed",
+     "to": "UmojanOverchargeGenerator",
+     "kind": "researches",
+     "via": "UmojanResearchScienceAll,Research4",
+     "on_card": false,
+     "requirement": "LearnUmojanOverchargeGenerator"
+    },
+    {
+     "from": "UmojanScienceFacilityRed",
+     "to": "UmojanWeaponPowerAccumulator",
+     "kind": "researches",
+     "via": "UmojanResearchScienceRed,Research1",
+     "on_card": true,
+     "requirement": "LearnUmojanWeaponPowerAccumulator"
+    },
+    {
+     "from": "UmojanScienceFacilityRed",
+     "to": "UmojanPlasmaRecycler",
+     "kind": "researches",
+     "via": "UmojanResearchScienceRed,Research2",
+     "on_card": true,
+     "requirement": "LearnUmojanPlasmaRecycler"
+    },
+    {
+     "from": "UmojanScienceFacilityRed",
+     "to": "UmojanCombatShield",
+     "kind": "researches",
+     "via": "UmojanResearchScienceRed,Research3",
+     "on_card": true,
+     "requirement": "LearnUmojanCombatShield"
+    },
+    {
+     "from": "UmojanScienceFacilityRed",
+     "to": "UmojanRangeFinder",
+     "kind": "researches",
+     "via": "UmojanResearchScienceRed,Research4",
+     "on_card": true,
+     "requirement": "LearnUmojanDisruptionWeb"
+    },
+    {
+     "from": "UmojanScienceFacilityRed",
+     "to": "UmojanScienceFacilityBlue",
+     "kind": "morphs",
+     "via": "UmojanScienceBlue,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveWorkshop"
+    },
+    {
+     "from": "UmojanFactory",
+     "to": "UmojanScienceFacilityBlue",
+     "kind": "unlocks",
+     "via": "UmojanHaveWorkshop",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanFactoryCompleteOnlyTechTreeCheat",
+     "command": "UmojanScienceBlue,Execute"
+    },
+    {
+     "from": "UmojanScienceFacilityRed",
+     "to": "UmojanScienceFacilityGreen",
+     "kind": "morphs",
+     "via": "UmojanScienceGreen,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveShipyard"
+    },
+    {
+     "from": "UmojanStarport",
+     "to": "UmojanScienceFacilityGreen",
+     "kind": "unlocks",
+     "via": "UmojanHaveShipyard",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanStarportCompleteOnlyTechTreeCheat",
+     "command": "UmojanScienceGreen,Execute"
+    },
+    {
+     "from": "UmojanSentryGun",
+     "to": "UmojanSentryGunUnderground",
+     "kind": "morphs",
+     "via": "UmojanSentryGunBurrow,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanSentryGunUnderground",
+     "to": "UmojanSentryGun",
+     "kind": "morphs",
+     "via": "UmojanSentryGunUnburrow,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanStarport",
+     "to": "UmojanSpecOpsDropship",
+     "kind": "produces",
+     "via": "UmojanStarportTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanStarport",
+     "to": "UmojanDira",
+     "kind": "produces",
+     "via": "UmojanStarportTrain,Train2",
+     "on_card": true,
+     "requirement": "UmojanScienceGreenBuild"
+    },
+    {
+     "from": "UmojanStarport",
+     "to": "UmojanCrow",
+     "kind": "produces",
+     "via": "UmojanStarportTrain,Train3",
+     "on_card": true,
+     "requirement": "UmojanScienceGreenBuildFleetCore"
+    },
+    {
+     "from": "UmojanFusionCore",
+     "to": "UmojanCrow",
+     "kind": "unlocks",
+     "via": "UmojanScienceGreenBuildFleetCore",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanFusionCoreCompleteOnlyTechTreeCheat",
+     "command": "UmojanStarportTrain,Train3"
+    },
+    {
+     "from": "UmojanStarport",
+     "to": "UmojanMist",
+     "kind": "produces",
+     "via": "UmojanStarportTrain,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanStarport",
+     "to": "UmojanHexareme",
+     "kind": "produces",
+     "via": "UmojanStarportTrain,Train6",
+     "on_card": true,
+     "requirement": "UmojanScienceGreenBuildFleetCore"
+    },
+    {
+     "from": "UmojanFusionCore",
+     "to": "UmojanHexareme",
+     "kind": "unlocks",
+     "via": "UmojanScienceGreenBuildFleetCore",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanFusionCoreCompleteOnlyTechTreeCheat",
+     "command": "UmojanStarportTrain,Train6"
+    },
+    {
+     "from": "UmojanStarport",
+     "to": "UmojanWarpingSignatureShipyard",
+     "kind": "spawns",
+     "via": "UmojanWarpShipyard,Execute",
+     "on_card": true,
+     "requirement": "UmojanPowerLevel2Show"
+    },
+    {
+     "from": "UmojanArmory",
+     "to": "UmojanWarpingSignatureShipyard",
+     "kind": "unlocks",
+     "via": "UmojanPowerLevel2Show",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanArmoryCompleteOnly",
+     "command": "UmojanWarpShipyard,Execute"
+    },
+    {
+     "from": "UmojanStasisMine",
+     "to": "UmojanStasisMineBurrowed",
+     "kind": "morphs",
+     "via": "UmojanStrikeMineBurrow,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UmojanStasisMineBurrowed",
+     "to": "UmojanStasisMine",
+     "kind": "morphs",
+     "via": "UmojanStrikeMineUnburrow,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UmojanSupplyCache",
+     "to": "UmojanSupplyCacheLowered",
+     "kind": "morphs",
+     "via": "UmojanSupplyCacheLower,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanSupplyCache",
+     "to": "UmojanEnergyGenerator",
+     "kind": "morphs",
+     "via": "UmojanUpgradetoEnergyGenerator,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveAcademy"
+    },
+    {
+     "from": "UmojanBarracks",
+     "to": "UmojanEnergyGenerator",
+     "kind": "unlocks",
+     "via": "UmojanHaveAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+     "command": "UmojanUpgradetoEnergyGenerator,Execute"
+    },
+    {
+     "from": "UmojanSupplyCacheLowered",
+     "to": "UmojanSupplyCache",
+     "kind": "morphs",
+     "via": "UmojanSupplyCacheRaise,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "UmojanWhirlwind",
+     "to": "UmojanWeaponUnitWhirlwindMissileTargetImmobile",
+     "kind": "spawns",
+     "via": "UmojanMissileStrike,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveActiveReconLight"
+    },
+    {
+     "from": "UmojanWhirlwind",
+     "to": "UmojanWeaponUnitWhirlwindMissileTargetMobile",
+     "kind": "spawns",
+     "via": "UmojanMissileStrike,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveActiveReconLight"
+    },
+    {
+     "from": "UmojanWhirlwind",
+     "to": "UmojanWeaponUnitWhirlwindMissileTargetImmobile",
+     "kind": "spawns",
+     "via": "UmojanMissileBarrage,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveActiveReconLight"
+    },
+    {
+     "from": "UmojanWhirlwind",
+     "to": "UmojanWeaponUnitWhirlwindMissileTargetMobile",
+     "kind": "spawns",
+     "via": "UmojanMissileBarrage,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveActiveReconLight"
+    },
+    {
+     "from": "UmojanWhirlwind",
+     "to": "UmojanNightwish",
+     "kind": "spawns",
+     "via": "UmojanSendSpotter,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveNoActiveRecon"
+    },
+    {
+     "from": "UmojanWhirlwind",
+     "to": "UmojanWeaponUnitWhirlwindSpot",
+     "kind": "spawns",
+     "via": "UmojanSendSpotter,Execute",
+     "on_card": true,
+     "requirement": "UmojanHaveNoActiveRecon"
+    }
+   ],
+   "start": [
+    {
+     "unit": "UmojanCommandCenter",
+     "count": "1"
+    },
+    {
+     "unit": "UmojanMCS",
+     "count": "12"
+    }
+   ]
+  }
+ },
+ "requirements": {
+  "LearnUmojanVehicleArmor1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanVehiclePlatingLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanVehiclePlatingLevel1QueuedOrBetter",
+      "link": "UmojanVehiclePlatingLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanVehicleArmor2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq2932063418CountUpgradeUmojanVehiclePlatingLevel1CompleteOnly1",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq2932063418CountUpgradeUmojanVehiclePlatingLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanVehiclePlatingLevel1CompleteOnly",
+        "link": "UmojanVehiclePlatingLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanVehiclePlatingLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanVehiclePlatingLevel2QueuedOrBetter",
+      "link": "UmojanVehiclePlatingLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanVehicleArmor3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq4185165080CountUpgradeUmojanVehiclePlatingLevel2CompleteOnly1",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq4185165080CountUpgradeUmojanVehiclePlatingLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanVehiclePlatingLevel2CompleteOnly",
+        "link": "UmojanVehiclePlatingLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanVehiclePlatingLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanVehiclePlatingLevel3QueuedOrBetter",
+      "link": "UmojanVehiclePlatingLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanVehicleWeapon1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanVehicleWeaponsLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanVehicleWeaponsLevel1QueuedOrBetter",
+      "link": "UmojanVehicleWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanVehicleWeapon2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq2417677087CountUpgradeUmojanVehicleWeaponsLevel1CompleteOnly1",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq2417677087CountUpgradeUmojanVehicleWeaponsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanVehicleWeaponsLevel1CompleteOnly",
+        "link": "UmojanVehicleWeaponsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanVehicleWeaponsLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanVehicleWeaponsLevel2QueuedOrBetter",
+      "link": "UmojanVehicleWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanVehicleWeapon3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq3149671509CountUpgradeUmojanVehicleWeaponsLevel2CompleteOnly1",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq3149671509CountUpgradeUmojanVehicleWeaponsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanVehicleWeaponsLevel2CompleteOnly",
+        "link": "UmojanVehicleWeaponsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanVehicleWeaponsLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanVehicleWeaponsLevel3QueuedOrBetter",
+      "link": "UmojanVehicleWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShipArmor1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanShipPlatingLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanShipPlatingLevel1QueuedOrBetter",
+      "link": "UmojanShipPlatingLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShipArmor2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq3880980680CountUpgradeUmojanShipPlatingLevel1CompleteOnly1",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq3880980680CountUpgradeUmojanShipPlatingLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanShipPlatingLevel1CompleteOnly",
+        "link": "UmojanShipPlatingLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanShipPlatingLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanShipPlatingLevel2QueuedOrBetter",
+      "link": "UmojanShipPlatingLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShipArmor3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq3687220821CountUpgradeUmojanShipPlatingLevel2CompleteOnly1",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq3687220821CountUpgradeUmojanShipPlatingLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanShipPlatingLevel2CompleteOnly",
+        "link": "UmojanShipPlatingLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanShipPlatingLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanShipPlatingLevel3QueuedOrBetter",
+      "link": "UmojanShipPlatingLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShipWeapon1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanShipWeaponsLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanShipWeaponsLevel1QueuedOrBetter",
+      "link": "UmojanShipWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShipWeapon2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq1460904571CountUpgradeUmojanShipWeaponsLevel1CompleteOnly1",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq1460904571CountUpgradeUmojanShipWeaponsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanShipWeaponsLevel1CompleteOnly",
+        "link": "UmojanShipWeaponsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanShipWeaponsLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanShipWeaponsLevel2QueuedOrBetter",
+      "link": "UmojanShipWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShipWeapon3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq1094801651CountUpgradeUmojanShipWeaponsLevel2CompleteOnly1",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq1094801651CountUpgradeUmojanShipWeaponsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanShipWeaponsLevel2CompleteOnly",
+        "link": "UmojanShipWeaponsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanShipWeaponsLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanShipWeaponsLevel3QueuedOrBetter",
+      "link": "UmojanShipWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShipandVehiclePlating1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanVehicleandShipPlatingLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanVehicleandShipPlatingLevel1QueuedOrBetter",
+      "link": "UmojanVehicleandShipPlatingLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShipandVehiclePlating2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq3880980680CountUpgradeUmojanVehicleandShipPlatingLevel1CompleteOnly1",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq3880980680CountUpgradeUmojanVehicleandShipPlatingLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanVehicleandShipPlatingLevel1CompleteOnly",
+        "link": "UmojanVehicleandShipPlatingLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanVehicleandShipPlatingLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanVehicleandShipPlatingLevel2QueuedOrBetter",
+      "link": "UmojanVehicleandShipPlatingLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShipandVehiclePlating3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq3687220821CountUpgradeUmojanVehicleandShipPlatingLevel2CompleteOnly1",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq3687220821CountUpgradeUmojanVehicleandShipPlatingLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanVehicleandShipPlatingLevel2CompleteOnly",
+        "link": "UmojanVehicleandShipPlatingLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanVehicleandShipPlatingLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanVehicleandShipPlatingLevel3QueuedOrBetter",
+      "link": "UmojanVehicleandShipPlatingLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "UmojanScienceRedBuild": {
+   "Use": {
+    "op": "behavior",
+    "id": "CountBehaviorUmojanScienceConsumerValidatorRedCompleteOnlyAtUnitTechTreeCheat",
+    "link": "UmojanScienceConsumerValidatorRed",
+    "state": "CompleteOnlyAtUnit"
+   }
+  },
+  "UmojanScienceRedBuildShadowOps": {
+   "Use": {
+    "op": "and",
+    "id": "AndTechTreeCheatCountBehaviorUmojanScienceConsumerValidatorRedCompleteOnlyAtUnitCountUnitUmojanGhostAcademyCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorUmojanScienceConsumerValidatorRedCompleteOnlyAtUnit",
+      "link": "UmojanScienceConsumerValidatorRed",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanGhostAcademyCompleteOnlyTechTreeCheat",
+      "link": "UmojanGhostAcademy",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "UmojanPowerLevel2Show": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountBehaviorUmojanPowerLevel1CompleteOnlyAtUnit759495325CountUnitUmojanArmoryCompleteOnly",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorUmojanPowerLevel1CompleteOnlyAtUnit759495325",
+      "link": "UmojanPowerLevel1",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanArmoryCompleteOnly",
+      "link": "UmojanArmory",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "UmojanResearchBattlelinkSystem": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUmojanBattlelinkSystemCompleteOnly4198994775",
+    "link": "UmojanBattlelinkSystem",
+    "state": "CompleteOnly"
+   }
+  },
+  "UmojanNoCHPowerGenerator": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+    "link": "UmojanBarracks",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "and",
+    "id": "AndEqSumCountUnitUmojanFakeUnitCHPowerGeneratorQueuedOrBetterAtUnitCountBehaviorUmojanPowerSourceCHCompleteOnlyAtUnit0",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqSumCountUnitUmojanFakeUnitCHPowerGeneratorQueuedOrBetterAtUnitCountBehaviorUmojanPowerSourceCHCompleteOnlyAtUnit0",
+      "args": [
+       {
+        "op": "CRequirementSum",
+        "id": "SumCountUnitUmojanFakeUnitCHPowerGeneratorQueuedOrBetterAtUnitCountBehaviorUmojanPowerSourceCHCompleteOnlyAtUnit",
+        "args": [
+         {
+          "op": "unit",
+          "id": "CountUnitUmojanFakeUnitCHPowerGeneratorQueuedOrBetterAtUnit",
+          "link": "UmojanFakeUnitCHPowerGenerator",
+          "state": "QueuedOrBetterAtUnit"
+         },
+         {
+          "op": "behavior",
+          "id": "CountBehaviorUmojanPowerSourceCHCompleteOnlyAtUnit",
+          "link": "UmojanPowerSourceCH",
+          "state": "CompleteOnlyAtUnit"
+         }
+        ]
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "UmojanHaveFleetCoreandNoBattleship": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUnitUmojanFusionCoreCompleteOnlyTechTreeCheatEq2632350612CountUnitUmojanBattleshipQueuedOrBetter0",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanFusionCoreCompleteOnlyTechTreeCheat",
+      "link": "UmojanFusionCore",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "eq",
+      "id": "Eq2632350612CountUnitUmojanBattleshipQueuedOrBetter0",
+      "args": [
+       {
+        "op": "unit",
+        "id": "CountUnitUmojanBattleshipQueuedOrBetter",
+        "link": "UmojanBattleship",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     }
+    ]
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "UmojanResearchSecondaryHangar": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUmojanSecondaryHangarCompleteOnly205992868",
+    "link": "UmojanSecondaryHangar",
+    "state": "CompleteOnly"
+   }
+  },
+  "LearnUmojanHiSecAutoTracking": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanHiSecAutoTrackingQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanHiSecAutoTrackingQueuedOrBetter",
+      "link": "UmojanHiSecAutoTracking",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanInfantryWeapon1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanInfantryWeaponsLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanInfantryWeaponsLevel1QueuedOrBetter",
+      "link": "UmojanInfantryWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanInfantryWeapon2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq1638599757CountUpgradeUmojanInfantryWeaponsLevel1CompleteOnly1CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq1638599757CountUpgradeUmojanInfantryWeaponsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanInfantryWeaponsLevel1CompleteOnly",
+        "link": "UmojanInfantryWeaponsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+      "link": "UmojanArmory",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanInfantryWeaponsLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanInfantryWeaponsLevel2QueuedOrBetter",
+      "link": "UmojanInfantryWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanInfantryWeapon3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq4255153237CountUpgradeUmojanInfantryWeaponsLevel2CompleteOnly1CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq4255153237CountUpgradeUmojanInfantryWeaponsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanInfantryWeaponsLevel2CompleteOnly",
+        "link": "UmojanInfantryWeaponsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+      "link": "UmojanArmory",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanInfantryWeaponsLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanInfantryWeaponsLevel3QueuedOrBetter",
+      "link": "UmojanInfantryWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanVigilantTurret": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanVigilantTurretQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanVigilantTurretQueuedOrBetter",
+      "link": "UmojanVigilantTurret",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanInfantryArmor1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanInfantryArmorLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanInfantryArmorLevel1QueuedOrBetter",
+      "link": "UmojanInfantryArmorLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanInfantryArmor2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq1200743483CountUpgradeUmojanInfantryArmorLevel1CompleteOnly1CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq1200743483CountUpgradeUmojanInfantryArmorLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanInfantryArmorLevel1CompleteOnly",
+        "link": "UmojanInfantryArmorLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+      "link": "UmojanArmory",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanInfantryArmorLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanInfantryArmorLevel2QueuedOrBetter",
+      "link": "UmojanInfantryArmorLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanInfantryArmor3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq2632066860CountUpgradeUmojanInfantryArmorLevel2CompleteOnly1CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq2632066860CountUpgradeUmojanInfantryArmorLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanInfantryArmorLevel2CompleteOnly",
+        "link": "UmojanInfantryArmorLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+      "link": "UmojanArmory",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanInfantryArmorLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanInfantryArmorLevel3QueuedOrBetter",
+      "link": "UmojanInfantryArmorLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "UmojanHaveAcademy": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitUmojanBarracksCompleteOnlyTechTreeCheat",
+    "link": "UmojanBarracks",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "UmojanHaveMechanicsBay": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitUmojanEngineeringBayCompleteOnlyTechTreeCheat",
+    "link": "UmojanEngineeringBay",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "UmojanScienceBlueBuildFoundry": {
+   "Use": {
+    "op": "and",
+    "id": "AndTechTreeCheatCountBehaviorUmojanScienceConsumerValidatorBlueCompleteOnlyAtUnitCountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorUmojanScienceConsumerValidatorBlueCompleteOnlyAtUnit",
+      "link": "UmojanScienceConsumerValidatorBlue",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+      "link": "UmojanArmory",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "UmojanScienceBlueBuild": {
+   "Use": {
+    "op": "behavior",
+    "id": "CountBehaviorUmojanScienceConsumerValidatorBlueCompleteOnlyAtUnitTechTreeCheat",
+    "link": "UmojanScienceConsumerValidatorBlue",
+    "state": "CompleteOnlyAtUnit"
+   }
+  },
+  "LearnUmojanStasisGun": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanStasisGunQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanStasisGunQueuedOrBetter",
+      "link": "UmojanStasisGun",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanSelfGuidedMissile": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanSelfGuidedMissileQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanSelfGuidedMissileQueuedOrBetter",
+      "link": "UmojanSelfGuidedMissile",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanBattleTankWarp": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanWarpBattletankQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanWarpBattletankQueuedOrBetter",
+      "link": "UmojanWarpBattletank",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanSecondaryHangar": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanSecondaryHangarQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanSecondaryHangarQueuedOrBetter",
+      "link": "UmojanSecondaryHangar",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanPersonalCloaking": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanPersonalCloakingQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanPersonalCloakingQueuedOrBetter",
+      "link": "UmojanPersonalCloaking",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanLockdown": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanLockdownQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanLockdownQueuedOrBetter",
+      "link": "UmojanLockdown",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "UmojanHaveSupplyCache": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_Umojan_SupplyCacheCompleteOnly1812716294TechTreeCheat",
+    "link": "Alias_Umojan_SupplyCache",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "UmojanHaveCommandHub": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitUmojanCommandCenterCompleteOnlyTechTreeCheat",
+    "link": "UmojanCommandCenter",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "UmojanHaveWorkshop": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitUmojanFactoryCompleteOnlyTechTreeCheat",
+    "link": "UmojanFactory",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "UmojanHaveShipyard": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitUmojanStarportCompleteOnlyTechTreeCheat",
+    "link": "UmojanStarport",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "UmojanResearchStrikeMineReserve": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeUmojanStrikeMineReserveCompleteOnly2331502941",
+    "link": "UmojanStrikeMineReserve",
+    "state": "CompleteOnly"
+   }
+  },
+  "LearnUmojanShield1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanShieldsLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanShieldsLevel1QueuedOrBetter",
+      "link": "UmojanShieldsLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShield2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq2685709117CountUpgradeUmojanShieldsLevel1CompleteOnly1CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq2685709117CountUpgradeUmojanShieldsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanShieldsLevel1CompleteOnly",
+        "link": "UmojanShieldsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+      "link": "UmojanArmory",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanShieldsLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanShieldsLevel2QueuedOrBetter",
+      "link": "UmojanShieldsLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanShield3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq419287888CountUpgradeUmojanShieldsLevel2CompleteOnly1CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq419287888CountUpgradeUmojanShieldsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanShieldsLevel2CompleteOnly",
+        "link": "UmojanShieldsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanArmoryCompleteOnlyTechTreeCheat",
+      "link": "UmojanArmory",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanShieldsLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanShieldsLevel3QueuedOrBetter",
+      "link": "UmojanShieldsLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanOverchargeGenerator": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmojanOverchargeGeneratorQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmojanOverchargeGeneratorQueuedOrBetter",
+      "link": "UmojanOverchargeGenerator",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUmojanBlink": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanBlinkQueuedOrBetter0OrCountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanBlinkQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanBlinkQueuedOrBetter",
+        "link": "UmojanBlink",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+        "link": "UmojanScienceBlue",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanStrikeMineReserve": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanStrikeMineReserveQueuedOrBetter0OrCountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanStrikeMineReserveQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanStrikeMineReserveQueuedOrBetter",
+        "link": "UmojanStrikeMineReserve",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+        "link": "UmojanScienceBlue",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanBattlelinkSystem": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanBattlelinkSystemQueuedOrBetter0OrCountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanBattlelinkSystemQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanBattlelinkSystemQueuedOrBetter",
+        "link": "UmojanBattlelinkSystem",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+        "link": "UmojanScienceBlue",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanEngineeringSuit": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanEngineeringSuitQueuedOrBetter0OrCountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanEngineeringSuitQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanEngineeringSuitQueuedOrBetter",
+        "link": "UmojanEngineeringSuit",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+        "link": "UmojanScienceBlue",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanMobileTargeting": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanMobileTargetingQueuedOrBetter0OrCountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanMobileTargetingQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanMobileTargetingQueuedOrBetter",
+        "link": "UmojanMobileTargeting",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceBlueCompleteOnlyAtUnit",
+        "link": "UmojanScienceBlue",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanCloakingField": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanCloakingFieldQueuedOrBetter0OrCountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanCloakingFieldQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanCloakingFieldQueuedOrBetter",
+        "link": "UmojanCloakingField",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+        "link": "UmojanScienceGreen",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanHighOutputReactor": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanHighOutputThrusterQueuedOrBetter0OrCountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanHighOutputThrusterQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanHighOutputThrusterQueuedOrBetter",
+        "link": "UmojanHighOutputThruster",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+        "link": "UmojanScienceGreen",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanOverloadWeapons": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanOverloadWeaponsQueuedOrBetter0OrCountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanOverloadWeaponsQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanOverloadWeaponsQueuedOrBetter",
+        "link": "UmojanOverloadWeapons",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+        "link": "UmojanScienceGreen",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanCorvidReactor": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanCorvidReactorQueuedOrBetter0OrCountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanCorvidReactorQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanCorvidReactorQueuedOrBetter",
+        "link": "UmojanCorvidReactor",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceGreenCompleteOnlyAtUnit",
+        "link": "UmojanScienceGreen",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanWeaponPowerAccumulator": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanWeaponPowerAccumulatorQueuedOrBetter0OrCountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanWeaponPowerAccumulatorQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanWeaponPowerAccumulatorQueuedOrBetter",
+        "link": "UmojanWeaponPowerAccumulator",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+        "link": "UmojanScienceRed",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanPlasmaRecycler": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanPlasmaRecyclerQueuedOrBetter0OrCountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanPlasmaRecyclerQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanPlasmaRecyclerQueuedOrBetter",
+        "link": "UmojanPlasmaRecycler",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+        "link": "UmojanScienceRed",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanCombatShield": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanCombatShieldQueuedOrBetter0OrCountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanCombatShieldQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanCombatShieldQueuedOrBetter",
+        "link": "UmojanCombatShield",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+        "link": "UmojanScienceRed",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUmojanDisruptionWeb": {
+   "Show": {
+    "op": "and",
+    "id": "AndEqCountUpgradeUmojanRangeFinderQueuedOrBetter0OrCountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "eq",
+      "id": "EqCountUpgradeUmojanRangeFinderQueuedOrBetter0",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUmojanRangeFinderQueuedOrBetter",
+        "link": "UmojanRangeFinder",
+        "state": "QueuedOrBetter"
+       },
+       {
+        "op": "external",
+        "id": "0"
+       }
+      ]
+     },
+     {
+      "op": "or",
+      "id": "OrCountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorUmojanScienceRedCompleteOnlyAtUnit",
+        "link": "UmojanScienceRed",
+        "state": "CompleteOnlyAtUnit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "UmojanScienceGreenBuild": {
+   "Use": {
+    "op": "behavior",
+    "id": "CountBehaviorUmojanScienceConsumerValidatorGreenCompleteOnlyAtUnitTechTreeCheat",
+    "link": "UmojanScienceConsumerValidatorGreen",
+    "state": "CompleteOnlyAtUnit"
+   }
+  },
+  "UmojanScienceGreenBuildFleetCore": {
+   "Use": {
+    "op": "and",
+    "id": "AndTechTreeCheatCountBehaviorUmojanScienceConsumerValidatorGreenCompleteOnlyAtUnitCountUnitUmojanFusionCoreCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorUmojanScienceConsumerValidatorGreenCompleteOnlyAtUnit",
+      "link": "UmojanScienceConsumerValidatorGreen",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitUmojanFusionCoreCompleteOnlyTechTreeCheat",
+      "link": "UmojanFusionCore",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "UmojanHaveActiveReconLight": {
+   "Use": {
+    "op": "behavior",
+    "id": "CountBehaviorUmojanAloeSendReconActiveReconCompleteOnlyAtUnit1673332186",
+    "link": "UmojanAloeSendReconActiveRecon",
+    "state": "CompleteOnlyAtUnit"
+   }
+  },
+  "UmojanHaveNoActiveRecon": {
+   "Use": {
+    "op": "not",
+    "id": "Not221391944CountBehaviorUmojanAloeSendReconActiveReconCompleteOnlyAtUnit",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorUmojanAloeSendReconActiveReconCompleteOnlyAtUnit",
+      "link": "UmojanAloeSendReconActiveRecon",
+      "state": "CompleteOnlyAtUnit"
+     }
+    ]
+   }
+  }
+ }
+}

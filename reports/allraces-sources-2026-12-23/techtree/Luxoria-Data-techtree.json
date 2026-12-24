@@ -1,0 +1,3626 @@
+{
+ "mod": "mods/Luxoria-Data.SC2Mod",
+ "races": {
+  "Luxoria": {
+   "units": {
+    "AcolyteArmyExcludedLU": {
+     "name": "Unit/Name/AcolyteArmyExcludedLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AcolyteLU": {
+     "name": "Unit/Name/AcolyteLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Arachnatidlu": {
+     "name": "Unit/Name/Arachnatidlu",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "CatacombsLU": {
+     "name": "Unit/Name/CatacombsLU",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "JackalGuardianLU",
+      "TempleGuardLU",
+      "SolarPrismLU",
+      "PhoenixLU",
+      "WaterElementalLU",
+      "SandstoneGiantLU"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "CatapultLU": {
+     "name": "Unit/Name/CatapultLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "CoopCasterLuxoria": {
+     "name": "Unit/Name/CoopCasterLuxoria",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Other,ObjectFamily:FactionEvolved",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DesertMonkey": {
+     "name": "Unit/Name/DesertMonkey",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DuneMawLU": {
+     "name": "Unit/Name/DuneMawLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "75"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Ranged",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DuneSovereignLU": {
+     "name": "Unit/Name/DuneSovereignLU",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "EnergyLashMissileUnitLU": {
+     "name": "Unit/Name/EnergyLashMissileUnitLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "FireBlastPhoenixUnit": {
+     "name": "Unit/Name/FireBlastPhoenixUnit",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "FlameLobberMissileUnitLU": {
+     "name": "Unit/Name/FlameLobberMissileUnitLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "GlobeLU": {
+     "name": "Unit/Name/GlobeLU",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "JackalGuardianLU": {
+     "name": "Unit/Name/JackalGuardianLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "75"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "KeepLU": {
+     "name": "Unit/Name/KeepLU",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Marine",
+      "Marauder",
+      "Reaper",
+      "Ghost"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MysticWellLU": {
+     "name": "Unit/Name/MysticWellLU",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PhoenixEggLU": {
+     "name": "Unit/Name/PhoenixEggLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PhoenixLU": {
+     "name": "Unit/Name/PhoenixLU",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "125"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PyramidLU": {
+     "name": "Unit/Name/PyramidLU",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SaberLU": {
+     "name": "Unit/Name/SaberLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "175",
+      "Vespene": "50"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SandSharkBurrowedLU": {
+     "name": "Unit/Name/SandSharkLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "175",
+      "Vespene": "75"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SandSharkLU": {
+     "name": "Unit/Name/SandSharkLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "175",
+      "Vespene": "75"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SandstoneGiantBoulderMissileLU": {
+     "name": "Unit/Name/SandstoneGiantBoulderMissileLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SandstoneGiantLU": {
+     "name": "Unit/Name/SandstoneGiantLU",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "350",
+      "Vespene": "200"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ScorchingSandMissileUnit": {
+     "name": "Unit/Name/ScorchingSandMissileUnit",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SerpentBrazierLU": {
+     "name": "Unit/Name/SerpentBrazierLU",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SerpentCore": {
+     "name": "Unit/Name/SerpentCore",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "400"
+     },
+     "food": "11",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ShieldBearerLU": {
+     "name": "Unit/Name/ShieldBearerLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "80"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SkirmisherLU": {
+     "name": "Unit/Name/SkirmisherLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "10"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekMarshCrocodileLU": {
+     "name": "Unit/Name/SobekMarshCrocodileLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "75"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekNileCrocodileLU": {
+     "name": "Unit/Name/SobekNileCrocodileLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "25"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekPetsuchosAscendantLU": {
+     "name": "Unit/Name/SobekPetsuchosAscendantLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "350",
+      "Vespene": "250"
+     },
+     "food": "-7",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Ranged",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekPetsuchosAscendantMissileLU": {
+     "name": "Unit/Name/SobekPetsuchosAscendantMissileLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekPetsuchosLU": {
+     "name": "Unit/Name/SobekPetsuchosLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "175"
+     },
+     "food": "-5",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Ranged",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekPetsuchosMissileLU": {
+     "name": "Unit/Name/SobekPetsuchosMissileLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekRiverOracleLU": {
+     "name": "Unit/Name/SobekRiverOracleLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "150"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Ranged",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekRiverOracleMissileLU": {
+     "name": "Unit/Name/SobekRiverOracleMissileLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekRiverSanctumLU": {
+     "name": "Unit/Name/SobekRiverSanctumLU",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "SobekNileCrocodileLU",
+      "SobekPetsuchosLU",
+      "SobekPetsuchosAscendantLU",
+      "SobekMarshCrocodileLU",
+      "SobekScaledSentinelLU"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekScaledSentinelLU": {
+     "name": "Unit/Name/SobekScaledSentinelLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "50"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SobekTempleGuardLU": {
+     "name": "Unit/Name/SobekTempleGuardLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "100"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SolarHierophantLU": {
+     "name": "Unit/Name/SolarHierophantLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Ranged",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SolarHierophantMissileLU": {
+     "name": "Unit/Name/SolarHierophantMissileLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SolarPrismLU": {
+     "name": "Unit/Name/SolarPrismLU",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "50"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SorcererAttackMissileLU": {
+     "name": "Unit/Name/SorcererAttackMissileLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SorcererLU": {
+     "name": "Unit/Name/SorcererLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "200"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SorcererMeditatingLU": {
+     "name": "Unit/Name/SorcererLU",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "200"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SunOrb": {
+     "name": "Unit/Name/SunOrb",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SunforgedUshabtiLU": {
+     "name": "Unit/Name/SunforgedUshabtiLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "175",
+      "Vespene": "75"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SunstoneBastion": {
+     "name": "Unit/Name/SunstoneBastion",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "100"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TempleGuardLU": {
+     "name": "Unit/Name/TempleGuardLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TempleLU": {
+     "name": "Unit/Name/TempleLU",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "JackalGuardianLU",
+      "TempleGuardLU",
+      "SolarPrismLU",
+      "PhoenixLU",
+      "WaterElementalLU",
+      "SandstoneGiantLU",
+      "SunforgedUshabtiLU",
+      "SolarHierophantLU"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TombshellLU": {
+     "name": "Unit/Name/TombshellLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "100"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TowerFireMissileUnitLU": {
+     "name": "Unit/Name/TowerFireMissileUnitLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TowerLU": {
+     "name": "Unit/Name/TowerLU",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TowerUnattunedMissileUnitLU": {
+     "name": "Unit/Name/TowerUnattunedMissileUnitLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TowerWaterMissileUnitLU": {
+     "name": "Unit/Name/TowerWaterMissileUnitLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "WaterCannonMissileUnitlu": {
+     "name": "Unit/Name/WaterCannonMissileUnitlu",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "WaterElementalLU": {
+     "name": "Unit/Name/WaterElementalLU",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "125"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "WaterLobberMissileUnitLU": {
+     "name": "Unit/Name/WaterLobberMissileUnitLU",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "WaterLobberMissileUnitLU2": {
+     "name": "Unit/Name/WaterLobberMissileUnitLU2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    }
+   },
+   "commands": [
+    {
+     "source": "AcolyteArmyExcludedLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "SerpentCore",
+     "button": "SerpentCoreLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteArmyExcludedLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "GlobeLU",
+     "button": "GlobeLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteArmyExcludedLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "PyramidLU",
+     "button": "PyramidLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteArmyExcludedLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "KeepLU",
+     "button": "KeepLU",
+     "on_card": true,
+     "requirement": "HaveGlobelu"
+    },
+    {
+     "source": "AcolyteArmyExcludedLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "SerpentBrazierLU",
+     "button": "SerpentBrazierLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteArmyExcludedLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build6",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "MysticWellLU",
+     "button": "MysticWellLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteArmyExcludedLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build7",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TempleLU",
+     "button": "Shrinelu",
+     "on_card": true,
+     "requirement": "HaveWellorBrazier"
+    },
+    {
+     "source": "AcolyteArmyExcludedLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build8",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TowerLU",
+     "button": "TowerLU",
+     "on_card": true,
+     "requirement": "HaveShrinelu"
+    },
+    {
+     "source": "AcolyteArmyExcludedLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build9",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "CatacombsLU",
+     "button": "CatacombsLU",
+     "on_card": true,
+     "requirement": "HaveSunholdlu"
+    },
+    {
+     "source": "AcolyteArmyExcludedLU",
+     "abil": "AcolyteArmyIncludeLU",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AcolyteLU",
+     "button": "AcolyteArmyIncludeLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "SerpentCore",
+     "button": "SerpentCoreLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "GlobeLU",
+     "button": "GlobeLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "PyramidLU",
+     "button": "PyramidLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "KeepLU",
+     "button": "KeepLU",
+     "on_card": true,
+     "requirement": "HaveGlobelu"
+    },
+    {
+     "source": "AcolyteLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "SerpentBrazierLU",
+     "button": "SerpentBrazierLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build6",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "MysticWellLU",
+     "button": "MysticWellLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "AcolyteLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build7",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TempleLU",
+     "button": "Shrinelu",
+     "on_card": true,
+     "requirement": "HaveWellorBrazier"
+    },
+    {
+     "source": "AcolyteLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build8",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TowerLU",
+     "button": "TowerLU",
+     "on_card": true,
+     "requirement": "HaveShrinelu"
+    },
+    {
+     "source": "AcolyteLU",
+     "abil": "BuildAcolyteLU",
+     "cmd": "Build9",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "CatacombsLU",
+     "button": "CatacombsLU",
+     "on_card": true,
+     "requirement": "HaveSunholdlu"
+    },
+    {
+     "source": "AcolyteLU",
+     "abil": "AcolyteArmyExcludeLU",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "AcolyteArmyExcludedLU",
+     "button": "AcolyteArmyExcludeLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CatacombsLU",
+     "abil": "CatacombsTrainLU",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SandSharkLU",
+     "button": "SandSharkLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CatacombsLU",
+     "abil": "CatacombsTrainLU",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TombshellLU",
+     "button": "TombshellLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CatacombsLU",
+     "abil": "CatacombsTrainLU",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "DuneMawLU",
+     "button": "DuneMawLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "CatacombsLU",
+     "abil": "CatacombsTrainLU",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "DuneSovereignLU",
+     "button": "DuneSovereignLU",
+     "on_card": true,
+     "requirement": "RecruitDuneSovereignlu"
+    },
+    {
+     "source": "KeepLU",
+     "abil": "TrainSunholdlu",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ShieldBearerLU",
+     "button": "ShieldBearerLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "KeepLU",
+     "abil": "TrainSunholdlu",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SkirmisherLU",
+     "button": "SandSpearsLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "KeepLU",
+     "abil": "TrainSunholdlu",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SaberLU",
+     "button": "SaberLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "KeepLU",
+     "abil": "TrainSunholdlu",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SorcererLU",
+     "button": "SorcererLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "PreservingRitesLU",
+     "button": "PreservingRitesLU",
+     "on_card": true,
+     "requirement": "LearnPreservedRiteLU"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "NumbingWatersLU",
+     "button": "NumbingWaterslu",
+     "on_card": true,
+     "requirement": "LearnNumbingWaterslu"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "PressurizedCannonLU",
+     "button": "PressurizedCannonsLUUpgrade",
+     "on_card": true,
+     "requirement": "LearnPressureCannonlu"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "OasisConduitLU",
+     "button": "OasisConduitLU",
+     "on_card": true,
+     "requirement": "LearnOasisConduitlu"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "KineticFeedbackLU",
+     "button": "KineticFeedbacklu",
+     "on_card": true,
+     "requirement": "LearnKineticFeedback"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "GuardianJackalUnyieldingJudgmentUpgradeLU",
+     "button": "UnyieldingJudgmentLU",
+     "on_card": true,
+     "requirement": "LearnUnyieldingJudgement"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ImmortalizationRitesLU",
+     "button": "ImmortalizationRitesLU",
+     "on_card": true,
+     "requirement": "LearnImmortalizationRitesLU"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DebilitatingSandstormsLU",
+     "button": "SandstormLU",
+     "on_card": true,
+     "requirement": "LearnDebilitatingSandstormLU"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DuneMawStickySnareUpgradeLU",
+     "button": "DuneMawStickySnareLU",
+     "on_card": true,
+     "requirement": "LearnDuneMawStickySnareLU"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaPhysicalArmorLevel1",
+     "button": "LuxoriaPhysicalArmorLevel1",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel1"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaPhysicalArmorLevel2",
+     "button": "LuxoriaPhysicalArmorLevel2",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel2"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaPhysicalArmorLevel3",
+     "button": "LuxoriaPhysicalArmorLevel3",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel3"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research13",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaMagicalArmorLevel1",
+     "button": "LuxoriaMagicalArmorLevel1",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalArmorLevel1"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research14",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaMagicalArmorLevel2",
+     "button": "LuxoriaMagicalArmorLevel2",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalArmorLevel2"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research15",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaMagicalArmorLevel3",
+     "button": "LuxoriaMagicalArmorLevel3",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalArmorLevel3"
+    },
+    {
+     "source": "MysticWellLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research16",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FocusedLensLU",
+     "button": "FocusedBeamLU",
+     "on_card": true,
+     "requirement": "LearnFocusedLensLU"
+    },
+    {
+     "source": "PhoenixLU",
+     "abil": "PhoenixDuskLU",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "PhoenixEggLU",
+     "button": "DuskPhoenixLu",
+     "on_card": true,
+     "requirement": "PhoenixDawnReadyLU"
+    },
+    {
+     "source": "SandSharkBurrowedLU",
+     "abil": "SandSharkBurrowUpLU",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SandSharkLU",
+     "button": "BurrowUp",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SandSharkLU",
+     "abil": "SandSharkBurrowDownLU",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SandSharkBurrowedLU",
+     "button": "BurrowDown",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "KindlePowerLU",
+     "button": "KindlePower",
+     "on_card": true,
+     "requirement": "LearnKindlePowerLU"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaPhysicalWeaponsLevel1",
+     "button": "LuxoriaPhysicalWeaponsLevel1",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalWeaponsLevel1"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SearingEdgelu",
+     "button": "SearingEdgeLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SearingSands",
+     "button": "SearingSandsLU",
+     "on_card": true,
+     "requirement": "LearnSearingSands"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "GuardianJackalRelentlessPursuitUpgradeLU",
+     "button": "RelentlessPursuitlu",
+     "on_card": true,
+     "requirement": "LearnRelentlessPursuitlu"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ClosedCircuitLU",
+     "button": "ClosedCircuitLU",
+     "on_card": true,
+     "requirement": "LearnClosedCircuitLU"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaPhysicalWeaponsLevel2",
+     "button": "LuxoriaPhysicalWeaponsLevel2",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalWeaponsLevel2"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaPhysicalWeaponsLevel3",
+     "button": "LuxoriaPhysicalWeaponsLevel3",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalWeaponsLevel3"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaMagicalWeaponsLevel1",
+     "button": "LuxoriaMagicalWeaponsLevel1",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalWeaponsLevel1"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaMagicalWeaponsLevel2",
+     "button": "LuxoriaMagicalWeaponsLevel2",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalWeaponsLevel2"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaMagicalWeaponsLevel3",
+     "button": "LuxoriaMagicalWeaponsLevel3",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalWeaponsLevel3"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TombshellSiegebreakerShellLU",
+     "button": "TombshellSiegebreakerShellLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research13",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "MovementUnlockUpgradeLU",
+     "button": "MovementUnlockUpgradeLU",
+     "on_card": true,
+     "requirement": "LearnMovementUnlockUpgradeLU"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "SerpentBrazierResearch",
+     "cmd": "Research14",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "AerialRefractionLU",
+     "button": "AerialRefractionLU",
+     "on_card": true,
+     "requirement": "LearnAerialRefractionLU"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "PreservingRitesLU",
+     "button": "PreservingRitesLU",
+     "on_card": false,
+     "requirement": "LearnPreservedRiteLU"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "NumbingWatersLU",
+     "button": "NumbingWaterslu",
+     "on_card": false,
+     "requirement": "LearnNumbingWaterslu"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "PressurizedCannonLU",
+     "button": "PressurizedCannonsLUUpgrade",
+     "on_card": false,
+     "requirement": "LearnPressureCannonlu"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "OasisConduitLU",
+     "button": "OasisConduitLU",
+     "on_card": false,
+     "requirement": "LearnOasisConduitlu"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "KineticFeedbackLU",
+     "button": "KineticFeedbacklu",
+     "on_card": false,
+     "requirement": "LearnKineticFeedback"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "GuardianJackalUnyieldingJudgmentUpgradeLU",
+     "button": "UnyieldingJudgmentLU",
+     "on_card": false,
+     "requirement": "LearnUnyieldingJudgement"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ImmortalizationRitesLU",
+     "button": "ImmortalizationRitesLU",
+     "on_card": false,
+     "requirement": "LearnImmortalizationRitesLU"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DebilitatingSandstormsLU",
+     "button": "SandstormLU",
+     "on_card": false,
+     "requirement": "LearnDebilitatingSandstormLU"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DuneMawStickySnareUpgradeLU",
+     "button": "DuneMawStickySnareLU",
+     "on_card": false,
+     "requirement": "LearnDuneMawStickySnareLU"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaPhysicalArmorLevel1",
+     "button": "LuxoriaPhysicalArmorLevel1",
+     "on_card": false,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel1"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaPhysicalArmorLevel2",
+     "button": "LuxoriaPhysicalArmorLevel2",
+     "on_card": false,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel2"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaPhysicalArmorLevel3",
+     "button": "LuxoriaPhysicalArmorLevel3",
+     "on_card": false,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel3"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research13",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaMagicalArmorLevel1",
+     "button": "LuxoriaMagicalArmorLevel1",
+     "on_card": false,
+     "requirement": "LearnLuxoriaMagicalArmorLevel1"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research14",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaMagicalArmorLevel2",
+     "button": "LuxoriaMagicalArmorLevel2",
+     "on_card": false,
+     "requirement": "LearnLuxoriaMagicalArmorLevel2"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research15",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LuxoriaMagicalArmorLevel3",
+     "button": "LuxoriaMagicalArmorLevel3",
+     "on_card": false,
+     "requirement": "LearnLuxoriaMagicalArmorLevel3"
+    },
+    {
+     "source": "SerpentBrazierLU",
+     "abil": "MysticWellResearch",
+     "cmd": "Research16",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FocusedLensLU",
+     "button": "FocusedBeamLU",
+     "on_card": false,
+     "requirement": "LearnFocusedLensLU"
+    },
+    {
+     "source": "SerpentCore",
+     "abil": "TrainSerpentCore",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "DesertMonkey",
+     "button": "DesertMonkeyLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SerpentCore",
+     "abil": "TrainSerpentCore",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "AcolyteLU",
+     "button": "AcolyteLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SerpentCore",
+     "abil": "MonkeySensesResearchlu",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FeralSensesLU",
+     "button": "MonkeySensesLU",
+     "on_card": true,
+     "requirement": "LearnFeralSensesLU"
+    },
+    {
+     "source": "SobekRiverSanctumLU",
+     "abil": "SobekSanctumTrainLU",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SobekTempleGuardLU",
+     "button": "SobekTempleGuardLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SobekRiverSanctumLU",
+     "abil": "SobekSanctumTrainLU",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SobekRiverOracleLU",
+     "button": "SobekRiverOracleLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SobekRiverSanctumLU",
+     "abil": "SobekSanctumTrainLU",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SobekNileCrocodileLU",
+     "button": "SobekNileCrocodileLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SobekRiverSanctumLU",
+     "abil": "SobekSanctumTrainLU",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SobekPetsuchosLU",
+     "button": "SobekPetsuchosLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SobekRiverSanctumLU",
+     "abil": "SobekSanctumTrainLU",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SobekPetsuchosAscendantLU",
+     "button": "SobekPetsuchosAscendantLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SobekRiverSanctumLU",
+     "abil": "SobekSanctumTrainLU",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SobekMarshCrocodileLU",
+     "button": "SobekMarshCrocodileLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SobekRiverSanctumLU",
+     "abil": "SobekSanctumTrainLU",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SobekScaledSentinelLU",
+     "button": "SobekScaledSentinelLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SorcererLU",
+     "abil": "MeditateOnLU",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SorcererMeditatingLU",
+     "button": "MeditateOnLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SorcererMeditatingLU",
+     "abil": "MeditateOffLU",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SorcererLU",
+     "button": "MeditateOffLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TempleLU",
+     "abil": "TempleTrainLU",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "JackalGuardianLU",
+     "button": "JackalGuardianLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TempleLU",
+     "abil": "TempleTrainLU",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TempleGuardLU",
+     "button": "TempleGuardLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TempleLU",
+     "abil": "TempleTrainLU",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SolarPrismLU",
+     "button": "SolarPrismLU",
+     "on_card": true,
+     "requirement": "RecruitSolarPrismLU"
+    },
+    {
+     "source": "TempleLU",
+     "abil": "TempleTrainLU",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "PhoenixLU",
+     "button": "PhoenixLU",
+     "on_card": true,
+     "requirement": "RecruitPhoenixlu"
+    },
+    {
+     "source": "TempleLU",
+     "abil": "TempleTrainLU",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "WaterElementalLU",
+     "button": "WaterElementalLU",
+     "on_card": true,
+     "requirement": "RecruitWaterElementallu"
+    },
+    {
+     "source": "TempleLU",
+     "abil": "TempleTrainLU",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SandstoneGiantLU",
+     "button": "SandstoneGiantLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TempleLU",
+     "abil": "TempleTrainLU",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SunforgedUshabtiLU",
+     "button": "SunforgedUshabtiLU",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TempleLU",
+     "abil": "TempleTrainLU",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SolarHierophantLU",
+     "button": "SolarHierophantLU",
+     "on_card": true,
+     "requirement": null
+    }
+   ],
+   "edges": [
+    {
+     "from": "AcolyteArmyExcludedLU",
+     "to": "SerpentCore",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteArmyExcludedLU",
+     "to": "GlobeLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteArmyExcludedLU",
+     "to": "PyramidLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteArmyExcludedLU",
+     "to": "KeepLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build4",
+     "on_card": true,
+     "requirement": "HaveGlobelu"
+    },
+    {
+     "from": "GlobeLU",
+     "to": "KeepLU",
+     "kind": "unlocks",
+     "via": "HaveGlobelu",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitGlobeLUCompleteOnly3722528385TechTreeCheat",
+     "command": "BuildAcolyteLU,Build4"
+    },
+    {
+     "from": "AcolyteArmyExcludedLU",
+     "to": "SerpentBrazierLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteArmyExcludedLU",
+     "to": "MysticWellLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build6",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteArmyExcludedLU",
+     "to": "TempleLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build7",
+     "on_card": true,
+     "requirement": "HaveWellorBrazier"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "TempleLU",
+     "kind": "unlocks",
+     "via": "HaveWellorBrazier",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitSerpentBrazierLUCompleteOnly",
+     "command": "BuildAcolyteLU,Build7"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "TempleLU",
+     "kind": "unlocks",
+     "via": "HaveWellorBrazier",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitMysticWellLUCompleteOnly1872115059",
+     "command": "BuildAcolyteLU,Build7"
+    },
+    {
+     "from": "AcolyteArmyExcludedLU",
+     "to": "TowerLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build8",
+     "on_card": true,
+     "requirement": "HaveShrinelu"
+    },
+    {
+     "from": "TempleLU",
+     "to": "TowerLU",
+     "kind": "unlocks",
+     "via": "HaveShrinelu",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTempleLUCompleteOnly1181813127TechTreeCheat",
+     "command": "BuildAcolyteLU,Build8"
+    },
+    {
+     "from": "AcolyteArmyExcludedLU",
+     "to": "CatacombsLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build9",
+     "on_card": true,
+     "requirement": "HaveSunholdlu"
+    },
+    {
+     "from": "KeepLU",
+     "to": "CatacombsLU",
+     "kind": "unlocks",
+     "via": "HaveSunholdlu",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitKeepLUCompleteOnly3345704420TechTreeCheat",
+     "command": "BuildAcolyteLU,Build9"
+    },
+    {
+     "from": "AcolyteArmyExcludedLU",
+     "to": "AcolyteLU",
+     "kind": "morphs",
+     "via": "AcolyteArmyIncludeLU,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteLU",
+     "to": "SerpentCore",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteLU",
+     "to": "GlobeLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteLU",
+     "to": "PyramidLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteLU",
+     "to": "KeepLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build4",
+     "on_card": true,
+     "requirement": "HaveGlobelu"
+    },
+    {
+     "from": "GlobeLU",
+     "to": "KeepLU",
+     "kind": "unlocks",
+     "via": "HaveGlobelu",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitGlobeLUCompleteOnly3722528385TechTreeCheat",
+     "command": "BuildAcolyteLU,Build4"
+    },
+    {
+     "from": "AcolyteLU",
+     "to": "SerpentBrazierLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteLU",
+     "to": "MysticWellLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build6",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "AcolyteLU",
+     "to": "TempleLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build7",
+     "on_card": true,
+     "requirement": "HaveWellorBrazier"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "TempleLU",
+     "kind": "unlocks",
+     "via": "HaveWellorBrazier",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitSerpentBrazierLUCompleteOnly",
+     "command": "BuildAcolyteLU,Build7"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "TempleLU",
+     "kind": "unlocks",
+     "via": "HaveWellorBrazier",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitMysticWellLUCompleteOnly1872115059",
+     "command": "BuildAcolyteLU,Build7"
+    },
+    {
+     "from": "AcolyteLU",
+     "to": "TowerLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build8",
+     "on_card": true,
+     "requirement": "HaveShrinelu"
+    },
+    {
+     "from": "TempleLU",
+     "to": "TowerLU",
+     "kind": "unlocks",
+     "via": "HaveShrinelu",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTempleLUCompleteOnly1181813127TechTreeCheat",
+     "command": "BuildAcolyteLU,Build8"
+    },
+    {
+     "from": "AcolyteLU",
+     "to": "CatacombsLU",
+     "kind": "builds",
+     "via": "BuildAcolyteLU,Build9",
+     "on_card": true,
+     "requirement": "HaveSunholdlu"
+    },
+    {
+     "from": "KeepLU",
+     "to": "CatacombsLU",
+     "kind": "unlocks",
+     "via": "HaveSunholdlu",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitKeepLUCompleteOnly3345704420TechTreeCheat",
+     "command": "BuildAcolyteLU,Build9"
+    },
+    {
+     "from": "AcolyteLU",
+     "to": "AcolyteArmyExcludedLU",
+     "kind": "morphs",
+     "via": "AcolyteArmyExcludeLU,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CatacombsLU",
+     "to": "SandSharkLU",
+     "kind": "produces",
+     "via": "CatacombsTrainLU,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CatacombsLU",
+     "to": "TombshellLU",
+     "kind": "produces",
+     "via": "CatacombsTrainLU,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CatacombsLU",
+     "to": "DuneMawLU",
+     "kind": "produces",
+     "via": "CatacombsTrainLU,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "CatacombsLU",
+     "to": "DuneSovereignLU",
+     "kind": "produces",
+     "via": "CatacombsTrainLU,Train4",
+     "on_card": true,
+     "requirement": "RecruitDuneSovereignlu"
+    },
+    {
+     "from": "LuxoriaPrestigeSolarAscendancyLU",
+     "to": "DuneSovereignLU",
+     "kind": "unlocks",
+     "via": "RecruitDuneSovereignlu",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaPrestigeSolarAscendancyLUCompleteOnly",
+     "command": "CatacombsTrainLU,Train4"
+    },
+    {
+     "from": "KeepLU",
+     "to": "ShieldBearerLU",
+     "kind": "produces",
+     "via": "TrainSunholdlu,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "KeepLU",
+     "to": "SkirmisherLU",
+     "kind": "produces",
+     "via": "TrainSunholdlu,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "KeepLU",
+     "to": "SaberLU",
+     "kind": "produces",
+     "via": "TrainSunholdlu,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "KeepLU",
+     "to": "SorcererLU",
+     "kind": "produces",
+     "via": "TrainSunholdlu,Train4",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "PreservingRitesLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research1",
+     "on_card": true,
+     "requirement": "LearnPreservedRiteLU"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "NumbingWatersLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research2",
+     "on_card": true,
+     "requirement": "LearnNumbingWaterslu"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "PressurizedCannonLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research3",
+     "on_card": true,
+     "requirement": "LearnPressureCannonlu"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "OasisConduitLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research4",
+     "on_card": true,
+     "requirement": "LearnOasisConduitlu"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "KineticFeedbackLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research5",
+     "on_card": true,
+     "requirement": "LearnKineticFeedback"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "GuardianJackalUnyieldingJudgmentUpgradeLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research6",
+     "on_card": true,
+     "requirement": "LearnUnyieldingJudgement"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "ImmortalizationRitesLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research7",
+     "on_card": true,
+     "requirement": "LearnImmortalizationRitesLU"
+    },
+    {
+     "from": "PreservingRitesLU",
+     "to": "ImmortalizationRitesLU",
+     "kind": "unlocks",
+     "via": "LearnImmortalizationRitesLU",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradePreservingRitesLUCompleteOnly",
+     "command": "MysticWellResearch,Research7"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "DebilitatingSandstormsLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research8",
+     "on_card": true,
+     "requirement": "LearnDebilitatingSandstormLU"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "DuneMawStickySnareUpgradeLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research9",
+     "on_card": true,
+     "requirement": "LearnDuneMawStickySnareLU"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "LuxoriaPhysicalArmorLevel1",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research10",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel1"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "LuxoriaPhysicalArmorLevel2",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research11",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel2"
+    },
+    {
+     "from": "LuxoriaPhysicalArmorLevel1",
+     "to": "LuxoriaPhysicalArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaPhysicalArmorLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaPhysicalArmorLevel1CompleteOnly",
+     "command": "MysticWellResearch,Research11"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "LuxoriaPhysicalArmorLevel3",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research12",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel3"
+    },
+    {
+     "from": "LuxoriaPhysicalArmorLevel2",
+     "to": "LuxoriaPhysicalArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaPhysicalArmorLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaPhysicalArmorLevel2CompleteOnly",
+     "command": "MysticWellResearch,Research12"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "LuxoriaMagicalArmorLevel1",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research13",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalArmorLevel1"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "LuxoriaMagicalArmorLevel2",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research14",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalArmorLevel2"
+    },
+    {
+     "from": "LuxoriaMagicalArmorLevel1",
+     "to": "LuxoriaMagicalArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaMagicalArmorLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaMagicalArmorLevel1CompleteOnly",
+     "command": "MysticWellResearch,Research14"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "LuxoriaMagicalArmorLevel3",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research15",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalArmorLevel3"
+    },
+    {
+     "from": "LuxoriaMagicalArmorLevel2",
+     "to": "LuxoriaMagicalArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaMagicalArmorLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaMagicalArmorLevel2CompleteOnly",
+     "command": "MysticWellResearch,Research15"
+    },
+    {
+     "from": "MysticWellLU",
+     "to": "FocusedLensLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research16",
+     "on_card": true,
+     "requirement": "LearnFocusedLensLU"
+    },
+    {
+     "from": "PhoenixLU",
+     "to": "PhoenixEggLU",
+     "kind": "spawns",
+     "via": "PhoenixDuskLU,Execute",
+     "on_card": true,
+     "requirement": "PhoenixDawnReadyLU"
+    },
+    {
+     "from": "SandSharkBurrowedLU",
+     "to": "SandSharkLU",
+     "kind": "morphs",
+     "via": "SandSharkBurrowUpLU,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SandSharkLU",
+     "to": "SandSharkBurrowedLU",
+     "kind": "morphs",
+     "via": "SandSharkBurrowDownLU,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "KindlePowerLU",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research1",
+     "on_card": true,
+     "requirement": "LearnKindlePowerLU"
+    },
+    {
+     "from": "LuxoriaCoopCommanderAccessLU",
+     "to": "KindlePowerLU",
+     "kind": "unlocks",
+     "via": "LearnKindlePowerLU",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU",
+     "command": "SerpentBrazierResearch,Research1"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaPhysicalWeaponsLevel1",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research2",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalWeaponsLevel1"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "SearingEdgelu",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "SearingSands",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research4",
+     "on_card": true,
+     "requirement": "LearnSearingSands"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "GuardianJackalRelentlessPursuitUpgradeLU",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research5",
+     "on_card": true,
+     "requirement": "LearnRelentlessPursuitlu"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "ClosedCircuitLU",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research6",
+     "on_card": true,
+     "requirement": "LearnClosedCircuitLU"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaPhysicalWeaponsLevel2",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research7",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalWeaponsLevel2"
+    },
+    {
+     "from": "LuxoriaPhysicalWeaponsLevel1",
+     "to": "LuxoriaPhysicalWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaPhysicalWeaponsLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaPhysicalWeaponsLevel1CompleteOnly",
+     "command": "SerpentBrazierResearch,Research7"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaPhysicalWeaponsLevel3",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research8",
+     "on_card": true,
+     "requirement": "LearnLuxoriaPhysicalWeaponsLevel3"
+    },
+    {
+     "from": "LuxoriaPhysicalWeaponsLevel2",
+     "to": "LuxoriaPhysicalWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaPhysicalWeaponsLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaPhysicalWeaponsLevel2CompleteOnly",
+     "command": "SerpentBrazierResearch,Research8"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaMagicalWeaponsLevel1",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research9",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalWeaponsLevel1"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaMagicalWeaponsLevel2",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research10",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalWeaponsLevel2"
+    },
+    {
+     "from": "LuxoriaMagicalWeaponsLevel1",
+     "to": "LuxoriaMagicalWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaMagicalWeaponsLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaMagicalWeaponsLevel1CompleteOnly",
+     "command": "SerpentBrazierResearch,Research10"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaMagicalWeaponsLevel3",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research11",
+     "on_card": true,
+     "requirement": "LearnLuxoriaMagicalWeaponsLevel3"
+    },
+    {
+     "from": "LuxoriaMagicalWeaponsLevel2",
+     "to": "LuxoriaMagicalWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaMagicalWeaponsLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaMagicalWeaponsLevel2CompleteOnly",
+     "command": "SerpentBrazierResearch,Research11"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "TombshellSiegebreakerShellLU",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research12",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "MovementUnlockUpgradeLU",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research13",
+     "on_card": true,
+     "requirement": "LearnMovementUnlockUpgradeLU"
+    },
+    {
+     "from": "LuxoriaCoopCommanderAccessLU",
+     "to": "MovementUnlockUpgradeLU",
+     "kind": "unlocks",
+     "via": "LearnMovementUnlockUpgradeLU",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU",
+     "command": "SerpentBrazierResearch,Research13"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "AerialRefractionLU",
+     "kind": "researches",
+     "via": "SerpentBrazierResearch,Research14",
+     "on_card": true,
+     "requirement": "LearnAerialRefractionLU"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "PreservingRitesLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnPreservedRiteLU"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "NumbingWatersLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research2",
+     "on_card": false,
+     "requirement": "LearnNumbingWaterslu"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "PressurizedCannonLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research3",
+     "on_card": false,
+     "requirement": "LearnPressureCannonlu"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "OasisConduitLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnOasisConduitlu"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "KineticFeedbackLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research5",
+     "on_card": false,
+     "requirement": "LearnKineticFeedback"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "GuardianJackalUnyieldingJudgmentUpgradeLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research6",
+     "on_card": false,
+     "requirement": "LearnUnyieldingJudgement"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "ImmortalizationRitesLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research7",
+     "on_card": false,
+     "requirement": "LearnImmortalizationRitesLU"
+    },
+    {
+     "from": "PreservingRitesLU",
+     "to": "ImmortalizationRitesLU",
+     "kind": "unlocks",
+     "via": "LearnImmortalizationRitesLU",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradePreservingRitesLUCompleteOnly",
+     "command": "MysticWellResearch,Research7"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "DebilitatingSandstormsLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research8",
+     "on_card": false,
+     "requirement": "LearnDebilitatingSandstormLU"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "DuneMawStickySnareUpgradeLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research9",
+     "on_card": false,
+     "requirement": "LearnDuneMawStickySnareLU"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaPhysicalArmorLevel1",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research10",
+     "on_card": false,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel1"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaPhysicalArmorLevel2",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research11",
+     "on_card": false,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel2"
+    },
+    {
+     "from": "LuxoriaPhysicalArmorLevel1",
+     "to": "LuxoriaPhysicalArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaPhysicalArmorLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaPhysicalArmorLevel1CompleteOnly",
+     "command": "MysticWellResearch,Research11"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaPhysicalArmorLevel3",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research12",
+     "on_card": false,
+     "requirement": "LearnLuxoriaPhysicalArmorLevel3"
+    },
+    {
+     "from": "LuxoriaPhysicalArmorLevel2",
+     "to": "LuxoriaPhysicalArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaPhysicalArmorLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaPhysicalArmorLevel2CompleteOnly",
+     "command": "MysticWellResearch,Research12"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaMagicalArmorLevel1",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research13",
+     "on_card": false,
+     "requirement": "LearnLuxoriaMagicalArmorLevel1"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaMagicalArmorLevel2",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research14",
+     "on_card": false,
+     "requirement": "LearnLuxoriaMagicalArmorLevel2"
+    },
+    {
+     "from": "LuxoriaMagicalArmorLevel1",
+     "to": "LuxoriaMagicalArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaMagicalArmorLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaMagicalArmorLevel1CompleteOnly",
+     "command": "MysticWellResearch,Research14"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "LuxoriaMagicalArmorLevel3",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research15",
+     "on_card": false,
+     "requirement": "LearnLuxoriaMagicalArmorLevel3"
+    },
+    {
+     "from": "LuxoriaMagicalArmorLevel2",
+     "to": "LuxoriaMagicalArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnLuxoriaMagicalArmorLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaMagicalArmorLevel2CompleteOnly",
+     "command": "MysticWellResearch,Research15"
+    },
+    {
+     "from": "SerpentBrazierLU",
+     "to": "FocusedLensLU",
+     "kind": "researches",
+     "via": "MysticWellResearch,Research16",
+     "on_card": false,
+     "requirement": "LearnFocusedLensLU"
+    },
+    {
+     "from": "SerpentCore",
+     "to": "DesertMonkey",
+     "kind": "produces",
+     "via": "TrainSerpentCore,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SerpentCore",
+     "to": "AcolyteLU",
+     "kind": "produces",
+     "via": "TrainSerpentCore,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SerpentCore",
+     "to": "FeralSensesLU",
+     "kind": "researches",
+     "via": "MonkeySensesResearchlu,Research1",
+     "on_card": true,
+     "requirement": "LearnFeralSensesLU"
+    },
+    {
+     "from": "SobekRiverSanctumLU",
+     "to": "SobekTempleGuardLU",
+     "kind": "produces",
+     "via": "SobekSanctumTrainLU,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SobekRiverSanctumLU",
+     "to": "SobekRiverOracleLU",
+     "kind": "produces",
+     "via": "SobekSanctumTrainLU,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SobekRiverSanctumLU",
+     "to": "SobekNileCrocodileLU",
+     "kind": "produces",
+     "via": "SobekSanctumTrainLU,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SobekRiverSanctumLU",
+     "to": "SobekPetsuchosLU",
+     "kind": "produces",
+     "via": "SobekSanctumTrainLU,Train4",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SobekRiverSanctumLU",
+     "to": "SobekPetsuchosAscendantLU",
+     "kind": "produces",
+     "via": "SobekSanctumTrainLU,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SobekRiverSanctumLU",
+     "to": "SobekMarshCrocodileLU",
+     "kind": "produces",
+     "via": "SobekSanctumTrainLU,Train6",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SobekRiverSanctumLU",
+     "to": "SobekScaledSentinelLU",
+     "kind": "produces",
+     "via": "SobekSanctumTrainLU,Train7",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SorcererLU",
+     "to": "SorcererMeditatingLU",
+     "kind": "morphs",
+     "via": "MeditateOnLU,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SorcererMeditatingLU",
+     "to": "SorcererLU",
+     "kind": "morphs",
+     "via": "MeditateOffLU,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TempleLU",
+     "to": "JackalGuardianLU",
+     "kind": "produces",
+     "via": "TempleTrainLU,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TempleLU",
+     "to": "TempleGuardLU",
+     "kind": "produces",
+     "via": "TempleTrainLU,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TempleLU",
+     "to": "SolarPrismLU",
+     "kind": "produces",
+     "via": "TempleTrainLU,Train3",
+     "on_card": true,
+     "requirement": "RecruitSolarPrismLU"
+    },
+    {
+     "from": "TempleLU",
+     "to": "PhoenixLU",
+     "kind": "produces",
+     "via": "TempleTrainLU,Train4",
+     "on_card": true,
+     "requirement": "RecruitPhoenixlu"
+    },
+    {
+     "from": "TempleLU",
+     "to": "WaterElementalLU",
+     "kind": "produces",
+     "via": "TempleTrainLU,Train5",
+     "on_card": true,
+     "requirement": "RecruitWaterElementallu"
+    },
+    {
+     "from": "LuxoriaPrestigeOasisHierophantLU",
+     "to": "WaterElementalLU",
+     "kind": "unlocks",
+     "via": "RecruitWaterElementallu",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeLuxoriaPrestigeOasisHierophantLUCompleteOnly",
+     "command": "TempleTrainLU,Train5"
+    },
+    {
+     "from": "TempleLU",
+     "to": "SandstoneGiantLU",
+     "kind": "produces",
+     "via": "TempleTrainLU,Train6",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TempleLU",
+     "to": "SunforgedUshabtiLU",
+     "kind": "produces",
+     "via": "TempleTrainLU,Train7",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TempleLU",
+     "to": "SolarHierophantLU",
+     "kind": "produces",
+     "via": "TempleTrainLU,Train8",
+     "on_card": true,
+     "requirement": null
+    }
+   ],
+   "start": [
+    {
+     "unit": "SerpentCore",
+     "count": "1"
+    },
+    {
+     "unit": "DesertMonkey",
+     "count": "6"
+    },
+    {
+     "unit": "AcolyteLU",
+     "count": "1"
+    }
+   ]
+  }
+ },
+ "requirements": {
+  "HaveGlobelu": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitGlobeLUCompleteOnly3722528385TechTreeCheat",
+    "link": "GlobeLU",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveWellorBrazier": {
+   "Use": {
+    "op": "or",
+    "id": "OrCountUnitSerpentBrazierLUCompleteOnlyCountUnitMysticWellLUCompleteOnly1872115059",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitSerpentBrazierLUCompleteOnly",
+      "link": "SerpentBrazierLU",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMysticWellLUCompleteOnly1872115059",
+      "link": "MysticWellLU",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveShrinelu": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTempleLUCompleteOnly1181813127TechTreeCheat",
+    "link": "TempleLU",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveSunholdlu": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitKeepLUCompleteOnly3345704420TechTreeCheat",
+    "link": "KeepLU",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "RecruitDuneSovereignlu": {
+   "Use": {
+    "op": "or",
+    "id": "LuxoriaDuneSovereignPrestigeRecruitOr",
+    "args": [
+     {
+      "op": "gte",
+      "id": "GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit35629225812",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit3562922581",
+        "link": "NearFireAttunedGlobeLU",
+        "state": "CompleteOnlyAtUnit"
+       },
+       {
+        "op": "external",
+        "id": "2"
+       }
+      ]
+     },
+     {
+      "op": "and",
+      "id": "LuxoriaSolarSovereignOneGlobeAnd",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeLuxoriaPrestigeSolarAscendancyLUCompleteOnly",
+        "link": "LuxoriaPrestigeSolarAscendancyLU",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "gte",
+        "id": "GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit571313101",
+        "args": [
+         {
+          "op": "behavior",
+          "id": "CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit57131310",
+          "link": "NearFireAttunedGlobeLU",
+          "state": "CompleteOnlyAtUnit"
+         },
+         {
+          "op": "external",
+          "id": "1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnPreservedRiteLU": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradePreservingRitesLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradePreservingRitesLUQueuedOrBetter",
+      "link": "PreservingRitesLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnNumbingWaterslu": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeNumbingWatersLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeNumbingWatersLUQueuedOrBetter",
+      "link": "NumbingWatersLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnPressureCannonlu": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradePressurizedCannonLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradePressurizedCannonLUQueuedOrBetter",
+      "link": "PressurizedCannonLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnOasisConduitlu": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeOasisConduitLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeOasisConduitLUQueuedOrBetter",
+      "link": "OasisConduitLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnKineticFeedback": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeKineticFeedbackLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeKineticFeedbackLUQueuedOrBetter",
+      "link": "KineticFeedbackLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnUnyieldingJudgement": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeGuardianJackalUnyieldingJudgmentUpgradeLUQueuedOrBetter",
+      "link": "GuardianJackalUnyieldingJudgmentUpgradeLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnImmortalizationRitesLU": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeImmortalizationRitesLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeImmortalizationRitesLUQueuedOrBetter",
+      "link": "ImmortalizationRitesLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   },
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradePreservingRitesLUCompleteOnly",
+    "link": "PreservingRitesLU",
+    "state": "CompleteOnly"
+   }
+  },
+  "LearnDebilitatingSandstormLU": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDebilitatingSandstormsLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDebilitatingSandstormsLUQueuedOrBetter",
+      "link": "DebilitatingSandstormsLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnDuneMawStickySnareLU": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeDuneMawStickySnareQueuedOrBetterLU",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDuneMawStickySnareQueuedOrBetterLU",
+      "link": "DuneMawStickySnareUpgradeLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaPhysicalArmorLevel1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaPhysicalArmorLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaPhysicalArmorLevel1QueuedOrBetter",
+      "link": "LuxoriaPhysicalArmorLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaPhysicalArmorLevel2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeLuxoriaPhysicalArmorLevel1CompleteOnly",
+    "link": "LuxoriaPhysicalArmorLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaPhysicalArmorLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaPhysicalArmorLevel2QueuedOrBetter",
+      "link": "LuxoriaPhysicalArmorLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaPhysicalArmorLevel3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeLuxoriaPhysicalArmorLevel2CompleteOnly",
+    "link": "LuxoriaPhysicalArmorLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaPhysicalArmorLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaPhysicalArmorLevel3QueuedOrBetter",
+      "link": "LuxoriaPhysicalArmorLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaMagicalArmorLevel1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaMagicalArmorLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaMagicalArmorLevel1QueuedOrBetter",
+      "link": "LuxoriaMagicalArmorLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaMagicalArmorLevel2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeLuxoriaMagicalArmorLevel1CompleteOnly",
+    "link": "LuxoriaMagicalArmorLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaMagicalArmorLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaMagicalArmorLevel2QueuedOrBetter",
+      "link": "LuxoriaMagicalArmorLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaMagicalArmorLevel3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeLuxoriaMagicalArmorLevel2CompleteOnly",
+    "link": "LuxoriaMagicalArmorLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaMagicalArmorLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaMagicalArmorLevel3QueuedOrBetter",
+      "link": "LuxoriaMagicalArmorLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnFocusedLensLU": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeFocusedLensLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeFocusedLensLUQueuedOrBetter",
+      "link": "FocusedLensLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "PhoenixDawnReadyLU": {
+   "Use": {
+    "op": "CRequirementNE",
+    "id": "NECountBehaviorPhoenixDawnReadyLUCompleteOnlyAtUnit0",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorPhoenixDawnReadyLUCompleteOnlyAtUnit",
+      "link": "PhoenixDawnReadyLU",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnKindlePowerLU": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU",
+    "link": "LuxoriaCoopCommanderAccessLU",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "and",
+    "id": "ShowKindlePowerCoopLU",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU",
+      "link": "LuxoriaCoopCommanderAccessLU",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeKindlePowerLUQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeKindlePowerLUQueuedOrBetter",
+        "link": "KindlePowerLU",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaPhysicalWeaponsLevel1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaPhysicalWeaponsLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaPhysicalWeaponsLevel1QueuedOrBetter",
+      "link": "LuxoriaPhysicalWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnSearingSands": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeSearingSandsQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSearingSandsQueuedOrBetter",
+      "link": "SearingSands",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnRelentlessPursuitlu": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeGuardianJackalRelentlessPursuitUpgradeLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeGuardianJackalRelentlessPursuitUpgradeLUQueuedOrBetter",
+      "link": "GuardianJackalRelentlessPursuitUpgradeLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnClosedCircuitLU": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeClosedCircuitLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeClosedCircuitLUQueuedOrBetter",
+      "link": "ClosedCircuitLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaPhysicalWeaponsLevel2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeLuxoriaPhysicalWeaponsLevel1CompleteOnly",
+    "link": "LuxoriaPhysicalWeaponsLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaPhysicalWeaponsLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaPhysicalWeaponsLevel2QueuedOrBetter",
+      "link": "LuxoriaPhysicalWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaPhysicalWeaponsLevel3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeLuxoriaPhysicalWeaponsLevel2CompleteOnly",
+    "link": "LuxoriaPhysicalWeaponsLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaPhysicalWeaponsLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaPhysicalWeaponsLevel3QueuedOrBetter",
+      "link": "LuxoriaPhysicalWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaMagicalWeaponsLevel1": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaMagicalWeaponsLevel1QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaMagicalWeaponsLevel1QueuedOrBetter",
+      "link": "LuxoriaMagicalWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaMagicalWeaponsLevel2": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeLuxoriaMagicalWeaponsLevel1CompleteOnly",
+    "link": "LuxoriaMagicalWeaponsLevel1",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaMagicalWeaponsLevel2QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaMagicalWeaponsLevel2QueuedOrBetter",
+      "link": "LuxoriaMagicalWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLuxoriaMagicalWeaponsLevel3": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeLuxoriaMagicalWeaponsLevel2CompleteOnly",
+    "link": "LuxoriaMagicalWeaponsLevel2",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeLuxoriaMagicalWeaponsLevel3QueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaMagicalWeaponsLevel3QueuedOrBetter",
+      "link": "LuxoriaMagicalWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnMovementUnlockUpgradeLU": {
+   "Use": {
+    "op": "upgrade",
+    "id": "CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU",
+    "link": "LuxoriaCoopCommanderAccessLU",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "and",
+    "id": "ShowMovementUnlockUpgradeLU",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLuxoriaCoopCommanderAccessCompleteOnlyLU",
+      "link": "LuxoriaCoopCommanderAccessLU",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeMovementUnlockQueuedOrBetterLU",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeMovementUnlockQueuedOrBetterLU",
+        "link": "MovementUnlockUpgradeLU",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnAerialRefractionLU": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeAerialRefractionLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeAerialRefractionLUQueuedOrBetter",
+      "link": "AerialRefractionLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnFeralSensesLU": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeFeralSensesLUQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeFeralSensesLUQueuedOrBetter",
+      "link": "FeralSensesLU",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "RecruitSolarPrismLU": {
+   "Use": {
+    "op": "gte",
+    "id": "GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911",
+    "args": [
+     {
+      "op": "behavior",
+      "id": "CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit2641563691",
+      "link": "NearWaterAttunedGlobeLU",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "external",
+      "id": "1"
+     }
+    ]
+   }
+  },
+  "RecruitPhoenixlu": {
+   "Use": {
+    "op": "and",
+    "id": "AndGTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit571313101",
+    "args": [
+     {
+      "op": "gte",
+      "id": "GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit2641563691",
+        "link": "NearWaterAttunedGlobeLU",
+        "state": "CompleteOnlyAtUnit"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "gte",
+      "id": "GTECountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit571313101",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorNearFireAttunedGlobeLUCompleteOnlyAtUnit57131310",
+        "link": "NearFireAttunedGlobeLU",
+        "state": "CompleteOnlyAtUnit"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "RecruitWaterElementallu": {
+   "Use": {
+    "op": "or",
+    "id": "LuxoriaWaterElementalPrestigeRecruitOr",
+    "args": [
+     {
+      "op": "gte",
+      "id": "GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636912",
+      "args": [
+       {
+        "op": "behavior",
+        "id": "CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit2641563691",
+        "link": "NearWaterAttunedGlobeLU",
+        "state": "CompleteOnlyAtUnit"
+       },
+       {
+        "op": "external",
+        "id": "2"
+       }
+      ]
+     },
+     {
+      "op": "and",
+      "id": "LuxoriaOasisElementalOneGlobeAnd",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeLuxoriaPrestigeOasisHierophantLUCompleteOnly",
+        "link": "LuxoriaPrestigeOasisHierophantLU",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "gte",
+        "id": "GTECountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit26415636911",
+        "args": [
+         {
+          "op": "behavior",
+          "id": "CountBehaviorNearWaterAttunedGlobeLUCompleteOnlyAtUnit2641563691",
+          "link": "NearWaterAttunedGlobeLU",
+          "state": "CompleteOnlyAtUnit"
+         },
+         {
+          "op": "external",
+          "id": "1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

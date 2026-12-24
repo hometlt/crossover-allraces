@@ -1,0 +1,5780 @@
+{
+ "mod": "mods/UED-Data.SC2Mod",
+ "races": {
+  "UED": {
+   "units": {
+    "ALLRACE2UEDValkyrie": {
+     "name": "Unit/Name/ALLRACE2UEDValkyrie",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "275",
+      "Vespene": "125"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ATALaserBatteryLMWeapon2": {
+     "name": "Unit/Name/ATALaserBatteryLMWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ATSLaserBatteryLMWeapon2": {
+     "name": "Unit/Name/ATSLaserBatteryLMWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ATSLaserBatteryLMWeapon3": {
+     "name": "Unit/Name/ATSLaserBatteryLMWeapon3",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AcidSalivaWeapon2": {
+     "name": "Unit/Name/AcidSalivaWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Arsenal": {
+     "name": "Unit/Name/Arsenal",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ArsenalHelpDrop": {
+     "name": "Unit/Name/ArsenalHelpDrop",
+     "structure": true,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "BacklashRocketsLMWeapon2": {
+     "name": "Unit/Name/BacklashRocketsLMWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "BeaconUED": {
+     "name": "Unit/Name/BeaconUED",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "BoomerangMissileLaunchers": {
+     "name": "Unit/Name/BoomerangMissileLaunchers",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "CitadelAAT": {
+     "name": "Unit/Name/CitadelAAT",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "CorruptionWeapon2": {
+     "name": "Unit/Name/CorruptionWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "CrimsonEye": {
+     "name": "Unit/Name/CrimsonEye",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "50"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "DrakkarAPC": {
+     "name": "Unit/Name/DrakkarAPC",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "EnrichmentTower": {
+     "name": "Unit/Name/EnrichmentTower",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "FieldBureau": {
+     "name": "Unit/Name/FieldBureau",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Garmr": {
+     "name": "Unit/Name/Garmr",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "GarmrDownUED": {
+     "name": "Unit/Name/GarmrDownUED",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HeavyTower": {
+     "name": "Unit/Name/HeavyTower",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "225"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HonorguardCruiser": {
+     "name": "Unit/Name/HonorguardCruiser",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "400",
+      "Vespene": "300"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Huracan": {
+     "name": "Unit/Name/Huracan",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "InfusionTower": {
+     "name": "Unit/Name/InfusionTower",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "50"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Lazarus": {
+     "name": "Unit/Name/Lazarus",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "75"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "LongboltMissileWeapon2": {
+     "name": "Unit/Name/LongboltMissileWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MCHL4GrenadeLauncher": {
+     "name": "Unit/Name/MCHL4GrenadeLauncher",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MilitaryResearchStation": {
+     "name": "Unit/Name/MilitaryResearchStation",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MissileTower": {
+     "name": "Unit/Name/MissileTower",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MunitionsFactory": {
+     "name": "Unit/Name/MunitionsFactory",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Napoleon": {
+     "name": "Unit/Name/Napoleon",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "75"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "OperationHeadquarters": {
+     "name": "Unit/Name/OperationHeadquarters",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "400"
+     },
+     "food": "15",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "SCV",
+      "PlanetaryFortress",
+      "OrbitalCommand"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "OpticalFlareLMWeapon": {
+     "name": "Unit/Name/OpticalFlareLMWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PeenemundeMRLS": {
+     "name": "Unit/Name/PeenemundeMRLS",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "175"
+     },
+     "food": "-5",
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Unit",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PeenemundeMRLSWeapon": {
+     "name": "Unit/Name/PeenemundeMRLSWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PoliticalAdvisor": {
+     "name": "Unit/Name/PoliticalAdvisor",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "100"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PsionicSuppressionField": {
+     "name": "Unit/Name/PsionicSuppressionField",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PsionicSuppressionField2": {
+     "name": "Unit/Name/PsionicSuppressionField2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Salvager": {
+     "name": "Unit/Name/Salvager",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SongoftheDead": {
+     "name": "Unit/Name/SongoftheDead",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "StarshipMaintenancePlant": {
+     "name": "Unit/Name/StarshipMaintenancePlant",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "StrikeTrooper": {
+     "name": "Unit/Name/StrikeTrooper",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Strikefighter": {
+     "name": "Unit/Name/Strikefighter",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "75"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SupportShuttle": {
+     "name": "Unit/Name/SupportShuttle",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SuppressionTower": {
+     "name": "Unit/Name/SuppressionTower",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TachyonLaserCannons": {
+     "name": "Unit/Name/TachyonLaserCannons",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TachyonRelay": {
+     "name": "Unit/Name/TachyonRelay",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TacticsAcademy": {
+     "name": "Unit/Name/TacticsAcademy",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Taranis": {
+     "name": "Unit/Name/Taranis",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "25"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TeleportationNode": {
+     "name": "Unit/Name/TeleportationNode",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TransportShuttle": {
+     "name": "Unit/Name/TransportShuttle",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "25"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Typhoon": {
+     "name": "Unit/Name/Typhoon",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Unit",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "TyphoonWeapon": {
+     "name": "Unit/Name/TyphoonWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UEDDropPod": {
+     "name": "Unit/Name/UEDDropPod",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UEDSpartanWeaponAir": {
+     "name": "Unit/Name/UEDSpartanWeaponAir",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UEDTossGrenadeWeapon": {
+     "name": "Unit/Name/UEDTossGrenadeWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UEDUnitSpartan": {
+     "name": "Unit/Name/UEDUnitSpartan",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "75"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ValkyrieDamageMissile": {
+     "name": "Unit/Name/ValkyrieDamageMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "VespenePurificationPlant": {
+     "name": "Unit/Name/VespenePurificationPlant",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "VespenePurificationPlantRich": {
+     "name": "Unit/Name/VespenePurificationPlantRich",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "VikingFighterWeapon2": {
+     "name": "Unit/Name/VikingFighterWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    }
+   },
+   "commands": [
+    {
+     "source": "Arsenal",
+     "abil": "UpgradeToInfusionTower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "InfusionTower",
+     "button": "InfusionTower",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "Arsenal",
+     "abil": "UpgradeToMissileTower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "MissileTower",
+     "button": "MissileTower",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "Arsenal",
+     "abil": "UpgradeToSuppressionTower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SuppressionTower",
+     "button": "MissileSuppressionTower",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "Arsenal",
+     "abil": "UpgradeToHeavyTower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "HeavyTower",
+     "button": "HeavyTower",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "OperationHeadquarters",
+     "button": "OperationHeadquarters",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "Arsenal",
+     "button": "BuildArsenal",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "VespenePurificationPlant",
+     "button": "VespenePurificationPlant",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TeleportationNode",
+     "button": "TeleportationNode",
+     "on_card": true,
+     "requirement": "HaveArsenal"
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TachyonRelay",
+     "button": "TachyonRelay",
+     "on_card": true,
+     "requirement": "HaveStarshipMaintenancePlant"
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build6",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "FieldBureau",
+     "button": "FieldBureau",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build7",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "MilitaryResearchStation",
+     "button": "MilitaryResearchStation",
+     "on_card": true,
+     "requirement": "HaveMunitionsFactoryOrStarshipMaintenance"
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build8",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "MunitionsFactory",
+     "button": "MunitionsFactory",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build9",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "StarshipMaintenancePlant",
+     "button": "StarshipMaintenancePlant",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build10",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "TacticsAcademy",
+     "button": "TacticsAcademy",
+     "on_card": true,
+     "requirement": "HaveTeleportationNode"
+    },
+    {
+     "source": "BeaconUED",
+     "abil": "BeaconBuild",
+     "cmd": "Build11",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "EnrichmentTower",
+     "button": "ResourceDoublingFieldBuild",
+     "on_card": false,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "EngineeringBayResearch2",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StrikeGrenade",
+     "button": "AuthorizeStrikeGrenades",
+     "on_card": true,
+     "requirement": "LearnStrikeGrenade"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "EngineeringBayResearch2",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CommandoTraining",
+     "button": "AuthorizeCommandoTraining",
+     "on_card": false,
+     "requirement": "LearnCommandoTraining"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "EngineeringBayResearch2",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeOpticalFlare",
+     "button": "AuthorizeOpticalFlare",
+     "on_card": false,
+     "requirement": "LearnOpticalFlare"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "EngineeringBayResearch2",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDLazarusbattery",
+     "button": "UEDButtonUpgraideLazarusbattery",
+     "on_card": true,
+     "requirement": "LearnLazarusBattary"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeBeataniumGenerator",
+     "button": "UpgradeCrimsonEyeEnergy",
+     "on_card": false,
+     "requirement": "EnginSurchargeProtocols"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel1",
+     "button": "UEDWeaponsLevel1",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel1"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel2",
+     "button": "UEDWeaponsLevel2",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel2"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel3",
+     "button": "UEDWeaponsLevel3",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel3"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel1",
+     "button": "UnknownButton",
+     "on_card": false,
+     "requirement": "LearnTUEDArmor1"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SpareRifleBatteries",
+     "button": "SpareRifleBatteries",
+     "on_card": false,
+     "requirement": "LearnSpareRifleBatteries"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel2",
+     "button": "UnknownButton2",
+     "on_card": false,
+     "requirement": "LearnUEDArmor2"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel3",
+     "button": "UnknownButton22",
+     "on_card": false,
+     "requirement": "LearnUEDArmor3"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeOpticalFlare",
+     "button": "AuthorizeOpticalFlare",
+     "on_card": false,
+     "requirement": "LearnOpticalFlare"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "IcarusCatalyst",
+     "button": "AuthorizeIcarusCatalyst",
+     "on_card": false,
+     "requirement": "LearnIcarusCatalyst"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StrikeGrenade",
+     "button": "AuthorizeStrikeGrenades",
+     "on_card": false,
+     "requirement": "LearnStrikeGrenade"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research13",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeTowerMining",
+     "button": "AuthorizeTowerMining",
+     "on_card": false,
+     "requirement": "LearnTowerMining"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research14",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgraideDrakkar",
+     "button": "ButtonUpgradeDrakkar",
+     "on_card": false,
+     "requirement": "LearnUpgraideDrakkar"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research15",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeSpeedHurakan",
+     "button": "ButtonUpgraideHurrakan",
+     "on_card": false,
+     "requirement": "LearnUpgraideHurakan"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research16",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel1",
+     "button": "ButtonUEDResearchLightArmory",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor1"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research17",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel2",
+     "button": "ButtonUEDResearchLightArmory2",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor2"
+    },
+    {
+     "source": "FieldBureau",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research18",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel3",
+     "button": "ButtonUEDResearchLightArmory3",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor3"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FieldReloadingProtocols",
+     "button": "AuthorizeFieldReloadingProtocols",
+     "on_card": false,
+     "requirement": "LearnFieldReloadingProtocols"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeBeataniumGenerator",
+     "button": "UpgradeCrimsonEyeEnergy",
+     "on_card": false,
+     "requirement": "CrimsonEyeStarWind"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DroneRepairModule",
+     "button": "DroneRepairModule",
+     "on_card": true,
+     "requirement": "LearnRepairCrimsonEye"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel1",
+     "button": "UEDVehicalsLevel1",
+     "on_card": true,
+     "requirement": "LearnUEDVehicals1"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel2",
+     "button": "UEDVehicalsLevel2",
+     "on_card": true,
+     "requirement": "LearnUEDVehicals2"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel3",
+     "button": "UEDVehicalsLevel3",
+     "on_card": true,
+     "requirement": "LearnUEDVehicals3"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeAbilityCitadelUED",
+     "button": "UEDButtonCitadelUpgrade",
+     "on_card": true,
+     "requirement": "UEDLearnCitadelAbility"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradePenemundeRange",
+     "button": "ButtonUEDUpgradePenemundeRange",
+     "on_card": false,
+     "requirement": "UEDLearnPenemundeRange"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDMagneticStablizer",
+     "button": "UEDAuthorizeMagneticStablizer",
+     "on_card": false,
+     "requirement": "UEDCountMagneticStablizerUpgrade"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradePhosphoricFire",
+     "button": "ButtonUpgradePhosphoricFire",
+     "on_card": true,
+     "requirement": "LearnPhoshoricFire"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDHightDurability",
+     "button": "ButtonUEDUpgadeStatDefense",
+     "on_card": true,
+     "requirement": "UEDLearnHightDurability"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeBeataniumGenerator",
+     "button": "UpgradeCrimsonEyeEnergy",
+     "on_card": false,
+     "requirement": "EnginSurchargeProtocols"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel1",
+     "button": "UEDWeaponsLevel1",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel1"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel2",
+     "button": "UEDWeaponsLevel2",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel2"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel3",
+     "button": "UEDWeaponsLevel3",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel3"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel1",
+     "button": "UnknownButton",
+     "on_card": true,
+     "requirement": "LearnTUEDArmor1"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SpareRifleBatteries",
+     "button": "SpareRifleBatteries",
+     "on_card": false,
+     "requirement": "LearnSpareRifleBatteries"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel2",
+     "button": "UnknownButton2",
+     "on_card": true,
+     "requirement": "LearnUEDArmor2"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel3",
+     "button": "UnknownButton22",
+     "on_card": true,
+     "requirement": "LearnUEDArmor3"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeOpticalFlare",
+     "button": "AuthorizeOpticalFlare",
+     "on_card": false,
+     "requirement": "LearnOpticalFlare"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "IcarusCatalyst",
+     "button": "AuthorizeIcarusCatalyst",
+     "on_card": false,
+     "requirement": "LearnIcarusCatalyst"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StrikeGrenade",
+     "button": "AuthorizeStrikeGrenades",
+     "on_card": false,
+     "requirement": "LearnStrikeGrenade"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research13",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeTowerMining",
+     "button": "AuthorizeTowerMining",
+     "on_card": false,
+     "requirement": "LearnTowerMining"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research14",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgraideDrakkar",
+     "button": "ButtonUpgradeDrakkar",
+     "on_card": false,
+     "requirement": "LearnUpgraideDrakkar"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research15",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeSpeedHurakan",
+     "button": "ButtonUpgraideHurrakan",
+     "on_card": false,
+     "requirement": "LearnUpgraideHurakan"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research16",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel1",
+     "button": "ButtonUEDResearchLightArmory",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor1"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research17",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel2",
+     "button": "ButtonUEDResearchLightArmory2",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor2"
+    },
+    {
+     "source": "MilitaryResearchStation",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research18",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel3",
+     "button": "ButtonUEDResearchLightArmory3",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor3"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "ArmoryResearch2",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDSpeedProjectile",
+     "button": "ButtonAuthorizeChargeNapoleon",
+     "on_card": true,
+     "requirement": "UEDLearnSpeedProjectile"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "ArmoryResearch2",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeAbilityNapoleon",
+     "button": "ButtonUpgradeNapoleonDefense",
+     "on_card": false,
+     "requirement": "LearnNapoleonAbility"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "ArmoryResearch2",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "TandemReactiveArmor",
+     "button": "AuthorizeTandemReactiveArmor",
+     "on_card": false,
+     "requirement": "LearnTandemReactiveArmor"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "ArmoryResearch2",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SalvoFiringPattern",
+     "button": "AuthorizeSalvoFiringPatterns",
+     "on_card": true,
+     "requirement": "LearnSalvoFiringPattern"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "ArmoryResearch2",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDUpgradeGoliath",
+     "button": "UEDButtonUpgraideGoliath",
+     "on_card": true,
+     "requirement": "LearnUpgraudeGoliathUED"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FieldReloadingProtocols",
+     "button": "AuthorizeFieldReloadingProtocols",
+     "on_card": false,
+     "requirement": "LearnFieldReloadingProtocols"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeBeataniumGenerator",
+     "button": "UpgradeCrimsonEyeEnergy",
+     "on_card": true,
+     "requirement": "CrimsonEyeStarWind"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DroneRepairModule",
+     "button": "DroneRepairModule",
+     "on_card": false,
+     "requirement": "LearnRepairCrimsonEye"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel1",
+     "button": "UEDVehicalsLevel1",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals1"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel2",
+     "button": "UEDVehicalsLevel2",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals2"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel3",
+     "button": "UEDVehicalsLevel3",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals3"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeAbilityCitadelUED",
+     "button": "UEDButtonCitadelUpgrade",
+     "on_card": false,
+     "requirement": "UEDLearnCitadelAbility"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradePenemundeRange",
+     "button": "ButtonUEDUpgradePenemundeRange",
+     "on_card": false,
+     "requirement": "UEDLearnPenemundeRange"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDMagneticStablizer",
+     "button": "UEDAuthorizeMagneticStablizer",
+     "on_card": true,
+     "requirement": "UEDCountMagneticStablizerUpgrade"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradePhosphoricFire",
+     "button": "ButtonUpgradePhosphoricFire",
+     "on_card": false,
+     "requirement": "LearnPhoshoricFire"
+    },
+    {
+     "source": "MunitionsFactory",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDHightDurability",
+     "button": "ButtonUEDUpgadeStatDefense",
+     "on_card": false,
+     "requirement": "UEDLearnHightDurability"
+    },
+    {
+     "source": "OperationHeadquarters",
+     "abil": "OperationHeadquartersTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Salvager",
+     "button": "Salvager",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "OperationHeadquarters",
+     "abil": "OperationHeadquartersTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "BeaconUED",
+     "button": "BuildBeacon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "OperationHeadquarters",
+     "abil": "CalldownEnrichmentTower",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "EnrichmentTower",
+     "button": "CalldownEnrichmentTower",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "OperationHeadquarters",
+     "abil": "WarpUEDBeacon",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "BeaconUED",
+     "button": "BuildBeacon",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "ArmoryResearch22",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDUpgradeStrikeFighter",
+     "button": "ButtonUEDUpgadeStrikeFighter",
+     "on_card": true,
+     "requirement": "LearnUpgradeStrikeFigter"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "ArmoryResearch22",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeBeataniumGenerator",
+     "button": "UpgradeCrimsonEyeEnergy",
+     "on_card": true,
+     "requirement": "CrimsonEyeStarWind"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "ArmoryResearch22",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "ExtendedMissilePayloads",
+     "button": "AuthorizeExtendedMissilePayloads",
+     "on_card": false,
+     "requirement": "LearnExtendedMissilePayloads"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "ArmoryResearch22",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "AtmosphericOperationsLoadout",
+     "button": "AtmosphericOperationsLoadout",
+     "on_card": false,
+     "requirement": "LearnAtmosphericOperationsLoadout"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "ArmoryResearch22",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDUpgradeStrikeFighterSpeed",
+     "button": "ButtonStrikeFighterSpeedUpgrade",
+     "on_card": true,
+     "requirement": "LearnSpeedStrikeFigter"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeBeataniumGenerator",
+     "button": "UpgradeCrimsonEyeEnergy",
+     "on_card": false,
+     "requirement": "EnginSurchargeProtocols"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel1",
+     "button": "UEDWeaponsLevel1",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel1"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel2",
+     "button": "UEDWeaponsLevel2",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel2"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel3",
+     "button": "UEDWeaponsLevel3",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel3"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel1",
+     "button": "UnknownButton",
+     "on_card": false,
+     "requirement": "LearnTUEDArmor1"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SpareRifleBatteries",
+     "button": "SpareRifleBatteries",
+     "on_card": false,
+     "requirement": "LearnSpareRifleBatteries"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel2",
+     "button": "UnknownButton2",
+     "on_card": false,
+     "requirement": "LearnUEDArmor2"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel3",
+     "button": "UnknownButton22",
+     "on_card": false,
+     "requirement": "LearnUEDArmor3"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeOpticalFlare",
+     "button": "AuthorizeOpticalFlare",
+     "on_card": false,
+     "requirement": "LearnOpticalFlare"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "IcarusCatalyst",
+     "button": "AuthorizeIcarusCatalyst",
+     "on_card": false,
+     "requirement": "LearnIcarusCatalyst"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StrikeGrenade",
+     "button": "AuthorizeStrikeGrenades",
+     "on_card": false,
+     "requirement": "LearnStrikeGrenade"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research13",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeTowerMining",
+     "button": "AuthorizeTowerMining",
+     "on_card": false,
+     "requirement": "LearnTowerMining"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research14",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgraideDrakkar",
+     "button": "ButtonUpgradeDrakkar",
+     "on_card": false,
+     "requirement": "LearnUpgraideDrakkar"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research15",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeSpeedHurakan",
+     "button": "ButtonUpgraideHurrakan",
+     "on_card": false,
+     "requirement": "LearnUpgraideHurakan"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research16",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel1",
+     "button": "ButtonUEDResearchLightArmory",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor1"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research17",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel2",
+     "button": "ButtonUEDResearchLightArmory2",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor2"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research18",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel3",
+     "button": "ButtonUEDResearchLightArmory3",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor3"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FieldReloadingProtocols",
+     "button": "AuthorizeFieldReloadingProtocols",
+     "on_card": false,
+     "requirement": "LearnFieldReloadingProtocols"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeBeataniumGenerator",
+     "button": "UpgradeCrimsonEyeEnergy",
+     "on_card": false,
+     "requirement": "CrimsonEyeStarWind"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DroneRepairModule",
+     "button": "DroneRepairModule",
+     "on_card": false,
+     "requirement": "LearnRepairCrimsonEye"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel1",
+     "button": "UEDVehicalsLevel1",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals1"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel2",
+     "button": "UEDVehicalsLevel2",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals2"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel3",
+     "button": "UEDVehicalsLevel3",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals3"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeAbilityCitadelUED",
+     "button": "UEDButtonCitadelUpgrade",
+     "on_card": false,
+     "requirement": "UEDLearnCitadelAbility"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradePenemundeRange",
+     "button": "ButtonUEDUpgradePenemundeRange",
+     "on_card": false,
+     "requirement": "UEDLearnPenemundeRange"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDMagneticStablizer",
+     "button": "UEDAuthorizeMagneticStablizer",
+     "on_card": false,
+     "requirement": "UEDCountMagneticStablizerUpgrade"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradePhosphoricFire",
+     "button": "ButtonUpgradePhosphoricFire",
+     "on_card": false,
+     "requirement": "LearnPhoshoricFire"
+    },
+    {
+     "source": "StarshipMaintenancePlant",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDHightDurability",
+     "button": "ButtonUEDUpgadeStatDefense",
+     "on_card": false,
+     "requirement": "UEDLearnHightDurability"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "FusionCoreResearch2",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "EnrichedUraniumOrdinance",
+     "button": "AuthorizeEnrichedUraniumOrdinance",
+     "on_card": true,
+     "requirement": "LearnEnrichedUraniumOrdinance"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "FusionCoreResearch2",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "PrototypePositronicWeaponry",
+     "button": "AuthorizePrototypePositronicWeaponry",
+     "on_card": false,
+     "requirement": "LearnPrototypePositronicWeaponry"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "FieldReloadingProtocols",
+     "button": "AuthorizeFieldReloadingProtocols",
+     "on_card": false,
+     "requirement": "LearnFieldReloadingProtocols"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeBeataniumGenerator",
+     "button": "UpgradeCrimsonEyeEnergy",
+     "on_card": false,
+     "requirement": "CrimsonEyeStarWind"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DroneRepairModule",
+     "button": "DroneRepairModule",
+     "on_card": false,
+     "requirement": "LearnRepairCrimsonEye"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel1",
+     "button": "UEDVehicalsLevel1",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals1"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel2",
+     "button": "UEDVehicalsLevel2",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals2"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDVehicalsLevel3",
+     "button": "UEDVehicalsLevel3",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals3"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeAbilityCitadelUED",
+     "button": "UEDButtonCitadelUpgrade",
+     "on_card": false,
+     "requirement": "UEDLearnCitadelAbility"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradePenemundeRange",
+     "button": "ButtonUEDUpgradePenemundeRange",
+     "on_card": false,
+     "requirement": "UEDLearnPenemundeRange"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDMagneticStablizer",
+     "button": "UEDAuthorizeMagneticStablizer",
+     "on_card": false,
+     "requirement": "UEDCountMagneticStablizerUpgrade"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradePhosphoricFire",
+     "button": "ButtonUpgradePhosphoricFire",
+     "on_card": false,
+     "requirement": "LearnPhoshoricFire"
+    },
+    {
+     "source": "TachyonRelay",
+     "abil": "MilitaryResearchStationResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDHightDurability",
+     "button": "ButtonUEDUpgadeStatDefense",
+     "on_card": false,
+     "requirement": "UEDLearnHightDurability"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeBeataniumGenerator",
+     "button": "UpgradeCrimsonEyeEnergy",
+     "on_card": false,
+     "requirement": "EnginSurchargeProtocols"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel1",
+     "button": "UEDWeaponsLevel1",
+     "on_card": true,
+     "requirement": "UEDWeaponsLevel1"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel2",
+     "button": "UEDWeaponsLevel2",
+     "on_card": true,
+     "requirement": "UEDWeaponsLevel2"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDWeaponsLevel3",
+     "button": "UEDWeaponsLevel3",
+     "on_card": true,
+     "requirement": "UEDWeaponsLevel3"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel1",
+     "button": "UnknownButton",
+     "on_card": false,
+     "requirement": "LearnTUEDArmor1"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SpareRifleBatteries",
+     "button": "SpareRifleBatteries",
+     "on_card": true,
+     "requirement": "LearnSpareRifleBatteries"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel2",
+     "button": "UnknownButton2",
+     "on_card": false,
+     "requirement": "LearnUEDArmor2"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLevel3",
+     "button": "UnknownButton22",
+     "on_card": false,
+     "requirement": "LearnUEDArmor3"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research10",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeOpticalFlare",
+     "button": "AuthorizeOpticalFlare",
+     "on_card": false,
+     "requirement": "LearnOpticalFlare"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research11",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "IcarusCatalyst",
+     "button": "AuthorizeIcarusCatalyst",
+     "on_card": true,
+     "requirement": "LearnIcarusCatalyst"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research12",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "StrikeGrenade",
+     "button": "AuthorizeStrikeGrenades",
+     "on_card": false,
+     "requirement": "LearnStrikeGrenade"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research13",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeTowerMining",
+     "button": "AuthorizeTowerMining",
+     "on_card": true,
+     "requirement": "LearnTowerMining"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research14",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgraideDrakkar",
+     "button": "ButtonUpgradeDrakkar",
+     "on_card": true,
+     "requirement": "LearnUpgraideDrakkar"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research15",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UpgradeSpeedHurakan",
+     "button": "ButtonUpgraideHurrakan",
+     "on_card": true,
+     "requirement": "LearnUpgraideHurakan"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research16",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel1",
+     "button": "ButtonUEDResearchLightArmory",
+     "on_card": true,
+     "requirement": "LearnTUEDLightArmor1"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research17",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel2",
+     "button": "ButtonUEDResearchLightArmory2",
+     "on_card": true,
+     "requirement": "LearnTUEDLightArmor2"
+    },
+    {
+     "source": "TacticsAcademy",
+     "abil": "TacticsAcademyResearch",
+     "cmd": "Research18",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UEDArmorLightLevel3",
+     "button": "ButtonUEDResearchLightArmory3",
+     "on_card": true,
+     "requirement": "LearnTUEDLightArmor3"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "StrikeTrooper",
+     "button": "BuildStrikeTrooper",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Strikefighter",
+     "button": "BuildStrikefighter",
+     "on_card": true,
+     "requirement": "HaveStarshipMaintenancePlant"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "ALLRACE2UEDValkyrie",
+     "button": "BuildValkyrie",
+     "on_card": true,
+     "requirement": "HaveStarshipMaintenancePlant"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "HonorguardCruiser",
+     "button": "Honorguard",
+     "on_card": true,
+     "requirement": "HaveTachyonRelay"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Napoleon",
+     "button": "MainBattleTank",
+     "on_card": true,
+     "requirement": "HaveMunitionsFactory"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CrimsonEye",
+     "button": "CrimsonEye",
+     "on_card": true,
+     "requirement": "HaveMunitionsFactoryOrStarshipMaintenance"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "CitadelAAT",
+     "button": "AssaultTank",
+     "on_card": true,
+     "requirement": "HaveMilitaryResearchStation"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train8",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Typhoon",
+     "button": "DesolatorMissileTank",
+     "on_card": true,
+     "requirement": "HaveMunitionsFactory"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train9",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "TransportShuttle",
+     "button": "TransportShuttle",
+     "on_card": true,
+     "requirement": "HaveStarshipMaintenancePlant"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train10",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "DrakkarAPC",
+     "button": "DrakkarAPC",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train11",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "PeenemundeMRLS",
+     "button": "PeenemundeMRLS",
+     "on_card": true,
+     "requirement": "HaveMilitaryResearchStation"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train12",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Lazarus",
+     "button": "Lazarus",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train13",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Taranis",
+     "button": "Taranis",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train14",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "PoliticalAdvisor",
+     "button": "PoliticalAdvisor",
+     "on_card": true,
+     "requirement": "HaveFieldBureau"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train15",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SupportShuttle",
+     "button": "SupporttShuttle",
+     "on_card": true,
+     "requirement": "HaveStarshipMaintenancePlant"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train16",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Garmr",
+     "button": "Garmr",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train17",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Huracan",
+     "button": "Huracan",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train18",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "BeaconUED",
+     "button": "BuildBeacon",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "TeleportationNode",
+     "abil": "TeleportationNodeTrain",
+     "cmd": "Train19",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UEDUnitSpartan",
+     "button": "UEDButtonSpartan",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    }
+   ],
+   "edges": [
+    {
+     "from": "Arsenal",
+     "to": "InfusionTower",
+     "kind": "morphs",
+     "via": "UpgradeToInfusionTower,Execute",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "InfusionTower",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "UpgradeToInfusionTower,Execute"
+    },
+    {
+     "from": "Arsenal",
+     "to": "MissileTower",
+     "kind": "morphs",
+     "via": "UpgradeToMissileTower,Execute",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "MissileTower",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "UpgradeToMissileTower,Execute"
+    },
+    {
+     "from": "Arsenal",
+     "to": "SuppressionTower",
+     "kind": "morphs",
+     "via": "UpgradeToSuppressionTower,Execute",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "SuppressionTower",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "UpgradeToSuppressionTower,Execute"
+    },
+    {
+     "from": "Arsenal",
+     "to": "HeavyTower",
+     "kind": "morphs",
+     "via": "UpgradeToHeavyTower,Execute",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "HeavyTower",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "UpgradeToHeavyTower,Execute"
+    },
+    {
+     "from": "BeaconUED",
+     "to": "OperationHeadquarters",
+     "kind": "builds",
+     "via": "BeaconBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "BeaconUED",
+     "to": "Arsenal",
+     "kind": "builds",
+     "via": "BeaconBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "BeaconUED",
+     "to": "VespenePurificationPlant",
+     "kind": "builds",
+     "via": "BeaconBuild,Build3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "BeaconUED",
+     "to": "TeleportationNode",
+     "kind": "builds",
+     "via": "BeaconBuild,Build4",
+     "on_card": true,
+     "requirement": "HaveArsenal"
+    },
+    {
+     "from": "Arsenal",
+     "to": "TeleportationNode",
+     "kind": "unlocks",
+     "via": "HaveArsenal",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitArsenalCompleteOnly774868845TechTreeCheat",
+     "command": "BeaconBuild,Build4"
+    },
+    {
+     "from": "MissileTower",
+     "to": "TeleportationNode",
+     "kind": "unlocks",
+     "via": "HaveArsenal",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitMissileTowerCompleteOnlyTechTreeCheat",
+     "command": "BeaconBuild,Build4"
+    },
+    {
+     "from": "HeavyTower",
+     "to": "TeleportationNode",
+     "kind": "unlocks",
+     "via": "HaveArsenal",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitHeavyTowerCompleteOnlyTechTreeCheat",
+     "command": "BeaconBuild,Build4"
+    },
+    {
+     "from": "SuppressionTower",
+     "to": "TeleportationNode",
+     "kind": "unlocks",
+     "via": "HaveArsenal",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitSuppressionTowerCompleteOnlyTechTreeCheat",
+     "command": "BeaconBuild,Build4"
+    },
+    {
+     "from": "InfusionTower",
+     "to": "TeleportationNode",
+     "kind": "unlocks",
+     "via": "HaveArsenal",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitInfusionTowerCompleteOnlyTechTreeCheat",
+     "command": "BeaconBuild,Build4"
+    },
+    {
+     "from": "BeaconUED",
+     "to": "TachyonRelay",
+     "kind": "builds",
+     "via": "BeaconBuild,Build5",
+     "on_card": true,
+     "requirement": "HaveStarshipMaintenancePlant"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "TachyonRelay",
+     "kind": "unlocks",
+     "via": "HaveStarshipMaintenancePlant",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat",
+     "command": "BeaconBuild,Build5"
+    },
+    {
+     "from": "BeaconUED",
+     "to": "FieldBureau",
+     "kind": "builds",
+     "via": "BeaconBuild,Build6",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "FieldBureau",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "BeaconBuild,Build6"
+    },
+    {
+     "from": "BeaconUED",
+     "to": "MilitaryResearchStation",
+     "kind": "builds",
+     "via": "BeaconBuild,Build7",
+     "on_card": true,
+     "requirement": "HaveMunitionsFactoryOrStarshipMaintenance"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "MilitaryResearchStation",
+     "kind": "unlocks",
+     "via": "HaveMunitionsFactoryOrStarshipMaintenance",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheat",
+     "command": "BeaconBuild,Build7"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "MilitaryResearchStation",
+     "kind": "unlocks",
+     "via": "HaveMunitionsFactoryOrStarshipMaintenance",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat",
+     "command": "BeaconBuild,Build7"
+    },
+    {
+     "from": "BeaconUED",
+     "to": "MunitionsFactory",
+     "kind": "builds",
+     "via": "BeaconBuild,Build8",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "MunitionsFactory",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "BeaconBuild,Build8"
+    },
+    {
+     "from": "BeaconUED",
+     "to": "StarshipMaintenancePlant",
+     "kind": "builds",
+     "via": "BeaconBuild,Build9",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "StarshipMaintenancePlant",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "BeaconBuild,Build9"
+    },
+    {
+     "from": "BeaconUED",
+     "to": "TacticsAcademy",
+     "kind": "builds",
+     "via": "BeaconBuild,Build10",
+     "on_card": true,
+     "requirement": "HaveTeleportationNode"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "TacticsAcademy",
+     "kind": "unlocks",
+     "via": "HaveTeleportationNode",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTeleportationNodeCompleteOnly1050033704TechTreeCheat",
+     "command": "BeaconBuild,Build10"
+    },
+    {
+     "from": "BeaconUED",
+     "to": "EnrichmentTower",
+     "kind": "builds",
+     "via": "BeaconBuild,Build11",
+     "on_card": false,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "EnrichmentTower",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "BeaconBuild,Build11"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "StrikeGrenade",
+     "kind": "researches",
+     "via": "EngineeringBayResearch2,Research1",
+     "on_card": true,
+     "requirement": "LearnStrikeGrenade"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "CommandoTraining",
+     "kind": "researches",
+     "via": "EngineeringBayResearch2,Research2",
+     "on_card": false,
+     "requirement": "LearnCommandoTraining"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UpgradeOpticalFlare",
+     "kind": "researches",
+     "via": "EngineeringBayResearch2,Research3",
+     "on_card": false,
+     "requirement": "LearnOpticalFlare"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDLazarusbattery",
+     "kind": "researches",
+     "via": "EngineeringBayResearch2,Research4",
+     "on_card": true,
+     "requirement": "LearnLazarusBattary"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UpgradeBeataniumGenerator",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research2",
+     "on_card": false,
+     "requirement": "EnginSurchargeProtocols"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research3",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel1"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research4",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel2"
+    },
+    {
+     "from": "UEDWeaponsLevel1",
+     "to": "UEDWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDWeaponsLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research4"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research4"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research5",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel3"
+    },
+    {
+     "from": "UEDWeaponsLevel2",
+     "to": "UEDWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDWeaponsLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research5"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research5"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research6",
+     "on_card": false,
+     "requirement": "LearnTUEDArmor1"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "SpareRifleBatteries",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research7",
+     "on_card": false,
+     "requirement": "LearnSpareRifleBatteries"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research8",
+     "on_card": false,
+     "requirement": "LearnUEDArmor2"
+    },
+    {
+     "from": "UEDArmorLevel1",
+     "to": "UEDArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnUEDArmor2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research8"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research9",
+     "on_card": false,
+     "requirement": "LearnUEDArmor3"
+    },
+    {
+     "from": "UEDArmorLevel2",
+     "to": "UEDArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnUEDArmor3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research9"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UpgradeOpticalFlare",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research10",
+     "on_card": false,
+     "requirement": "LearnOpticalFlare"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "IcarusCatalyst",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research11",
+     "on_card": false,
+     "requirement": "LearnIcarusCatalyst"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "StrikeGrenade",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research12",
+     "on_card": false,
+     "requirement": "LearnStrikeGrenade"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UpgradeTowerMining",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research13",
+     "on_card": false,
+     "requirement": "LearnTowerMining"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UpgraideDrakkar",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research14",
+     "on_card": false,
+     "requirement": "LearnUpgraideDrakkar"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UpgradeSpeedHurakan",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research15",
+     "on_card": false,
+     "requirement": "LearnUpgraideHurakan"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research16",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor1"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research17",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor2"
+    },
+    {
+     "from": "UEDArmorLightLevel1",
+     "to": "UEDArmorLightLevel2",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLightLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research17"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel2",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research17"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research18",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor3"
+    },
+    {
+     "from": "UEDArmorLightLevel2",
+     "to": "UEDArmorLightLevel3",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLightLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research18"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel3",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research18"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "FieldReloadingProtocols",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnFieldReloadingProtocols"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UpgradeBeataniumGenerator",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research2",
+     "on_card": false,
+     "requirement": "CrimsonEyeStarWind"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "DroneRepairModule",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research3",
+     "on_card": true,
+     "requirement": "LearnRepairCrimsonEye"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDVehicalsLevel1",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research4",
+     "on_card": true,
+     "requirement": "LearnUEDVehicals1"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDVehicalsLevel2",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research5",
+     "on_card": true,
+     "requirement": "LearnUEDVehicals2"
+    },
+    {
+     "from": "UEDVehicalsLevel1",
+     "to": "UEDVehicalsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUEDVehicals2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDVehicalsLevel1CompleteOnly",
+     "command": "MilitaryResearchStationResearch,Research5"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDVehicalsLevel3",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research6",
+     "on_card": true,
+     "requirement": "LearnUEDVehicals3"
+    },
+    {
+     "from": "UEDVehicalsLevel2",
+     "to": "UEDVehicalsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUEDVehicals3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDVehicalsLevel2CompleteOnly",
+     "command": "MilitaryResearchStationResearch,Research6"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UpgradeAbilityCitadelUED",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research7",
+     "on_card": true,
+     "requirement": "UEDLearnCitadelAbility"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UpgradePenemundeRange",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research8",
+     "on_card": false,
+     "requirement": "UEDLearnPenemundeRange"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDMagneticStablizer",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research9",
+     "on_card": false,
+     "requirement": "UEDCountMagneticStablizerUpgrade"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UpgradePhosphoricFire",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research10",
+     "on_card": true,
+     "requirement": "LearnPhoshoricFire"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDHightDurability",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research11",
+     "on_card": true,
+     "requirement": "UEDLearnHightDurability"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UpgradeBeataniumGenerator",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research2",
+     "on_card": false,
+     "requirement": "EnginSurchargeProtocols"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDWeaponsLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research3",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel1"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDWeaponsLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research4",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel2"
+    },
+    {
+     "from": "UEDWeaponsLevel1",
+     "to": "UEDWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDWeaponsLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research4"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research4"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDWeaponsLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research5",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel3"
+    },
+    {
+     "from": "UEDWeaponsLevel2",
+     "to": "UEDWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDWeaponsLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research5"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research5"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDArmorLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research6",
+     "on_card": true,
+     "requirement": "LearnTUEDArmor1"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "SpareRifleBatteries",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research7",
+     "on_card": false,
+     "requirement": "LearnSpareRifleBatteries"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDArmorLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research8",
+     "on_card": true,
+     "requirement": "LearnUEDArmor2"
+    },
+    {
+     "from": "UEDArmorLevel1",
+     "to": "UEDArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnUEDArmor2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research8"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDArmorLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research9",
+     "on_card": true,
+     "requirement": "LearnUEDArmor3"
+    },
+    {
+     "from": "UEDArmorLevel2",
+     "to": "UEDArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnUEDArmor3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research9"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UpgradeOpticalFlare",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research10",
+     "on_card": false,
+     "requirement": "LearnOpticalFlare"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "IcarusCatalyst",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research11",
+     "on_card": false,
+     "requirement": "LearnIcarusCatalyst"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "StrikeGrenade",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research12",
+     "on_card": false,
+     "requirement": "LearnStrikeGrenade"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UpgradeTowerMining",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research13",
+     "on_card": false,
+     "requirement": "LearnTowerMining"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UpgraideDrakkar",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research14",
+     "on_card": false,
+     "requirement": "LearnUpgraideDrakkar"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UpgradeSpeedHurakan",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research15",
+     "on_card": false,
+     "requirement": "LearnUpgraideHurakan"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDArmorLightLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research16",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor1"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDArmorLightLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research17",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor2"
+    },
+    {
+     "from": "UEDArmorLightLevel1",
+     "to": "UEDArmorLightLevel2",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLightLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research17"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel2",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research17"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "UEDArmorLightLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research18",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor3"
+    },
+    {
+     "from": "UEDArmorLightLevel2",
+     "to": "UEDArmorLightLevel3",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLightLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research18"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel3",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research18"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UEDSpeedProjectile",
+     "kind": "researches",
+     "via": "ArmoryResearch2,Research1",
+     "on_card": true,
+     "requirement": "UEDLearnSpeedProjectile"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UpgradeAbilityNapoleon",
+     "kind": "researches",
+     "via": "ArmoryResearch2,Research2",
+     "on_card": false,
+     "requirement": "LearnNapoleonAbility"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "TandemReactiveArmor",
+     "kind": "researches",
+     "via": "ArmoryResearch2,Research3",
+     "on_card": false,
+     "requirement": "LearnTandemReactiveArmor"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "SalvoFiringPattern",
+     "kind": "researches",
+     "via": "ArmoryResearch2,Research4",
+     "on_card": true,
+     "requirement": "LearnSalvoFiringPattern"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UEDUpgradeGoliath",
+     "kind": "researches",
+     "via": "ArmoryResearch2,Research5",
+     "on_card": true,
+     "requirement": "LearnUpgraudeGoliathUED"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "FieldReloadingProtocols",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnFieldReloadingProtocols"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UpgradeBeataniumGenerator",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research2",
+     "on_card": true,
+     "requirement": "CrimsonEyeStarWind"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "DroneRepairModule",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research3",
+     "on_card": false,
+     "requirement": "LearnRepairCrimsonEye"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UEDVehicalsLevel1",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals1"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UEDVehicalsLevel2",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research5",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals2"
+    },
+    {
+     "from": "UEDVehicalsLevel1",
+     "to": "UEDVehicalsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUEDVehicals2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDVehicalsLevel1CompleteOnly",
+     "command": "MilitaryResearchStationResearch,Research5"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UEDVehicalsLevel3",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research6",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals3"
+    },
+    {
+     "from": "UEDVehicalsLevel2",
+     "to": "UEDVehicalsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUEDVehicals3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDVehicalsLevel2CompleteOnly",
+     "command": "MilitaryResearchStationResearch,Research6"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UpgradeAbilityCitadelUED",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research7",
+     "on_card": false,
+     "requirement": "UEDLearnCitadelAbility"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UpgradePenemundeRange",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research8",
+     "on_card": false,
+     "requirement": "UEDLearnPenemundeRange"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UEDMagneticStablizer",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research9",
+     "on_card": true,
+     "requirement": "UEDCountMagneticStablizerUpgrade"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UpgradePhosphoricFire",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research10",
+     "on_card": false,
+     "requirement": "LearnPhoshoricFire"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "UEDHightDurability",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research11",
+     "on_card": false,
+     "requirement": "UEDLearnHightDurability"
+    },
+    {
+     "from": "OperationHeadquarters",
+     "to": "Salvager",
+     "kind": "produces",
+     "via": "OperationHeadquartersTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "OperationHeadquarters",
+     "to": "BeaconUED",
+     "kind": "produces",
+     "via": "OperationHeadquartersTrain,Train2",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "OperationHeadquarters",
+     "to": "EnrichmentTower",
+     "kind": "spawns",
+     "via": "CalldownEnrichmentTower,Execute",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "EnrichmentTower",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "CalldownEnrichmentTower,Execute"
+    },
+    {
+     "from": "OperationHeadquarters",
+     "to": "BeaconUED",
+     "kind": "spawns",
+     "via": "WarpUEDBeacon,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDUpgradeStrikeFighter",
+     "kind": "researches",
+     "via": "ArmoryResearch22,Research1",
+     "on_card": true,
+     "requirement": "LearnUpgradeStrikeFigter"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UpgradeBeataniumGenerator",
+     "kind": "researches",
+     "via": "ArmoryResearch22,Research2",
+     "on_card": true,
+     "requirement": "CrimsonEyeStarWind"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "ExtendedMissilePayloads",
+     "kind": "researches",
+     "via": "ArmoryResearch22,Research3",
+     "on_card": false,
+     "requirement": "LearnExtendedMissilePayloads"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "AtmosphericOperationsLoadout",
+     "kind": "researches",
+     "via": "ArmoryResearch22,Research4",
+     "on_card": false,
+     "requirement": "LearnAtmosphericOperationsLoadout"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDUpgradeStrikeFighterSpeed",
+     "kind": "researches",
+     "via": "ArmoryResearch22,Research5",
+     "on_card": true,
+     "requirement": "LearnSpeedStrikeFigter"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UpgradeBeataniumGenerator",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research2",
+     "on_card": false,
+     "requirement": "EnginSurchargeProtocols"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDWeaponsLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research3",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel1"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDWeaponsLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research4",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel2"
+    },
+    {
+     "from": "UEDWeaponsLevel1",
+     "to": "UEDWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDWeaponsLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research4"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research4"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDWeaponsLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research5",
+     "on_card": false,
+     "requirement": "UEDWeaponsLevel3"
+    },
+    {
+     "from": "UEDWeaponsLevel2",
+     "to": "UEDWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDWeaponsLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research5"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research5"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDArmorLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research6",
+     "on_card": false,
+     "requirement": "LearnTUEDArmor1"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "SpareRifleBatteries",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research7",
+     "on_card": false,
+     "requirement": "LearnSpareRifleBatteries"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDArmorLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research8",
+     "on_card": false,
+     "requirement": "LearnUEDArmor2"
+    },
+    {
+     "from": "UEDArmorLevel1",
+     "to": "UEDArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnUEDArmor2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research8"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDArmorLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research9",
+     "on_card": false,
+     "requirement": "LearnUEDArmor3"
+    },
+    {
+     "from": "UEDArmorLevel2",
+     "to": "UEDArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnUEDArmor3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research9"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UpgradeOpticalFlare",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research10",
+     "on_card": false,
+     "requirement": "LearnOpticalFlare"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "IcarusCatalyst",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research11",
+     "on_card": false,
+     "requirement": "LearnIcarusCatalyst"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "StrikeGrenade",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research12",
+     "on_card": false,
+     "requirement": "LearnStrikeGrenade"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UpgradeTowerMining",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research13",
+     "on_card": false,
+     "requirement": "LearnTowerMining"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UpgraideDrakkar",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research14",
+     "on_card": false,
+     "requirement": "LearnUpgraideDrakkar"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UpgradeSpeedHurakan",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research15",
+     "on_card": false,
+     "requirement": "LearnUpgraideHurakan"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDArmorLightLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research16",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor1"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDArmorLightLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research17",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor2"
+    },
+    {
+     "from": "UEDArmorLightLevel1",
+     "to": "UEDArmorLightLevel2",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLightLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research17"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel2",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research17"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDArmorLightLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research18",
+     "on_card": false,
+     "requirement": "LearnTUEDLightArmor3"
+    },
+    {
+     "from": "UEDArmorLightLevel2",
+     "to": "UEDArmorLightLevel3",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLightLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research18"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel3",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research18"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "FieldReloadingProtocols",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnFieldReloadingProtocols"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UpgradeBeataniumGenerator",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research2",
+     "on_card": false,
+     "requirement": "CrimsonEyeStarWind"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "DroneRepairModule",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research3",
+     "on_card": false,
+     "requirement": "LearnRepairCrimsonEye"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDVehicalsLevel1",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals1"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDVehicalsLevel2",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research5",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals2"
+    },
+    {
+     "from": "UEDVehicalsLevel1",
+     "to": "UEDVehicalsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUEDVehicals2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDVehicalsLevel1CompleteOnly",
+     "command": "MilitaryResearchStationResearch,Research5"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDVehicalsLevel3",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research6",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals3"
+    },
+    {
+     "from": "UEDVehicalsLevel2",
+     "to": "UEDVehicalsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUEDVehicals3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDVehicalsLevel2CompleteOnly",
+     "command": "MilitaryResearchStationResearch,Research6"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UpgradeAbilityCitadelUED",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research7",
+     "on_card": false,
+     "requirement": "UEDLearnCitadelAbility"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UpgradePenemundeRange",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research8",
+     "on_card": false,
+     "requirement": "UEDLearnPenemundeRange"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDMagneticStablizer",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research9",
+     "on_card": false,
+     "requirement": "UEDCountMagneticStablizerUpgrade"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UpgradePhosphoricFire",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research10",
+     "on_card": false,
+     "requirement": "LearnPhoshoricFire"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "UEDHightDurability",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research11",
+     "on_card": false,
+     "requirement": "UEDLearnHightDurability"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "EnrichedUraniumOrdinance",
+     "kind": "researches",
+     "via": "FusionCoreResearch2,Research1",
+     "on_card": true,
+     "requirement": "LearnEnrichedUraniumOrdinance"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "PrototypePositronicWeaponry",
+     "kind": "researches",
+     "via": "FusionCoreResearch2,Research2",
+     "on_card": false,
+     "requirement": "LearnPrototypePositronicWeaponry"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "FieldReloadingProtocols",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnFieldReloadingProtocols"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "UpgradeBeataniumGenerator",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research2",
+     "on_card": false,
+     "requirement": "CrimsonEyeStarWind"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "DroneRepairModule",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research3",
+     "on_card": false,
+     "requirement": "LearnRepairCrimsonEye"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "UEDVehicalsLevel1",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals1"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "UEDVehicalsLevel2",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research5",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals2"
+    },
+    {
+     "from": "UEDVehicalsLevel1",
+     "to": "UEDVehicalsLevel2",
+     "kind": "unlocks",
+     "via": "LearnUEDVehicals2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDVehicalsLevel1CompleteOnly",
+     "command": "MilitaryResearchStationResearch,Research5"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "UEDVehicalsLevel3",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research6",
+     "on_card": false,
+     "requirement": "LearnUEDVehicals3"
+    },
+    {
+     "from": "UEDVehicalsLevel2",
+     "to": "UEDVehicalsLevel3",
+     "kind": "unlocks",
+     "via": "LearnUEDVehicals3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDVehicalsLevel2CompleteOnly",
+     "command": "MilitaryResearchStationResearch,Research6"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "UpgradeAbilityCitadelUED",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research7",
+     "on_card": false,
+     "requirement": "UEDLearnCitadelAbility"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "UpgradePenemundeRange",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research8",
+     "on_card": false,
+     "requirement": "UEDLearnPenemundeRange"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "UEDMagneticStablizer",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research9",
+     "on_card": false,
+     "requirement": "UEDCountMagneticStablizerUpgrade"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "UpgradePhosphoricFire",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research10",
+     "on_card": false,
+     "requirement": "LearnPhoshoricFire"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "UEDHightDurability",
+     "kind": "researches",
+     "via": "MilitaryResearchStationResearch,Research11",
+     "on_card": false,
+     "requirement": "UEDLearnHightDurability"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UpgradeBeataniumGenerator",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research2",
+     "on_card": false,
+     "requirement": "EnginSurchargeProtocols"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UEDWeaponsLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research3",
+     "on_card": true,
+     "requirement": "UEDWeaponsLevel1"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UEDWeaponsLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research4",
+     "on_card": true,
+     "requirement": "UEDWeaponsLevel2"
+    },
+    {
+     "from": "UEDWeaponsLevel1",
+     "to": "UEDWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDWeaponsLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research4"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research4"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UEDWeaponsLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research5",
+     "on_card": true,
+     "requirement": "UEDWeaponsLevel3"
+    },
+    {
+     "from": "UEDWeaponsLevel2",
+     "to": "UEDWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDWeaponsLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research5"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "UEDWeaponsLevel3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research5"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UEDArmorLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research6",
+     "on_card": false,
+     "requirement": "LearnTUEDArmor1"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "SpareRifleBatteries",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research7",
+     "on_card": true,
+     "requirement": "LearnSpareRifleBatteries"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UEDArmorLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research8",
+     "on_card": false,
+     "requirement": "LearnUEDArmor2"
+    },
+    {
+     "from": "UEDArmorLevel1",
+     "to": "UEDArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnUEDArmor2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research8"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UEDArmorLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research9",
+     "on_card": false,
+     "requirement": "LearnUEDArmor3"
+    },
+    {
+     "from": "UEDArmorLevel2",
+     "to": "UEDArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnUEDArmor3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research9"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UpgradeOpticalFlare",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research10",
+     "on_card": false,
+     "requirement": "LearnOpticalFlare"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "IcarusCatalyst",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research11",
+     "on_card": true,
+     "requirement": "LearnIcarusCatalyst"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "StrikeGrenade",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research12",
+     "on_card": false,
+     "requirement": "LearnStrikeGrenade"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UpgradeTowerMining",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research13",
+     "on_card": true,
+     "requirement": "LearnTowerMining"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UpgraideDrakkar",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research14",
+     "on_card": true,
+     "requirement": "LearnUpgraideDrakkar"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UpgradeSpeedHurakan",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research15",
+     "on_card": true,
+     "requirement": "LearnUpgraideHurakan"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UEDArmorLightLevel1",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research16",
+     "on_card": true,
+     "requirement": "LearnTUEDLightArmor1"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UEDArmorLightLevel2",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research17",
+     "on_card": true,
+     "requirement": "LearnTUEDLightArmor2"
+    },
+    {
+     "from": "UEDArmorLightLevel1",
+     "to": "UEDArmorLightLevel2",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor2",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLightLevel1CompleteOnly",
+     "command": "TacticsAcademyResearch,Research17"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel2",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research17"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UEDArmorLightLevel3",
+     "kind": "researches",
+     "via": "TacticsAcademyResearch,Research18",
+     "on_card": true,
+     "requirement": "LearnTUEDLightArmor3"
+    },
+    {
+     "from": "UEDArmorLightLevel2",
+     "to": "UEDArmorLightLevel3",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor3",
+     "group": "and",
+     "requires": "upgrade",
+     "node": "CountUpgradeUEDArmorLightLevel2CompleteOnly",
+     "command": "TacticsAcademyResearch,Research18"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "UEDArmorLightLevel3",
+     "kind": "unlocks",
+     "via": "LearnTUEDLightArmor3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly",
+     "command": "TacticsAcademyResearch,Research18"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "StrikeTrooper",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "Strikefighter",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train2",
+     "on_card": true,
+     "requirement": "HaveStarshipMaintenancePlant"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "Strikefighter",
+     "kind": "unlocks",
+     "via": "HaveStarshipMaintenancePlant",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train2"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "ALLRACE2UEDValkyrie",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train3",
+     "on_card": true,
+     "requirement": "HaveStarshipMaintenancePlant"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "ALLRACE2UEDValkyrie",
+     "kind": "unlocks",
+     "via": "HaveStarshipMaintenancePlant",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train3"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "HonorguardCruiser",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train4",
+     "on_card": true,
+     "requirement": "HaveTachyonRelay"
+    },
+    {
+     "from": "TachyonRelay",
+     "to": "HonorguardCruiser",
+     "kind": "unlocks",
+     "via": "HaveTachyonRelay",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTachyonRelayCompleteOnly1624553677TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train4"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "Napoleon",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train5",
+     "on_card": true,
+     "requirement": "HaveMunitionsFactory"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "Napoleon",
+     "kind": "unlocks",
+     "via": "HaveMunitionsFactory",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train5"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "CrimsonEye",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train6",
+     "on_card": true,
+     "requirement": "HaveMunitionsFactoryOrStarshipMaintenance"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "CrimsonEye",
+     "kind": "unlocks",
+     "via": "HaveMunitionsFactoryOrStarshipMaintenance",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train6"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "CrimsonEye",
+     "kind": "unlocks",
+     "via": "HaveMunitionsFactoryOrStarshipMaintenance",
+     "group": "or",
+     "requires": "unit",
+     "node": "CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train6"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "CitadelAAT",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train7",
+     "on_card": true,
+     "requirement": "HaveMilitaryResearchStation"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "CitadelAAT",
+     "kind": "unlocks",
+     "via": "HaveMilitaryResearchStation",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMilitaryResearchStationCompleteOnly1297919308TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train7"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "Typhoon",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train8",
+     "on_card": true,
+     "requirement": "HaveMunitionsFactory"
+    },
+    {
+     "from": "MunitionsFactory",
+     "to": "Typhoon",
+     "kind": "unlocks",
+     "via": "HaveMunitionsFactory",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train8"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "TransportShuttle",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train9",
+     "on_card": true,
+     "requirement": "HaveStarshipMaintenancePlant"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "TransportShuttle",
+     "kind": "unlocks",
+     "via": "HaveStarshipMaintenancePlant",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train9"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "DrakkarAPC",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train10",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "DrakkarAPC",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train10"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "PeenemundeMRLS",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train11",
+     "on_card": true,
+     "requirement": "HaveMilitaryResearchStation"
+    },
+    {
+     "from": "MilitaryResearchStation",
+     "to": "PeenemundeMRLS",
+     "kind": "unlocks",
+     "via": "HaveMilitaryResearchStation",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMilitaryResearchStationCompleteOnly1297919308TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train11"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "Lazarus",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train12",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "Lazarus",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train12"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "Taranis",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train13",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "Taranis",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train13"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "PoliticalAdvisor",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train14",
+     "on_card": true,
+     "requirement": "HaveFieldBureau"
+    },
+    {
+     "from": "FieldBureau",
+     "to": "PoliticalAdvisor",
+     "kind": "unlocks",
+     "via": "HaveFieldBureau",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitFieldBureauCompleteOnly4230245010TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train14"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "SupportShuttle",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train15",
+     "on_card": true,
+     "requirement": "HaveStarshipMaintenancePlant"
+    },
+    {
+     "from": "StarshipMaintenancePlant",
+     "to": "SupportShuttle",
+     "kind": "unlocks",
+     "via": "HaveStarshipMaintenancePlant",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train15"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "Garmr",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train16",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "Huracan",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train17",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "Huracan",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train17"
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "BeaconUED",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train18",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "TeleportationNode",
+     "to": "UEDUnitSpartan",
+     "kind": "produces",
+     "via": "TeleportationNodeTrain,Train19",
+     "on_card": true,
+     "requirement": "HaveTacticsAcademy"
+    },
+    {
+     "from": "TacticsAcademy",
+     "to": "UEDUnitSpartan",
+     "kind": "unlocks",
+     "via": "HaveTacticsAcademy",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+     "command": "TeleportationNodeTrain,Train19"
+    }
+   ],
+   "start": [
+    {
+     "unit": "OperationHeadquarters",
+     "count": "1"
+    },
+    {
+     "unit": "Salvager",
+     "count": "12"
+    }
+   ]
+  }
+ },
+ "requirements": {
+  "HaveTacticsAcademy": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTacticsAcademyCompleteOnly2343667948TechTreeCheat",
+    "link": "TacticsAcademy",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveArsenal": {
+   "Use": {
+    "op": "or",
+    "id": "OrCountUnitArsenalCompleteOnly774868845TechTreeCheatCountUnitMissileTowerCompleteOnlyTechTreeCheatCountUnitHeavyTowerCompleteOnlyTechTreeCheatCountUnitSuppressionTowerCompleteOnlyTechTreeCheatCountUnitInfusionTowerCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitArsenalCompleteOnly774868845TechTreeCheat",
+      "link": "Arsenal",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMissileTowerCompleteOnlyTechTreeCheat",
+      "link": "MissileTower",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitHeavyTowerCompleteOnlyTechTreeCheat",
+      "link": "HeavyTower",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitSuppressionTowerCompleteOnlyTechTreeCheat",
+      "link": "SuppressionTower",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitInfusionTowerCompleteOnlyTechTreeCheat",
+      "link": "InfusionTower",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveStarshipMaintenancePlant": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat",
+    "link": "StarshipMaintenancePlant",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveMunitionsFactoryOrStarshipMaintenance": {
+   "Use": {
+    "op": "or",
+    "id": "Or3028896835CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheatCountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheat",
+      "link": "MunitionsFactory",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitStarshipMaintenancePlantCompleteOnly971994468TechTreeCheat",
+      "link": "StarshipMaintenancePlant",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveTeleportationNode": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTeleportationNodeCompleteOnly1050033704TechTreeCheat",
+    "link": "TeleportationNode",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "LearnStrikeGrenade": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitPoliticalAdvisorNotCountUpgradeStrikeGrenadeQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitPoliticalAdvisor",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeStrikeGrenadeQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeStrikeGrenadeQueuedOrBetter",
+        "link": "StrikeGrenade",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnCommandoTraining": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitPoliticalAdvisorNotCountUpgradeCommandoTrainingQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitPoliticalAdvisor",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeCommandoTrainingQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeCommandoTrainingQueuedOrBetter",
+        "link": "CommandoTraining",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnOpticalFlare": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUpgradeOpticalFlareQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUpgradeOpticalFlareQueuedOrBetter",
+      "link": "UpgradeOpticalFlare",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnLazarusBattary": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUEDLazarusbatteryQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUEDLazarusbatteryQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUEDLazarusbatteryQueuedOrBetter",
+        "link": "UEDLazarusbattery",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "EnginSurchargeProtocols": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUpgradeBeataniumGeneratorQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUpgradeBeataniumGeneratorQueuedOrBetter",
+      "link": "UpgradeBeataniumGenerator",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "UEDWeaponsLevel1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDWeaponsLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDWeaponsLevel1QueuedOrBetter",
+      "link": "UEDWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "UEDWeaponsLevel2": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeUEDWeaponsLevel1CompleteOnlyCountUnitFieldBureauCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDWeaponsLevel1CompleteOnly",
+      "link": "UEDWeaponsLevel1",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitFieldBureauCompleteOnly",
+      "link": "FieldBureau",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDWeaponsLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDWeaponsLevel2QueuedOrBetter",
+      "link": "UEDWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "UEDWeaponsLevel3": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeUEDWeaponsLevel2CompleteOnlyCountUnitFieldBureauCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDWeaponsLevel2CompleteOnly",
+      "link": "UEDWeaponsLevel2",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitFieldBureauCompleteOnly",
+      "link": "FieldBureau",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDWeaponsLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDWeaponsLevel3QueuedOrBetter",
+      "link": "UEDWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnTUEDArmor1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDArmorLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDArmorLevel1QueuedOrBetter",
+      "link": "UEDArmorLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSpareRifleBatteries": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitStrikeTrooperNotCountUpgradeSpareRifleBatteriesQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitStrikeTrooper",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeSpareRifleBatteriesQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeSpareRifleBatteriesQueuedOrBetter",
+        "link": "SpareRifleBatteries",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUEDArmor2": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeUEDArmorLevel1CompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDArmorLevel1CompleteOnly",
+      "link": "UEDArmorLevel1",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDArmorLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDArmorLevel2QueuedOrBetter",
+      "link": "UEDArmorLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUEDArmor3": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeUEDArmorLevel2CompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDArmorLevel2CompleteOnly",
+      "link": "UEDArmorLevel2",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDArmorLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDArmorLevel3QueuedOrBetter",
+      "link": "UEDArmorLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnIcarusCatalyst": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitGarmrNotCountUpgradeIcarusCatalystQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitGarmr",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeIcarusCatalystQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeIcarusCatalystQueuedOrBetter",
+        "link": "IcarusCatalyst",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnTowerMining": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUpgradeTowerMiningQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUpgradeTowerMiningQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUpgradeTowerMiningQueuedOrBetter",
+        "link": "UpgradeTowerMining",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUpgraideDrakkar": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUpgraideDrakkarQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUpgraideDrakkarQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUpgraideDrakkarQueuedOrBetter",
+        "link": "UpgraideDrakkar",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUpgraideHurakan": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUpgradeSpeedHurakanQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUpgradeSpeedHurakanQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUpgradeSpeedHurakanQueuedOrBetter",
+        "link": "UpgradeSpeedHurakan",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnTUEDLightArmor1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDArmorLightLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDArmorLightLevel1QueuedOrBetter",
+      "link": "UEDArmorLightLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnTUEDLightArmor2": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeUEDArmorLightLevel1CompleteOnlyCountUnitFieldBureauCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDArmorLightLevel1CompleteOnly",
+      "link": "UEDArmorLightLevel1",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitFieldBureauCompleteOnly",
+      "link": "FieldBureau",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDArmorLightLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDArmorLightLevel2QueuedOrBetter",
+      "link": "UEDArmorLightLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnTUEDLightArmor3": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeUEDArmorLightLevel2CompleteOnlyCountUnitFieldBureauCompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDArmorLightLevel2CompleteOnly",
+      "link": "UEDArmorLightLevel2",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitFieldBureauCompleteOnly",
+      "link": "FieldBureau",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDArmorLightLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDArmorLightLevel3QueuedOrBetter",
+      "link": "UEDArmorLightLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnFieldReloadingProtocols": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitCitadelAATNotCountUpgradeFieldReloadingProtocolsQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitCitadelAAT",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeFieldReloadingProtocolsQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeFieldReloadingProtocolsQueuedOrBetter",
+        "link": "FieldReloadingProtocols",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "CrimsonEyeStarWind": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeUpgradeBeataniumGeneratorQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUpgradeBeataniumGeneratorQueuedOrBetter",
+      "link": "UpgradeBeataniumGenerator",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnRepairCrimsonEye": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitCrimsonEyeNotCountUpgradeDroneRepairModuleQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitCrimsonEye",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeDroneRepairModuleQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeDroneRepairModuleQueuedOrBetter",
+        "link": "DroneRepairModule",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUEDVehicals1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDVehicalsLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDVehicalsLevel1QueuedOrBetter",
+      "link": "UEDVehicalsLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUEDVehicals2": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeUEDVehicalsLevel1CompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDVehicalsLevel1CompleteOnly",
+      "link": "UEDVehicalsLevel1",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDVehicalsLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDVehicalsLevel2QueuedOrBetter",
+      "link": "UEDVehicalsLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnUEDVehicals3": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUpgradeUEDVehicalsLevel2CompleteOnly",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDVehicalsLevel2CompleteOnly",
+      "link": "UEDVehicalsLevel2",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUEDVehicalsLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUEDVehicalsLevel3QueuedOrBetter",
+      "link": "UEDVehicalsLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "UEDLearnCitadelAbility": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUpgradeAbilityCitadelUEDQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUpgradeAbilityCitadelUEDQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUpgradeAbilityCitadelUEDQueuedOrBetter",
+        "link": "UpgradeAbilityCitadelUED",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "UEDLearnPenemundeRange": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUpgradePenemundeRangeQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUpgradePenemundeRangeQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUpgradePenemundeRangeQueuedOrBetter",
+        "link": "UpgradePenemundeRange",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "UEDCountMagneticStablizerUpgrade": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitNapoleonNotCountUpgradeUEDMagneticStablizerQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitNapoleon",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUEDMagneticStablizerQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUEDMagneticStablizerQueuedOrBetter",
+        "link": "UEDMagneticStablizer",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnPhoshoricFire": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUpgradePhosphoricFireQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUpgradePhosphoricFireQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUpgradePhosphoricFireQueuedOrBetter",
+        "link": "UpgradePhosphoricFire",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "UEDLearnHightDurability": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUEDHightDurabilityQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUEDHightDurabilityQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUEDHightDurabilityQueuedOrBetter",
+        "link": "UEDHightDurability",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "UEDLearnSpeedProjectile": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUEDSpeedProjectileQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUEDSpeedProjectileQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUEDSpeedProjectileQueuedOrBetter",
+        "link": "UEDSpeedProjectile",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnNapoleonAbility": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUpgradeAbilityNapoleonQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUpgradeAbilityNapoleonQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUpgradeAbilityNapoleonQueuedOrBetter",
+        "link": "UpgradeAbilityNapoleon",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnTandemReactiveArmor": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitNapoleonNotCountUpgradeTandemReactiveArmorQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitNapoleon",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeTandemReactiveArmorQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeTandemReactiveArmorQueuedOrBetter",
+        "link": "TandemReactiveArmor",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnSalvoFiringPattern": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitTyphoonNotCountUpgradeSalvoFiringPatternQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitTyphoon",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeSalvoFiringPatternQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeSalvoFiringPatternQueuedOrBetter",
+        "link": "SalvoFiringPattern",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUpgraudeGoliathUED": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUEDUpgradeGoliathQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUEDUpgradeGoliathQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUEDUpgradeGoliathQueuedOrBetter",
+        "link": "UEDUpgradeGoliath",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnUpgradeStrikeFigter": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUEDUpgradeStrikeFighterQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUEDUpgradeStrikeFighterQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUEDUpgradeStrikeFighterQueuedOrBetter",
+        "link": "UEDUpgradeStrikeFighter",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnExtendedMissilePayloads": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradeExtendedMissilePayloadsQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeExtendedMissilePayloadsQueuedOrBetter",
+      "link": "ExtendedMissilePayloads",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "LearnAtmosphericOperationsLoadout": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitStrikefighterNotCountUpgradeAtmosphericOperationsLoadoutQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitStrikefighter",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeAtmosphericOperationsLoadoutQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeAtmosphericOperationsLoadoutQueuedOrBetter",
+        "link": "AtmosphericOperationsLoadout",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnSpeedStrikeFigter": {
+   "Show": {
+    "op": "and",
+    "id": "AndNotCountUpgradeUEDUpgradeStrikeFighterSpeedQueuedOrBetter",
+    "args": [
+     {
+      "op": "not",
+      "id": "NotCountUpgradeUEDUpgradeStrikeFighterSpeedQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeUEDUpgradeStrikeFighterSpeedQueuedOrBetter",
+        "link": "UEDUpgradeStrikeFighterSpeed",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnEnrichedUraniumOrdinance": {
+   "Show": {
+    "op": "and",
+    "id": "AndAllowUnitHonorguardCruiserNotCountUpgradeEnrichedUraniumOrdinanceQueuedOrBetter",
+    "args": [
+     {
+      "op": "CRequirementAllowUnit",
+      "id": "AllowUnitHonorguardCruiser",
+      "args": []
+     },
+     {
+      "op": "not",
+      "id": "NotCountUpgradeEnrichedUraniumOrdinanceQueuedOrBetter",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeEnrichedUraniumOrdinanceQueuedOrBetter",
+        "link": "EnrichedUraniumOrdinance",
+        "state": "QueuedOrBetter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LearnPrototypePositronicWeaponry": {
+   "Show": {
+    "op": "not",
+    "id": "NotCountUpgradePrototypePositronicWeaponryQueuedOrBetter",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradePrototypePositronicWeaponryQueuedOrBetter",
+      "link": "PrototypePositronicWeaponry",
+      "state": "QueuedOrBetter"
+     }
+    ]
+   }
+  },
+  "HaveTachyonRelay": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitTachyonRelayCompleteOnly1624553677TechTreeCheat",
+    "link": "TachyonRelay",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveMunitionsFactory": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitMunitionsFactoryCompleteOnly242926954TechTreeCheat",
+    "link": "MunitionsFactory",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveMilitaryResearchStation": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitMilitaryResearchStationCompleteOnly1297919308TechTreeCheat",
+    "link": "MilitaryResearchStation",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveFieldBureau": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitFieldBureauCompleteOnly4230245010TechTreeCheat",
+    "link": "FieldBureau",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  }
+ }
+}

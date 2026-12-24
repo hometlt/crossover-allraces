@@ -1,0 +1,4765 @@
+{
+ "mod": "mods/Synoid-Data.SC2Mod",
+ "races": {
+  "Synd": {
+   "units": {
+    "ARESSynoid": {
+     "name": "Unit/Name/ARESSynoid",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "350",
+      "Vespene": "200"
+     },
+     "food": "-8",
+     "editor_categories": "ObjectType:Hero,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AnathemaClusterWeapon": {
+     "name": "Unit/Name/AnathemaClusterWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "AnathemaHomingWeaponLM": {
+     "name": "Unit/Name/AnathemaHomingWeaponLM",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Assembly": {
+     "name": "Unit/Name/Assembly",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "IronFletcher",
+      "MediTruck",
+      "MidasIgniter"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Atrocity": {
+     "name": "Unit/Name/Atrocity",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "50"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "BallistaTurret": {
+     "name": "Unit/Name/BallistaTurret",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/Eschata/Buildings/BallistaTurret.xml"
+    },
+    "BioSynthFacility": {
+     "name": "Unit/Name/BioSynthFacility",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "BlimpSynoid": {
+     "name": "Unit/Name/BlimpSynoid",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "175",
+      "Vespene": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Bloodletter": {
+     "name": "Unit/Name/Bloodletter",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "BomberBot": {
+     "name": "Unit/Name/BomberBot",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Buoy": {
+     "name": "Unit/Name/Buoy",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "25"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ChargedIronFletcherWeapon": {
+     "name": "Unit/Name/ChargedIronFletcherWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Chopper": {
+     "name": "Unit/Name/Chopper",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Cremator": {
+     "name": "Unit/Name/Cremator",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "25"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "EMPEmitter": {
+     "name": "Unit/Name/EMPEmitter",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "EnthralledSynoid": {
+     "name": "Unit/Name/EnthralledSynoid",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "200"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ExplosiveStriderReleaseWeapon": {
+     "name": "Unit/Name/ExplosiveStriderReleaseWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Garrison": {
+     "name": "Unit/Name/Garrison",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Bloodletter",
+      "Servitor"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "GreaterProcessor": {
+     "name": "Unit/Name/GreaterProcessor",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150"
+     },
+     "food": "12",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HailfireMortar": {
+     "name": "Unit/Name/HailfireMortar",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "250",
+      "Vespene": "125"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Hangar": {
+     "name": "Unit/Name/Hangar",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "SynoidGriffon",
+      "Chopper"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HealEmitter": {
+     "name": "Unit/Name/HealEmitter",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HellchoirMissiles": {
+     "name": "Unit/Name/HellchoirMissiles",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HellstormTurret": {
+     "name": "Unit/Name/HellstormTurret",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "HellstormTurretAirWeapon": {
+     "name": "Unit/Name/HellstormTurretAirWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "InterceptorDrone": {
+     "name": "Unit/Name/InterceptorDrone",
+     "structure": true,
+     "air": true,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "IronFletcher": {
+     "name": "Unit/Name/IronFletcher",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "IronFletcherWeapon": {
+     "name": "Unit/Name/IronFletcherWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MagMineSynoid": {
+     "name": "Unit/Name/MagMineSynoid",
+     "structure": false,
+     "air": true,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MediTruck": {
+     "name": "Unit/Name/MediTruck",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "200"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MengskWraithAirWeaponLeft2": {
+     "name": "Unit/Name/MengskWraithAirWeaponLeft2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MengskWraithAirWeaponRight2": {
+     "name": "Unit/Name/MengskWraithAirWeaponRight2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MidasIgniter": {
+     "name": "Unit/Name/MidasIgniter",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50",
+      "Vespene": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MortarArtilleryWeaponMissile": {
+     "name": "Unit/Name/MortarArtilleryWeaponMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MunitionsDepot": {
+     "name": "Unit/Name/MunitionsDepot",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "50"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MycoChoir": {
+     "name": "Unit/Name/MycoChoir",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "400"
+     },
+     "food": "15",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Prospector",
+      "Buoy"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MycoChoirBuildMissile": {
+     "name": "Unit/Name/MycoChoirBuildMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MycoChoirReleaseWeapon": {
+     "name": "Unit/Name/MycoChoirReleaseWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "MycoProcessor": {
+     "name": "Unit/Name/MycoProcessor",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "NOMAD": {
+     "name": "Unit/Name/NOMAD",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "150"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PowerMatrixAmplifier": {
+     "name": "Unit/Name/PowerMatrixAmplifier",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "150",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Prospector": {
+     "name": "Unit/Name/Prospector",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "PsiIndoctrinatorSynoid": {
+     "name": "Unit/Name/PsiIndoctrinatorSynoid",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "125"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "RailCannonWalker": {
+     "name": "Unit/Name/RailCannonWalker",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "200"
+     },
+     "food": "-5",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "RancorSynoid": {
+     "name": "Unit/Name/RancorSynoid",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "275",
+      "Vespene": "175"
+     },
+     "food": "-4",
+     "editor_categories": "ObjectFamily:Melee,ObjectType:Unit",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SJGriffonWeapon2": {
+     "name": "Unit/Name/SJGriffonWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SatComTower": {
+     "name": "Unit/Name/SatComTower",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "250"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SateliteUplink": {
+     "name": "Unit/Name/SateliteUplink",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "125"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "Servitor": {
+     "name": "Unit/Name/Servitor",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SuperAssembly": {
+     "name": "Unit/Name/SuperAssembly",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "150"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "RancorSynoid",
+      "EnthralledSynoid",
+      "RailCannonWalker"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SuperGarrison": {
+     "name": "Unit/Name/SuperGarrison",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "200",
+      "Vespene": "75"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "Atrocity",
+      "Cremator"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SuperHangar": {
+     "name": "Unit/Name/SuperHangar",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "300",
+      "Vespene": "300"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [
+      "UmpireCraft",
+      "SynoidPirateCapitalShip",
+      "BlimpSynoid"
+     ],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidBrainwashLinkMissile": {
+     "name": "Unit/Name/SynoidBrainwashLinkMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidBrainwashLinkMissile2ndStage": {
+     "name": "Unit/Name/SynoidBrainwashLinkMissile2ndStage",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidBuoyCharged": {
+     "name": "Unit/Name/SynoidBuoyCharged",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidBuoyCharging": {
+     "name": "Unit/Name/SynoidBuoyCharging",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "125"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidCapitalShip": {
+     "name": "Unit/Name/SynoidCapitalShip",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "500",
+      "Vespene": "250"
+     },
+     "food": "-6",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidChargedIronFletcher": {
+     "name": "Unit/Name/SynoidChargedIronFletcher",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidChargingIronFletcher": {
+     "name": "Unit/Name/SynoidChargingIronFletcher",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidGriffon": {
+     "name": "Unit/Name/SynoidGriffon",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "125",
+      "Vespene": "100"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidHailstormMissilesWeapon2": {
+     "name": "Unit/Name/SynoidHailstormMissilesWeapon2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidMindControlLinkMissile": {
+     "name": "Unit/Name/SynoidMindControlLinkMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidMindControlTower": {
+     "name": "Unit/Name/SynoidMindControlTower",
+     "structure": true,
+     "air": true,
+     "cost": {
+      "Minerals": "300"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidMineWeapon": {
+     "name": "Unit/Name/SynoidMineWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidNukePack": {
+     "name": "Unit/Name/SynoidNukePack",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100",
+      "Vespene": "100"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidSJGriffonWeapon22": {
+     "name": "Unit/Name/SynoidSJGriffonWeapon22",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidSyphon": {
+     "name": "Unit/Name/SynoidSyphon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidSyphonRich": {
+     "name": "Unit/Name/SynoidSyphonRich",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidUmpireSwarmtMPWeapon": {
+     "name": "Unit/Name/SynoidUmpireSwarmtMPWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidWarDrone2": {
+     "name": "Unit/Name/SynoidWarDrone2",
+     "structure": false,
+     "air": true,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidWarbotBMissile": {
+     "name": "Unit/Name/SynoidWarbotBMissile",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidWarbotBMissile2": {
+     "name": "Unit/Name/SynoidWarbotBMissile2",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidYamatoAWeapon": {
+     "name": "Unit/Name/SynoidYamatoAWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "SynoidYamatoBWeapon": {
+     "name": "Unit/Name/SynoidYamatoBWeapon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "UmpireCraft": {
+     "name": "Unit/Name/UmpireCraft",
+     "structure": false,
+     "air": true,
+     "cost": {
+      "Minerals": "225",
+      "Vespene": "150"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "WalkerBeacon": {
+     "name": "Unit/Name/WalkerBeacon",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "25"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "WalkerBeaconBurrowed": {
+     "name": "Unit/Name/WalkerBeaconBurrowed",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75",
+      "Vespene": "25"
+     },
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "WarDrone": {
+     "name": "Unit/Name/WarDrone",
+     "structure": false,
+     "air": true,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "WarhoundSawblade": {
+     "name": "Unit/Name/WarhoundSawblade",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "WarhoundStinger": {
+     "name": "Unit/Name/WarhoundStinger",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "WeaponHealEmitter": {
+     "name": "Unit/Name/WeaponHealEmitter",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZerglingHolo": {
+     "name": "Unit/Name/ZerglingHolo",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    },
+    "ZerglingHoloRelease": {
+     "name": "Unit/Name/ZerglingHoloRelease",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Projectile,ObjectFamily:Melee",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/UnitData.xml"
+    }
+   },
+   "commands": [
+    {
+     "source": "Assembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "WalkerBeacon",
+     "button": "WalkerBeacon",
+     "on_card": false,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "source": "Assembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "RancorSynoid",
+     "button": "Rancor",
+     "on_card": true,
+     "requirement": "RancorReq"
+    },
+    {
+     "source": "Assembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "IronFletcher",
+     "button": "IronFletcher",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Assembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "EnthralledSynoid",
+     "button": "EnthralledSynoid",
+     "on_card": true,
+     "requirement": "RancorReq"
+    },
+    {
+     "source": "Assembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "MidasIgniter",
+     "button": "MidasIgniter",
+     "on_card": true,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "source": "Assembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "MediTruck",
+     "button": "MediTruck",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Assembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "RailCannonWalker",
+     "button": "Phalanx",
+     "on_card": true,
+     "requirement": "PhalanxReq"
+    },
+    {
+     "source": "Assembly",
+     "abil": "UpgradeToSuperAssembly",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SuperAssembly",
+     "button": "SuperAssembly",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "BioSynthFacility",
+     "abil": "BioSynthResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "UmpireEnergyEfficiency",
+     "button": "ResearchEnergyEfficiency",
+     "on_card": false,
+     "requirement": "UmpireLearnEnergyEfficiency"
+    },
+    {
+     "source": "BioSynthFacility",
+     "abil": "BioSynthResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "GruntHealth",
+     "button": "ResearchGruntHealth",
+     "on_card": true,
+     "requirement": "LearnGrunthealth"
+    },
+    {
+     "source": "BioSynthFacility",
+     "abil": "BioSynthResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidRegenBioSteel",
+     "button": "ResearchRegenerativeBioSteel",
+     "on_card": true,
+     "requirement": "LearnRegenBioSteel"
+    },
+    {
+     "source": "BioSynthFacility",
+     "abil": "BioSynthResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "AtrocityShields",
+     "button": "ResearchAtrocityShield",
+     "on_card": false,
+     "requirement": "LearnAtrocityArmor"
+    },
+    {
+     "source": "BioSynthFacility",
+     "abil": "BioSynthResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CrematorEnableDefend",
+     "button": "ResearchPhalanxBarrier",
+     "on_card": false,
+     "requirement": "LearnCrematorShield"
+    },
+    {
+     "source": "BioSynthFacility",
+     "abil": "BioSynthResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "NeosteelFrame",
+     "button": "ResearchNeosteelFrame",
+     "on_card": false,
+     "requirement": "LearnNeosteelFrame"
+    },
+    {
+     "source": "Bloodletter",
+     "abil": "HoloZergling",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "ZerglingHolo",
+     "button": "ZerglingProjection",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Buoy",
+     "abil": "SynoidBuoyWrapJump",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "Buoy",
+     "button": "SynoidBuoyJump",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Buoy",
+     "abil": "SynoidBuoyChargePower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SynoidBuoyCharging",
+     "button": "SynoidBuoyChargePower",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Buoy",
+     "abil": "SynoidBuoyChargePower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SynoidBuoyCharged",
+     "button": "SynoidBuoyChargePower",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Garrison",
+     "abil": "GarrisonTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Servitor",
+     "button": "Servitor",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Garrison",
+     "abil": "GarrisonTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Atrocity",
+     "button": "Atrocity",
+     "on_card": true,
+     "requirement": "AtrocityReq"
+    },
+    {
+     "source": "Garrison",
+     "abil": "GarrisonTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Bloodletter",
+     "button": "Bloodletter",
+     "on_card": true,
+     "requirement": "HaveIndoctrinator"
+    },
+    {
+     "source": "Garrison",
+     "abil": "GarrisonTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cremator",
+     "button": "Cremator",
+     "on_card": true,
+     "requirement": "BeSuperGarrison"
+    },
+    {
+     "source": "Garrison",
+     "abil": "UpgradeToSuperGarrison",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SuperGarrison",
+     "button": "SuperGarrison",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Hangar",
+     "abil": "HangarTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "BlimpSynoid",
+     "button": "BlimpSynoid",
+     "on_card": true,
+     "requirement": "BeSuperHangar"
+    },
+    {
+     "source": "Hangar",
+     "abil": "HangarTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Chopper",
+     "button": "Chopper",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Hangar",
+     "abil": "HangarTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmpireCraft",
+     "button": "UmpireCraft",
+     "on_card": true,
+     "requirement": "BeSuperHangar"
+    },
+    {
+     "source": "Hangar",
+     "abil": "HangarTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SynoidCapitalShip",
+     "button": "SynoidCapitalShip",
+     "on_card": true,
+     "requirement": "AnathemaReq"
+    },
+    {
+     "source": "Hangar",
+     "abil": "HangarTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SynoidGriffon",
+     "button": "SynoidGriffon",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Hangar",
+     "abil": "HangarTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Buoy",
+     "button": "Buoy",
+     "on_card": false,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "source": "Hangar",
+     "abil": "HangarTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Liberator",
+     "button": "Liberator",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Hangar",
+     "abil": "UpgradeToSuperHangar",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SuperHangar",
+     "button": "SuperHangar",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "IronFletcher",
+     "abil": "SynoidIronFletcherChargePower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SynoidChargingIronFletcher",
+     "button": "SynoidIronFletcherChargePower",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "IronFletcher",
+     "abil": "SynoidIronFletcherChargePower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SynoidChargedIronFletcher",
+     "button": "SynoidIronFletcherChargePower",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "MunitionsDepot",
+     "abil": "MDResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LearnAnathemaAshigara",
+     "button": "ResearchAshigaraBatteries",
+     "on_card": false,
+     "requirement": "LearnAnathemaAshigaraBattery"
+    },
+    {
+     "source": "MunitionsDepot",
+     "abil": "MDResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "RicoshotCharges",
+     "button": "ResearchChopperCharges",
+     "on_card": false,
+     "requirement": "LearnRicoshotCharges"
+    },
+    {
+     "source": "MunitionsDepot",
+     "abil": "MDResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidVehicleAndShipArmors1",
+     "button": "UpgradeMechanicalPlatingLevel1",
+     "on_card": true,
+     "requirement": "LearnSynoidMechArmor1"
+    },
+    {
+     "source": "MunitionsDepot",
+     "abil": "MDResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidVehicleAndShipArmors2",
+     "button": "UpgradeMechanicalPlatingLevel2",
+     "on_card": true,
+     "requirement": "LearnSynoidMechArmor2"
+    },
+    {
+     "source": "MunitionsDepot",
+     "abil": "MDResearch",
+     "cmd": "Research5",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidVehicleAndShipArmors3",
+     "button": "UpgradeMechanicalPlatingLevel3",
+     "on_card": true,
+     "requirement": "LearnSynoidMechArmor3"
+    },
+    {
+     "source": "MunitionsDepot",
+     "abil": "MDResearch",
+     "cmd": "Research6",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidMechanicalWeaponsLevel1",
+     "button": "SynoidUpgradeMechanicalWeaponsLevel1",
+     "on_card": true,
+     "requirement": "LearnSynoidMechanicalWeapon1"
+    },
+    {
+     "source": "MunitionsDepot",
+     "abil": "MDResearch",
+     "cmd": "Research7",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidMechanicalWeaponsLevel2",
+     "button": "SynoidUpgradeMechanicalWeaponsLevel2",
+     "on_card": true,
+     "requirement": "LearnSynoidMechanicalWeapon2"
+    },
+    {
+     "source": "MunitionsDepot",
+     "abil": "MDResearch",
+     "cmd": "Research8",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidMechanicalWeaponsLevel3",
+     "button": "SynoidUpgradeMechanicalWeaponsLevel3",
+     "on_card": true,
+     "requirement": "LearnSynoidMechanicalWeapon3"
+    },
+    {
+     "source": "MunitionsDepot",
+     "abil": "MDResearch",
+     "cmd": "Research9",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "MagMineCloaked",
+     "button": "ResearchStealthCharge",
+     "on_card": false,
+     "requirement": "LearnMagMineCloak"
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "CommDomTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Prospector",
+     "button": "Prospector",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "CommDomTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Buoy",
+     "button": "Buoy",
+     "on_card": true,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "PowerSupply",
+     "button": "PowerSupply",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "Garrison",
+     "button": "Garrison",
+     "on_card": true,
+     "requirement": "HavePowerGenerator"
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "SynoidSyphon",
+     "button": "Refinery",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "SateliteUplink",
+     "button": "SatUplink",
+     "on_card": true,
+     "requirement": "HavePowerGenerator"
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "BioSynthFacility",
+     "button": "BioSynthFacility",
+     "on_card": true,
+     "requirement": "HaveGarrison"
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build6",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "Assembly",
+     "button": "Assembly",
+     "on_card": true,
+     "requirement": "HaveGarrison"
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build7",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "MunitionsDepot",
+     "button": "MunitionsDepot",
+     "on_card": true,
+     "requirement": "HaveAssembly"
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build8",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "PsiIndoctrinatorSynoid",
+     "button": "DeployPsiIndoctrinator",
+     "on_card": true,
+     "requirement": "IndoctrinatorReq"
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build9",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "Hangar",
+     "button": "DeployHangar",
+     "on_card": true,
+     "requirement": "HaveAssembly"
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build10",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "PowerMatrixAmplifier",
+     "button": "PowerMatrixAmplifier",
+     "on_card": false,
+     "requirement": "HaveHangar"
+    },
+    {
+     "source": "MycoChoir",
+     "abil": "MycoChoirCalldown",
+     "cmd": "Build11",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "MycoProcessor",
+     "button": "MycoProcessor",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "MycoProcessor",
+     "abil": "UpgradeToGreaterProcessor",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "GreaterProcessor",
+     "button": "GreaterProcessor",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "PowerMatrixAmplifier",
+     "abil": "PMAResearch2",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "BattlecruiserEnableSpecializations",
+     "button": "ResearchBattlecruiserSpecializations",
+     "on_card": false,
+     "requirement": "LearnBattlecruiserSpecializations"
+    },
+    {
+     "source": "PowerMatrixAmplifier",
+     "abil": "PMAResearch2",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "LiberatorAGRangeUpgrade",
+     "button": "ResearchBallisticRange",
+     "on_card": false,
+     "requirement": "LearnLiberatorRange"
+    },
+    {
+     "source": "PowerMatrixAmplifier",
+     "abil": "PMAResearch2",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "MedivacIncreaseSpeedBoost",
+     "button": "ResearchRapidReignitionSystem",
+     "on_card": false,
+     "requirement": "LearnMedivacSpeedBoostUpgrade"
+    },
+    {
+     "source": "Prospector",
+     "abil": "SynoidBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "MycoChoir",
+     "button": "MycoChoir",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Prospector",
+     "abil": "SynoidBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "HellstormTurret",
+     "button": "DeployHellstormMissileTurret",
+     "on_card": true,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "source": "Prospector",
+     "abil": "SynoidBuild",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "SatComTower",
+     "button": "DeploySatComTower",
+     "on_card": true,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "source": "Prospector",
+     "abil": "SynoidBuild",
+     "cmd": "Build4",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ARESSynoid",
+     "button": "SynoidDeployARES",
+     "on_card": false,
+     "requirement": "HaveBioSynthFacility"
+    },
+    {
+     "source": "Prospector",
+     "abil": "SynoidBuild",
+     "cmd": "Build5",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "SynoidNukePack",
+     "button": "NukePack",
+     "on_card": false,
+     "requirement": "HaveBioSynthFacility"
+    },
+    {
+     "source": "Prospector",
+     "abil": "SynoidBuild",
+     "cmd": "Build6",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "HailfireMortar",
+     "button": "ChargeAncientXelNagaArtifact",
+     "on_card": false,
+     "requirement": "HaveMunitionsDepot"
+    },
+    {
+     "source": "Prospector",
+     "abil": "SynoidBuild",
+     "cmd": "Build7",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "PowerSupply",
+     "button": "PowerSupply",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Prospector",
+     "abil": "SynoidBuild",
+     "cmd": "Build8",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "PowerMatrixAmplifier",
+     "button": "PowerMatrixAmplifier",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Prospector",
+     "abil": "SynoidBuild",
+     "cmd": "Build9",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "UmpireCraft",
+     "button": "UmpireCraft",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "Prospector",
+     "abil": "SynoidBuild",
+     "cmd": "Build10",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "SynoidMindControlTower",
+     "button": "SynoidMindControlTower",
+     "on_card": true,
+     "requirement": "HaveBioSynthFacility"
+    },
+    {
+     "source": "RancorSynoid",
+     "abil": "HealEmitter",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "HealEmitter",
+     "button": "HealEmitter",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "SatComTower",
+     "abil": "SatComDeployWarDrones",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "WarDrone",
+     "button": "DeployWarDrones",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SatComTower",
+     "abil": "SynoidSatComDeployWarDrones2",
+     "cmd": "Execute",
+     "kind": "spawns",
+     "target_kind": "Unit",
+     "target": "SynoidWarDrone2",
+     "button": "SynoidDeployGreaterWarDrones2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SateliteUplink",
+     "abil": "SatUplinkResearch",
+     "cmd": "Research1",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "CommandExplosiveGenerator",
+     "button": "ResearchExplosiveDrop",
+     "on_card": false,
+     "requirement": "LearnExplosiveGenerator"
+    },
+    {
+     "source": "SateliteUplink",
+     "abil": "SatUplinkResearch",
+     "cmd": "Research2",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "HellstormJavelinMissiles",
+     "button": "ResearchJavelinMissiles",
+     "on_card": true,
+     "requirement": "LearnJavelinMissiles"
+    },
+    {
+     "source": "SateliteUplink",
+     "abil": "SatUplinkResearch",
+     "cmd": "Research3",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "PredatorEMPShockwave",
+     "button": "LinkEMPShockwave",
+     "on_card": false,
+     "requirement": "LearnEMPShockwave"
+    },
+    {
+     "source": "SateliteUplink",
+     "abil": "SatUplinkResearch",
+     "cmd": "Research4",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "DroneFabricationUpgrade",
+     "button": "LinkWarDroneFabricationOverdrive",
+     "on_card": false,
+     "requirement": "LearnWarDroneUpgrade"
+    },
+    {
+     "source": "SateliteUplink",
+     "abil": "SatUplinkResearch",
+     "cmd": "Research25",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidInfantryArmorLevel1",
+     "button": "SynoidInfantryArmorLevel1",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryArmor1"
+    },
+    {
+     "source": "SateliteUplink",
+     "abil": "SatUplinkResearch",
+     "cmd": "Research26",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidInfantryArmorLevel2",
+     "button": "SynoidInfantryArmorLevel2",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryArmor2"
+    },
+    {
+     "source": "SateliteUplink",
+     "abil": "SatUplinkResearch",
+     "cmd": "Research27",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidInfantryArmorLevel3",
+     "button": "SynoidInfantryArmorLevel3",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryArmor3"
+    },
+    {
+     "source": "SateliteUplink",
+     "abil": "SatUplinkResearch",
+     "cmd": "Research28",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidInfantryWeaponsLevel1",
+     "button": "SynoidInfantryWeaponsLevel1",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryWeapon1"
+    },
+    {
+     "source": "SateliteUplink",
+     "abil": "SatUplinkResearch",
+     "cmd": "Research29",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidInfantryWeaponsLevel2",
+     "button": "SynoidInfantryWeaponsLevel2",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryWeapon2"
+    },
+    {
+     "source": "SateliteUplink",
+     "abil": "SatUplinkResearch",
+     "cmd": "Research30",
+     "kind": "researches",
+     "target_kind": "Upgrade",
+     "target": "SynoidInfantryWeaponsLevel3",
+     "button": "SynoidInfantryWeaponsLevel3",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryWeapon3"
+    },
+    {
+     "source": "SuperAssembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "WalkerBeacon",
+     "button": "WalkerBeacon",
+     "on_card": false,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "source": "SuperAssembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "RancorSynoid",
+     "button": "Rancor",
+     "on_card": true,
+     "requirement": "RancorReq"
+    },
+    {
+     "source": "SuperAssembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "IronFletcher",
+     "button": "IronFletcher",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SuperAssembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "EnthralledSynoid",
+     "button": "EnthralledSynoid",
+     "on_card": true,
+     "requirement": "RancorReq"
+    },
+    {
+     "source": "SuperAssembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "MidasIgniter",
+     "button": "MidasIgniter",
+     "on_card": true,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "source": "SuperAssembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "MediTruck",
+     "button": "MediTruck",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SuperAssembly",
+     "abil": "AssemblyTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "RailCannonWalker",
+     "button": "Phalanx",
+     "on_card": true,
+     "requirement": "PhalanxReq"
+    },
+    {
+     "source": "SuperGarrison",
+     "abil": "GarrisonTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Servitor",
+     "button": "Servitor",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SuperGarrison",
+     "abil": "GarrisonTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Atrocity",
+     "button": "Atrocity",
+     "on_card": true,
+     "requirement": "AtrocityReq"
+    },
+    {
+     "source": "SuperGarrison",
+     "abil": "GarrisonTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Bloodletter",
+     "button": "Bloodletter",
+     "on_card": true,
+     "requirement": "HaveIndoctrinator"
+    },
+    {
+     "source": "SuperGarrison",
+     "abil": "GarrisonTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Cremator",
+     "button": "Cremator",
+     "on_card": true,
+     "requirement": "BeSuperGarrison"
+    },
+    {
+     "source": "SuperHangar",
+     "abil": "HangarTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "BlimpSynoid",
+     "button": "BlimpSynoid",
+     "on_card": true,
+     "requirement": "BeSuperHangar"
+    },
+    {
+     "source": "SuperHangar",
+     "abil": "HangarTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Chopper",
+     "button": "Chopper",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SuperHangar",
+     "abil": "HangarTrain",
+     "cmd": "Train3",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "UmpireCraft",
+     "button": "UmpireCraft",
+     "on_card": true,
+     "requirement": "BeSuperHangar"
+    },
+    {
+     "source": "SuperHangar",
+     "abil": "HangarTrain",
+     "cmd": "Train4",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SynoidCapitalShip",
+     "button": "SynoidCapitalShip",
+     "on_card": true,
+     "requirement": "AnathemaReq"
+    },
+    {
+     "source": "SuperHangar",
+     "abil": "HangarTrain",
+     "cmd": "Train5",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "SynoidGriffon",
+     "button": "SynoidGriffon",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "SuperHangar",
+     "abil": "HangarTrain",
+     "cmd": "Train6",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Buoy",
+     "button": "Buoy",
+     "on_card": false,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "source": "SuperHangar",
+     "abil": "HangarTrain",
+     "cmd": "Train7",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Liberator",
+     "button": "Liberator",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "SynoidBuoyCharging",
+     "abil": "SynoidBuoyChargePower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SynoidBuoyCharging",
+     "button": "SynoidBuoyChargePower",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "SynoidBuoyCharging",
+     "abil": "SynoidBuoyChargePower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SynoidBuoyCharged",
+     "button": "SynoidBuoyChargePower",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "SynoidChargingIronFletcher",
+     "abil": "SynoidIronFletcherChargePower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SynoidChargingIronFletcher",
+     "button": "SynoidIronFletcherChargePower",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "SynoidChargingIronFletcher",
+     "abil": "SynoidIronFletcherChargePower",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "SynoidChargedIronFletcher",
+     "button": "SynoidIronFletcherChargePower",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "source": "UmpireCraft",
+     "abil": "UmpireBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "BomberBot",
+     "button": "TankBuster",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "WalkerBeacon",
+     "abil": "WalkerBeaconBurrow",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "WalkerBeaconBurrowed",
+     "button": "WidowMineBurrow",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "WalkerBeaconBurrowed",
+     "abil": "WalkerBeaconUnburrow",
+     "cmd": "Execute",
+     "kind": "morphs",
+     "target_kind": "Unit",
+     "target": "WalkerBeacon",
+     "button": "WidowMineUnburrow",
+     "on_card": true,
+     "requirement": null
+    }
+   ],
+   "edges": [
+    {
+     "from": "Assembly",
+     "to": "WalkerBeacon",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train1",
+     "on_card": false,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "WalkerBeacon",
+     "kind": "unlocks",
+     "via": "HaveSateliteUplink",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+     "command": "AssemblyTrain,Train1"
+    },
+    {
+     "from": "Assembly",
+     "to": "RancorSynoid",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train2",
+     "on_card": true,
+     "requirement": "RancorReq"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "RancorSynoid",
+     "kind": "unlocks",
+     "via": "RancorReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperAssemblyCompleteOnlyAtUnit4139041212",
+     "command": "AssemblyTrain,Train2"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "RancorSynoid",
+     "kind": "unlocks",
+     "via": "RancorReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitBioSynthFacilityCompleteOnly4277854860",
+     "command": "AssemblyTrain,Train2"
+    },
+    {
+     "from": "Assembly",
+     "to": "IronFletcher",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Assembly",
+     "to": "EnthralledSynoid",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train4",
+     "on_card": true,
+     "requirement": "RancorReq"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "EnthralledSynoid",
+     "kind": "unlocks",
+     "via": "RancorReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperAssemblyCompleteOnlyAtUnit4139041212",
+     "command": "AssemblyTrain,Train4"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "EnthralledSynoid",
+     "kind": "unlocks",
+     "via": "RancorReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitBioSynthFacilityCompleteOnly4277854860",
+     "command": "AssemblyTrain,Train4"
+    },
+    {
+     "from": "Assembly",
+     "to": "MidasIgniter",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train5",
+     "on_card": true,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "MidasIgniter",
+     "kind": "unlocks",
+     "via": "HaveSateliteUplink",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+     "command": "AssemblyTrain,Train5"
+    },
+    {
+     "from": "Assembly",
+     "to": "MediTruck",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train6",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Assembly",
+     "to": "RailCannonWalker",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train7",
+     "on_card": true,
+     "requirement": "PhalanxReq"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "RailCannonWalker",
+     "kind": "unlocks",
+     "via": "PhalanxReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperAssemblyCompleteOnlyAtUnit2608271855",
+     "command": "AssemblyTrain,Train7"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "RailCannonWalker",
+     "kind": "unlocks",
+     "via": "PhalanxReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnly1449312441",
+     "command": "AssemblyTrain,Train7"
+    },
+    {
+     "from": "Assembly",
+     "to": "SuperAssembly",
+     "kind": "morphs",
+     "via": "UpgradeToSuperAssembly,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "UmpireEnergyEfficiency",
+     "kind": "researches",
+     "via": "BioSynthResearch,Research1",
+     "on_card": false,
+     "requirement": "UmpireLearnEnergyEfficiency"
+    },
+    {
+     "from": "Alias_SyndHangar",
+     "to": "UmpireEnergyEfficiency",
+     "kind": "unlocks",
+     "via": "UmpireLearnEnergyEfficiency",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_SyndHangarCompleteOnly3790939025",
+     "command": "BioSynthResearch,Research1"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "GruntHealth",
+     "kind": "researches",
+     "via": "BioSynthResearch,Research2",
+     "on_card": true,
+     "requirement": "LearnGrunthealth"
+    },
+    {
+     "from": "Alias_SyndAssembly",
+     "to": "GruntHealth",
+     "kind": "unlocks",
+     "via": "LearnGrunthealth",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_SyndAssemblyCompleteOnly189317842",
+     "command": "BioSynthResearch,Research2"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "SynoidRegenBioSteel",
+     "kind": "researches",
+     "via": "BioSynthResearch,Research3",
+     "on_card": true,
+     "requirement": "LearnRegenBioSteel"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "AtrocityShields",
+     "kind": "researches",
+     "via": "BioSynthResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnAtrocityArmor"
+    },
+    {
+     "from": "PsiIndoctrinatorSynoid",
+     "to": "AtrocityShields",
+     "kind": "unlocks",
+     "via": "LearnAtrocityArmor",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitPsiIndoctrinatorSynoidCompleteOnly113639909",
+     "command": "BioSynthResearch,Research4"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "CrematorEnableDefend",
+     "kind": "researches",
+     "via": "BioSynthResearch,Research5",
+     "on_card": false,
+     "requirement": "LearnCrematorShield"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "CrematorEnableDefend",
+     "kind": "unlocks",
+     "via": "LearnCrematorShield",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnly1449312441",
+     "command": "BioSynthResearch,Research5"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "NeosteelFrame",
+     "kind": "researches",
+     "via": "BioSynthResearch,Research6",
+     "on_card": false,
+     "requirement": "LearnNeosteelFrame"
+    },
+    {
+     "from": "Bloodletter",
+     "to": "ZerglingHolo",
+     "kind": "spawns",
+     "via": "HoloZergling,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Buoy",
+     "to": "Buoy",
+     "kind": "spawns",
+     "via": "SynoidBuoyWrapJump,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Buoy",
+     "to": "SynoidBuoyCharging",
+     "kind": "morphs",
+     "via": "SynoidBuoyChargePower,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Buoy",
+     "to": "SynoidBuoyCharged",
+     "kind": "morphs",
+     "via": "SynoidBuoyChargePower,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Garrison",
+     "to": "Servitor",
+     "kind": "produces",
+     "via": "GarrisonTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Garrison",
+     "to": "Atrocity",
+     "kind": "produces",
+     "via": "GarrisonTrain,Train2",
+     "on_card": true,
+     "requirement": "AtrocityReq"
+    },
+    {
+     "from": "SuperGarrison",
+     "to": "Atrocity",
+     "kind": "unlocks",
+     "via": "AtrocityReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperGarrisonCompleteOnlyAtUnit3504861303",
+     "command": "GarrisonTrain,Train2"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "Atrocity",
+     "kind": "unlocks",
+     "via": "AtrocityReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitBioSynthFacilityCompleteOnly4277854860",
+     "command": "GarrisonTrain,Train2"
+    },
+    {
+     "from": "Garrison",
+     "to": "Bloodletter",
+     "kind": "produces",
+     "via": "GarrisonTrain,Train3",
+     "on_card": true,
+     "requirement": "HaveIndoctrinator"
+    },
+    {
+     "from": "PsiIndoctrinatorSynoid",
+     "to": "Bloodletter",
+     "kind": "unlocks",
+     "via": "HaveIndoctrinator",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitPsiIndoctrinatorSynoidCompleteOnly113639909TechTreeCheat",
+     "command": "GarrisonTrain,Train3"
+    },
+    {
+     "from": "Garrison",
+     "to": "Cremator",
+     "kind": "produces",
+     "via": "GarrisonTrain,Train4",
+     "on_card": true,
+     "requirement": "BeSuperGarrison"
+    },
+    {
+     "from": "SuperGarrison",
+     "to": "Cremator",
+     "kind": "unlocks",
+     "via": "BeSuperGarrison",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperGarrisonCompleteOnlyAtUnit2211348053",
+     "command": "GarrisonTrain,Train4"
+    },
+    {
+     "from": "Garrison",
+     "to": "SuperGarrison",
+     "kind": "morphs",
+     "via": "UpgradeToSuperGarrison,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Hangar",
+     "to": "BlimpSynoid",
+     "kind": "produces",
+     "via": "HangarTrain,Train1",
+     "on_card": true,
+     "requirement": "BeSuperHangar"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "BlimpSynoid",
+     "kind": "unlocks",
+     "via": "BeSuperHangar",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperHangarCompleteOnlyAtUnit2123093537",
+     "command": "HangarTrain,Train1"
+    },
+    {
+     "from": "Hangar",
+     "to": "Chopper",
+     "kind": "produces",
+     "via": "HangarTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Hangar",
+     "to": "UmpireCraft",
+     "kind": "produces",
+     "via": "HangarTrain,Train3",
+     "on_card": true,
+     "requirement": "BeSuperHangar"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "UmpireCraft",
+     "kind": "unlocks",
+     "via": "BeSuperHangar",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperHangarCompleteOnlyAtUnit2123093537",
+     "command": "HangarTrain,Train3"
+    },
+    {
+     "from": "Hangar",
+     "to": "SynoidCapitalShip",
+     "kind": "produces",
+     "via": "HangarTrain,Train4",
+     "on_card": true,
+     "requirement": "AnathemaReq"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "SynoidCapitalShip",
+     "kind": "unlocks",
+     "via": "AnathemaReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperHangarCompleteOnlyAtUnit2123093537",
+     "command": "HangarTrain,Train4"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidCapitalShip",
+     "kind": "unlocks",
+     "via": "AnathemaReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnly1449312441",
+     "command": "HangarTrain,Train4"
+    },
+    {
+     "from": "Hangar",
+     "to": "SynoidGriffon",
+     "kind": "produces",
+     "via": "HangarTrain,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Hangar",
+     "to": "Buoy",
+     "kind": "produces",
+     "via": "HangarTrain,Train6",
+     "on_card": false,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "Buoy",
+     "kind": "unlocks",
+     "via": "HaveSateliteUplink",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+     "command": "HangarTrain,Train6"
+    },
+    {
+     "from": "Hangar",
+     "to": "Liberator",
+     "kind": "produces",
+     "via": "HangarTrain,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Hangar",
+     "to": "SuperHangar",
+     "kind": "morphs",
+     "via": "UpgradeToSuperHangar,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "IronFletcher",
+     "to": "SynoidChargingIronFletcher",
+     "kind": "morphs",
+     "via": "SynoidIronFletcherChargePower,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "IronFletcher",
+     "to": "SynoidChargedIronFletcher",
+     "kind": "morphs",
+     "via": "SynoidIronFletcherChargePower,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "LearnAnathemaAshigara",
+     "kind": "researches",
+     "via": "MDResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnAnathemaAshigaraBattery"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "RicoshotCharges",
+     "kind": "researches",
+     "via": "MDResearch,Research2",
+     "on_card": false,
+     "requirement": "LearnRicoshotCharges"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidVehicleAndShipArmors1",
+     "kind": "researches",
+     "via": "MDResearch,Research3",
+     "on_card": true,
+     "requirement": "LearnSynoidMechArmor1"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidVehicleAndShipArmors2",
+     "kind": "researches",
+     "via": "MDResearch,Research4",
+     "on_card": true,
+     "requirement": "LearnSynoidMechArmor2"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidVehicleAndShipArmors2",
+     "kind": "unlocks",
+     "via": "LearnSynoidMechArmor2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+     "command": "MDResearch,Research4"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidVehicleAndShipArmors3",
+     "kind": "researches",
+     "via": "MDResearch,Research5",
+     "on_card": true,
+     "requirement": "LearnSynoidMechArmor3"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidVehicleAndShipArmors3",
+     "kind": "unlocks",
+     "via": "LearnSynoidMechArmor3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+     "command": "MDResearch,Research5"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidMechanicalWeaponsLevel1",
+     "kind": "researches",
+     "via": "MDResearch,Research6",
+     "on_card": true,
+     "requirement": "LearnSynoidMechanicalWeapon1"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidMechanicalWeaponsLevel2",
+     "kind": "researches",
+     "via": "MDResearch,Research7",
+     "on_card": true,
+     "requirement": "LearnSynoidMechanicalWeapon2"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidMechanicalWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "LearnSynoidMechanicalWeapon2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+     "command": "MDResearch,Research7"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidMechanicalWeaponsLevel3",
+     "kind": "researches",
+     "via": "MDResearch,Research8",
+     "on_card": true,
+     "requirement": "LearnSynoidMechanicalWeapon3"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidMechanicalWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "LearnSynoidMechanicalWeapon3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+     "command": "MDResearch,Research8"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "MagMineCloaked",
+     "kind": "researches",
+     "via": "MDResearch,Research9",
+     "on_card": false,
+     "requirement": "LearnMagMineCloak"
+    },
+    {
+     "from": "MycoChoir",
+     "to": "Prospector",
+     "kind": "produces",
+     "via": "CommDomTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "MycoChoir",
+     "to": "Buoy",
+     "kind": "produces",
+     "via": "CommDomTrain,Train2",
+     "on_card": true,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "Buoy",
+     "kind": "unlocks",
+     "via": "HaveSateliteUplink",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+     "command": "CommDomTrain,Train2"
+    },
+    {
+     "from": "MycoChoir",
+     "to": "PowerSupply",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build1",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "MycoChoir",
+     "to": "Garrison",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build2",
+     "on_card": true,
+     "requirement": "HavePowerGenerator"
+    },
+    {
+     "from": "Alias_SynProcessor",
+     "to": "Garrison",
+     "kind": "unlocks",
+     "via": "HavePowerGenerator",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_SynProcessorCompleteOnly1132973752TechTreeCheat",
+     "command": "MycoChoirCalldown,Build2"
+    },
+    {
+     "from": "MycoChoir",
+     "to": "SynoidSyphon",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "MycoChoir",
+     "to": "SateliteUplink",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build4",
+     "on_card": true,
+     "requirement": "HavePowerGenerator"
+    },
+    {
+     "from": "Alias_SynProcessor",
+     "to": "SateliteUplink",
+     "kind": "unlocks",
+     "via": "HavePowerGenerator",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_SynProcessorCompleteOnly1132973752TechTreeCheat",
+     "command": "MycoChoirCalldown,Build4"
+    },
+    {
+     "from": "MycoChoir",
+     "to": "BioSynthFacility",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build5",
+     "on_card": true,
+     "requirement": "HaveGarrison"
+    },
+    {
+     "from": "Alias_SyndGarrison",
+     "to": "BioSynthFacility",
+     "kind": "unlocks",
+     "via": "HaveGarrison",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_SyndGarrisonCompleteOnly4152295526TechTreeCheat",
+     "command": "MycoChoirCalldown,Build5"
+    },
+    {
+     "from": "MycoChoir",
+     "to": "Assembly",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build6",
+     "on_card": true,
+     "requirement": "HaveGarrison"
+    },
+    {
+     "from": "Alias_SyndGarrison",
+     "to": "Assembly",
+     "kind": "unlocks",
+     "via": "HaveGarrison",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_SyndGarrisonCompleteOnly4152295526TechTreeCheat",
+     "command": "MycoChoirCalldown,Build6"
+    },
+    {
+     "from": "MycoChoir",
+     "to": "MunitionsDepot",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build7",
+     "on_card": true,
+     "requirement": "HaveAssembly"
+    },
+    {
+     "from": "Alias_SyndAssembly",
+     "to": "MunitionsDepot",
+     "kind": "unlocks",
+     "via": "HaveAssembly",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_SyndAssemblyCompleteOnly2444698069TechTreeCheat",
+     "command": "MycoChoirCalldown,Build7"
+    },
+    {
+     "from": "MycoChoir",
+     "to": "PsiIndoctrinatorSynoid",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build8",
+     "on_card": true,
+     "requirement": "IndoctrinatorReq"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "PsiIndoctrinatorSynoid",
+     "kind": "unlocks",
+     "via": "IndoctrinatorReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitBioSynthFacilityCompleteOnly4277854860",
+     "command": "MycoChoirCalldown,Build8"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "PsiIndoctrinatorSynoid",
+     "kind": "unlocks",
+     "via": "IndoctrinatorReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnly1449312441",
+     "command": "MycoChoirCalldown,Build8"
+    },
+    {
+     "from": "MycoChoir",
+     "to": "Hangar",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build9",
+     "on_card": true,
+     "requirement": "HaveAssembly"
+    },
+    {
+     "from": "Alias_SyndAssembly",
+     "to": "Hangar",
+     "kind": "unlocks",
+     "via": "HaveAssembly",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_SyndAssemblyCompleteOnly2444698069TechTreeCheat",
+     "command": "MycoChoirCalldown,Build9"
+    },
+    {
+     "from": "MycoChoir",
+     "to": "PowerMatrixAmplifier",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build10",
+     "on_card": false,
+     "requirement": "HaveHangar"
+    },
+    {
+     "from": "Alias_SyndHangar",
+     "to": "PowerMatrixAmplifier",
+     "kind": "unlocks",
+     "via": "HaveHangar",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitAlias_SyndHangarCompleteOnly3384340511TechTreeCheat",
+     "command": "MycoChoirCalldown,Build10"
+    },
+    {
+     "from": "MycoChoir",
+     "to": "MycoProcessor",
+     "kind": "builds",
+     "via": "MycoChoirCalldown,Build11",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "MycoProcessor",
+     "to": "GreaterProcessor",
+     "kind": "morphs",
+     "via": "UpgradeToGreaterProcessor,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "PowerMatrixAmplifier",
+     "to": "BattlecruiserEnableSpecializations",
+     "kind": "researches",
+     "via": "PMAResearch2,Research1",
+     "on_card": false,
+     "requirement": "LearnBattlecruiserSpecializations"
+    },
+    {
+     "from": "PowerMatrixAmplifier",
+     "to": "LiberatorAGRangeUpgrade",
+     "kind": "researches",
+     "via": "PMAResearch2,Research2",
+     "on_card": false,
+     "requirement": "LearnLiberatorRange"
+    },
+    {
+     "from": "PowerMatrixAmplifier",
+     "to": "MedivacIncreaseSpeedBoost",
+     "kind": "researches",
+     "via": "PMAResearch2,Research3",
+     "on_card": false,
+     "requirement": "LearnMedivacSpeedBoostUpgrade"
+    },
+    {
+     "from": "Prospector",
+     "to": "MycoChoir",
+     "kind": "builds",
+     "via": "SynoidBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Prospector",
+     "to": "HellstormTurret",
+     "kind": "builds",
+     "via": "SynoidBuild,Build2",
+     "on_card": true,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "HellstormTurret",
+     "kind": "unlocks",
+     "via": "HaveSateliteUplink",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+     "command": "SynoidBuild,Build2"
+    },
+    {
+     "from": "Prospector",
+     "to": "SatComTower",
+     "kind": "builds",
+     "via": "SynoidBuild,Build3",
+     "on_card": true,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "SatComTower",
+     "kind": "unlocks",
+     "via": "HaveSateliteUplink",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+     "command": "SynoidBuild,Build3"
+    },
+    {
+     "from": "Prospector",
+     "to": "ARESSynoid",
+     "kind": "builds",
+     "via": "SynoidBuild,Build4",
+     "on_card": false,
+     "requirement": "HaveBioSynthFacility"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "ARESSynoid",
+     "kind": "unlocks",
+     "via": "HaveBioSynthFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitBioSynthFacilityCompleteOnly4277854860TechTreeCheat",
+     "command": "SynoidBuild,Build4"
+    },
+    {
+     "from": "Prospector",
+     "to": "SynoidNukePack",
+     "kind": "builds",
+     "via": "SynoidBuild,Build5",
+     "on_card": false,
+     "requirement": "HaveBioSynthFacility"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "SynoidNukePack",
+     "kind": "unlocks",
+     "via": "HaveBioSynthFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitBioSynthFacilityCompleteOnly4277854860TechTreeCheat",
+     "command": "SynoidBuild,Build5"
+    },
+    {
+     "from": "Prospector",
+     "to": "HailfireMortar",
+     "kind": "builds",
+     "via": "SynoidBuild,Build6",
+     "on_card": false,
+     "requirement": "HaveMunitionsDepot"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "HailfireMortar",
+     "kind": "unlocks",
+     "via": "HaveMunitionsDepot",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnly1449312441",
+     "command": "SynoidBuild,Build6"
+    },
+    {
+     "from": "Prospector",
+     "to": "PowerSupply",
+     "kind": "builds",
+     "via": "SynoidBuild,Build7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Prospector",
+     "to": "PowerMatrixAmplifier",
+     "kind": "builds",
+     "via": "SynoidBuild,Build8",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Prospector",
+     "to": "UmpireCraft",
+     "kind": "builds",
+     "via": "SynoidBuild,Build9",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "Prospector",
+     "to": "SynoidMindControlTower",
+     "kind": "builds",
+     "via": "SynoidBuild,Build10",
+     "on_card": true,
+     "requirement": "HaveBioSynthFacility"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "SynoidMindControlTower",
+     "kind": "unlocks",
+     "via": "HaveBioSynthFacility",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitBioSynthFacilityCompleteOnly4277854860TechTreeCheat",
+     "command": "SynoidBuild,Build10"
+    },
+    {
+     "from": "RancorSynoid",
+     "to": "HealEmitter",
+     "kind": "spawns",
+     "via": "HealEmitter,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "SatComTower",
+     "to": "WarDrone",
+     "kind": "spawns",
+     "via": "SatComDeployWarDrones,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SatComTower",
+     "to": "SynoidWarDrone2",
+     "kind": "spawns",
+     "via": "SynoidSatComDeployWarDrones2,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "CommandExplosiveGenerator",
+     "kind": "researches",
+     "via": "SatUplinkResearch,Research1",
+     "on_card": false,
+     "requirement": "LearnExplosiveGenerator"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "HellstormJavelinMissiles",
+     "kind": "researches",
+     "via": "SatUplinkResearch,Research2",
+     "on_card": true,
+     "requirement": "LearnJavelinMissiles"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "PredatorEMPShockwave",
+     "kind": "researches",
+     "via": "SatUplinkResearch,Research3",
+     "on_card": false,
+     "requirement": "LearnEMPShockwave"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "DroneFabricationUpgrade",
+     "kind": "researches",
+     "via": "SatUplinkResearch,Research4",
+     "on_card": false,
+     "requirement": "LearnWarDroneUpgrade"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "SynoidInfantryArmorLevel1",
+     "kind": "researches",
+     "via": "SatUplinkResearch,Research25",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryArmor1"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "SynoidInfantryArmorLevel2",
+     "kind": "researches",
+     "via": "SatUplinkResearch,Research26",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryArmor2"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidInfantryArmorLevel2",
+     "kind": "unlocks",
+     "via": "LearnSynoidInfantryArmor2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+     "command": "SatUplinkResearch,Research26"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "SynoidInfantryArmorLevel3",
+     "kind": "researches",
+     "via": "SatUplinkResearch,Research27",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryArmor3"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidInfantryArmorLevel3",
+     "kind": "unlocks",
+     "via": "LearnSynoidInfantryArmor3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+     "command": "SatUplinkResearch,Research27"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "SynoidInfantryWeaponsLevel1",
+     "kind": "researches",
+     "via": "SatUplinkResearch,Research28",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryWeapon1"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "SynoidInfantryWeaponsLevel2",
+     "kind": "researches",
+     "via": "SatUplinkResearch,Research29",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryWeapon2"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidInfantryWeaponsLevel2",
+     "kind": "unlocks",
+     "via": "LearnSynoidInfantryWeapon2",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+     "command": "SatUplinkResearch,Research29"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "SynoidInfantryWeaponsLevel3",
+     "kind": "researches",
+     "via": "SatUplinkResearch,Research30",
+     "on_card": true,
+     "requirement": "LearnSynoidInfantryWeapon3"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidInfantryWeaponsLevel3",
+     "kind": "unlocks",
+     "via": "LearnSynoidInfantryWeapon3",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+     "command": "SatUplinkResearch,Research30"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "WalkerBeacon",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train1",
+     "on_card": false,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "WalkerBeacon",
+     "kind": "unlocks",
+     "via": "HaveSateliteUplink",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+     "command": "AssemblyTrain,Train1"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "RancorSynoid",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train2",
+     "on_card": true,
+     "requirement": "RancorReq"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "RancorSynoid",
+     "kind": "unlocks",
+     "via": "RancorReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperAssemblyCompleteOnlyAtUnit4139041212",
+     "command": "AssemblyTrain,Train2"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "RancorSynoid",
+     "kind": "unlocks",
+     "via": "RancorReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitBioSynthFacilityCompleteOnly4277854860",
+     "command": "AssemblyTrain,Train2"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "IronFletcher",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train3",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "EnthralledSynoid",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train4",
+     "on_card": true,
+     "requirement": "RancorReq"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "EnthralledSynoid",
+     "kind": "unlocks",
+     "via": "RancorReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperAssemblyCompleteOnlyAtUnit4139041212",
+     "command": "AssemblyTrain,Train4"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "EnthralledSynoid",
+     "kind": "unlocks",
+     "via": "RancorReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitBioSynthFacilityCompleteOnly4277854860",
+     "command": "AssemblyTrain,Train4"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "MidasIgniter",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train5",
+     "on_card": true,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "MidasIgniter",
+     "kind": "unlocks",
+     "via": "HaveSateliteUplink",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+     "command": "AssemblyTrain,Train5"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "MediTruck",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train6",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "RailCannonWalker",
+     "kind": "produces",
+     "via": "AssemblyTrain,Train7",
+     "on_card": true,
+     "requirement": "PhalanxReq"
+    },
+    {
+     "from": "SuperAssembly",
+     "to": "RailCannonWalker",
+     "kind": "unlocks",
+     "via": "PhalanxReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperAssemblyCompleteOnlyAtUnit2608271855",
+     "command": "AssemblyTrain,Train7"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "RailCannonWalker",
+     "kind": "unlocks",
+     "via": "PhalanxReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnly1449312441",
+     "command": "AssemblyTrain,Train7"
+    },
+    {
+     "from": "SuperGarrison",
+     "to": "Servitor",
+     "kind": "produces",
+     "via": "GarrisonTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SuperGarrison",
+     "to": "Atrocity",
+     "kind": "produces",
+     "via": "GarrisonTrain,Train2",
+     "on_card": true,
+     "requirement": "AtrocityReq"
+    },
+    {
+     "from": "SuperGarrison",
+     "to": "Atrocity",
+     "kind": "unlocks",
+     "via": "AtrocityReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperGarrisonCompleteOnlyAtUnit3504861303",
+     "command": "GarrisonTrain,Train2"
+    },
+    {
+     "from": "BioSynthFacility",
+     "to": "Atrocity",
+     "kind": "unlocks",
+     "via": "AtrocityReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitBioSynthFacilityCompleteOnly4277854860",
+     "command": "GarrisonTrain,Train2"
+    },
+    {
+     "from": "SuperGarrison",
+     "to": "Bloodletter",
+     "kind": "produces",
+     "via": "GarrisonTrain,Train3",
+     "on_card": true,
+     "requirement": "HaveIndoctrinator"
+    },
+    {
+     "from": "PsiIndoctrinatorSynoid",
+     "to": "Bloodletter",
+     "kind": "unlocks",
+     "via": "HaveIndoctrinator",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitPsiIndoctrinatorSynoidCompleteOnly113639909TechTreeCheat",
+     "command": "GarrisonTrain,Train3"
+    },
+    {
+     "from": "SuperGarrison",
+     "to": "Cremator",
+     "kind": "produces",
+     "via": "GarrisonTrain,Train4",
+     "on_card": true,
+     "requirement": "BeSuperGarrison"
+    },
+    {
+     "from": "SuperGarrison",
+     "to": "Cremator",
+     "kind": "unlocks",
+     "via": "BeSuperGarrison",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperGarrisonCompleteOnlyAtUnit2211348053",
+     "command": "GarrisonTrain,Train4"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "BlimpSynoid",
+     "kind": "produces",
+     "via": "HangarTrain,Train1",
+     "on_card": true,
+     "requirement": "BeSuperHangar"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "BlimpSynoid",
+     "kind": "unlocks",
+     "via": "BeSuperHangar",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperHangarCompleteOnlyAtUnit2123093537",
+     "command": "HangarTrain,Train1"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "Chopper",
+     "kind": "produces",
+     "via": "HangarTrain,Train2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SuperHangar",
+     "to": "UmpireCraft",
+     "kind": "produces",
+     "via": "HangarTrain,Train3",
+     "on_card": true,
+     "requirement": "BeSuperHangar"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "UmpireCraft",
+     "kind": "unlocks",
+     "via": "BeSuperHangar",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperHangarCompleteOnlyAtUnit2123093537",
+     "command": "HangarTrain,Train3"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "SynoidCapitalShip",
+     "kind": "produces",
+     "via": "HangarTrain,Train4",
+     "on_card": true,
+     "requirement": "AnathemaReq"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "SynoidCapitalShip",
+     "kind": "unlocks",
+     "via": "AnathemaReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSuperHangarCompleteOnlyAtUnit2123093537",
+     "command": "HangarTrain,Train4"
+    },
+    {
+     "from": "MunitionsDepot",
+     "to": "SynoidCapitalShip",
+     "kind": "unlocks",
+     "via": "AnathemaReq",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitMunitionsDepotCompleteOnly1449312441",
+     "command": "HangarTrain,Train4"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "SynoidGriffon",
+     "kind": "produces",
+     "via": "HangarTrain,Train5",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "SuperHangar",
+     "to": "Buoy",
+     "kind": "produces",
+     "via": "HangarTrain,Train6",
+     "on_card": false,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "Buoy",
+     "kind": "unlocks",
+     "via": "HaveSateliteUplink",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+     "command": "HangarTrain,Train6"
+    },
+    {
+     "from": "SuperHangar",
+     "to": "Liberator",
+     "kind": "produces",
+     "via": "HangarTrain,Train7",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "SynoidBuoyCharging",
+     "to": "SynoidBuoyCharging",
+     "kind": "morphs",
+     "via": "SynoidBuoyChargePower,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "SynoidBuoyCharging",
+     "to": "SynoidBuoyCharged",
+     "kind": "morphs",
+     "via": "SynoidBuoyChargePower,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "SynoidChargingIronFletcher",
+     "to": "SynoidChargingIronFletcher",
+     "kind": "morphs",
+     "via": "SynoidIronFletcherChargePower,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "SynoidChargingIronFletcher",
+     "to": "SynoidChargedIronFletcher",
+     "kind": "morphs",
+     "via": "SynoidIronFletcherChargePower,Execute",
+     "on_card": false,
+     "requirement": null
+    },
+    {
+     "from": "UmpireCraft",
+     "to": "BomberBot",
+     "kind": "builds",
+     "via": "UmpireBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "WalkerBeacon",
+     "to": "WalkerBeaconBurrowed",
+     "kind": "morphs",
+     "via": "WalkerBeaconBurrow,Execute",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "WalkerBeaconBurrowed",
+     "to": "WalkerBeacon",
+     "kind": "morphs",
+     "via": "WalkerBeaconUnburrow,Execute",
+     "on_card": true,
+     "requirement": null
+    }
+   ],
+   "start": [
+    {
+     "unit": "MycoChoir",
+     "count": "1"
+    },
+    {
+     "unit": "Prospector",
+     "count": "12"
+    }
+   ]
+  },
+  "Esch": {
+   "units": {
+    "ActuationCenter": {
+     "name": "Unit/Name/ActuationCenter",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "400"
+     },
+     "food": "15",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Campaign",
+     "tech_tree_produced": [
+      "Probe",
+      "Mothership"
+     ],
+     "file": "Base.SC2Data/GameData/Eschata/Buildings/ActuationCenter.xml"
+    },
+    "Catalyst": {
+     "name": "Unit/Name/Catalyst",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-1",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/Eschata/Units/Catalyst.xml"
+    },
+    "Falcata": {
+     "name": "Unit/Name/Falcata",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "75"
+     },
+     "food": "-3",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/Eschata/Units/Falcata.xml"
+    },
+    "Piercer": {
+     "name": "Unit/Name/Piercer",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/Eschata/Units/Piercer.xml"
+    },
+    "PowerSupply": {
+     "name": "Unit/Name/PowerSupply",
+     "structure": true,
+     "air": false,
+     "cost": {
+      "Minerals": "100"
+     },
+     "food": "8",
+     "editor_categories": "ObjectType:Structure,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/Eschata/Buildings/PowerSupply.xml"
+    },
+    "TankCannon": {
+     "name": "Unit/Name/TankCannon",
+     "structure": false,
+     "air": false,
+     "cost": {},
+     "food": null,
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/Eschata/Units/TankCannon.xml"
+    },
+    "Varangian": {
+     "name": "Unit/Name/Varangian",
+     "structure": false,
+     "air": false,
+     "cost": {
+      "Minerals": "50"
+     },
+     "food": "-2",
+     "editor_categories": "ObjectType:Unit,ObjectFamily:Campaign",
+     "tech_tree_produced": [],
+     "file": "Base.SC2Data/GameData/Eschata/Units/Varangian.xml"
+    }
+   },
+   "commands": [
+    {
+     "source": "ActuationCenter",
+     "abil": "ActuationTrain",
+     "cmd": "Train1",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Catalyst",
+     "button": "Prospector",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "ActuationCenter",
+     "abil": "ActuationTrain",
+     "cmd": "Train2",
+     "kind": "produces",
+     "target_kind": "Unit",
+     "target": "Buoy",
+     "button": "Buoy",
+     "on_card": false,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "source": "Catalyst",
+     "abil": "EschataBuild",
+     "cmd": "Build1",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "PowerSupply",
+     "button": "PowerSupply",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Catalyst",
+     "abil": "EschataBuild",
+     "cmd": "Build2",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "BallistaTurret",
+     "button": "MissileTurret",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "source": "Catalyst",
+     "abil": "EschataBuild",
+     "cmd": "Build3",
+     "kind": "builds",
+     "target_kind": "Unit",
+     "target": "ActuationCenter",
+     "button": "CommandCenter",
+     "on_card": true,
+     "requirement": null
+    }
+   ],
+   "edges": [
+    {
+     "from": "ActuationCenter",
+     "to": "Catalyst",
+     "kind": "produces",
+     "via": "ActuationTrain,Train1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "ActuationCenter",
+     "to": "Buoy",
+     "kind": "produces",
+     "via": "ActuationTrain,Train2",
+     "on_card": false,
+     "requirement": "HaveSateliteUplink"
+    },
+    {
+     "from": "SateliteUplink",
+     "to": "Buoy",
+     "kind": "unlocks",
+     "via": "HaveSateliteUplink",
+     "group": "and",
+     "requires": "unit",
+     "node": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+     "command": "ActuationTrain,Train2"
+    },
+    {
+     "from": "Catalyst",
+     "to": "PowerSupply",
+     "kind": "builds",
+     "via": "EschataBuild,Build1",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Catalyst",
+     "to": "BallistaTurret",
+     "kind": "builds",
+     "via": "EschataBuild,Build2",
+     "on_card": true,
+     "requirement": null
+    },
+    {
+     "from": "Catalyst",
+     "to": "ActuationCenter",
+     "kind": "builds",
+     "via": "EschataBuild,Build3",
+     "on_card": true,
+     "requirement": null
+    }
+   ],
+   "start": [
+    {
+     "unit": "ActuationCenter",
+     "count": "1"
+    },
+    {
+     "unit": "Catalyst",
+     "count": "12"
+    }
+   ]
+  }
+ },
+ "requirements": {
+  "HaveSateliteUplink": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat",
+    "link": "SateliteUplink",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "RancorReq": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUnitSuperAssemblyCompleteOnlyAtUnit4139041212CountUnitBioSynthFacilityCompleteOnly4277854860",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitSuperAssemblyCompleteOnlyAtUnit4139041212",
+      "link": "SuperAssembly",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitBioSynthFacilityCompleteOnly4277854860",
+      "link": "BioSynthFacility",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "PhalanxReq": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUnitSuperAssemblyCompleteOnlyAtUnit2608271855CountUnitMunitionsDepotCompleteOnly1449312441",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitSuperAssemblyCompleteOnlyAtUnit2608271855",
+      "link": "SuperAssembly",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnly1449312441",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "UmpireLearnEnergyEfficiency": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_SyndHangarCompleteOnly3790939025",
+    "link": "Alias_SyndHangar",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeUmpireEnergyEfficiencyQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeUmpireEnergyEfficiencyQueuedOrBetter",
+      "link": "UmpireEnergyEfficiency",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnGrunthealth": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_SyndAssemblyCompleteOnly189317842",
+    "link": "Alias_SyndAssembly",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeGruntHealthQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeGruntHealthQueuedOrBetter",
+      "link": "GruntHealth",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnRegenBioSteel": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidRegenBioSteelQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidRegenBioSteelQueuedOrBetter",
+      "link": "SynoidRegenBioSteel",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnAtrocityArmor": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitPsiIndoctrinatorSynoidCompleteOnly113639909",
+    "link": "PsiIndoctrinatorSynoid",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeAtrocityShieldsQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeAtrocityShieldsQueuedOrBetter",
+      "link": "AtrocityShields",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnCrematorShield": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitMunitionsDepotCompleteOnly1449312441",
+    "link": "MunitionsDepot",
+    "state": "CompleteOnly"
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeCrematorEnableDefendQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeCrematorEnableDefendQueuedOrBetter",
+      "link": "CrematorEnableDefend",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnNeosteelFrame": {
+   "external": true
+  },
+  "AtrocityReq": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUnitSuperGarrisonCompleteOnlyAtUnit3504861303CountUnitBioSynthFacilityCompleteOnly4277854860",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitSuperGarrisonCompleteOnlyAtUnit3504861303",
+      "link": "SuperGarrison",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitBioSynthFacilityCompleteOnly4277854860",
+      "link": "BioSynthFacility",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "HaveIndoctrinator": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitPsiIndoctrinatorSynoidCompleteOnly113639909TechTreeCheat",
+    "link": "PsiIndoctrinatorSynoid",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "BeSuperGarrison": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitSuperGarrisonCompleteOnlyAtUnit2211348053",
+    "link": "SuperGarrison",
+    "state": "CompleteOnlyAtUnit"
+   }
+  },
+  "BeSuperHangar": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitSuperHangarCompleteOnlyAtUnit2123093537",
+    "link": "SuperHangar",
+    "state": "CompleteOnlyAtUnit"
+   }
+  },
+  "AnathemaReq": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUnitSuperHangarCompleteOnlyAtUnit2123093537CountUnitMunitionsDepotCompleteOnly1449312441",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitSuperHangarCompleteOnlyAtUnit2123093537",
+      "link": "SuperHangar",
+      "state": "CompleteOnlyAtUnit"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnly1449312441",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "LearnAnathemaAshigaraBattery": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeLearnAnathemaAshigaraQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeLearnAnathemaAshigaraQueuedOrBetter",
+      "link": "LearnAnathemaAshigara",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnRicoshotCharges": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeRicoshotChargesQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeRicoshotChargesQueuedOrBetter",
+      "link": "RicoshotCharges",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidMechArmor1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidVehicleAndShipArmors1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidVehicleAndShipArmors1QueuedOrBetter",
+      "link": "SynoidVehicleAndShipArmors1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidMechArmor2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq3864317103CountUpgradeSynoidVehicleAndShipArmors1CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq3864317103CountUpgradeSynoidVehicleAndShipArmors1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeSynoidVehicleAndShipArmors1CompleteOnly",
+        "link": "SynoidVehicleAndShipArmors1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidVehicleAndShipArmors2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidVehicleAndShipArmors2QueuedOrBetter",
+      "link": "SynoidVehicleAndShipArmors2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidMechArmor3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq1890381192CountUpgradeSynoidVehicleAndShipArmors2CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq1890381192CountUpgradeSynoidVehicleAndShipArmors2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeSynoidVehicleAndShipArmors2CompleteOnly",
+        "link": "SynoidVehicleAndShipArmors2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidVehicleAndShipArmors3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidVehicleAndShipArmors3QueuedOrBetter",
+      "link": "SynoidVehicleAndShipArmors3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidMechanicalWeapon1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidMechanicalWeaponsLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidMechanicalWeaponsLevel1QueuedOrBetter",
+      "link": "SynoidMechanicalWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidMechanicalWeapon2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq2674615841CountUpgradeSynoidMechanicalWeaponsLevel1CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq2674615841CountUpgradeSynoidMechanicalWeaponsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeSynoidMechanicalWeaponsLevel1CompleteOnly",
+        "link": "SynoidMechanicalWeaponsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidMechanicalWeaponsLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidMechanicalWeaponsLevel2QueuedOrBetter",
+      "link": "SynoidMechanicalWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidMechanicalWeapon3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq2521347109CountUpgradeSynoidMechanicalWeaponsLevel2CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq2521347109CountUpgradeSynoidMechanicalWeaponsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeSynoidMechanicalWeaponsLevel2CompleteOnly",
+        "link": "SynoidMechanicalWeaponsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidMechanicalWeaponsLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidMechanicalWeaponsLevel3QueuedOrBetter",
+      "link": "SynoidMechanicalWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnMagMineCloak": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeMagMineCloakedQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeMagMineCloakedQueuedOrBetter",
+      "link": "MagMineCloaked",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "HavePowerGenerator": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_SynProcessorCompleteOnly1132973752TechTreeCheat",
+    "link": "Alias_SynProcessor",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveGarrison": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_SyndGarrisonCompleteOnly4152295526TechTreeCheat",
+    "link": "Alias_SyndGarrison",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveAssembly": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_SyndAssemblyCompleteOnly2444698069TechTreeCheat",
+    "link": "Alias_SyndAssembly",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "IndoctrinatorReq": {
+   "Use": {
+    "op": "and",
+    "id": "AndCountUnitBioSynthFacilityCompleteOnly4277854860CountUnitMunitionsDepotCompleteOnly1449312441",
+    "args": [
+     {
+      "op": "unit",
+      "id": "CountUnitBioSynthFacilityCompleteOnly4277854860",
+      "link": "BioSynthFacility",
+      "state": "CompleteOnly"
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnly1449312441",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   }
+  },
+  "HaveHangar": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitAlias_SyndHangarCompleteOnly3384340511TechTreeCheat",
+    "link": "Alias_SyndHangar",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "LearnBattlecruiserSpecializations": {
+   "external": true
+  },
+  "LearnLiberatorRange": {
+   "external": true
+  },
+  "LearnMedivacSpeedBoostUpgrade": {
+   "external": true
+  },
+  "HaveBioSynthFacility": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitBioSynthFacilityCompleteOnly4277854860TechTreeCheat",
+    "link": "BioSynthFacility",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "HaveMunitionsDepot": {
+   "Use": {
+    "op": "unit",
+    "id": "CountUnitMunitionsDepotCompleteOnly1449312441",
+    "link": "MunitionsDepot",
+    "state": "CompleteOnly"
+   },
+   "can_be_suppressed": {
+    "Use": "0"
+   }
+  },
+  "LearnExplosiveGenerator": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeCommandExplosiveGeneratorQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeCommandExplosiveGeneratorQueuedOrBetter",
+      "link": "CommandExplosiveGenerator",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnJavelinMissiles": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeHellstormJavelinMissilesQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeHellstormJavelinMissilesQueuedOrBetter",
+      "link": "HellstormJavelinMissiles",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnEMPShockwave": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradePredatorEMPShockwaveQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradePredatorEMPShockwaveQueuedOrBetter",
+      "link": "PredatorEMPShockwave",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnWarDroneUpgrade": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeDroneFabricationUpgradeQueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeDroneFabricationUpgradeQueuedOrBetter",
+      "link": "DroneFabricationUpgrade",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidInfantryArmor1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidInfantryArmorLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidInfantryArmorLevel1QueuedOrBetter",
+      "link": "SynoidInfantryArmorLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidInfantryArmor2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq3864317103CountUpgradeSynoidInfantryArmorLevel1CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq3864317103CountUpgradeSynoidInfantryArmorLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeSynoidInfantryArmorLevel1CompleteOnly",
+        "link": "SynoidInfantryArmorLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidInfantryArmorLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidInfantryArmorLevel2QueuedOrBetter",
+      "link": "SynoidInfantryArmorLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidInfantryArmor3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq1890381192CountUpgradeSynoidInfantryArmorLevel2CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq1890381192CountUpgradeSynoidInfantryArmorLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeSynoidInfantryArmorLevel2CompleteOnly",
+        "link": "SynoidInfantryArmorLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidInfantryArmorLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidInfantryArmorLevel3QueuedOrBetter",
+      "link": "SynoidInfantryArmorLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidInfantryWeapon1": {
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidInfantryWeaponsLevel1QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidInfantryWeaponsLevel1QueuedOrBetter",
+      "link": "SynoidInfantryWeaponsLevel1",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidInfantryWeapon2": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq2674615841CountUpgradeSynoidInfantryWeaponsLevel1CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq2674615841CountUpgradeSynoidInfantryWeaponsLevel1CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeSynoidInfantryWeaponsLevel1CompleteOnly",
+        "link": "SynoidInfantryWeaponsLevel1",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidInfantryWeaponsLevel2QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidInfantryWeaponsLevel2QueuedOrBetter",
+      "link": "SynoidInfantryWeaponsLevel2",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  },
+  "LearnSynoidInfantryWeapon3": {
+   "Use": {
+    "op": "and",
+    "id": "AndEq2521347109CountUpgradeSynoidInfantryWeaponsLevel2CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+    "args": [
+     {
+      "op": "eq",
+      "id": "Eq2521347109CountUpgradeSynoidInfantryWeaponsLevel2CompleteOnly1",
+      "args": [
+       {
+        "op": "upgrade",
+        "id": "CountUpgradeSynoidInfantryWeaponsLevel2CompleteOnly",
+        "link": "SynoidInfantryWeaponsLevel2",
+        "state": "CompleteOnly"
+       },
+       {
+        "op": "external",
+        "id": "1"
+       }
+      ]
+     },
+     {
+      "op": "unit",
+      "id": "CountUnitMunitionsDepotCompleteOnlyTechTreeCheat",
+      "link": "MunitionsDepot",
+      "state": "CompleteOnly"
+     }
+    ]
+   },
+   "Show": {
+    "op": "eq",
+    "id": "EqCountUpgradeSynoidInfantryWeaponsLevel3QueuedOrBetter0",
+    "args": [
+     {
+      "op": "upgrade",
+      "id": "CountUpgradeSynoidInfantryWeaponsLevel3QueuedOrBetter",
+      "link": "SynoidInfantryWeaponsLevel3",
+      "state": "QueuedOrBetter"
+     },
+     {
+      "op": "external",
+      "id": "0"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1234 @@
+{
+ "mods/Dragons-Data.SC2Mod": {
+  "layouts": {
+   "TechTreePanel_ARC_Dragon.SC2Layout": {
+    "CategoryFrame_Dragon": 16
+   }
+  },
+  "desc_index": [
+   "UI/Layout/TechTreePanel_ARC_Dragon.SC2Layout"
+  ],
+  "races": {
+   "Dragon": {
+    "category": "CategoryFrame_Dragon",
+    "layout": "TechTreePanel_ARC_Dragon.SC2Layout",
+    "cards": 16,
+    "structures": 22,
+    "reachable_structures": [
+     "AugmentationPitFrontier",
+     "AugmentationPitGreater",
+     "AugmentationPitLesser",
+     "AugmentationPitTowering",
+     "Coagulator",
+     "DenizenoftheDeep",
+     "FrontierDeepOne",
+     "GenesisPitGreater",
+     "GenesisPitLesser",
+     "GenesisPitTowering",
+     "GreaterDeepOne",
+     "LesserDeepOne",
+     "PhlogistonGuardian",
+     "Razorback",
+     "SunkenGuardian",
+     "ToweringDeepOne"
+    ],
+    "missing_cards": [],
+    "unreachable_cards": [],
+    "production_template_without_train": [
+     "Coagulator",
+     "FrontierDeepOne"
+    ],
+    "no_production_template_with_train": [
+     "GenesisPitGreater",
+     "GenesisPitLesser",
+     "GenesisPitTowering"
+    ],
+    "produced_array_mismatch": {
+     "DenizenoftheDeep": {
+      "TechTreeProducedUnitArray": [
+       "Plodder",
+       "Razorback"
+      ],
+      "train_commands": [
+       "Plodder"
+      ]
+     },
+     "GenesisPitGreater": {
+      "TechTreeProducedUnitArray": [],
+      "train_commands": [
+       "Berserker",
+       "Skyrazer",
+       "HandofPower",
+       "BrimstoneDemolisher"
+      ]
+     },
+     "GenesisPitLesser": {
+      "TechTreeProducedUnitArray": [],
+      "train_commands": [
+       "Flamespitter",
+       "DragonHunter",
+       "HornedMagus",
+       "UnseenBeast"
+      ]
+     },
+     "GenesisPitTowering": {
+      "TechTreeProducedUnitArray": [],
+      "train_commands": [
+       "Fleshrender",
+       "AuroraConduit",
+       "Arkwyrm",
+       "VolcanicHarbinger",
+       "GrimGlider"
+      ]
+     },
+     "GreaterDeepOne": {
+      "TechTreeProducedUnitArray": [
+       "Plodder",
+       "Razorback"
+      ],
+      "train_commands": [
+       "Berserker",
+       "Skyrazer",
+       "HandofPower",
+       "BrimstoneDemolisher"
+      ]
+     },
+     "GreaterDeepOneNoFootprint": {
+      "TechTreeProducedUnitArray": [
+       "Plodder",
+       "Razorback"
+      ],
+      "train_commands": []
+     },
+     "LesserDeepOne": {
+      "TechTreeProducedUnitArray": [
+       "Plodder",
+       "Razorback"
+      ],
+      "train_commands": [
+       "Flamespitter",
+       "DragonHunter",
+       "HornedMagus",
+       "UnseenBeast"
+      ]
+     },
+     "LesserDeepOneNoFootprint": {
+      "TechTreeProducedUnitArray": [
+       "Plodder",
+       "Razorback"
+      ],
+      "train_commands": []
+     },
+     "ToweringDeepOne": {
+      "TechTreeProducedUnitArray": [
+       "Plodder",
+       "Razorback"
+      ],
+      "train_commands": [
+       "Fleshrender",
+       "AuroraConduit",
+       "Arkwyrm",
+       "VolcanicHarbinger",
+       "GrimGlider"
+      ]
+     },
+     "ToweringDeepOneNoFootprint": {
+      "TechTreeProducedUnitArray": [
+       "Plodder",
+       "Razorback"
+      ],
+      "train_commands": []
+     }
+    }
+   }
+  },
+  "not_in_desc_index": []
+ },
+ "mods/Hybrids-Data.SC2Mod": {
+  "layouts": {
+   "TechTreePanel_ZCR.SC2Layout": {
+    "CategoryFrame_ZHBR": 17
+   }
+  },
+  "desc_index": [
+   "UI/Layout/UnitStatus_ZCR.SC2Layout",
+   "UI/Layout/GameUI_ZCR.SC2Layout",
+   "UI/Layout/TechTreePanel_ZCR.SC2Layout"
+  ],
+  "races": {
+   "ZHBR": {
+    "category": "CategoryFrame_ZHBR",
+    "layout": "TechTreePanel_ZCR.SC2Layout",
+    "cards": 17,
+    "structures": 20,
+    "reachable_structures": [
+     "ZHBRAmplifier",
+     "ZHBRCapsule",
+     "ZHBRConstruct@AntiAir",
+     "ZHBRConstruct@AntiGround",
+     "ZHBRCrypt",
+     "ZHBRDeformer",
+     "ZHBRHarvester",
+     "ZHBRHoldingCell",
+     "ZHBRIonicCrystal",
+     "ZHBRIonicCrystal@Moveable",
+     "ZHBRKeystone",
+     "ZHBRProjector",
+     "ZHBRStasisCell",
+     "ZHBRTemple",
+     "ZHBRTomb",
+     "ZHBRVespeneConcentrator",
+     "ZHBRVoidForge",
+     "ZHBRVoidRift"
+    ],
+    "missing_cards": [
+     "ZHBRIonicCrystal@Moveable"
+    ],
+    "unreachable_cards": [],
+    "production_template_without_train": [
+     "ZHBRHarvester",
+     "ZHBRIonicCrystal"
+    ],
+    "no_production_template_with_train": [],
+    "produced_array_mismatch": {
+     "ZHBRVoidRift": {
+      "TechTreeProducedUnitArray": [
+       "ZHBRWarrior",
+       "ZHBRFlayer",
+       "ZHBRSentinel",
+       "ZHBRWarbringer",
+       "ZHBRProteus",
+       "ZHBRStrider",
+       "ZHBRChimera",
+       "ZHBRDreadnok",
+       "ZHBRBehemoth",
+       "ZHBRDominator",
+       "ZHBREnergator",
+       "ZHBRNavigator",
+       "ZHBRConductor",
+       "ZHBRPsyon",
+       "ZHBRPollinator",
+       "ZHBRShapeshifter",
+       "ZHBRNemesis"
+      ],
+      "train_commands": [
+       "ZHBRChimera",
+       "ZHBRWarrior",
+       "ZHBRFlayer",
+       "ZHBRWarbringer",
+       "ZHBRSentinel",
+       "ZHBRProteus",
+       "ZHBRStrider",
+       "ZHBRBehemoth",
+       "ZHBRDominator",
+       "ZHBRDreadnok",
+       "ZHBRNavigator",
+       "ZHBREnergator",
+       "ZHBRPollinator",
+       "ZHBRShapeshifter",
+       "ZHBRNemesis",
+       "ZHBRConductor",
+       "ZHBRPsyon"
+      ]
+     }
+    }
+   }
+  },
+  "not_in_desc_index": []
+ },
+ "mods/Luxoria-Data.SC2Mod": {
+  "layouts": {},
+  "desc_index": [],
+  "races": {
+   "Luxoria": {
+    "category": null,
+    "layout": null,
+    "cards": 0,
+    "structures": 10,
+    "reachable_structures": [
+     "CatacombsLU",
+     "GlobeLU",
+     "KeepLU",
+     "MysticWellLU",
+     "PyramidLU",
+     "SerpentBrazierLU",
+     "SerpentCore",
+     "TempleLU",
+     "TowerLU"
+    ],
+    "missing_cards": [
+     "CatacombsLU",
+     "GlobeLU",
+     "KeepLU",
+     "MysticWellLU",
+     "PyramidLU",
+     "SerpentBrazierLU",
+     "SerpentCore",
+     "TempleLU",
+     "TowerLU"
+    ],
+    "unreachable_cards": [],
+    "production_template_without_train": [],
+    "no_production_template_with_train": [],
+    "produced_array_mismatch": {
+     "CatacombsLU": {
+      "TechTreeProducedUnitArray": [
+       "JackalGuardianLU",
+       "TempleGuardLU",
+       "SolarPrismLU",
+       "PhoenixLU",
+       "WaterElementalLU",
+       "SandstoneGiantLU"
+      ],
+      "train_commands": [
+       "SandSharkLU",
+       "TombshellLU",
+       "DuneMawLU",
+       "DuneSovereignLU"
+      ]
+     },
+     "KeepLU": {
+      "TechTreeProducedUnitArray": [
+       "Marine",
+       "Marauder",
+       "Reaper",
+       "Ghost"
+      ],
+      "train_commands": [
+       "ShieldBearerLU",
+       "SkirmisherLU",
+       "SaberLU",
+       "SorcererLU"
+      ]
+     },
+     "SobekRiverSanctumLU": {
+      "TechTreeProducedUnitArray": [
+       "SobekNileCrocodileLU",
+       "SobekPetsuchosLU",
+       "SobekPetsuchosAscendantLU",
+       "SobekMarshCrocodileLU",
+       "SobekScaledSentinelLU"
+      ],
+      "train_commands": [
+       "SobekTempleGuardLU",
+       "SobekRiverOracleLU",
+       "SobekNileCrocodileLU",
+       "SobekPetsuchosLU",
+       "SobekPetsuchosAscendantLU",
+       "SobekMarshCrocodileLU",
+       "SobekScaledSentinelLU"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "mods/Synoid-Data.SC2Mod": {
+  "layouts": {
+   "Synoid_Techtree.SC2Layout": {
+    "CategoryFrame_Synd": 16
+   }
+  },
+  "desc_index": [
+   "UI/Layout/Synoid_Techtree.SC2Layout"
+  ],
+  "races": {
+   "Synd": {
+    "category": "CategoryFrame_Synd",
+    "layout": "Synoid_Techtree.SC2Layout",
+    "cards": 16,
+    "structures": 22,
+    "reachable_structures": [
+     "Assembly",
+     "BioSynthFacility",
+     "Garrison",
+     "GreaterProcessor",
+     "Hangar",
+     "HellstormTurret",
+     "MunitionsDepot",
+     "MycoChoir",
+     "MycoProcessor",
+     "PsiIndoctrinatorSynoid",
+     "SatComTower",
+     "SateliteUplink",
+     "SuperAssembly",
+     "SuperGarrison",
+     "SuperHangar",
+     "SynoidMindControlTower"
+    ],
+    "missing_cards": [
+     "GreaterProcessor"
+    ],
+    "unreachable_cards": [],
+    "production_template_without_train": [
+     "BioSynthFacility",
+     "HellstormTurret",
+     "MunitionsDepot",
+     "MycoProcessor",
+     "PsiIndoctrinatorSynoid",
+     "SatComTower",
+     "SateliteUplink",
+     "SynoidMindControlTower",
+     "SynoidSyphon"
+    ],
+    "no_production_template_with_train": [],
+    "produced_array_mismatch": {
+     "Assembly": {
+      "TechTreeProducedUnitArray": [
+       "IronFletcher",
+       "MediTruck",
+       "MidasIgniter"
+      ],
+      "train_commands": [
+       "RancorSynoid",
+       "IronFletcher",
+       "EnthralledSynoid",
+       "MidasIgniter",
+       "MediTruck",
+       "RailCannonWalker"
+      ]
+     },
+     "Garrison": {
+      "TechTreeProducedUnitArray": [
+       "Bloodletter",
+       "Servitor"
+      ],
+      "train_commands": [
+       "Servitor",
+       "Atrocity",
+       "Bloodletter",
+       "Cremator"
+      ]
+     },
+     "Hangar": {
+      "TechTreeProducedUnitArray": [
+       "SynoidGriffon",
+       "Chopper"
+      ],
+      "train_commands": [
+       "BlimpSynoid",
+       "Chopper",
+       "UmpireCraft",
+       "SynoidCapitalShip",
+       "SynoidGriffon"
+      ]
+     },
+     "SuperAssembly": {
+      "TechTreeProducedUnitArray": [
+       "RancorSynoid",
+       "EnthralledSynoid",
+       "RailCannonWalker"
+      ],
+      "train_commands": [
+       "RancorSynoid",
+       "IronFletcher",
+       "EnthralledSynoid",
+       "MidasIgniter",
+       "MediTruck",
+       "RailCannonWalker"
+      ]
+     },
+     "SuperGarrison": {
+      "TechTreeProducedUnitArray": [
+       "Atrocity",
+       "Cremator"
+      ],
+      "train_commands": [
+       "Servitor",
+       "Atrocity",
+       "Bloodletter",
+       "Cremator"
+      ]
+     },
+     "SuperHangar": {
+      "TechTreeProducedUnitArray": [
+       "UmpireCraft",
+       "SynoidPirateCapitalShip",
+       "BlimpSynoid"
+      ],
+      "train_commands": [
+       "BlimpSynoid",
+       "Chopper",
+       "UmpireCraft",
+       "SynoidCapitalShip",
+       "SynoidGriffon"
+      ]
+     }
+    }
+   },
+   "Esch": {
+    "category": null,
+    "layout": null,
+    "cards": 0,
+    "structures": 2,
+    "reachable_structures": [
+     "ActuationCenter",
+     "PowerSupply"
+    ],
+    "missing_cards": [
+     "ActuationCenter",
+     "PowerSupply"
+    ],
+    "unreachable_cards": [],
+    "production_template_without_train": [],
+    "no_production_template_with_train": [],
+    "produced_array_mismatch": {
+     "ActuationCenter": {
+      "TechTreeProducedUnitArray": [
+       "Probe",
+       "Mothership"
+      ],
+      "train_commands": [
+       "Catalyst"
+      ]
+     }
+    }
+   }
+  },
+  "not_in_desc_index": []
+ },
+ "mods/TalDarim-Data.SC2Mod": {
+  "layouts": {
+   "TechTreePanel_ARC_PrTD.SC2Layout": {
+    "CategoryFrame_PrTD": 15
+   }
+  },
+  "desc_index": [
+   "UI/Layout/TechTreePanel_ARC_PrTD.SC2Layout"
+  ],
+  "races": {
+   "PrTD": {
+    "category": "CategoryFrame_PrTD",
+    "layout": "TechTreePanel_ARC_PrTD.SC2Layout",
+    "cards": 15,
+    "structures": 17,
+    "reachable_structures": [
+     "TalDarimArchway",
+     "TalDarimAscendantArchives",
+     "TalDarimAutomationBay",
+     "TalDarimAutomationFacility",
+     "TalDarimBloodShrine",
+     "TalDarimCyberneticsKernel",
+     "TalDarimCynosure",
+     "TalDarimDeathCouncil",
+     "TalDarimDuplicator",
+     "TalDarimFleetLodestar",
+     "TalDarimFracturer",
+     "TalDarimParticleCannon",
+     "TalDarimPeristyle",
+     "TalDarimPrismaticTower",
+     "TalDarimRiddlerPlasmaBomb",
+     "TalDarimStararch"
+    ],
+    "missing_cards": [
+     "TalDarimRiddlerPlasmaBomb"
+    ],
+    "unreachable_cards": [],
+    "production_template_without_train": [
+     "TalDarimAscendantArchives",
+     "TalDarimAutomationBay",
+     "TalDarimBloodShrine",
+     "TalDarimCyberneticsKernel",
+     "TalDarimDeathCouncil",
+     "TalDarimFleetLodestar",
+     "TalDarimParticleCannon"
+    ],
+    "no_production_template_with_train": [
+     "TalDarimAutomationFacility",
+     "TalDarimStararch"
+    ],
+    "produced_array_mismatch": {
+     "TalDarimArchway": {
+      "TechTreeProducedUnitArray": [
+       "WarpGate",
+       "Zealot",
+       "Sentry",
+       "Stalker",
+       "Adept",
+       "HighTemplar",
+       "DarkTemplar"
+      ],
+      "train_commands": [
+       "TalDarimSupplicant",
+       "TalDarimSlayer",
+       "TalDarimAscendant",
+       "TalDarimBloodHunter",
+       "TalDarimHavoc",
+       "TalDarimChampion"
+      ]
+     },
+     "TalDarimAutomationFacility": {
+      "TechTreeProducedUnitArray": [
+       "Observer",
+       "WarpPrism",
+       "Immortal",
+       "Colossus",
+       "Disruptor"
+      ],
+      "train_commands": [
+       "TalDarimWarPrism",
+       "TalDarimMonitor",
+       "TalDarimReliquaryofSouls",
+       "TalDarimVanguard",
+       "TalDarimWrathwalker"
+      ]
+     },
+     "TalDarimCynosure": {
+      "TechTreeProducedUnitArray": [
+       "Probe",
+       "MothershipCore"
+      ],
+      "train_commands": [
+       "TalDarimLocust",
+       "TalDarimWarmistress"
+      ]
+     },
+     "TalDarimStararch": {
+      "TechTreeProducedUnitArray": [
+       "Phoenix",
+       "VoidRay",
+       "Carrier"
+      ],
+      "train_commands": [
+       "TalDarimOutrider",
+       "TalDarimDreadnought",
+       "TalDarimDestroyer",
+       "TalDarimRiddler",
+       "TalDarimDeathStar"
+      ]
+     }
+    }
+   }
+  },
+  "not_in_desc_index": []
+ },
+ "mods/UED-Data.SC2Mod": {
+  "layouts": {
+   "TechTreePanel_ARC_UED.SC2Layout": {
+    "CategoryFrame_UED": 15
+   }
+  },
+  "desc_index": [
+   "UI/Layout/ArmyButton2.SC2Layout",
+   "UI/Layout/TechTreePanel_ARC_UED.SC2Layout"
+  ],
+  "races": {
+   "UED": {
+    "category": "CategoryFrame_UED",
+    "layout": "TechTreePanel_ARC_UED.SC2Layout",
+    "cards": 15,
+    "structures": 17,
+    "reachable_structures": [
+     "Arsenal",
+     "EnrichmentTower",
+     "FieldBureau",
+     "HeavyTower",
+     "InfusionTower",
+     "MilitaryResearchStation",
+     "MissileTower",
+     "MunitionsFactory",
+     "OperationHeadquarters",
+     "StarshipMaintenancePlant",
+     "SuppressionTower",
+     "TachyonRelay",
+     "TacticsAcademy",
+     "TeleportationNode",
+     "VespenePurificationPlant"
+    ],
+    "missing_cards": [],
+    "unreachable_cards": [],
+    "production_template_without_train": [
+     "Arsenal",
+     "EnrichmentTower",
+     "FieldBureau",
+     "MilitaryResearchStation",
+     "SuppressionTower",
+     "TachyonRelay",
+     "TacticsAcademy"
+    ],
+    "no_production_template_with_train": [
+     "OperationHeadquarters"
+    ],
+    "produced_array_mismatch": {
+     "OperationHeadquarters": {
+      "TechTreeProducedUnitArray": [
+       "SCV",
+       "PlanetaryFortress",
+       "OrbitalCommand"
+      ],
+      "train_commands": [
+       "Salvager"
+      ]
+     },
+     "TeleportationNode": {
+      "TechTreeProducedUnitArray": [],
+      "train_commands": [
+       "StrikeTrooper",
+       "Strikefighter",
+       "ALLRACE2UEDValkyrie",
+       "HonorguardCruiser",
+       "Napoleon",
+       "CrimsonEye",
+       "CitadelAAT",
+       "Typhoon",
+       "TransportShuttle",
+       "DrakkarAPC",
+       "PeenemundeMRLS",
+       "Lazarus",
+       "Taranis",
+       "PoliticalAdvisor",
+       "SupportShuttle",
+       "Garmr",
+       "Huracan",
+       "UEDUnitSpartan"
+      ]
+     }
+    }
+   }
+  },
+  "not_in_desc_index": []
+ },
+ "mods/UPL-Data.SC2Mod": {
+  "layouts": {
+   "LotC_Techtree.SC2Layout": {
+    "CategoryFrame_UPLL": 12
+   }
+  },
+  "desc_index": [
+   "UI/Layout/LotC_Techtree.SC2Layout",
+   "UI/Layout/LotC_UnitStatus.SC2Layout",
+   "UI/Layout/UEDFL_TechGlossaryPanel.SC2Layout"
+  ],
+  "races": {
+   "UPLL": {
+    "category": "CategoryFrame_UPLL",
+    "layout": "LotC_Techtree.SC2Layout",
+    "cards": 12,
+    "structures": 15,
+    "reachable_structures": [
+     "UPLAirstrip",
+     "UPLBillet",
+     "UPLCommStation",
+     "UPLElectrostaticDefenseTower",
+     "UPLExhumer",
+     "UPLForwardOperatingBase",
+     "UPLGenerator",
+     "UPLHeadquarters",
+     "UPLManufacturingFacility",
+     "UPLNightjar",
+     "UPLRnDFacility",
+     "UPLSolitaire"
+    ],
+    "missing_cards": [],
+    "unreachable_cards": [],
+    "production_template_without_train": [
+     "UPLCommStation",
+     "UPLElectrostaticDefenseTower",
+     "UPLExhumer",
+     "UPLGenerator",
+     "UPLNightjar",
+     "UPLRnDFacility",
+     "UPLSolitaire"
+    ],
+    "no_production_template_with_train": [],
+    "produced_array_mismatch": {
+     "UPLAirstrip": {
+      "TechTreeProducedUnitArray": [
+       "UPLSeekerDrone",
+       "RaptorJet",
+       "Osprey",
+       "Condor",
+       "UPLBehemoth"
+      ],
+      "train_commands": [
+       "RaptorJet",
+       "Osprey",
+       "Condor",
+       "UPLBehemoth",
+       "UPLSeekerDrone"
+      ]
+     },
+     "UPLBattleStation": {
+      "TechTreeProducedUnitArray": [
+       "RaptorJet",
+       "Osprey",
+       "Condor"
+      ],
+      "train_commands": [
+       "Condor",
+       "UPLBehemoth",
+       "UPLZ2"
+      ]
+     },
+     "UPLBillet": {
+      "TechTreeProducedUnitArray": [
+       "UPLInfantryGuardian",
+       "InfantryHeavy",
+       "Incinerator",
+       "UPLSpecOps",
+       "InfantryMortar"
+      ],
+      "train_commands": [
+       "InfantryHeavy",
+       "UPLSpecOps",
+       "Incinerator",
+       "InfantryMortar",
+       "UPLInfantryGuardian"
+      ]
+     },
+     "UPLManufacturingFacility": {
+      "TechTreeProducedUnitArray": [
+       "UPLStinger",
+       "Z1",
+       "RoutheTank",
+       "A6",
+       "TR17"
+      ],
+      "train_commands": [
+       "RoutheTank",
+       "A6",
+       "TR17",
+       "UPLStinger",
+       "Z1"
+      ]
+     }
+    }
+   }
+  },
+  "not_in_desc_index": []
+ },
+ "mods/Umojan-Data.SC2Mod": {
+  "layouts": {
+   "TechTreePanel_ARC_TerU.SC2Layout": {
+    "CategoryFrame_TerU": 14
+   }
+  },
+  "desc_index": [
+   "UI/Layout/TechTreePanel_ARC_TerU.SC2Layout"
+  ],
+  "races": {
+   "TerU": {
+    "category": "CategoryFrame_TerU",
+    "layout": "TechTreePanel_ARC_TerU.SC2Layout",
+    "cards": 14,
+    "structures": 31,
+    "reachable_structures": [
+     "UmojanAATurret",
+     "UmojanArmory",
+     "UmojanBarracks",
+     "UmojanBunker",
+     "UmojanCommandCenter",
+     "UmojanEnergyBarricade",
+     "UmojanEnergyGenerator",
+     "UmojanEngineeringBay",
+     "UmojanEngineeringTower",
+     "UmojanFactory",
+     "UmojanFusionCore",
+     "UmojanGhostAcademy",
+     "UmojanRefinery",
+     "UmojanScienceFacilityBlue",
+     "UmojanScienceFacilityGreen",
+     "UmojanScienceFacilityRed",
+     "UmojanSentryGun",
+     "UmojanSentryGunUnderground",
+     "UmojanStarport",
+     "UmojanSupplyCache",
+     "UmojanSupplyCacheLowered",
+     "UmojanWarpingSignatureAcademy",
+     "UmojanWarpingSignatureBunker",
+     "UmojanWarpingSignatureCommandHub",
+     "UmojanWarpingSignatureShipyard",
+     "UmojanWarpingSignatureWorkshop"
+    ],
+    "missing_cards": [
+     "UmojanEnergyBarricade",
+     "UmojanEnergyGenerator",
+     "UmojanScienceFacilityBlue",
+     "UmojanScienceFacilityGreen",
+     "UmojanScienceFacilityRed",
+     "UmojanSentryGun",
+     "UmojanSentryGunUnderground",
+     "UmojanSupplyCacheLowered",
+     "UmojanWarpingSignatureAcademy",
+     "UmojanWarpingSignatureBunker",
+     "UmojanWarpingSignatureCommandHub",
+     "UmojanWarpingSignatureShipyard",
+     "UmojanWarpingSignatureWorkshop"
+    ],
+    "unreachable_cards": [
+     "UmojanScienceFacilityBase"
+    ],
+    "production_template_without_train": [
+     "UmojanEngineeringBay",
+     "UmojanEngineeringTower",
+     "UmojanFusionCore",
+     "UmojanSupplyCache"
+    ],
+    "no_production_template_with_train": [
+     "UmojanCommandCenter"
+    ],
+    "produced_array_mismatch": {
+     "UmojanBarracks": {
+      "TechTreeProducedUnitArray": [
+       "UmojanMarine",
+       "UmojanPlasmabat",
+       "UmojanDisruptor",
+       "UmojanCommando",
+       "UmojanShadowguard"
+      ],
+      "train_commands": [
+       "UmojanMarine",
+       "UmojanCommando",
+       "UmojanShadowguard",
+       "UmojanPlasmabat",
+       "UmojanMedic"
+      ]
+     },
+     "UmojanCommandCenter": {
+      "TechTreeProducedUnitArray": [
+       "UmojanMCS",
+       "UmojanFrenrir",
+       "UmojanBattleship"
+      ],
+      "train_commands": [
+       "UmojanMCS",
+       "UmojanFakeUnitCHPowerGenerator",
+       "UmojanBattleship"
+      ]
+     },
+     "UmojanFactory": {
+      "TechTreeProducedUnitArray": [
+       "UmojanBattlecat",
+       "UmojanMoira",
+       "UmojanSpySatellite",
+       "UmojanBattleTankAA",
+       "UmojanWhirlwind",
+       "UmojanPathfinder"
+      ],
+      "train_commands": [
+       "UmojanPathfinder",
+       "UmojanMoira",
+       "UmojanBattlecat",
+       "UmojanBattleTank",
+       "UmojanSpySatellite",
+       "UmojanWhirlwind",
+       "UmojanStrikefox"
+      ]
+     },
+     "UmojanStarport": {
+      "TechTreeProducedUnitArray": [
+       "UmojanMist",
+       "UmojanDira",
+       "UmojanHexareme",
+       "UmojanCrow"
+      ],
+      "train_commands": [
+       "UmojanSpecOpsDropship",
+       "UmojanDira",
+       "UmojanCrow",
+       "UmojanMist",
+       "UmojanHexareme"
+      ]
+     }
+    }
+   }
+  },
+  "not_in_desc_index": []
+ },
+ "mods/scion-data.SC2Mod": {
+  "layouts": {
+   "TechTreePanel_Scion.SC2Layout": {
+    "CategoryFrame_Gen_Void": 16,
+    "CategoryFrame_Keir_Void": 16,
+    "CategoryFrame_Xayi_Void": 15,
+    "CategoryFrame_Prot_Void": 0,
+    "CategoryFrame_Terr_Void": 0,
+    "CategoryFrame_Zerg_Void": 0,
+    "CategoryFrame_Gen": 0,
+    "CategoryFrame_Keir": 0,
+    "CategoryFrame_Xayi": 0
+   }
+  },
+  "desc_index": [
+   "UI/Layout/TechTreePanel_Scion.SC2Layout",
+   "UI/Layout/TechGlossaryPanel_Scion.SC2Layout",
+   "UI/Layout/ScionConstants.SC2Layout",
+   "UI/Layout/ScionConsole.SC2Layout",
+   "UI/Layout/ScionResourcePanel.SC2Layout",
+   "UI/Layout/ScionGameUI.SC2Layout",
+   "UI/Layout/StatusKeironProduction.SC2Layout",
+   "UI/Layout/CommandTooltipFrameTemplates.SC2Layout",
+   "UI/Layout/CommandTooltipFrame.SC2Layout"
+  ],
+  "races": {
+   "Gen": {
+    "category": "CategoryFrame_Gen_Void",
+    "layout": "TechTreePanel_Scion.SC2Layout",
+    "cards": 16,
+    "structures": 20,
+    "reachable_structures": [
+     "AnalysisTerminal",
+     "AssemblyArray",
+     "ChemicalFirm",
+     "Fabricator",
+     "FilteringPlant",
+     "Generator",
+     "Interdictor",
+     "InterdictorBurrowed",
+     "Manufacturer",
+     "Node",
+     "Olympus",
+     "OrdnanceCache",
+     "OutfittingStation",
+     "ProcessingCore",
+     "RelayTower",
+     "Repulsor",
+     "RepulsorBurrowed",
+     "TechVault"
+    ],
+    "missing_cards": [
+     "InterdictorBurrowed",
+     "RepulsorBurrowed"
+    ],
+    "unreachable_cards": [],
+    "production_template_without_train": [
+     "FilteringPlant"
+    ],
+    "no_production_template_with_train": [],
+    "produced_array_mismatch": {
+     "AssemblyArray": {
+      "TechTreeProducedUnitArray": [
+       "Scion_Avenger",
+       "Hornet",
+       "Boar",
+       "Jupiter",
+       "Badger"
+      ],
+      "train_commands": [
+       "Scion_Avenger",
+       "Jupiter",
+       "Boar",
+       "Badger",
+       "Hornet"
+      ]
+     },
+     "Fabricator": {
+      "TechTreeProducedUnitArray": [
+       "Torrent",
+       "Mole",
+       "Inciter",
+       "Virtus",
+       "Tesla"
+      ],
+      "train_commands": [
+       "Torrent",
+       "Mole",
+       "Tesla",
+       "Inciter",
+       "Virtus"
+      ]
+     },
+     "Manufacturer": {
+      "TechTreeProducedUnitArray": [
+       "Spitfire",
+       "Blitzer",
+       "Fixer",
+       "Equalizer",
+       "Aquila"
+      ],
+      "train_commands": [
+       "Spitfire",
+       "Equalizer",
+       "Blitzer",
+       "Aquila",
+       "Fixer"
+      ]
+     }
+    }
+   },
+   "Xayi": {
+    "category": "CategoryFrame_Xayi_Void",
+    "layout": "TechTreePanel_Scion.SC2Layout",
+    "cards": 15,
+    "structures": 16,
+    "reachable_structures": [
+     "AcidNest",
+     "AvianNest",
+     "BilePit",
+     "BiomassCavern",
+     "BiomassHatchery",
+     "CasnoliskDen",
+     "CatalystPit",
+     "FeedingPool",
+     "MassaliskHunkered",
+     "MutagenChamber",
+     "ScavengerNest",
+     "Siphoner",
+     "SunkenWarren",
+     "VolatileDischarge",
+     "XayidDen"
+    ],
+    "missing_cards": [
+     "AcidNest",
+     "MassaliskHunkered",
+     "VolatileDischarge"
+    ],
+    "unreachable_cards": [],
+    "production_template_without_train": [
+     "AvianNest",
+     "BiomassHatchery",
+     "XayidDen"
+    ],
+    "no_production_template_with_train": [],
+    "produced_array_mismatch": {
+     "AvianNest": {
+      "TechTreeProducedUnitArray": [
+       "Wasp"
+      ],
+      "train_commands": []
+     },
+     "BiomassHatchery": {
+      "TechTreeProducedUnitArray": [
+       "Grub"
+      ],
+      "train_commands": []
+     },
+     "XayidDen": {
+      "TechTreeProducedUnitArray": [
+       "Worm"
+      ],
+      "train_commands": []
+     }
+    }
+   },
+   "Keir": {
+    "category": "CategoryFrame_Keir_Void",
+    "layout": "TechTreePanel_Scion.SC2Layout",
+    "cards": 16,
+    "structures": 21,
+    "reachable_structures": [
+     "Aegis",
+     "Atrium",
+     "Citadel",
+     "Conduit",
+     "Edifice",
+     "Elysium",
+     "Empyrean",
+     "Formulator",
+     "Foundry",
+     "Nullifier",
+     "Oculus",
+     "Outlet",
+     "Pantheon",
+     "Reliquary",
+     "Sanctum",
+     "ShellDome",
+     "Stratus",
+     "Zenith"
+    ],
+    "missing_cards": [
+     "Aegis",
+     "ShellDome"
+    ],
+    "unreachable_cards": [],
+    "production_template_without_train": [
+     "Formulator",
+     "Nullifier",
+     "Stratus"
+    ],
+    "no_production_template_with_train": [],
+    "produced_array_mismatch": {
+     "Citadel": {
+      "TechTreeProducedUnitArray": [
+       "Converter",
+       "Pariah",
+       "Volt",
+       "Pulsar",
+       "Cataract",
+       "Crux",
+       "Umbra",
+       "Ward",
+       "Inducer",
+       "Myriad",
+       "Titan",
+       "Echo",
+       "Fuse",
+       "Aurora",
+       "Aperture",
+       "Harbinger",
+       "Gyre",
+       "Paragon",
+       "Aegis"
+      ],
+      "train_commands": [
+       "Converter",
+       "Aegis",
+       "Pariah",
+       "Volt",
+       "Pulsar",
+       "Cataract",
+       "Crux",
+       "Umbra",
+       "Inducer",
+       "Myriad",
+       "Titan",
+       "Echo",
+       "Aurora",
+       "Aperture",
+       "Harbinger",
+       "Gyre",
+       "Paragon",
+       "Fuse",
+       "Ward"
+      ]
+     },
+     "CitadelCharged": {
+      "TechTreeProducedUnitArray": [
+       "Converter",
+       "Pariah",
+       "Volt",
+       "Pulsar",
+       "Cataract",
+       "Crux",
+       "Umbra",
+       "Ward",
+       "Inducer",
+       "Myriad",
+       "Titan",
+       "Echo",
+       "Fuse",
+       "Aurora",
+       "Aperture",
+       "Harbinger",
+       "Gyre",
+       "Paragon",
+       "Aegis"
+      ],
+      "train_commands": [
+       "Converter",
+       "Aegis",
+       "Pariah",
+       "Volt",
+       "Pulsar",
+       "Cataract",
+       "Crux",
+       "Umbra",
+       "Inducer",
+       "Myriad",
+       "Titan",
+       "Echo",
+       "Aurora",
+       "Aperture",
+       "Harbinger",
+       "Gyre",
+       "Paragon",
+       "Fuse",
+       "Ward"
+      ]
+     }
+    }
+   }
+  },
+  "not_in_desc_index": []
+ }
+}
