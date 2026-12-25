@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <CTargetFindSet id="UmojanEMP">
+    <Type value="Sequential" />
+    <Array value="UmojanEMP2A" />
+    <Array value="UmojanEMPBestPoint" />
+  </CTargetFindSet>
+  <CTargetFindEffect id="UmojanEMP2A">
+    <TargetValidator value="EMPValidTargets" />
+    <Effect value="EMPSearch" />
+  </CTargetFindEffect>
+  <CTargetFindBestPoint id="UmojanEMPBestPoint">
+    <Flags index="EvaluateCmd" value="1" />
+    <DamageBase value="20" />
+    <Effect value="EMPSearch" />
+    <MinCount value="2" />
+    <MinScore value="1" />
+  </CTargetFindBestPoint>
+  <CTargetFindSet id="UmojanGroundSensor">
+    <Type value="Successful" />
+    <Array value="UmojanGroundSensorReconSet" />
+  </CTargetFindSet>
+  <CTargetFindOffset id="UmojanGroundSensorReconNoGS">
+    <Flags index="EvaluateCmd" value="1" />
+    <CasterValidator value="UmojanGroundSensorProximityGS" />
+  </CTargetFindOffset>
+  <CTargetFindOffset id="UmojanGroundSensorReconNoStru">
+    <Flags index="EvaluateCmd" value="1" />
+    <CasterValidator value="UmojanGroundSensorProximityStru" />
+  </CTargetFindOffset>
+  <CTargetFindSet id="UmojanGroundSensorReconSet">
+    <Type value="Sequential" />
+    <Array value="UmojanGroundSensorReconNoGS" />
+    <Array value="UmojanGroundSensorReconNoStru" />
+  </CTargetFindSet>
+  <CTargetFindSet id="UmojanWhirlwindStrike">
+    <Type value="Successful" />
+    <Array value="UmojanWhirlwindStrikeNormal" />
+    <Array value="UmojanWhirlwindStrikeLow" />
+  </CTargetFindSet>
+  <CTargetFindBestPoint id="UmojanWhirlwindStrikeBestPointLow">
+    <Flags index="EvaluateCmd" value="1" />
+    <DamageBase value="30" />
+    <Effect value="UmojanWhirlwindAttackWeaponDamage" />
+    <MinScore value="0.5" />
+  </CTargetFindBestPoint>
+  <CTargetFindBestPoint id="UmojanWhirlwindStrikeBestPointNormal">
+    <Flags index="EvaluateCmd" value="1" />
+    <DamageBase value="60" />
+    <Effect value="UmojanWhirlwindAttackWeaponDamage" />
+    <MinCount value="3" />
+    <MinScore value="2.5" />
+  </CTargetFindBestPoint>
+  <CTargetFindBestPoint id="UmojanWhirlwindBarrageBestPointNormal">
+    <Flags index="EvaluateCmd" value="1" />
+    <DamageBase value="60" />
+    <Effect value="UmojanWhirlwindAttackWeaponDummyArea" />
+    <MinCount value="5" />
+    <MinScore value="2.5" />
+  </CTargetFindBestPoint>
+  <CTargetFindSet id="UmojanWhirlwindStrikeLow">
+    <CasterValidator value="CasterVitalityLE70Percent" />
+    <Type value="Sequential" />
+    <Array value="UmojanWhirlwindStrikeSearch" />
+    <Array value="UmojanWhirlwindStrikeBestPointLow" />
+  </CTargetFindSet>
+  <CTargetFindSet id="UmojanWhirlwindStrikeNormal">
+    <Type value="Sequential" />
+    <Array value="UmojanWhirlwindStrikeSearch" />
+    <Array value="UmojanWhirlwindStrikeBestPointNormal" />
+  </CTargetFindSet>
+  <CTargetFindSet id="UmojanWhirlwindBarrageNormal">
+    <Type value="Sequential" />
+    <Array value="UmojanWhirlwindBarrageSearch" />
+    <Array value="UmojanWhirlwindBarrageBestPointNormal" />
+  </CTargetFindSet>
+  <CTargetFindEffect id="UmojanWhirlwindStrikeSearch">
+    <Effect value="UmojanWhirlwindAttackWeaponDamage" />
+    <TargetFilters value="Ground,Visible;Player,Ally,Neutral" />
+  </CTargetFindEffect>
+  <CTargetFindSet id="UmojanStrikeMinePANIKSet">
+    <CasterValidator value="UmojanCasterinBattle" />
+    <Array value="UmojanStrikeMinePANIKOffset" />
+  </CTargetFindSet>
+  <CTargetFindLastAttacker id="UmojanStrikeMinePANIKAttacker">
+    <TargetValidator value="UmojanStrikeMinePANIKTest" />
+  </CTargetFindLastAttacker>
+  <CTargetFindSet id="UmojanStrikeMine">
+    <Type value="Successful" />
+    <Array value="UmojanStrikeMinePANIKOffset" />
+  </CTargetFindSet>
+  <CTargetFindBestPoint id="UmojanAirstrikeBestPointNormal">
+    <Flags index="EvaluateCmd" value="1" />
+    <DamageBase value="40" />
+    <Effect value="UmojanDiraeAirstrikeSearch" />
+    <MinCount value="3" />
+    <MinScore value="2.5" />
+    <BonusAttri value="Light" />
+  </CTargetFindBestPoint>
+  <CTargetFindSet id="UmojanAirstrike">
+    <Type value="Successful" />
+    <Array value="UmojanAirstrikeNormal" />
+    <Array value="UmojanAirstrikeLow" />
+  </CTargetFindSet>
+  <CTargetFindBestPoint id="UmojanAirstrikeBestPointLow">
+    <Flags index="EvaluateCmd" value="1" />
+    <DamageBase value="30" />
+    <Effect value="UmojanDiraeAirstrikeSearch" />
+    <MinScore value="0.5" />
+    <BonusAttri value="Light" />
+  </CTargetFindBestPoint>
+  <CTargetFindBestPoint id="UmojanAirburstBestPointNormal">
+    <Flags index="EvaluateCmd" value="1" />
+    <DamageBase value="40" />
+    <Effect value="UmojanDiraeAirburstSearch" />
+    <MinCount value="3" />
+    <MinScore value="2.5" />
+    <BonusAttri value="Light" />
+  </CTargetFindBestPoint>
+  <CTargetFindSet id="UmojanAirstrikeLow">
+    <CasterValidator value="CasterLifeLT60Percent" />
+    <Type value="Sequential" />
+    <Array value="UmojanAirstrikeSearch" />
+    <Array value="UmojanAirstrikeBestPointLow" />
+  </CTargetFindSet>
+  <CTargetFindSet id="UmojanAirburstNormal">
+    <Type value="Sequential" />
+    <Array value="UmojanAirburstSearch" />
+    <Array value="UmojanAirburstBestPointNormal" />
+  </CTargetFindSet>
+  <CTargetFindSet id="UmojanAirstrikeNormal">
+    <Type value="Sequential" />
+    <Array value="UmojanAirstrikeSearch" />
+    <Array value="UmojanAirstrikeBestPointNormal" />
+  </CTargetFindSet>
+  <CTargetFindEffect id="UmojanAirburstSearch">
+    <Effect value="UmojanDiraeAirburstSearch" />
+  </CTargetFindEffect>
+  <CTargetFindSet id="UmojanAirburst">
+    <Type value="Successful" />
+    <Array value="UmojanAirburstNormal" />
+    <Array value="UmojanAirburstLow" />
+  </CTargetFindSet>
+  <CTargetFindBestPoint id="UmojanAirburstBestPointLow">
+    <Flags index="EvaluateCmd" value="1" />
+    <DamageBase value="30" />
+    <Effect value="UmojanDiraeAirburstSearch" />
+    <MinScore value="0.5" />
+    <BonusAttri value="Light" />
+  </CTargetFindBestPoint>
+  <CTargetFindSet id="UmojanAirburstLow">
+    <CasterValidator value="CasterLifeLT60Percent" />
+    <Type value="Sequential" />
+    <Array value="UmojanAirburstSearch" />
+    <Array value="UmojanAirburstBestPointLow" />
+  </CTargetFindSet>
+  <CTargetFindEffect id="UmojanAirstrikeSearch">
+    <Effect value="UmojanDiraeAirstrikeSearch" />
+  </CTargetFindEffect>
+  <CTargetFindOffset id="UmojanStrikeMinePANIKOffset">
+    <Flags index="EvaluateCmd" value="1" />
+  </CTargetFindOffset>
+  <CTargetFindEffect id="UmojanWhirlwindBarrageSearch">
+    <Effect value="UmojanWhirlwindAttackWeaponDummyArea" />
+    <TargetFilters value="Ground,Visible;Player,Ally,Neutral" />
+  </CTargetFindEffect>
+</Catalog>

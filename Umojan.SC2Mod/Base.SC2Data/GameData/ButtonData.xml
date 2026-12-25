@@ -1,0 +1,617 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <CButton id="UmojanResearchOverchargeGenerator">
+    <Icon value="Assets\Textures\btn-upgrade-terran-mobiusreactor.dds" />
+    <AlertIcon value="Assets\Textures\btn-upgrade-terran-mobiusreactor.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanSendRecon">
+    <Icon value="Assets\Textures\btn-upgrade-terran-nova-detector.dds" />
+    <AlertIcon value="Assets\Textures\btn-upgrade-terran-nova-detector.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanRecallRecon">
+    <Icon value="Assets\Textures\btn-command-cancel.dds" />
+    <AlertIcon value="Assets\Textures\btn-command-cancel.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanAloe">
+    <Icon value="Assets\Textures\btn-unit-terran-liberator-umojan.dds" />
+    <AlertIcon value="Assets\Textures\btn-unit-terran-liberator-umojan.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanAloeHealSingle">
+    <Icon value="Assets\Textures\btn-ability-terran-heal-color.dds" />
+    <AlertIcon value="Assets\Textures\btn-ability-terran-heal-color.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanAloeLoad">
+    <Icon value="Assets\Textures\btn-ability-terran-load.dds" />
+    <AlertIcon value="Assets\Textures\btn-ability-terran-load.dds" />
+    <EditorCategories value="Race:Terran" />
+    <TintRacially value="1" />
+    <HotkeyAlias value="BunkerLoad" />
+    <Universal value="1" />
+  </CButton>
+  <CButton id="UmojanAloeUnloadAt">
+    <Icon value="Assets\Textures\btn-ability-terran-unloadall.dds" />
+    <AlertIcon value="Assets\Textures\btn-ability-terran-unloadall.dds" />
+    <EditorCategories value="Race:Terran" />
+    <TintRacially value="1" />
+    <HotkeyAlias value="BunkerUnloadAll" />
+    <Universal value="1" />
+  </CButton>
+  <CButton id="UmojanAloeUnloadAll">
+    <Icon value="Assets\Textures\btn-ability-terran-unloadall.dds" />
+    <AlertIcon value="Assets\Textures\btn-ability-terran-unloadall.dds" />
+    <EditorCategories value="Race:Terran" />
+    <Universal value="1" />
+  </CButton>
+  <CButton id="ResearchStasisGun">
+    <Icon value="Assets\Textures\btn-ability-protoss-stasistrap.dds" />
+    <AlertIcon value="Assets\Textures\btn-ability-protoss-stasistrap.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanResearchRapidReignitionSystem">
+    <Icon value="Assets\Textures\btn-upgrade-terran-highcapacityfueltanks.dds" />
+    <AlertIcon value="Assets\Textures\btn-upgrade-terran-highcapacityfueltanks.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanCloakOn">
+    <Icon value="Assets\Textures\btn-ability-terran-cloak-color.dds" />
+    <AlertIcon value="Assets\Textures\btn-ability-terran-cloak-color.dds" />
+    <EditorCategories value="Race:Terran" />
+    <HotkeySet value="Cloak" />
+    <Universal value="1" />
+  </CButton>
+  <CButton id="UmojanResearchDisruptionWeb">
+    <Icon value="Assets\Textures\btn-ability-protoss-disruptionweb.dds" />
+    <AlertIcon value="Assets\Textures\btn-ability-protoss-disruptionweb.dds" />
+    <EditorCategories value="Race:Terran" />
+    <Universal value="1" />
+  </CButton>
+  <CButton id="UmojanResearchPowertotheWeapon">
+    <Icon value="Assets\Textures\btn-upgrade-raynor-phobosclassweaponssystem.dds" />
+    <AlertIcon value="Assets\Textures\btn-upgrade-raynor-phobosclassweaponssystem.dds" />
+    <EditorCategories value="Race:Terran" />
+    <Universal value="1" />
+  </CButton>
+  <CButton id="UmojanResearchStrikeMineReserve">
+    <Icon value="Assets\Textures\btn-upgrade-siegetank-spidermines.dds" />
+    <AlertIcon value="Assets\Textures\btn-upgrade-siegetank-spidermines.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanCloseCombatShield">
+    <Icon value="Assets\Textures\btn-ability-protoss-hardenedshields-color.dds" />
+    <AlertIcon value="Assets\Textures\btn-ability-protoss-hardenedshields-color.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanFrenrirSiegeMode">
+    <Icon value="Assets\Textures\btn-unit-collection-thormorph-umojan.dds" />
+    <AlertIcon value="Assets\Textures\btn-unit-collection-thormorph-umojan.dds" />
+    <EditorCategories value="Race:Terran" />
+    <HotkeySet value="ThorModes" />
+    <Universal value="1" />
+  </CButton>
+  <CButton id="UmojanMobileMode">
+    <Icon value="Assets\Textures\btn-unit-terran-thor-umojan.dds" />
+    <AlertIcon value="Assets\Textures\btn-unit-terran-thor-umojan.dds" />
+    <EditorCategories value="Race:Terran" />
+    <HotkeySet value="ThorModes" />
+    <Universal value="1" />
+  </CButton>
+  <CButton id="UmojanDisruptionWeb">
+    <Icon value="Assets\Textures\btn-ability-protoss-disruptionweb.dds" />
+    <AlertIcon value="Assets\Textures\btn-ability-protoss-disruptionweb.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanPowerLevel1Military">
+    <Icon value="Assets\Textures\btn-ability-mengsk-thor-bigboycover.dds" />
+    <AlertIcon value="Assets\Textures\btn-ability-mengsk-thor-bigboycover.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanPowerLevel2Military">
+    <Icon value="Assets\Textures\btn-upgrade-stetmann-hatcherystetellitebonus.dds" />
+    <AlertIcon value="Assets\Textures\btn-upgrade-stetmann-hatcherystetellitebonus.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanPowerLevel3Military">
+    <Icon value="Assets\Textures\btn-upgrade-stetmann-lairstetellitebonus.dds" />
+    <AlertIcon value="Assets\Textures\btn-upgrade-stetmann-lairstetellitebonus.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanPowerLevel4Military">
+    <Icon value="Assets\Textures\btn-upgrade-stetmann-hivestetellitebonus.dds" />
+    <AlertIcon value="Assets\Textures\btn-upgrade-stetmann-hivestetellitebonus.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanHowler">
+    <Icon value="Assets\Textures\btn-unit-terran-banshee-umojan.dds" />
+    <AlertIcon value="Assets\Textures\btn-unit-terran-banshee-umojan.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanDisruptor">
+    <Icon value="Assets\Textures\btn-unit-terran-sentry-blue.dds" />
+    <AlertIcon value="Assets\Textures\btn-unit-terran-sentry-blue.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanMedivac">
+    <Icon value="Assets\Textures\btn-unit-terran-medivac-umojan.dds" />
+    <AlertIcon value="Assets\Textures\btn-unit-terran-medivac-umojan.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanNorns">
+    <Icon value="Assets\Textures\btn-unit-terran-goliath-umojan.dds" />
+    <AlertIcon value="Assets\Textures\btn-unit-terran-goliath-umojan.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanPermanantlyCloakedHowler">
+    <Icon value="Assets\Textures\btn-techupgrade-terran-crossspectrumdampeners.dds" />
+    <EditorCategories value="Race:Terran" />
+    <TintRacially value="1" />
+  </CButton>
+  <CButton id="UmojanTornadoMissile">
+    <Icon value="Assets\Textures\BTN-Ability-Terran-HaywireMissile.dds" />
+    <AlertIcon value="Assets\Textures\BTN-Ability-Terran-HaywireMissile.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanDeployStrikeMine">
+    <Icon value="Assets\Textures\btn-upgrade-terran-spidermineex3.dds" />
+    <AlertIcon value="Assets\Textures\btn-upgrade-terran-spidermineex3.dds" />
+    <EditorCategories value="Race:Terran" />
+  </CButton>
+  <CButton id="UmojanPowertotheWeapon">
+    <Icon value="Assets\Textures\btn-upgrade-raynor-phobosclassweaponssystem.dds" />
+    <AlertIcon value="Assets\Textures\btn-upgrade-raynor-phobosclassweaponssystem.dds" />
+    <EditorCategories value="Race:Terran" />
+    <Universal value="1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-tips-counter.dds" id="UmojanResearchSecondaryHangar">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-command-returncargo.dds" id="UmojanReturnCraftToHangar">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-protoss-timewarp.dds" id="UmojanTimeBomb">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-valkyrie.dds" id="UmojanRaptor">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-collection-liberator-umojan.dds" id="UmojanAloeAAMode">
+    <EditorCategories value="Race:TerU" />
+    <HotkeySet value="UmojanAloeModes" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-collection-liberatormorph-umojan.dds" id="UmojanAloeAGMode">
+    <EditorCategories value="Race:TerU" />
+    <HotkeySet value="UmojanAloeModes" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-terran-heal-color.dds" id="UmojanAloeHeal">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataUmojanButton" icon="btn-umojan-building-hivemindemulator" id="UmojanEngineeringTower">
+    <AlertIcon value="Assets\Icons\Umojan\btn-umojan-building-hivemindemulator.dds" />
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-corruptormissileaoe.dds" id="UmojanResearchLockdown">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-protoss-timewarp.dds" id="UmojanSendTimeBombers">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-infantryweaponslevel1.dds" id="UmojanStayatRange">
+    <EditorCategories value="Race:TerU" />
+    <HotkeySet value="UmojanStayatRange" />
+    <HotkeyAlias value="UmojanChargeEnemies" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-corruptormissileaoe.dds" id="UmojanLockdown">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataUmojanButton" icon="btn-umojan-unit-firebat-umojan" id="UmojanDismountPlasmabat">
+    <AlertIcon value="Assets\Icons\Umojan\btn-umojan-unit-firebat-umojan.dds" />
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-collection-ghost-umojan.dds" id="UmojanDismountShadowguard">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-marine-umojan.dds" id="UmojanGetPretorian">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataUmojanButton" icon="btn-umojan-unit-firebat-umojan" id="UmojanGetPlasmabat">
+    <AlertIcon value="Assets\Icons\Umojan\btn-umojan-unit-firebat-umojan.dds" />
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-marine-umojan.dds" id="UmojanDismountPretorian">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-collection-ghost-umojan.dds" id="UmojanGetShadowguard">
+    <EditorCategories value="Race:TerU" />
+    <Universal value="1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-terran-emp-color.dds" id="UmojanRetributionField">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataUmojanButton" icon="btn-umojan-unit-predator" id="UmojanBattlecat">
+    <AlertIcon value="Assets\Icons\Umojan\btn-umojan-unit-predator.dds" />
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-stetmann-stetzonegenerator-speed.dds" id="UmojanPowerGenerator">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-terran-armnuke.dds" id="UmojanNukeArm">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-terran-cloak-color.dds" id="UmojanResearchPersonalCloaking">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-protoss-blink-color.dds" id="UmojanResearchBlink">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-corvidreactor.dds" id="UmojanResearchRavenEnergyUpgrade">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-mengsk-ghost-supercloak.dds" id="UmojanResearchCloak">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-terran-warpjump.dds" id="UmojanHyperjump">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-highcapacityfueltanks.dds" id="UmojanRapidReignitionSystem">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-mengsk-viking-speed.dds" id="UmojanResearchHighOutputThruster">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-stetmann-corruptormissilebarrage.dds" id="UmojanResearchOverloadWeapons">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-swann-defensivematrix.dds" id="UmojanDefensiveMatrixTarget">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-protoss-alarak-havoctargetlockbuffed.dds" id="UmojanSelfGuidedMissile">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\BTN-techupgrade-terran-combatshield-color.dds" id="UmojanResearchCombatShield">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-protoss-alarak-havoctargetlockbuffed.dds" id="UmojanResearchSelfGuidedMissile">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\ui_tipicon_campaign_space01-repair.dds" id="UmojanEngineeringSuit">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-plasmashot.dds" id="UmojanResearchPlasmaRecycler">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipplatinglevel1.dds" id="UmojanShipPlatingLevel1">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipplatinglevel2.dds" id="UmojanShipPlatingLevel2">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanShipPlatingLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipplatinglevel3.dds" id="UmojanShipPlatingLevel3">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanShipPlatingLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipweaponslevel1.dds" id="UmojanShipWeaponsLevel1">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipweaponslevel2.dds" id="UmojanShipWeaponsLevel2">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanShipWeaponsLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-shipweaponslevel3.dds" id="UmojanShipWeaponsLevel3">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanShipWeaponsLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-mechameleeattacks-level0.dds" id="UmojanChargeEnemies">
+    <EditorCategories value="Race:TerU" />
+    <HotkeySet value="UmojanStayatRange" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-enhancedmunitions.dds" id="UmojanTitanKillerAmmunition">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel1.dds" id="UmojanVehiclePlatingLevel1">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel2.dds" id="UmojanVehiclePlatingLevel2">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanVehiclePlatingLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel3.dds" id="UmojanVehiclePlatingLevel3">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanVehiclePlatingLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-vehicleweaponslevel1.dds" id="UmojanVehicleWeaponsLevel1">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-vehicleweaponslevel2.dds" id="UmojanVehicleWeaponsLevel2">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanVehicleWeaponsLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-vehicleweaponslevel3.dds" id="UmojanVehicleWeaponsLevel3">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanVehicleWeaponsLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-terran-repair.dds" id="UmojanRepairMCS">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-terran-repair.dds" id="UmojanRepairNorns">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-thor.dds" id="UmojanFrenrir">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-terran-land.dds" id="UmojanBurrowTurret">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-hornerhan-wraith-permanentcloak.dds" id="UmojanDeepCloak">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-internalizedtechmodule.dds" id="UmojanResearchBattlelinkSystem">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\ui_tipicon_campaign_space01-repair.dds" id="UmojanResearchEngineeringSuit">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-swann-targetingoptics.dds" id="UmojanResearchMobileTargeting">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataUmojanButton" icon="btn-umojan-unit-popupturret" id="UmojanSentryGun">
+    <AlertIcon value="Assets\Icons\Umojan\btn-umojan-unit-popupturret.dds" />
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-mengsk-thor-bigboycover.dds" id="UmojanPowerLevel1Barricade">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-hatcherystetellitebonus.dds" id="UmojanPowerLevel2Barricade">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-lairstetellitebonus.dds" id="UmojanPowerLevel3Barricade">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-hivestetellitebonus.dds" id="UmojanPowerLevel4Barricade">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-terran-snipe-color.dds" id="UmojanSniperRound">
+    <EditorCategories value="Race:TerU" />
+    <HidesForSimpleText value="0" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\BTN-Upgrade-Protoss-ShieldsLevel1.dds" id="UmojanShieldsLevel1">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\BTN-Upgrade-Protoss-ShieldsLevel2.dds" id="UmojanShieldsLevel2">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanShieldsLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\BTN-Upgrade-Protoss-ShieldsLevel3.dds" id="UmojanShieldsLevel3">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanShieldsLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\BTN-Upgrade-Terran-hisecautotracking.dds" id="UmojanResearchHiSecAutoTracking">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-infantryarmorlevel1.dds" id="UmojanInfantryArmorLevel1">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-infantryarmorlevel2.dds" id="UmojanInfantryArmorLevel2">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanInfantryArmorLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-infantryarmorlevel3.dds" id="UmojanInfantryArmorLevel3">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanInfantryArmorLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-infantryweaponslevel1.dds" id="UmojanInfantryWeaponsLevel1">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-infantryweaponslevel2.dds" id="UmojanInfantryWeaponsLevel2">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanInfantryWeaponsLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-infantryweaponslevel3.dds" id="UmojanInfantryWeaponsLevel3">
+    <EditorCategories value="Race:TerU" />
+    <HotkeyAlias value="UmojanInfantryWeaponsLevel1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-zeratul-immortal-enternitybarrier.dds" id="UmojanEnergyBarricade">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-protoss-doubleshieldrecharge.dds" id="UmojanTransferShieldPower">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-protoss-stasistrap.dds" id="UmojanStasisField">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-barracks.dds" id="UmojanScienceRed">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-factory.dds" id="UmojanScienceBlue">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-starport.dds" id="UmojanScienceGreen">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-battlecruiser-umojan.dds" id="UmojanBattleship">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-research-zerg-shriketurret.dds" id="UmojanResearchVigilantTurret">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-cyclone-umojan.dds" id="UmojanWhirlwind">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-ghost-umojan.dds" id="UmojanGhost">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataUmojanButton" icon="btn-umojan-unit-vulture-umojan" id="UmojanPathfinder">
+    <AlertIcon value="Assets\Icons\Umojan\btn-umojan-unit-vulture-umojan.dds" />
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataUmojanButton" icon="btn-umojan-unit-firebat-umojan" id="UmojanPlasmabat">
+    <AlertIcon value="Assets\Icons\Umojan\btn-umojan-unit-firebat-umojan.dds" />
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-marine-umojan.dds" id="UmojanMarine">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-raven-umojan.dds" id="UmojanCrow">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-reaper-umojan.dds" id="UmojanReaper">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-scv-umojan.dds" id="UmojanTrainMCS">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-siegetank-umojan.dds" id="UmojanBattleTank">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-armory.dds" id="UmojanArmory">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-barracks.dds" id="UmojanBarracks">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-bunker.dds" id="UmojanBunker">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton id="UmojanBunkerUpgraded" parent="UmojanBunker">
+    <Tooltip value="Button/Tooltip/UmojanBunkerUpgraded" />
+    <Icon value="Assets\Textures\btn-building-terran-bunkershriketurret.dds" />
+    <AlertTooltip value="Button/Tooltip/UmojanBunkerUpgraded" />
+    <AlertIcon value="Assets\Textures\btn-building-terran-bunkershriketurret.dds" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-commandcenter.dds" id="UmojanCommandCenter">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-engineeringbay.dds" id="UmojanEngineeringBay">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-factory.dds" id="UmojanFactory">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-fusioncore.dds" id="UmojanFusionCore">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-ghostacademy.dds" id="UmojanGhostAcademy">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-missileturret.dds" id="UmojanMissileTurret">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-refinery.dds" id="UmojanRefinery">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-starport.dds" id="UmojanStarport">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-supplydepot.dds" id="UmojanSupplyDepot">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataUmojanButton" icon="btn-umojan-building-sciencefacility" id="UmojanScienceFacilityBase">
+    <AlertIcon value="Assets\Icons\Umojan\btn-umojan-building-sciencefacility.dds" />
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-zeratul-warpprism-transferlink.dds" id="UmojanWarptoLocation">
+    <EditorCategories value="Race:TerU" />
+    <TooltipFlags index="ShowTime" value="0" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-stetmann-corruptormissilebarrage.dds" id="UmojanAirMissileBarrage">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-mengsk-thor-bigboycover.dds" id="UmojanPowerLevel1MCS">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-hatcherystetellitebonus.dds" id="UmojanPowerLevel2MCS">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-lairstetellitebonus.dds" id="UmojanPowerLevel3MCS">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-hivestetellitebonus.dds" id="UmojanPowerLevel4MCS">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\wireframe-terran-umojanlabgenerator.dds" id="UmojanUpgradetoEnergyGenerator">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-supplydepotlowered.dds" id="UmojanLower">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-mengsk-thor-bigboycover.dds" id="UmojanPowerLevel1">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-hatcherystetellitebonus.dds" id="UmojanPowerLevel2">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-lairstetellitebonus.dds" id="UmojanPowerLevel3">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-stetmann-hivestetellitebonus.dds" id="UmojanPowerLevel4">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-terran-supplydepot.dds" id="UmojanRaise">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-widowmine-umojan.dds" id="UmojanDeployGroundSensor">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-status-radar.dds" id="UmojanVibrationdetector">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\BTN-Ability-Terran-JetPack-color.dds" id="UmojanJetPack">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-swann-targetingoptics.dds" id="UmojanMobileTargeting">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\Decal_Spray_0054_01.dds" id="UmojanRecall">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-nova-bansheemissilestrik.dds" id="UmojanGroundMissileBarrage">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-protoss-blink-color.dds" id="UmojanBlink">
+    <EditorCategories value="Race:TerU" />
+    <Universal value="1" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-plasmashot.dds" id="UmojanCorrosiveBlast">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataUmojanButton" icon="wireframe-terran-wraith-umojan" id="UmojanPermanantlyCloakedMist">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\wireframe-stetmann-stetellite.dds" id="UmojanPermanentlyCloakedSpySatellite">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-upgrade-terran-recalibratedexplosives.dds" id="UmojanSabotage">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-techupgrade-terran-criussuit.dds" id="UmojanPermanentlyCloakedShadowguard">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-siegetanksieged-umojan.dds" id="UmojanDeployAntiAerospace">
+    <EditorCategories value="Race:TerU" />
+    <HotkeySet value="TankModes" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-stetmann-corruptormissilebarrage.dds" id="UmojanMissileBarrage">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-stetmann-hydraliskmissilepoweroff.dds" id="UmojanMissileStrike">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-unit-terran-siegetank-umojan.dds" id="UmojanUnsiege">
+    <EditorCategories value="Race:TerU" />
+    <HotkeySet value="TankModes" />
+  </CButton>
+  <CButton parent="ARUmojanDataUmojanButton" icon="btn-umojan-unit-wraith-umojan" id="UmojanMist">
+    <AlertIcon value="Assets\Icons\Umojan\btn-umojan-unit-wraith-umojan.dds" />
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-building-stetmann-stetellite.dds" id="UmojanSpySatellite">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+  <CButton parent="ARUmojanDataTerUCommandButton" icon="Assets\Textures\btn-ability-terran-liftoff.dds" id="UmojanUnburrowTurret">
+    <EditorCategories value="Race:TerU" />
+  </CButton>
+</Catalog>
