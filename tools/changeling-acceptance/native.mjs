@@ -9,7 +9,7 @@ const planOnly = process.argv.includes('--plan-only')
 const withUpgrades = process.argv.includes('--upgrades')
 const args = process.argv.slice(2).filter(arg => arg !== '--plan-only' && arg !== '--upgrades')
 const install = process.env.MODKITX_SC2_ROOT ?? 'C:/Apps/StarCraft II'
-const dir = process.env.CHANGELING_RUN_DIR ?? 'C:/Projects/ModKit/.temp/ModKit/changeling-replay'
+const dir = process.env.CHANGELING_RUN_DIR ?? 'C:/Temp/crossover-allraces/changeling-replay'
 const retained = process.env.CHANGELING_RETENTION_ROOT ?? 'C:/Projects/ModKit/.temp/Owners/crossover-allraces/retained/changeling-20261130'
 const [stem = 'AllRaces-CNC-Merged', selection, portArg = '5891'] = args
 const subset = selection === 'all' || selection === 'missing' ? null : selection?.split(',')

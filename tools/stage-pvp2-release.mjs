@@ -69,7 +69,7 @@ for (const file of todo) {
 }
 assert(seen.has(shared), 'Missing shared assets')
 for (const group of groups) assert([...seen].some(file => groupPath(group).test(file)), 'Missing asset group ' + group)
-const revisions = Object.fromEntries(['crossover-allraces', 'crossover-library', 'crossover-broodwar', 'all-races-pvp-2']
+const revisions = Object.fromEntries(['crossover-allraces', 'crossover-library', 'crossover-broodwar']
   .map(repo => [repo, execFileSync('git', ['-C', path.join(game, 'Mods', repo), 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim()]))
 const runtimeManifest = path.join(blizzard, '..', 'pvp2-modkit-runtime.json')
 const runtimeText = await readFile(runtimeManifest, 'utf8').catch(error => {

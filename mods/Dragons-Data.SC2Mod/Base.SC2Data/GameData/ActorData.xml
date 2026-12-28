@@ -485,29 +485,28 @@
         <On Terms="ActorCreation" Send="SetTintColor 255,0,0"/>
     </CActorModel>
     <CActorSound id="DragonAscendSound" parent="SoundOneShot"/>
-    <CActorModel id="DragonBuildDeathModel" parent="UnitDeathModel">
-        <Macros index="0" value=""/>
-        <On Terms="ActorCreation" Send="SetScale 0.250000,0.750000,0.062500 2.000000"/>
-        <On Terms="ActorCreation" Send="TimerSet 2.500000,1.000000 Scale"/>
+    <CActorUnit id="DragonBuildUnit" parent="GenericUnitMinimal" unitName="DragonBuildUnit">
+        <On Terms="ActorCreation" Send="Create DragonBuildCracks"/>
+        <HighlightTooltip value="Unit/Name/Bogus"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <Model value="Invisible"/>
+    </CActorUnit>
+    <CActorSiteOpForward id="DragonBuildCordForward">
+        <HostForward Subject="_Unit" Scope="Target" Actor="Find"/>
+    </CActorSiteOpForward>
+    <CActorModel id="DragonBuildCord">
+        <On Terms="Effect.DragonBuildApplyBehavior.Start; At Target" Send="Create"/>
+        <On Terms="ActorCreation" Send="SetScale 0.500000,1.000000,0.062500 0.000000 Birth"/>
+        <On Terms="ActorCreation" Send="ClearScale 1.000000 Birth"/>
+        <On Terms="Behavior.DragonBuildApplyBehavior.Off" Send="SetScale 0.250000,0.750000,0.062500 2.000000"/>
+        <On Terms="Behavior.DragonBuildApplyBehavior.Off" Send="TimerSet 2.500000,1.000000 Scale"/>
         <On Terms="TimerExpired; TimerName Scale" Send="TimerSet 1.000000 Opacity"/>
         <On Terms="TimerExpired; TimerName Scale" Send="SetOpacity 0.000000 1.000000"/>
         <On Terms="TimerExpired; TimerName Opacity" Send="Destroy"/>
+        <Host Subject="_Unit" Scope="Caster"/>
+        <HostSiteOps Ops="SOpAttachOriginStationary DragonBuildCordForward"/>
+        <Model value="DragonBuildUnit"/>
     </CActorModel>
-    <CActorUnit id="DragonBuildUnit" parent="GenericUnitMinimal" unitName="DragonBuildUnit">
-        <On Terms="ActorCreation" Send="SetScale 0.500000,1.000000,0.062500 0.000000 Birth"/>
-        <On Terms="ActorCreation" Send="ClearScale 1.000000 Birth"/>
-        <On Terms="ActorCreation" Send="Create DragonBuildCracks"/>
-        <On Terms="UnitDeathCustomize; ModelVariation 0" Send="DeathCustomize Variation0"/>
-        <On Terms="UnitDeathCustomize; ModelVariation 1" Send="DeathCustomize Variation1"/>
-        <On Terms="UnitDeathCustomize; ModelVariation 2" Send="DeathCustomize Variation2"/>
-        <DeathActorModel value="DragonBuildDeathModel"/>
-        <DeathActorModelLow value="DragonBuildDeathModel"/>
-        <HighlightTooltip value="Unit/Name/Bogus"/>
-        <UnitFlags index="ShowBlobShadow" value="0"/>
-        <DeathCustoms AnimProps="Stand" ModelLink="DragonBuildDeath0" Name="Variation0"/>
-        <DeathCustoms AnimProps="Stand" ModelLink="DragonBuildDeath1" Name="Variation1"/>
-        <DeathCustoms AnimProps="Stand" ModelLink="DragonBuildDeath2" Name="Variation2"/>
-    </CActorUnit>
     <CActorModel id="DragonPlaceholderModel">
         <Aliases value="_Main"/>
         <Aliases value="_Unit"/>

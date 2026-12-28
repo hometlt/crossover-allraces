@@ -2,6 +2,7 @@ import { composeBroodWarScionAI } from './compose-broodwar-scion-ai.mjs'
 import { packCompressedMpq } from './pack-mpq.mjs'
 import { assetPackages, buildAssets, mechanicsDependency, sharedAssetDependency } from './build-assets.mjs'
 import { cncAssetGroups, cncExtraInputs } from './cnc-inputs.mjs'
+import { generateViseMods } from './vise-inputs.mjs'
 import { execFileSync } from 'node:child_process'
 import assert from 'node:assert/strict'
 import { createRequire } from 'node:module'
@@ -57,7 +58,8 @@ const withTiberium = cnc || legacyTiberium
 const withBroodWar = !assetsOnly && (explicitBroodWar || !legacyTiberium || cnc)
 const tibExportPageBytes = 32 * 1024 * 1024
 const tibName = 'tib-data.SC2Mod'
-const pvpAIName = 'AllRaces2-AI.SC2Mod'
+// PvP 2 computers are played by ViseAI, generated from its sources for every build.
+const pvpAIName = pvp2 ? 'ViseAI.SC2Mod' : 'AllRaces2-AI.SC2Mod'
 const sharedMods = integratedPvp2 ? ['RTSNaval.SC2Mod','RTSShared.SC2Mod','RTSPower.SC2Mod'] : []
 const libraryMods = path.join(install,'Mods','crossover-library','mods')
 const extraInputs = new Map([
@@ -65,7 +67,8 @@ const extraInputs = new Map([
   ...(withTiberium ? [[tibName, 'crossover-tiberium']] : []),
   ...(cnc ? cncExtraInputs : []),
 ].map(([name, project]) => [name, path.join(install, 'Mods', project, 'mods')]))
-if (pvp) extraInputs.set(pvpAIName, path.join(install, 'Mods', 'all-races-pvp-2'))
+if (pvp2) for (const name of generateViseMods(install, path.dirname(repo), work)) extraInputs.set(name, work)
+else if (pvp) extraInputs.set(pvpAIName, path.join(install, 'Mods', 'all-races-pvp-2'))
 for (const name of sharedMods) extraInputs.set(name,libraryMods)
 // CROSSOVER_HYPERWAR_FOLDER=dist takes the renamed Hyperwar (crossover-warcraft/dist) instead of mods/.
 if (extraInputs.has('Hyperwar-Versus-Vise-Data.SC2Mod') && process.env.CROSSOVER_HYPERWAR_FOLDER)
@@ -112,8 +115,8 @@ try {
   const query = (request,signal) => context.query({kind:'catalog.page',...request,
     ...(!assetsOnly && request.question.kind==='sc2.mod.export' && request.question.action===undefined
       ? {maxOutputBytes: tibExportPageBytes} : {})},signal)
-  const componentOverrides = []
-  // AllRaces2-AI ships its own switcher and legacy callbacks. Keep these files together.
+  const componentOverrides = [], replacedAI = []
+  // The AI layer ships its own switcher and callbacks. Keep these files together.
   const combinedAI = prepared && !pvp && await composeBroodWarScionAI({work,prepared,mods})
   const {files: exportedFiles, ...report} = await exportRetainedChain(
     {query: async (request,signal) => {
@@ -130,6 +133,11 @@ try {
           const file = path.join(entry.parentPath,entry.name)
           const relative = path.relative(folder,file).replaceAll('\\','/')
           if (!PACKAGE_COMPONENT_PATH.test(relative) || /^PreloadAssetDB\.txt$/i.test(relative)) continue
+          // A race with its own melee entry points never reaches ViseAI. VoidMultiLib is a data library, not an AI.
+          if (pvp2 && layer !== aiLayer && /^Base\.SC2Data\/TriggerLibs\/(?!VoidMultiLib(?:_h)?\.galaxy$).+\.galaxy$/i.test(relative)) {
+            replacedAI.push(name + '/' + relative)
+            continue
+          }
           const bytes = await readFile(file)
           const item = {layerId:layer.id,path:relative,
             ...(/\.(version|dds|tga|png|m3|ogg|wav)$/i.test(relative) ? {bytes:[...bytes]} : {text:bytes.toString('utf8')})}
@@ -154,6 +162,10 @@ try {
     resolved ? 'keep' : 'clear',
   )
   let merged = exportedFiles
+  if (pvp2) {
+    assert(exportedFiles.some(file=>/^Base\.SC2Data\/TriggerLibs\/Vise\/Vise\.galaxy$/i.test(file.path)),'ViseAI is missing from the merge')
+    report.replacedAI = replacedAI
+  }
   if (resolved) {
     // Preserve native actor inheritance in compact builds. Evo needs more authored catalogs.
     const authored = prepared ? ['Actor','Effect','Mover','Requirement','RequirementNode','Turret','Validator','Weapon'] : compactResolved ? ['Actor'] : []
@@ -193,6 +205,11 @@ try {
   }
   else {
     const files = merged.map(file => ({path:file.path, bytes:Buffer.from(file.content)}))
+    // SC2 silently rejects the whole map script, and melee starts empty, when a file that is followed
+    // by another include ends with an include directive without a line break.
+    const unterminated = files.filter(file=>/\.galaxy$/i.test(file.path) &&
+      /(?:^|\n)[ \t]*include[ \t]+"[^"\r\n]*"[^\r\n]*$/.test(file.bytes.toString('utf8'))).map(file=>file.path)
+    assert.deepEqual(unterminated,[],'Galaxy files end with an include without a line break')
     if (pvp2) {
       const expected = ['Esch','LuxoriaCoop']
       const removed = []
@@ -355,10 +372,17 @@ try {
     const dataLayers = new Map(selected.map(layer=>[path.basename(layer.sourcePath).toLowerCase(),layer.id]))
     const dependencies = new Set()
     function isLibraryDependency(dependency) {
-      return /(?:^|,)file:Mods\/crossover-library\/(?:mods\/|dist\/)?(?:RTSNaval|RTSShared|RTSPower)(?:-PvP2)?\.SC2Mod$/i.test(dependency.replaceAll('\\','/'))
+      return /(?:^|,)file:Mods\/crossover-library\/(?:mods\/|dist\/)?(?:RTSNaval|RTSShared|RTSPower|ViseAIData)(?:-PvP2)?\.SC2Mod$/i.test(dependency.replaceAll('\\','/'))
+    }
+    // The export names a package of a mods folder source `Mods/<name>`: the game needs its real path.
+    const realPaths = new Map()
+    for (const folder of sourceFolders) for (const entry of await readdir(folder)) {
+      if (/\.SC2Mod$/i.test(entry) && !realPaths.has(entry.toLowerCase()))
+        realPaths.set(entry.toLowerCase(), path.relative(install,path.join(folder,entry)).replaceAll(path.sep,'/'))
     }
     async function retain(reference, chain = new Set()) {
-      const local = reference.match(/(?:^|,)file:(.+)$/i)?.[1]?.replaceAll('\\','/')
+      const named = reference.match(/(?:^|,)file:(.+)$/i)?.[1]?.replaceAll('\\','/')
+      const local = realPaths.get(named?.match(/^Mods\/([^/]+)$/i)?.[1].toLowerCase()) ?? named
       if (integratedPvp2 && isLibraryDependency(reference)) return
       if (prepared && local && /(?:^|\/)scevo-(?:core|multi)\.sc2mod$/i.test(local)) return
       if (local && cncReplaced(local)) return
