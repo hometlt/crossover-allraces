@@ -33,6 +33,7 @@ from __future__ import annotations
 
 import argparse
 import copy
+import os
 import difflib
 import json
 import re
@@ -199,10 +200,11 @@ def catalog_files(mod):
             if path.exists() and path not in files:
                 files.append(path)
     gamedata = next((p for p in base.iterdir() if p.name.lower() == 'gamedata'), None)
-    for path in sorted(gamedata.glob('*.xml')) if gamedata else []:
-        if re.fullmatch(r'[a-z]+data\.xml', path.name.lower()) and path not in files:
-            files.append(path)
-    return files
+    implicit = [path for path in (sorted(gamedata.glob('*.xml')) if gamedata else [])
+                if re.fullmatch(r'[a-z]+data\.xml', path.name.lower()) and path not in files]
+    # EFFECTIVE_ROOT_FIRST=1 loads the implicit root catalogs before GameData.xml's list: the
+    # other possible SC2 order. A refactor that moves records between the two must pass both.
+    return implicit + files if os.environ.get('EFFECTIVE_ROOT_FIRST') == '1' else files + implicit
 
 
 def dependencies(mod, library):
