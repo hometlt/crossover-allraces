@@ -38,11 +38,7 @@
      "Coagulator",
      "FrontierDeepOne"
     ],
-    "no_production_template_with_train": [
-     "GenesisPitGreater",
-     "GenesisPitLesser",
-     "GenesisPitTowering"
-    ],
+    "no_production_template_with_train": [],
     "produced_array_mismatch": {
      "DenizenoftheDeep": {
       "TechTreeProducedUnitArray": [
@@ -51,34 +47,6 @@
       ],
       "train_commands": [
        "Plodder"
-      ]
-     },
-     "GenesisPitGreater": {
-      "TechTreeProducedUnitArray": [],
-      "train_commands": [
-       "Berserker",
-       "Skyrazer",
-       "HandofPower",
-       "BrimstoneDemolisher"
-      ]
-     },
-     "GenesisPitLesser": {
-      "TechTreeProducedUnitArray": [],
-      "train_commands": [
-       "Flamespitter",
-       "DragonHunter",
-       "HornedMagus",
-       "UnseenBeast"
-      ]
-     },
-     "GenesisPitTowering": {
-      "TechTreeProducedUnitArray": [],
-      "train_commands": [
-       "Fleshrender",
-       "AuroraConduit",
-       "Arkwyrm",
-       "VolcanicHarbinger",
-       "GrimGlider"
       ]
      },
      "GreaterDeepOne": {
@@ -237,13 +205,19 @@
   "not_in_desc_index": []
  },
  "mods/Luxoria-Data.SC2Mod": {
-  "layouts": {},
-  "desc_index": [],
+  "layouts": {
+   "TechTreePanel_ARC_Luxoria.SC2Layout": {
+    "CategoryFrame_Luxoria": 9
+   }
+  },
+  "desc_index": [
+   "UI/Layout/TechTreePanel_ARC_Luxoria.SC2Layout"
+  ],
   "races": {
    "Luxoria": {
-    "category": null,
-    "layout": null,
-    "cards": 0,
+    "category": "CategoryFrame_Luxoria",
+    "layout": "TechTreePanel_ARC_Luxoria.SC2Layout",
+    "cards": 9,
     "structures": 10,
     "reachable_structures": [
      "CatacombsLU",
@@ -256,51 +230,11 @@
      "TempleLU",
      "TowerLU"
     ],
-    "missing_cards": [
-     "CatacombsLU",
-     "GlobeLU",
-     "KeepLU",
-     "MysticWellLU",
-     "PyramidLU",
-     "SerpentBrazierLU",
-     "SerpentCore",
-     "TempleLU",
-     "TowerLU"
-    ],
+    "missing_cards": [],
     "unreachable_cards": [],
     "production_template_without_train": [],
     "no_production_template_with_train": [],
     "produced_array_mismatch": {
-     "CatacombsLU": {
-      "TechTreeProducedUnitArray": [
-       "JackalGuardianLU",
-       "TempleGuardLU",
-       "SolarPrismLU",
-       "PhoenixLU",
-       "WaterElementalLU",
-       "SandstoneGiantLU"
-      ],
-      "train_commands": [
-       "SandSharkLU",
-       "TombshellLU",
-       "DuneMawLU",
-       "DuneSovereignLU"
-      ]
-     },
-     "KeepLU": {
-      "TechTreeProducedUnitArray": [
-       "Marine",
-       "Marauder",
-       "Reaper",
-       "Ghost"
-      ],
-      "train_commands": [
-       "ShieldBearerLU",
-       "SkirmisherLU",
-       "SaberLU",
-       "SorcererLU"
-      ]
-     },
      "SobekRiverSanctumLU": {
       "TechTreeProducedUnitArray": [
        "SobekNileCrocodileLU",
@@ -321,7 +255,8 @@
      }
     }
    }
-  }
+  },
+  "not_in_desc_index": []
  },
  "mods/Synoid-Data.SC2Mod": {
   "layouts": {
@@ -337,7 +272,7 @@
     "category": "CategoryFrame_Synd",
     "layout": "Synoid_Techtree.SC2Layout",
     "cards": 16,
-    "structures": 22,
+    "structures": 23,
     "reachable_structures": [
      "Assembly",
      "BioSynthFacility",
@@ -460,14 +395,12 @@
     "category": null,
     "layout": null,
     "cards": 0,
-    "structures": 2,
+    "structures": 1,
     "reachable_structures": [
-     "ActuationCenter",
-     "PowerSupply"
+     "ActuationCenter"
     ],
     "missing_cards": [
-     "ActuationCenter",
-     "PowerSupply"
+     "ActuationCenter"
     ],
     "unreachable_cards": [],
     "production_template_without_train": [],
@@ -646,15 +579,12 @@
      "TachyonRelay",
      "TacticsAcademy"
     ],
-    "no_production_template_with_train": [
-     "OperationHeadquarters"
-    ],
+    "no_production_template_with_train": [],
     "produced_array_mismatch": {
      "OperationHeadquarters": {
       "TechTreeProducedUnitArray": [
-       "SCV",
-       "PlanetaryFortress",
-       "OrbitalCommand"
+       "Salvager",
+       "BeaconUED"
       ],
       "train_commands": [
        "Salvager"
@@ -800,7 +730,7 @@
  "mods/Umojan-Data.SC2Mod": {
   "layouts": {
    "TechTreePanel_ARC_TerU.SC2Layout": {
-    "CategoryFrame_TerU": 14
+    "CategoryFrame_TerU": 17
    }
   },
   "desc_index": [
@@ -810,7 +740,7 @@
    "TerU": {
     "category": "CategoryFrame_TerU",
     "layout": "TechTreePanel_ARC_TerU.SC2Layout",
-    "cards": 14,
+    "cards": 17,
     "structures": 31,
     "reachable_structures": [
      "UmojanAATurret",
@@ -841,12 +771,8 @@
      "UmojanWarpingSignatureWorkshop"
     ],
     "missing_cards": [
-     "UmojanEnergyBarricade",
-     "UmojanEnergyGenerator",
      "UmojanScienceFacilityBlue",
      "UmojanScienceFacilityGreen",
-     "UmojanScienceFacilityRed",
-     "UmojanSentryGun",
      "UmojanSentryGunUnderground",
      "UmojanSupplyCacheLowered",
      "UmojanWarpingSignatureAcademy",
@@ -855,18 +781,14 @@
      "UmojanWarpingSignatureShipyard",
      "UmojanWarpingSignatureWorkshop"
     ],
-    "unreachable_cards": [
-     "UmojanScienceFacilityBase"
-    ],
+    "unreachable_cards": [],
     "production_template_without_train": [
      "UmojanEngineeringBay",
      "UmojanEngineeringTower",
      "UmojanFusionCore",
      "UmojanSupplyCache"
     ],
-    "no_production_template_with_train": [
-     "UmojanCommandCenter"
-    ],
+    "no_production_template_with_train": [],
     "produced_array_mismatch": {
      "UmojanBarracks": {
       "TechTreeProducedUnitArray": [

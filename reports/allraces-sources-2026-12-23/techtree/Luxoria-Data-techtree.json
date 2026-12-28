@@ -51,12 +51,10 @@
      "food": null,
      "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
      "tech_tree_produced": [
-      "JackalGuardianLU",
-      "TempleGuardLU",
-      "SolarPrismLU",
-      "PhoenixLU",
-      "WaterElementalLU",
-      "SandstoneGiantLU"
+      "SandSharkLU",
+      "TombshellLU",
+      "DuneMawLU",
+      "DuneSovereignLU"
      ],
      "file": "Base.SC2Data/GameData/UnitData.xml"
     },
@@ -185,10 +183,10 @@
      "food": null,
      "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
      "tech_tree_produced": [
-      "Marine",
-      "Marauder",
-      "Reaper",
-      "Ghost"
+      "ShieldBearerLU",
+      "SkirmisherLU",
+      "SaberLU",
+      "SorcererLU"
      ],
      "file": "Base.SC2Data/GameData/UnitData.xml"
     },
@@ -332,7 +330,10 @@
      },
      "food": "11",
      "editor_categories": "ObjectType:Structure,ObjectFamily:Melee",
-     "tech_tree_produced": [],
+     "tech_tree_produced": [
+      "DesertMonkey",
+      "AcolyteLU"
+     ],
      "file": "Base.SC2Data/GameData/UnitData.xml"
     },
     "ShieldBearerLU": {

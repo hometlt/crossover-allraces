@@ -153,16 +153,47 @@ Eschata. В существующие шаблоны поля добавляют�
 в репозитории нет. По коду сборщика:
 
 - Все профили берут `mods/*.SC2Mod` в алфавитном порядке; PvP 2 исключает `AllRaces-Data.SC2Mod`.
-- Профиль PvP 2 удаляет `CRace Esch` и `LuxoriaCoop` и **по тексту поля `Race`** переписывает `Race=Esch` → `Synd`
-  у юнитов Eschata. Рефакторинг Eschata не трогает, поэтому замена сработает как раньше. Если когда-нибудь
-  перенести `Race` юнитов Eschata в шаблон, сборщик их пропустит — это ограничение для будущих правок.
+- С 28.12 все профили данных убирают Eschata целиком: каждую запись из `Synoid-Data/GameData/Eschata/`
+  (кроме общих переключателей `RTSChangelingCustomDisguise`/`RTSChangelingHasCustomDisguise`), `CRace LuxoriaCoop`
+  и два варианта `RTSChangelingTargetEsch`. Отчёт сборки пишет `raceExclusions: {removed, eschataRecords,
+  changelingCases}`. LuxoriaCoop остаётся в исходниках для мода Co-op.
 - Новые ID шаблонов уникальны во всех crossover-репозиториях, коллизий при слиянии нет.
 - `AllRaces-Data.SC2Mod` переопределяет `DesertMonkey` (член нового шаблона Luxoria) без `parent` — это
   слияние поверх записи, разрешённые значения не меняются.
 
 ## Техдеревья
 
-Отдельный коммит инструментов; данные пакетов не менялись. Подробности — [techtree/README.md](techtree/README.md).
+23.12 — только инструменты. 28.12 достроены деревья Dragons, UED, Umojan и Luxoria, по коммиту на пакет.
+Подробности — [techtree/README.md](techtree/README.md).
+
+## Правки 28.12
+
+| Коммит | Что |
+|---|---|
+| `1f09ace` | `effective.py`: `EFFECTIVE_ROOT_FIRST=1` (корневые каталоги до файлов `GameData.xml`), `tools/organize/split_synoid.py` |
+| `a5813ec` | Synoid: 1774 записи из корневых каталогов перенесены байт в байт в `GameData/Synoid/` — `RaceData.xml`, `Templates.xml`, `Support/<каталог>.xml`, `Buildings/<здание>.xml`, `Units/<юнит>.xml` (75 файлов). В Synoid перенесены и общие с Eschata записи: `PowerSupply`, `FireTankDamage`, `FireTankSet`, `VarangianB*`, `VarangianU` |
+| `7dabe45` | Переключатель Changeling: варианты Eschata перенесены в `GameData/Eschata/Support/RTSChangeling.xml` |
+| `8e5b695` | `PowerSupply`: `Race` Esch → Synd (единственное намеренное изменение поля) |
+| `46cbe05` | `build-dist.mjs`: Eschata и LuxoriaCoop исключены из всех сборок данных |
+| `047a1fb` | Synoid: шаблон `ARSynoidDataSyndBuilding` для 21 здания |
+| `3b0c708`, `b22e3ed`, `0a3ee7c`, `a8bb0a9` | техдеревья Dragons, UED, Umojan, Luxoria |
+
+Проверки разноса Synoid: `effective.py diff` — 0 изменений при обоих порядках загрузки, проблем порядка родителей
+2 → 0, мультимножество байтов 1774 тел записей совпадает, 14 комментариев на месте. Ссылок из Synoid и других
+пакетов на ID Eschata после разноса нет.
+
+Где объявлено то, о чём спрашивали:
+
+- **`Train2` маяка UED**: `UED-Data/GameData/AbilData.xml`, `CAbilTrain OperationHeadquartersTrain`,
+  `InfoArray index="Train2"` (строки 915–918: Time 7, кнопка `BuildBeacon`, юнит `BeaconUED`). На карточке штаба
+  (`UnitData.xml`, `OperationHeadquarters`) этой команды нет; маяк ставит кнопка `WarpUEDBeacon,Execute` с той же
+  иконкой `BuildBeacon` — `CAbilEffectTarget WarpUEDBeacon` (`AbilData.xml:1284`, эффект `CreatUnitBeacon`, радиус 10
+  от штаба, 50 минералов, 3 заряда). `Train2` — неиспользуемый дубль.
+- **`Salvager`**: полная запись `UED-Data/GameData/UnitData.xml:2548`; пустое `<CUnit id="Salvager"/>` —
+  `GameData/FactionData/UED.xml:3`, подключено строкой 7 `GameData.xml`, коммит `027c2a0`. Ничего не меняет.
+- **`UmojanMCS`**: полная запись `Umojan-Data/GameData/UnitData.xml:2838` (уже с `Attributes Hover=1`);
+  `GameData/FactionData/Umojan.xml:2` повторяет только `Attributes index="Hover" value="1"`, подключено строкой 7
+  `GameData.xml`, коммит `027c2a0`. Ничего не меняет.
 
 ## Блокеры
 
@@ -173,5 +204,5 @@ Eschata. В существующие шаблоны поля добавляют�
 - **Игровой прогон**: старт каждой из 11 рас в Melee, выпуск рабочего первой командой; по обзору 22.12 выпуск PvP 2
   блокировал пустой старт в Melee из-за AI-скриптов, прогоны CI отменялись; здесь это не перепроверялось.
 - **Wiki**: превью техдеревьев и портреты не отрендерены; страницы показывают «превью готовится».
-- **Решения владельца**: судьба Eschata (раса без выбора, кнопка `Prospector` у катализатора), условие выбора
-  LuxoriaCoop, `Train2` маяка UED вне карточки, двойные объявления `Salvager`/`UmojanMCS`.
+- **Решения владельца**: убрать ли `Train2` маяка UED и два пустых переопределения `Salvager`/`UmojanMCS`
+  (`FactionData/*.xml`); оба сейчас ничего не меняют.

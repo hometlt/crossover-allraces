@@ -49,5 +49,7 @@ Hybrids, если экспорт их показывает). Любое друг
   Liberty) и `Esch` (не задан).
 - **Звуки**: в правке не участвуют, `AssetArrayTemplate` не вводился.
 - **Сборка**: `node --max-old-space-size=12288 tools/build-dist.mjs` и профиль `--pvp2-integrated`; в отчёте
-  `raceExclusions.reassignedToSynoid` должен остаться прежним списком юнитов Eschata.
+  `raceExclusions.removed` = `Esch`, `LuxoriaCoop`, `raceExclusions.changelingCases` = 2, в выходных
+  каталогах нет ни одной записи из `Synoid-Data/GameData/Eschata/`. Для Synoid computed Data до и после разноса
+  по файлам (`a5813ec`) должен совпасть, кроме `PowerSupply.Race` (`8e5b695`) и шаблона зданий (`047a1fb`).
 - **Игра** (после разрешения): Melee за каждую из 11 рас, выпуск рабочего командой `Train1` стартового здания.
