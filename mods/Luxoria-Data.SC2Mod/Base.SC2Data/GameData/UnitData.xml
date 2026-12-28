@@ -130,12 +130,10 @@
     <GlossaryCategory value="Unit/Category/LuxoriaUnits" />
     <GlossaryPriority value="30" />
     <HotkeyCategory value="Unit/Category/LuxoriaUnits" />
-    <TechTreeProducedUnitArray value="JackalGuardianLU" />
-    <TechTreeProducedUnitArray value="TempleGuardLU" />
-    <TechTreeProducedUnitArray value="SolarPrismLU" />
-    <TechTreeProducedUnitArray value="PhoenixLU" />
-    <TechTreeProducedUnitArray value="WaterElementalLU" />
-    <TechTreeProducedUnitArray value="SandstoneGiantLU" />
+    <TechTreeProducedUnitArray value="SandSharkLU" />
+    <TechTreeProducedUnitArray value="TombshellLU" />
+    <TechTreeProducedUnitArray value="DuneMawLU" />
+    <TechTreeProducedUnitArray value="DuneSovereignLU" />
   </CUnit>
   <CUnit id="TowerLU" parent="ARLuxoriaDataLuxoriaUnit">
     <DeathRevealRadius value="3" />
@@ -918,10 +916,10 @@
     <TechAliasArray value="Alias_Barracks" />
     <GlossaryPriority value="252" />
     <HotkeyCategory value="Unit/Category/TerranUnits" />
-    <TechTreeProducedUnitArray value="Marine" />
-    <TechTreeProducedUnitArray value="Marauder" />
-    <TechTreeProducedUnitArray value="Reaper" />
-    <TechTreeProducedUnitArray value="Ghost" />
+    <TechTreeProducedUnitArray value="ShieldBearerLU" />
+    <TechTreeProducedUnitArray value="SkirmisherLU" />
+    <TechTreeProducedUnitArray value="SaberLU" />
+    <TechTreeProducedUnitArray value="SorcererLU" />
     <BehaviorArray Link="LuxoriaKeepSaturationDriver" />
   </CUnit>
   <CUnit id="EnergyLashMissileUnitLU" parent="MISSILE">
@@ -2325,6 +2323,8 @@
     <AbilArray Link="TrainSerpentCore" />
     <AbilArray Link="que5PassiveCancelToSelection2" />
     <AbilArray Link="MonkeySensesResearchlu" />
+    <TechTreeProducedUnitArray value="DesertMonkey" />
+    <TechTreeProducedUnitArray value="AcolyteLU" />
     <CardLayouts>
       <LayoutButtons Face="StopPlanetaryFortress" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="3" />
       <LayoutButtons Face="AttackBuildingPFort" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4" />
