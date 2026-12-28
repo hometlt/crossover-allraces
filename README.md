@@ -71,14 +71,18 @@ RTSShared и RTSPower в промежуточном Data-моде. Для сбо
 нештатных рас управляет ViseAI, Terran, Zerg и Protoss играет штатный ИИ.
 Общий слой переправ
 `AllRaces-Data.SC2Mod` зависит от Tiberium и относится к сборке кроссоверов.
-Сборка PvP 2 исключает Eschata (`Esch`) и `LuxoriaCoop` из каталога рас.
+Все сборки All Races (`tools/build-dist.mjs`, любой профиль данных) не включают
+Eschata (`Esch`) и `LuxoriaCoop`: сборщик удаляет из объединённых каталогов каждую
+запись из `Synoid-Data.SC2Mod/Base.SC2Data/GameData/Eschata/` и расу `LuxoriaCoop`
+и пишет итог в `raceExclusions` отчёта. `LuxoriaCoop` поставляется только в Co-op мод.
 Обычная `Luxoria` и `Synd` доступны в меню фракций.
 
-Исходники Eschata лежат в `mods/Synoid-Data.SC2Mod/Base.SC2Data/GameData/Eschata/`.
-У юнитов и зданий отдельные XML, подключённые в `Base.SC2Data/GameData.xml`.
-`PowerSupply` находится в разделе Eschata и по тому же ID доступен
-рецептам Synoid. `BallistaTurret` находится рядом с остальными постройками
-`EschataBuild` и сохраняет расу `Synd`.
+Исходники Synoid лежат по файлам в `mods/Synoid-Data.SC2Mod/Base.SC2Data/GameData/Synoid/`:
+`RaceData.xml`, `Templates.xml`, общие записи в `Support/`, по файлу на юнит в `Units/`
+и `Buildings/` (раскладка — `tools/organize/split_synoid.py`). Исходники Eschata
+остаются в `GameData/Eschata/` и подключены в `GameData.xml` после Synoid; Synoid
+не ссылается на их записи. `PowerSupply` перенесён в Synoid (`Buildings/PowerSupply.xml`,
+раса `Synd`), `BallistaTurret` остаётся у Eschata.
 Пакеты `PvP2-*.SC2Mod` сохраняют доступные исходные локали медиа. Brood War
 разделён на Terran/Zerg и Protoss с общими и локализованными ресурсами.
 Сборщик дробит пакет, если его размер достигнет 300 000 000 байт.
