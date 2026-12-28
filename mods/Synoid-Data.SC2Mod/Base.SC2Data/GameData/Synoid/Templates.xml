@@ -4,6 +4,11 @@
         <Race value="Synd"/>
         <FlagArray index="UseLineOfSight" value="1"/>
     </CUnit>
+    <CUnit default="1" id="ARSynoidDataSyndBuilding" parent="ARSynoidDataSyndUnit">
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <Attributes index="Structure" value="1"/>
+    </CUnit>
     <CUpgrade default="1" id="SynoidVehicleAndShipArmors" parent="TerranVehicleAndShipArmors">
         <Name value="Upgrade/Name/SynoidVehicleAndShipArmors"/>
         <Race value="Synd"/>

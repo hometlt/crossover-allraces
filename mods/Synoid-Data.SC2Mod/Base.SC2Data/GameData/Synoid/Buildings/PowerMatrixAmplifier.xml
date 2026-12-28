@@ -71,7 +71,7 @@
     <CRequirementCountUnit id="CountUnitPowerMatrixAmplifierCompleteOnly791694188TechTreeCheat">
         <Count Link="PowerMatrixAmplifier" State="CompleteOnly"/>
     </CRequirementCountUnit>
-    <CUnit id="PowerMatrixAmplifier" parent="ARSynoidDataSyndUnit">
+    <CUnit id="PowerMatrixAmplifier" parent="ARSynoidDataSyndBuilding">
         <Facing value="45"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
@@ -79,8 +79,6 @@
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
-        <FlagArray index="NoPortraitTalk" value="1"/>
-        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
         <FogVisibility value="Snapshot"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Burrow" value="1"/>
@@ -93,7 +91,6 @@
         <Collide index="Small" value="1"/>
         <Attributes index="Armored" value="1"/>
         <Attributes index="Mechanical" value="1"/>
-        <Attributes index="Structure" value="1"/>
         <LifeStart value="750"/>
         <LifeMax value="750"/>
         <LifeArmor value="1"/>

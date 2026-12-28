@@ -350,7 +350,7 @@
         <Mover value="MycoChoirBuildWeaponMover"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="MycoChoir" parent="ARSynoidDataSyndUnit">
+    <CUnit id="MycoChoir" parent="ARSynoidDataSyndBuilding">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
         <Mob value="Multiplayer"/>
@@ -359,9 +359,7 @@
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
-        <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="TownCamera" value="1"/>
-        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
         <ResourceDropOff index="Minerals" value="1"/>
         <ResourceDropOff index="Vespene" value="1"/>
         <ResourceDropOff index="Terrazine" value="1"/>
@@ -378,7 +376,6 @@
         <Collide index="Small" value="1"/>
         <Attributes index="Armored" value="1"/>
         <Attributes index="Mechanical" value="1"/>
-        <Attributes index="Structure" value="1"/>
         <LifeStart value="1800"/>
         <LifeMax value="1800"/>
         <LifeArmor value="1"/>

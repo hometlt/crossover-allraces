@@ -81,13 +81,11 @@
         <SearchFilters value="Visible;Self,Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable"/>
         <AreaArray Radius="5" Effect="EMPEmitterSet"/>
     </CEffectEnumArea>
-    <CUnit id="EMPEmitter" parent="ARSynoidDataSyndUnit">
+    <CUnit id="EMPEmitter" parent="ARSynoidDataSyndBuilding">
         <Mob value="Multiplayer"/>
         <FlagArray index="Buried" value="1"/>
         <FlagArray index="NoScore" value="1"/>
-        <FlagArray index="NoPortraitTalk" value="1"/>
         <FlagArray index="AILifetime" value="1"/>
-        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Burrow" value="1"/>
         <Collide index="Ground" value="1"/>
@@ -95,7 +93,6 @@
         <Attributes index="Light" value="1"/>
         <Attributes index="Mechanical" value="1"/>
         <Attributes index="Robotic" value="1"/>
-        <Attributes index="Structure" value="1"/>
         <LifeStart value="50"/>
         <LifeMax value="50"/>
         <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>

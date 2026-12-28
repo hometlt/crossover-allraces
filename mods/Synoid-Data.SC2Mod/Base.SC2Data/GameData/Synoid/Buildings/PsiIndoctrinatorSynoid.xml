@@ -358,7 +358,7 @@
         <ScaleMax value="0.650000,0.650000,0.650000"/>
         <ScaleMin value="0.650000,0.650000,0.650000"/>
     </CModel>
-    <CUnit id="PsiIndoctrinatorSynoid" parent="ARSynoidDataSyndUnit">
+    <CUnit id="PsiIndoctrinatorSynoid" parent="ARSynoidDataSyndBuilding">
         <DeathRevealRadius value="3"/>
         <DeathRevealDuration value="0"/>
         <Facing value="315"/>
@@ -367,8 +367,6 @@
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="PenaltyRevealed" value="1"/>
         <FlagArray index="TownAlert" value="1"/>
-        <FlagArray index="NoPortraitTalk" value="1"/>
-        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
         <FogVisibility value="Snapshot"/>
         <PlaneArray index="Ground" value="1"/>
         <Collide index="Burrow" value="1"/>
@@ -377,7 +375,6 @@
         <Collide index="Small" value="1"/>
         <Attributes index="Armored" value="1"/>
         <Attributes index="Mechanical" value="1"/>
-        <Attributes index="Structure" value="1"/>
         <LifeStart value="1200"/>
         <LifeMax value="1200"/>
         <LifeArmor value="1"/>
