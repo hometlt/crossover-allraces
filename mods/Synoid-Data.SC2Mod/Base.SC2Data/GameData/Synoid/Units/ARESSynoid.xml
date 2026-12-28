@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilSpecialize id="SpecializeARES">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <InfoArray index="Specialize1" Effect="SynoidARESWeaponsA">
+            <Button DefaultButtonFace="SynoidDeployARES" Requirements="SynoidARESAbilHide"/>
+        </InfoArray>
+        <InfoArray index="Specialize2" Effect="SynoidARESWeaponsB">
+            <Button DefaultButtonFace="SynoidDeployARES" Requirements="SynoidARESAbilHide"/>
+        </InfoArray>
+        <InfoArray index="Specialize3" Effect="SynoidARESWeaponsC">
+            <Button DefaultButtonFace="SynoidDeployARES" Requirements="SynoidARESAbilHide"/>
+        </InfoArray>
+    </CAbilSpecialize>
+    <CAbilBehavior id="SynoidWarbotA">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <CmdButtonArray index="On" DefaultButtonFace="SynoidWarbotA">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <Flags index="Toggle" value="1"/>
+        <Flags index="Transient" value="1"/>
+        <Cost>
+            <Charge Link=""/>
+            <Cooldown Link="SynoidWarbotCoop" Location="Unit" TimeUse="3"/>
+        </Cost>
+        <BehaviorArray value="SynoidWarbotA"/>
+    </CAbilBehavior>
+    <CAbilBehavior id="SynoidWarbotB">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <CmdButtonArray index="On" DefaultButtonFace="SynoidWarbotB">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <Flags index="Toggle" value="1"/>
+        <Flags index="Transient" value="1"/>
+        <Cost>
+            <Charge Link=""/>
+            <Cooldown Link="SynoidWarbotCoop" Location="Unit" TimeUse="3"/>
+        </Cost>
+        <BehaviorArray value="SynoidWarbotB"/>
+    </CAbilBehavior>
+    <CAbilBehavior id="SynoidWarbotC">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <CmdButtonArray index="On" DefaultButtonFace="SynoidWarbotC">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <Flags index="Toggle" value="1"/>
+        <Flags index="Transient" value="1"/>
+        <Cost>
+            <Charge Link=""/>
+            <Cooldown Link="SynoidWarbotCoop" Location="Unit" TimeUse="3"/>
+        </Cost>
+        <BehaviorArray value="SynoidWarbotC"/>
+    </CAbilBehavior>
+    <CActorUnit id="SynoidWarbot" parent="GenericUnitBase" unitName="SynoidWarbot">
+        <DeathArray index="Normal" ModelLink="SynoidWarbotDeath" SoundLink="Terran_ExplosionLarge"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit IsWarbotB" Send="DeathCustomize Variation2"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit IsWarbotC" Send="DeathCustomize Variation3"/>
+        <On Terms="Effect.WarbotARight.Start; At Caster" Send="AnimPlay Attack Attack,Right"/>
+        <On Terms="Effect.WarbotALeft.Start; At Caster" Send="AnimPlay Attack Attack,Left"/>
+        <On Terms="Effect.WarbotBPersistent.Start" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.WarbotB.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="WeaponStart.WarbotC.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.WarbotC.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="WeaponStart.WarbotC.AttackStart" Send="TimerSet 1.000000 KillBeam"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Work"/>
+        <On Terms="AnimBracketState.*.BeforeOpening; AnimName Morph" Send="AnimGroupRemove Work"/>
+        <On Terms="UnitMovementUpdate.*.Walk" Send="TimerSet 0.250000 KillBeam"/>
+        <On Terms="TimerExpired; TimerName KillBeam" Target="SynoidWarbotCAttackBeam" Send="Destroy"/>
+        <On Terms="Behavior.WarbotA.On" Send="AnimGroupApply A"/>
+        <On Terms="Behavior.WarbotA.On" Send="AnimBracketStart Morph Stand,Work,End IGNORE Stand,Work,Start"/>
+        <On Terms="Behavior.WarbotA.Off" Send="AnimBracketStop Morph"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName Morph" Send="AnimGroupRemove A"/>
+        <On Terms="Behavior.WarbotB.On" Send="AnimGroupApply B"/>
+        <On Terms="Behavior.WarbotB.On" Send="AnimBracketStart Morph Stand,Work,End IGNORE Stand,Work,Start"/>
+        <On Terms="Behavior.WarbotB.Off" Send="AnimBracketStop Morph"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName Morph" Send="AnimGroupRemove B"/>
+        <On Terms="Behavior.WarbotC.On" Send="AnimGroupApply C"/>
+        <On Terms="Behavior.WarbotC.On" Send="AnimBracketStart Morph Stand,Work,End IGNORE Stand,Work,Start"/>
+        <On Terms="Behavior.WarbotC.Off" Send="AnimBracketStop Morph"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName Morph" Send="AnimGroupRemove C"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName Morph" Send="AnimGroupApply Work"/>
+        <DeathCustoms ModelLink="SynoidWarbotDeathB" Name="Variation2"/>
+        <DeathCustoms ModelLink="SynoidWarbotDeathC" Name="Variation3"/>
+        <DeathActorModelLow value="UnitDeathModel"/>
+        <BarWidth value="220"/>
+        <BarOffset value="180"/>
+        <NameOffset value="40"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-ares.dds"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-warbot.dds"/>
+        </GroupIcon>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-warbot.dds"/>
+        </Wireframe>
+        <UnitBorderNormalColor value="150,150,150"/>
+        <UnitBorderSubgroupColor value="255,255,255"/>
+        <UnitFlags index="SuppressStandIntro" value="1"/>
+        <UnitFlags index="SuppressWalkIntro" value="1"/>
+        <UnitFlags index="SuppressWalkOutro" value="1"/>
+        <PortraitModel value="SynoidARESPortrait"/>
+        <UnitKillRank Text="UnitKillRank/Warbot"/>
+        <Aliases value="_UnitLarge"/>
+    </CActorUnit>
+    <CActorMissile id="SynoidWarbotBMissile" parent="GenericAttackMissile" unitName="SynoidWarbotBMissile"/>
+    <CActorAction id="SynoidWarbotB" parent="GenericAttack" effectImpact="SynoidWarbotBDamage" effectLaunch="SynoidWarbotBLM">
+        <LaunchAttachQuery Methods="SynoidWarbotBFilter"/>
+        <LaunchAssets Sound="SynoidWarbot_MissileAttackLaunch"/>
+        <ImpactMap index="None" Sound="SynoidWarbot_MissileAttackImpact"/>
+    </CActorAction>
+    <CActorAction id="SynoidWarbotAAttack" parent="GenericAttack" effectAttack="SynoidWarbotARight">
+        <LaunchAssets Sound="SynoidWarbot_GatlingGunAttackLaunch"/>
+        <ImpactMap index="None" Sound="SynoidWarbot_GatlingGunAttackImpact"/>
+        <On Terms="Effect.WarbotALeft.Start; At Caster" Send="Create"/>
+    </CActorAction>
+    <CActorBeamSimple id="SynoidWarbotCAttackBeam" parent="GenericAttackBeam">
+        <On Terms="ActorOrphan" Send="Destroy"/>
+    </CActorBeamSimple>
+    <CActorSiteOpForward id="SynoidWarbotCAttackDamageSiteOpForward">
+        <HostForward Subject="SynoidWarbotCAttackBeam" Actor="Find"/>
+        <Invert value="1"/>
+    </CActorSiteOpForward>
+    <CAttachMethodFilter id="SynoidWarbotBFilter">
+        <Logic value="OR"/>
+        <Keys Keyword="Weapon" Index="2"/>
+        <Keys Keyword="Weapon" Index="3"/>
+    </CAttachMethodFilter>
+    <CAttachMethodPattern id="SynoidWarbotBPattern">
+        <Keyword value="Weapon"/>
+        <Driver value="SynoidWarbotBLM"/>
+    </CAttachMethodPattern>
+    <CBehaviorBuff id="SynoidWarbotB">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Modification>
+            <WeaponArray Link="SynoidWarbotB" Turret="SynoidWarbot"/>
+        </Modification>
+        <InitialEffect value="SynoidWarbotBInitialSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidWarbotA">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Modification>
+            <WeaponArray Link="SynoidWarbotA" Turret="SynoidWarbot"/>
+            <DeathResponse>
+                <Cost>
+                    <Charge Link="Behavior/WarbotB"/>
+                    <Cooldown Link="Behavior/WarbotB"/>
+                </Cost>
+            </DeathResponse>
+        </Modification>
+        <Cost>
+            <Charge Link="Behavior/WarbotB"/>
+            <Cooldown Link="Behavior/WarbotB"/>
+        </Cost>
+        <DamageResponse>
+            <Cost>
+                <Charge Link="Behavior/WarbotB"/>
+                <Cooldown Link="Behavior/WarbotB"/>
+            </Cost>
+        </DamageResponse>
+        <InitialEffect value="SynoidWarbotAInitialSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidWarbotC">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Modification>
+            <WeaponArray Link="SynoidWarbotC" Turret="SynoidWarbot"/>
+        </Modification>
+        <InitialEffect value="SynoidWarbotCInitialSet"/>
+    </CBehaviorBuff>
+    <CEffectApplyBehavior id="SynoidARESWeaponsA">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichUnit Value="Source"/>
+        <Behavior value="SynoidWarbotA"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="SynoidARESWeaponsB">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichUnit Value="Source"/>
+        <Behavior value="SynoidWarbotB"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="SynoidARESWeaponsC">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <WhichUnit Value="Source"/>
+        <Behavior value="SynoidWarbotC"/>
+    </CEffectApplyBehavior>
+    <CEffectModifyUnit id="BirthDefaultFacing">
+        <EditorCategories value="Race:Synoid"/>
+        <FacingLocation Value="CasterUnit"/>
+        <FacingType value="LookAt"/>
+        <FacingAdjustment value="180"/>
+    </CEffectModifyUnit>
+    <CEffectCreatePersistent id="SynoidWarbotA">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetUnit"/>
+        <InitialEffect value="SynoidWarbotARight"/>
+        <ExpireDelay value="0.4"/>
+        <FinalEffect value="SynoidWarbotALeft"/>
+    </CEffectCreatePersistent>
+    <CEffectDamage id="SynoidWarbotALeft">
+        <EditorCategories value="Race:Synoid"/>
+        <ArmorReduction value="1"/>
+        <Kind value="Ranged"/>
+        <Amount value="15"/>
+        <AttributeBonus index="Armored" value="15"/>
+    </CEffectDamage>
+    <CEffectDamage id="SynoidWarbotBDamage">
+        <EditorCategories value="Race:Synoid"/>
+        <ArmorReduction value="1"/>
+        <Kind value="Ranged"/>
+        <Amount value="6"/>
+        <AttributeBonus index="Armored" value="3.75"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Flags index="Notification" value="1"/>
+    </CEffectDamage>
+    <CEffectLaunchMissile id="SynoidWarbotBLM">
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactEffect value="SynoidWarbotBDamage"/>
+        <AmmoUnit value="SynoidWarbotBMissile"/>
+    </CEffectLaunchMissile>
+    <CEffectCreatePersistent id="SynoidWarbotBPersistent">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetUnit"/>
+        <PeriodCount value="8"/>
+        <PeriodicEffectArray value="SynoidWarbotBLM"/>
+        <PeriodicPeriodArray value="0.0625"/>
+    </CEffectCreatePersistent>
+    <CEffectDamage id="SynoidWarbotARight" parent="DU_WEAP">
+        <EditorCategories value="Race:Synoid"/>
+        <Kind value="Ranged"/>
+        <Amount value="15"/>
+        <AttributeBonus index="Armored" value="10"/>
+    </CEffectDamage>
+    <CEffectDamage id="SynoidWarbotC" parent="DU_WEAP">
+        <EditorCategories value="Race:Synoid"/>
+        <Kind value="Splash"/>
+        <KindSplash value="Splash"/>
+        <Amount value="8"/>
+        <ValidatorArray value="noMarkers"/>
+        <Death value="Fire"/>
+        <AttributeBonus index="Light" value="16"/>
+        <AttributeBonus index="Biological" value="20"/>
+    </CEffectDamage>
+    <CEffectEnumArea id="SynoidWarbotCE">
+        <EditorCategories value="Race:Synoid"/>
+        <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <ExcludeArray Value="Target"/>
+        <AreaArray Radius="0.6" Effect="SynoidWarbotC"/>
+        <SearchFlags index="CallForHelp" value="1"/>
+        <IncludeArray Effect="SynoidWarbotCCP" Value="Target"/>
+    </CEffectEnumArea>
+    <CEffectCreatePersistent id="SynoidWarbotCCP">
+        <EditorCategories value="Race:Synoid"/>
+        <InitialEffect value="SynoidWarbotC"/>
+        <PeriodCount value="6"/>
+        <WhichLocation Value="SourcePoint"/>
+        <PeriodicEffectArray value="SynoidWarbotCE"/>
+        <PeriodicOffsetArray value="0,-1,0"/>
+        <PeriodicOffsetArray value="0,-2,0"/>
+        <PeriodicOffsetArray value="0,-3,0"/>
+        <PeriodicOffsetArray value="0,-4,0"/>
+        <PeriodicOffsetArray value="0,-5,0"/>
+        <PeriodicOffsetArray value="0,-6,0"/>
+    </CEffectCreatePersistent>
+    <CEffectSet id="SynoidWarbotCSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="SynoidWarbotC"/>
+        <EffectArray value="SynoidWarbotCCP"/>
+    </CEffectSet>
+    <CEffectIssueOrder id="SynoidWarbotCIssueOrder">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichUnit Value="Source"/>
+        <Abil value="SynoidWarbotC"/>
+        <CmdFlags index="Preempt" value="1"/>
+    </CEffectIssueOrder>
+    <CEffectApplyBehavior id="SynoidWarbotWeaponDisableAB">
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="SynoidWarbotWeaponDisable"/>
+    </CEffectApplyBehavior>
+    <CEffectRemoveBehavior id="SynoidWarbotARemove">
+        <EditorCategories value="Race:Synoid"/>
+        <BehaviorLink value="SynoidWarbotA"/>
+    </CEffectRemoveBehavior>
+    <CEffectRemoveBehavior id="SynoidWarbotBRemove">
+        <EditorCategories value="Race:Synoid"/>
+        <BehaviorLink value="SynoidWarbotB"/>
+    </CEffectRemoveBehavior>
+    <CEffectRemoveBehavior id="SynoidWarbotCRemove">
+        <EditorCategories value="Race:Synoid"/>
+        <BehaviorLink value="SynoidWarbotC"/>
+    </CEffectRemoveBehavior>
+    <CEffectSet id="SynoidWarbotAInitialSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="SynoidWarbotBRemove"/>
+        <EffectArray value="SynoidWarbotCRemove"/>
+        <EffectArray value="SynoidWarbotWeaponDisableAB"/>
+    </CEffectSet>
+    <CEffectSet id="SynoidWarbotBInitialSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="SynoidWarbotARemove"/>
+        <EffectArray value="SynoidWarbotCRemove"/>
+        <EffectArray value="SynoidWarbotWeaponDisableAB"/>
+    </CEffectSet>
+    <CEffectSet id="SynoidWarbotCInitialSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="SynoidWarbotARemove"/>
+        <EffectArray value="SynoidWarbotBRemove"/>
+        <EffectArray value="SynoidWarbotWeaponDisableAB"/>
+    </CEffectSet>
+    <CLight id="SynoidARESPortrait" parent="default">
+        <ToDInfoArray index="0" AmbientColor="0.282353,0.109804,0.274510">
+            <Param index="HDRExposure" value="1.480000"/>
+            <Param index="HDRBloomThreshold" value="1.950000"/>
+            <Param index="HDRSpecMultiplier" value="2.920000"/>
+            <DirectionalLight index="Key">
+                <Color value="1.000000,1.000000,0.835294"/>
+                <ColorMultiplier value="2.851000"/>
+                <SpecularColor value="1.000000,1.000000,0.811765"/>
+                <SpecColorMultiplier value="2.213000"/>
+                <Direction value="0.663796,-0.084328,-0.743145"/>
+            </DirectionalLight>
+            <DirectionalLight index="Fill" Color="0.384314,0.639216,1.000000" ColorMultiplier="2.786000" Direction="-0.935241,-0.026940,0.352985"/>
+            <DirectionalLight index="Back" Color="1.000000,0.501961,0.000000" ColorMultiplier="2.163000" Direction="-0.416873,0.427634,0.802089"/>
+        </ToDInfoArray>
+        <EditorCategories value="LightGroup:PortraitsUnitsTerran"/>
+    </CLight>
+    <CModel id="SynoidWarbot" parent="Unit" Race="Terran">
+        <Model value="Assets\Units\Terran\ARES\ARES.m3"/>
+        <Radius value="1.200000"/>
+        <ScaleMax value="0.800000,0.800000,0.800000"/>
+        <ScaleMin value="0.800000,0.800000,0.800000"/>
+        <SelectionRadius value="1.999500"/>
+        <Flags index="AutoUnload" value="1"/>
+        <ShadowRadius value="1.999500"/>
+        <TechPurchaseCamera value="Star2CameraHigher10"/>
+        <UnitGlossaryCamera value="Star2CameraHigher10"/>
+        <PlanetPanelCamera value="Star2CameraHigher10"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidARESPortrait" parent="Portrait" Race="Terran">
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidWarbotDeath" parent="UnitDeath" Race="Terran">
+        <Model value="Assets\Units\Terran\ARESDeath\ARESDeath.m3"/>
+        <Events>
+            <Anim value="Death,00"/>
+            <Name value="Coop_Ares_DieExplo_Death"/>
+            <Type value="Sound"/>
+            <Time value="1.301000"/>
+            <Payload value="Coop_Ares_DieExplo_Death"/>
+        </Events>
+        <Events>
+            <Anim value="Death,00"/>
+            <Name value="Coop_Ares_ExploImpact_Death"/>
+            <Type value="Sound"/>
+            <Time value="0.328000"/>
+            <Payload value="Coop_Ares_ExploImpact_Death"/>
+        </Events>
+        <Events>
+            <Anim value="Death,01"/>
+            <Name value="Coop_Ares_DieExplo_Death"/>
+            <Type value="Sound"/>
+            <Time value="1.301000"/>
+            <Payload value="Coop_Ares_DieExplo_Death"/>
+        </Events>
+        <Events>
+            <Anim value="Death,01"/>
+            <Name value="Coop_Ares_ExploImpact_Death"/>
+            <Type value="Sound"/>
+            <Time value="0.328000"/>
+            <Payload value="Coop_Ares_ExploImpact_Death"/>
+        </Events>
+        <LowQualityModel value="TerranLargeUnitDeathLow"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidWarbotDeathB" parent="UnitDeath" Race="Terran">
+        <Model value="Assets\Units\Terran\ARESDeathB\ARESDeathB.m3"/>
+        <Events>
+            <Anim value="Death,00"/>
+            <Name value="Coop_Ares_DieExplo_Death"/>
+            <Type value="Sound"/>
+            <Time value="0.157000"/>
+            <Payload value="Coop_Ares_DieExplo_Death"/>
+        </Events>
+        <Events>
+            <Anim value="Death,00"/>
+            <Name value="Coop_Ares_ExploImpact_Death"/>
+            <Type value="Sound"/>
+            <Time value="1.431000"/>
+            <Payload value="Coop_Ares_ExploImpact_Death"/>
+        </Events>
+        <Events>
+            <Anim value="Death,01"/>
+            <Name value="Coop_Ares_DieExplo_Death"/>
+            <Type value="Sound"/>
+            <Time value="0.157000"/>
+            <Payload value="Coop_Ares_DieExplo_Death"/>
+        </Events>
+        <Events>
+            <Anim value="Death,01"/>
+            <Name value="Coop_Ares_ExploImpact_Death"/>
+            <Type value="Sound"/>
+            <Time value="1.431000"/>
+            <Payload value="Coop_Ares_ExploImpact_Death"/>
+        </Events>
+        <LowQualityModel value="TerranLargeUnitDeathLow"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidWarbotDeathC" parent="UnitDeath" Race="Terran">
+        <Model value="Assets\Units\Terran\ARESDeathC\ARESDeathC.m3"/>
+        <Events>
+            <Anim value="Death,00"/>
+            <Name value="Coop_Ares_Warbot_Death"/>
+            <Type value="Sound"/>
+            <Time value="1.426000"/>
+            <Payload value="Coop_Ares_Warbot_Death"/>
+        </Events>
+        <Events>
+            <Anim value="Death,00"/>
+            <Name value="Coop_Ares_ExploImpact_Death"/>
+            <Type value="Sound"/>
+            <Time value="0.241000"/>
+            <Payload value="Coop_Ares_ExploImpact_Death"/>
+        </Events>
+        <Events>
+            <Anim value="Death,01"/>
+            <Name value="Coop_Ares_ExploImpact_Death"/>
+            <Type value="Sound"/>
+            <Time value="1.426000"/>
+            <Payload value="Coop_Ares_ExploImpact_Death"/>
+        </Events>
+        <Events>
+            <Anim value="Death,01"/>
+            <Name value="Coop_Ares_DieExplo_Death"/>
+            <Type value="Sound"/>
+            <Time value="0.241000"/>
+            <Payload value="Coop_Ares_DieExplo_Death"/>
+        </Events>
+        <LowQualityModel value="TerranLargeUnitDeathLow"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidWarbotBMissile" parent="MissileFX">
+        <Model value="Assets\Effects\Terran\BansheeMissile\BansheeMissile.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <SelectionRadius value="0.285600"/>
+        <ShadowRadius value="0.285600"/>
+    </CModel>
+    <CModel id="SynoidWarbotCAttackBeam" parent="PersistentSpellFX">
+        <Model value="Assets\Effects\Terran\HellionUpgradeBeam\HellionUpgradeBeam.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ScaleMax value="1.200000,0.800000,0.800000"/>
+        <ScaleMin value="1.200000,0.800000,0.800000"/>
+    </CModel>
+    <CMoverMissile id="SynoidWarbotBMissile">
+        <MotionPhases>
+            <Driver value="Ballistic"/>
+            <Speed value="10"/>
+            <SpeedRange value="4"/>
+            <Gravity value="50"/>
+            <OutroAltitude value="-0.5"/>
+        </MotionPhases>
+        <MotionPhases>
+            <Driver value="Guidance"/>
+            <Acceleration value="20"/>
+            <Speed value="8"/>
+            <MaxSpeed value="50"/>
+            <Outro value="2.5"/>
+            <YawPitchRoll value="719.2968"/>
+            <Overlays Scale="0"/>
+        </MotionPhases>
+        <MotionPhases Outro="-1">
+            <Overlays Scale="0.2,0.2"/>
+        </MotionPhases>
+        <MotionPhases YawPitchRoll="MAX">
+            <Overlays Scale="0"/>
+        </MotionPhases>
+        <MotionOverlays>
+            <Type value="Revolver"/>
+            <RevolverSpeed value="179.2968"/>
+            <RevolverSpeedRange value="179.2968"/>
+            <RevolverMaxSpeed value="719.2968"/>
+            <RevolverMaxSpeedRange value="0"/>
+            <RevolverAccel value="337.5"/>
+            <RevolverAccelRange value="337.5"/>
+        </MotionOverlays>
+    </CMoverMissile>
+    <CRequirement id="SynoidARESAbilHide">
+        <NodeArray index="Show" Link="EqSumCountBehaviorWarbotAQueuedOrBetterAtUnitCountBehaviorWarbotBQueuedOrBetterAtUnitCountBehaviorWarbotCQueuedOrBetterAtUnit01081602903"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CRequirement>
+    <CRequirement id="SynoidARESRequirement">
+        <EditorCategories value="TechType:Unit,Race:Synoid"/>
+        <NodeArray index="Use" Link="EqCountUnitARESSynoidQueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirementConst id="01081602903"/>
+    <CRequirementCountBehavior id="CountBehaviorWarbotAQueuedOrBetterAtUnit">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidWarbotA" State="QueuedOrBetterAtUnit"/>
+    </CRequirementCountBehavior>
+    <CRequirementCountBehavior id="CountBehaviorWarbotBQueuedOrBetterAtUnit">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidWarbotB" State="QueuedOrBetterAtUnit"/>
+    </CRequirementCountBehavior>
+    <CRequirementCountBehavior id="CountBehaviorWarbotCQueuedOrBetterAtUnit">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidWarbotC" State="QueuedOrBetterAtUnit"/>
+    </CRequirementCountBehavior>
+    <CRequirementCountUnit id="CountUnitARESSynoidQueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="ARESSynoid" State="QueuedOrBetter"/>
+    </CRequirementCountUnit>
+    <CRequirementEq id="EqCountUnitARESSynoidQueuedOrBetter0">
+        <OperandArray index="0" value="CountUnitARESSynoidQueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqSumCountBehaviorWarbotAQueuedOrBetterAtUnitCountBehaviorWarbotBQueuedOrBetterAtUnitCountBehaviorWarbotCQueuedOrBetterAtUnit01081602903">
+        <OperandArray index="0" value="SumCountBehaviorWarbotAQueuedOrBetterAtUnitCountBehaviorWarbotBQueuedOrBetterAtUnitCountBehaviorWarbotCQueuedOrBetterAtUnit"/>
+        <OperandArray index="1" value="01081602903"/>
+    </CRequirementEq>
+    <CRequirementSum id="SumCountBehaviorWarbotAQueuedOrBetterAtUnitCountBehaviorWarbotBQueuedOrBetterAtUnitCountBehaviorWarbotCQueuedOrBetterAtUnit">
+        <OperandArray value="CountBehaviorWarbotAQueuedOrBetterAtUnit"/>
+        <OperandArray value="CountBehaviorWarbotBQueuedOrBetterAtUnit"/>
+        <OperandArray value="CountBehaviorWarbotCQueuedOrBetterAtUnit"/>
+    </CRequirementSum>
+    <CSound id="SynoidWarbot_MissileAttackImpact" parent="Combat">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Terran\SharedEffects\Explosions\Terran_ExplosionSmall0.wav" Pitch="-3.000000,3.000000"/>
+        <AssetArray File="Assets\Sounds\Terran\SharedEffects\Explosions\Terran_ExplosionSmall1.wav" Pitch="-3.000000,3.000000"/>
+        <AssetArray File="Assets\Sounds\Terran\SharedEffects\Explosions\Terran_ExplosionSmall2.wav" Pitch="-3.000000,3.000000"/>
+        <AssetArray File="Assets\Sounds\Terran\SharedEffects\Explosions\Terran_ExplosionSmall3.wav" Pitch="-3.000000,3.000000"/>
+        <AssetArray File="Assets\Sounds\Terran\SharedEffects\Explosions\Terran_ExplosionSmall4.wav" Pitch="-3.000000,3.000000"/>
+        <AssetArray File="Assets\Sounds\Terran\SharedEffects\Explosions\Terran_ExplosionSmall5.wav" Pitch="-3.000000,3.000000"/>
+        <AssetArray File="Assets\Sounds\Terran\SharedEffects\Explosions\Terran_ExplosionSmall6.wav" Pitch="-3.000000,3.000000"/>
+        <AssetArray File="Assets\Sounds\Terran\SharedEffects\Explosions\Terran_ExplosionSmall7.wav" Pitch="-3.000000,3.000000"/>
+        <AssetArray File="Assets\Sounds\Terran\SharedEffects\Explosions\Terran_ExplosionSmall8.wav" Pitch="-3.000000,3.000000"/>
+        <AssetArray File="Assets\Sounds\Terran\SharedEffects\Explosions\Terran_ExplosionSmall9.wav" Pitch="-3.000000,3.000000"/>
+        <DupeDestroyCount value="6"/>
+        <DupeMuteCount value="6"/>
+    </CSound>
+    <CSound id="SynoidWarbot_MissileAttackLaunch" parent="Combat">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Terran\MissileTurret\MissileTurret_AttackLaunch0.wav"/>
+        <AssetArray File="Assets\Sounds\Terran\MissileTurret\MissileTurret_AttackLaunch1.wav"/>
+        <AssetArray File="Assets\Sounds\Terran\MissileTurret\MissileTurret_AttackLaunch2.wav"/>
+        <DupeDestroyCount value="5"/>
+        <DupeMaximumMethod value="Replace"/>
+        <OverlapTimeDelta value="100"/>
+        <Pitch value="-2.000000,3.000000"/>
+        <Volume value="-6.000000,-6.000000"/>
+    </CSound>
+    <CTurret id="SynoidWarbot" parent="FreeRotate">
+        <Idle value="ResetIfMoving"/>
+        <YawArc value="119.9926"/>
+        <YawRate value="360"/>
+        <Fidget DelayMax="0" DelayMin="0"/>
+        <YawIdleRate value="360"/>
+    </CTurret>
+    <CUnit id="SynoidWarbotBMissile2" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="SynoidWarbotBMissile"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="ARESSynoid" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Massive" value="1"/>
+        <LifeStart value="600"/>
+        <LifeMax value="600"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranVehiclePlating"/>
+        <Speed value="2.25"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="46.0625"/>
+        <Sight value="11"/>
+        <Food value="-8"/>
+        <CostResource index="Minerals" value="350"/>
+        <CostResource index="Vespene" value="200"/>
+        <RepairTime value="41.667"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="30"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="SpecializeARES"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <EffectArray index="Create" value="BirthDefaultFacing"/>
+        <EffectArray index="Birth" value="BirthDefaultFacing"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="SynoidDeployARES" Type="AbilCmd" AbilCmd="SpecializeARES,Specialize2" Row="2" Column="0"/>
+            <LayoutButtons Face="SynoidDeployARES" Type="AbilCmd" AbilCmd="SpecializeARES,Specialize3" Row="2" Column="1"/>
+            <LayoutButtons Face="SynoidDeployARES" Type="AbilCmd" AbilCmd="SpecializeARES,Specialize1" Row="2" Column="2"/>
+        </CardLayouts>
+        <Radius value="1"/>
+        <SeparationRadius value="1.2"/>
+        <InnerRadius value="1.25"/>
+        <CargoSize value="8"/>
+        <PlacementFootprint value="Footprint3x3IgnoreCreepContour"/>
+        <ScoreMake value="300"/>
+        <ScoreKill value="600"/>
+        <SubgroupPriority value="15"/>
+        <MinimapRadius value="1.2"/>
+        <EditorCategories value="ObjectType:Hero,ObjectFamily:Melee"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+            <ChanceArray index="Turn" value="33"/>
+        </Fidget>
+    </CUnit>
+    <CUnit id="SynoidWarbotBMissile" parent="MISSILE">
+        <Race value="Synd"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CValidatorUnitCompareBehaviorCount id="SynoidARESactivationcheckA">
+        <WhichUnit Value="Source"/>
+        <Compare value="LE"/>
+        <Behavior value="SynoidWarbotA"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="SynoidARESactivationcheckB">
+        <WhichUnit Value="Source"/>
+        <Compare value="LE"/>
+        <Behavior value="SynoidWarbotB"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="SynoidARESactivationcheckC">
+        <WhichUnit Value="Source"/>
+        <Compare value="LE"/>
+        <Behavior value="SynoidWarbotC"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorCombine id="SynoidARESActivation">
+        <Type value="And"/>
+        <CombineArray value="SynoidARESactivationcheckA"/>
+        <CombineArray value="SynoidARESactivationcheckB"/>
+        <CombineArray value="SynoidARESactivationcheckC"/>
+    </CValidatorCombine>
+    <CValidatorUnitCompareBehaviorCount id="IsSynoidWarbotB">
+        <WhichUnit Value="Source"/>
+        <Value value="1"/>
+        <Behavior value="SynoidWarbotB"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="IsSynoidWarbotC">
+        <WhichUnit Value="Source"/>
+        <Value value="1"/>
+        <Behavior value="SynoidWarbotC"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CWeaponLegacy id="SynoidWarbotB2">
+        <EditorCategories value="Race:Synoid"/>
+        <Options index="OnlyFireWhileInAttackOrder" value="0"/>
+        <Options index="OnlyFireAtAttackOrderTarget" value="0"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-vehicleweaponslevel0.dds"/>
+        <DisplayEffect value="SynoidWarbotBDamage"/>
+        <DisplayAttackCount value="8"/>
+        <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="3"/>
+        <Period value="2.5"/>
+        <Effect value="VarangianBPersistent"/>
+    </CWeaponLegacy>
+    <CWeaponLegacy id="SynoidWarbotB">
+        <EditorCategories value="Race:Synoid"/>
+        <Options index="OnlyFireWhileInAttackOrder" value="0"/>
+        <Options index="OnlyFireAtAttackOrderTarget" value="0"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-vehicleweaponslevel0.dds"/>
+        <DisplayEffect value="SynoidWarbotBDamage"/>
+        <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="6"/>
+        <Period value="2.5"/>
+        <Effect value="SynoidWarbotBPersistent"/>
+        <DisplayAttackCount value="8"/>
+    </CWeaponLegacy>
+    <CWeaponLegacy id="SynoidWarbotA">
+        <EditorCategories value="Race:Synoid"/>
+        <Options index="OnlyFireWhileInAttackOrder" value="0"/>
+        <Options index="OnlyFireAtAttackOrderTarget" value="0"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-vehicleweaponslevel0.dds"/>
+        <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="6"/>
+        <Period value="1.5"/>
+        <DisplayEffect value="SynoidWarbotARight"/>
+        <DisplayAttackCount value="2"/>
+        <MinScanRange value="6.5"/>
+    </CWeaponLegacy>
+    <CWeaponLegacy id="SynoidWarbotC">
+        <EditorCategories value="Race:Synoid"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-vehicleweaponslevel0.dds"/>
+        <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Period value="1.5"/>
+        <DamagePoint value="0.25"/>
+        <Backswing value="0"/>
+        <Effect value="SynoidWarbotCCP"/>
+        <Marker>
+            <MatchFlags index="Id" value="1"/>
+        </Marker>
+        <Range value="3"/>
+    </CWeaponLegacy>
+    <CEffectLaunchMissile id="VarangianBLM">
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactEffect value="VarangianU"/>
+        <AmmoUnit value="SynoidWarbotBMissile2"/>
+    </CEffectLaunchMissile>
+    <CEffectCreatePersistent id="VarangianBPersistent">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetUnit"/>
+        <PeriodCount value="4"/>
+        <PeriodicEffectArray value="VarangianBLM"/>
+        <PeriodicPeriodArray value="0.0625"/>
+    </CEffectCreatePersistent>
+</Catalog>

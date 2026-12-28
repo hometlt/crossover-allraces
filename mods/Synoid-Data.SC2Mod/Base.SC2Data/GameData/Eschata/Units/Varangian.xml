@@ -133,22 +133,4 @@
         <Backswing value="0.75"/>
         <Effect value="VarangianBPersistent"/>
     </CWeaponLegacy>
-    <CEffectDamage id="VarangianU" parent="DU_WEAP">
-        <EditorCategories value="Race:Synoid"/>
-        <AttributeBonus index="Armored" value="7"/>
-        <Kind value="Ranged"/>
-        <Amount value="10"/>
-    </CEffectDamage>
-    <CEffectLaunchMissile id="VarangianBLM">
-        <EditorCategories value="Race:Synoid"/>
-        <ImpactEffect value="VarangianU"/>
-        <AmmoUnit value="SynoidWarbotBMissile2"/>
-    </CEffectLaunchMissile>
-    <CEffectCreatePersistent id="VarangianBPersistent">
-        <EditorCategories value="Race:Synoid"/>
-        <WhichLocation Value="TargetUnit"/>
-        <PeriodCount value="4"/>
-        <PeriodicEffectArray value="VarangianBLM"/>
-        <PeriodicPeriodArray value="0.0625"/>
-    </CEffectCreatePersistent>
 </Catalog>

@@ -166,16 +166,4 @@
         <Backswing value="1"/>
         <Effect value="FireTankSet"/>
     </CWeaponLegacy>
-    <CEffectDamage id="FireTankDamage" parent="DU_WEAP_SPLASH">
-        <ValidatorArray value="noMarkers"/>
-        <EditorCategories value="Race:Synoid"/>
-        <AttributeBonus index="Light" value="8"/>
-        <Amount value="12"/>
-        <Death value="Fire"/>
-    </CEffectDamage>
-    <CEffectSet id="FireTankSet">
-        <EditorCategories value="Race:Synoid"/>
-        <EffectArray value="FireTankCreatePersistent"/>
-        <EffectArray value="FireTankDamage"/>
-    </CEffectSet>
 </Catalog>

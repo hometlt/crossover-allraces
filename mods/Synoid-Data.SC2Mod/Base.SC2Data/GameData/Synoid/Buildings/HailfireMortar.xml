@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorRange id="HailfireMortarSafeRange">
+        <Inherits index="Visibility" value="0"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="UnitBirth.HailfireMortar.EditorPlaced" Send="Create"/>
+        <Range value="7.000000"/>
+        <Icon value="Assets\Textures\nukeicon4a_green.dds"/>
+    </CActorRange>
+    <CActorRange id="HailfireMortarRange">
+        <Inherits index="Visibility" value="0"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="UnitBirth.HailfireMortar.EditorPlaced" Send="Create"/>
+        <Range value="37.000000"/>
+        <Icon value="Assets\Textures\nukeicon4a.dds"/>
+        <RangeFlags index="Minimap" value="1"/>
+    </CActorRange>
+    <CActorUnit id="ArtilleryMortarTurret" parent="TerranBuilding" unitName="HailfireMortar">
+        <On index="69" Terms="UnitConstruction.HailfireMortar.Start" Send="Create SynoidBuild"/>
+        <On Terms="WeaponStart.*.AttackStart" Send="AnimBracketStart Attack Stand,Work,Start Stand,Work Stand,Work,End ContentNonLooping"/>
+        <On Terms="ActorCreation" Send="Create HailfireMortarRange"/>
+        <On Terms="ActorCreation" Send="Create HailfireMortarSafeRange"/>
+        <Model value="SynoidArtifactContainmentField"/>
+        <Scale value="0.750000,0.750000,1.500000"/>
+        <CreepHeightClass value="Small"/>
+        <BuildModel value="BeaconExpand"/>
+        <DeathArray index="Normal" ModelLink="MissileTurretDeath" SoundLink="MissileTurret_Explode"/>
+        <DeathArray index="UnderConstruction" ModelLink="TerranBuildingDeath" SoundLink="MissileTurret_Explode"/>
+        <PlacementModel value="MissileTurretPlacement"/>
+        <PlacementSound value="Terran_BuildingPlacementSmall"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <BarOffset value="120"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-terran-artifactcontainmentfield.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\btn-synoid-building-artifact.dds"/>
+        <HighlightTooltip value="Unit/Name/ArtilleryMortarTurret"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-buildingarmor.dds"/>
+        <SoundArray index="Ready" value="MissileTurret_What"/>
+        <SoundArray index="Construction" value="Terran_ConstructionWhat"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-building-artifact.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-terran-artifactcontainmentfield.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CUnit id="HailfireMortar" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="AIDefense" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="600"/>
+        <LifeMax value="600"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <Sight value="6"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="250"/>
+        <CostResource index="Vespene" value="125"/>
+        <RepairTime value="25"/>
+        <AttackTargetPriority value="19"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="SynoidUnPowered"/>
+        <WeaponArray Link="MortarArtillery" Turret="MissileTurret"/>
+        <CardLayouts>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="AttackBuilding" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+        </CardLayouts>
+        <Radius value="0.8125"/>
+        <SeparationRadius value="0.8"/>
+        <Footprint value="Footprint3x3Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <ScoreMake value="50"/>
+        <ScoreKill value="150"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="0.8"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+    </CUnit>
+    <CWeaponLegacy id="MortarArtillery">
+        <EditorCategories value="Race:Synoid"/>
+        <Icon value="Assets\Textures\btn-progression-mengsk-13-completeannihilation.dds"/>
+        <DisplayEffect value="HailfireMissileOrdinanceDamage"/>
+        <DisplayAttackCount value="16"/>
+        <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="37"/>
+        <MinimumRange value="7"/>
+        <Period value="17"/>
+        <Effect value="HailfireMissileOrdinanceCreatePersistent"/>
+        <Options index="DisplayCooldown" value="1"/>
+        <Options index="NeverMiss" value="0"/>
+    </CWeaponLegacy>
+</Catalog>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUnit default="1" id="ARSynoidDataSyndUnit">
+        <Race value="Synd"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+    </CUnit>
+    <CUpgrade default="1" id="SynoidVehicleAndShipArmors" parent="TerranVehicleAndShipArmors">
+        <Name value="Upgrade/Name/SynoidVehicleAndShipArmors"/>
+        <Race value="Synd"/>
+        <EffectArray index="0" Reference="Unit,IronFletcher,LifeArmor" Value="1"/>
+        <EffectArray index="1" Reference="Unit,IronFletcher,LifeArmorLevel" Value="1"/>
+        <EffectArray index="2" Reference="Unit,RancorSynoid,LifeArmor" Value="1"/>
+        <EffectArray index="3" Reference="Unit,RancorSynoid,LifeArmorLevel" Value="1"/>
+        <EffectArray index="4" Reference="Unit,EnthralledSynoid,LifeArmor" Value="1"/>
+        <EffectArray index="5" Reference="Unit,MidasIgniter,LifeArmor" Value="1"/>
+        <EffectArray index="6" Reference="Unit,SynoidGriffon,LifeArmor" Value="1"/>
+        <EffectArray index="7" Reference="Unit,Buoy,LifeArmor" Value="1"/>
+        <EffectArray index="8" Reference="Unit,BlimpSynoid,LifeArmor" Value="1"/>
+        <EffectArray index="9" Reference="Unit,UmpireCraft,LifeArmor" Value="1"/>
+        <EffectArray index="10" Reference="Unit,SynoidCapitalShip,LifeArmor" Value="1"/>
+        <EffectArray index="11" Reference="Unit,EnthralledSynoid,LifeArmorLevel" Value="1"/>
+        <EffectArray index="12" Reference="Unit,MidasIgniter,LifeArmorLevel" Value="1"/>
+        <EffectArray index="13" Reference="Unit,SynoidGriffon,LifeArmorLevel" Value="1"/>
+        <EffectArray index="14" Reference="Unit,Buoy,LifeArmorLevel" Value="1"/>
+        <EffectArray index="15" Reference="Unit,BlimpSynoid,LifeArmorLevel" Value="1"/>
+        <EffectArray index="16" Reference="Unit,UmpireCraft,LifeArmorLevel" Value="1"/>
+        <EffectArray index="17" Reference="Unit,SynoidCapitalShip,LifeArmorLevel" Value="1"/>
+        <EffectArray index="18" Reference="Unit,BomberBot,LifeArmorLevel" Value="1"/>
+        <EffectArray index="19" Reference="Unit,WarDrone,LifeArmorLevel" Value="1"/>
+        <EffectArray index="20" Reference="Unit,BomberBot,LifeArmor" Value="1"/>
+        <EffectArray index="21" Reference="Unit,WarDrone,LifeArmor" Value="1"/>
+        <EffectArray index="22" Reference="Unit,MediTruck,LifeArmorLevel" Value="1"/>
+        <EffectArray index="23" Reference="Unit,MediTruck,LifeArmor" Value="1"/>
+        <EffectArray index="24" Reference="Unit,Chopper,LifeArmorLevel" Value="1"/>
+        <EffectArray index="25" Reference="Unit,Chopper,LifeArmor" Value="1"/>
+        <EffectArray index="26" Reference="Unit,RailCannonWalker,LifeArmor" Value="1"/>
+        <EffectArray index="27" Reference="Unit,RailCannonWalker,LifeArmorLevel" Value="1"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:ArmorBonus"/>
+        <AffectedUnitArray index="0" value="IronFletcher"/>
+        <AffectedUnitArray index="1" value="RancorSynoid"/>
+        <AffectedUnitArray index="2" value="EnthralledSynoid"/>
+        <AffectedUnitArray index="3" value="MidasIgniter"/>
+        <AffectedUnitArray index="4" value="SynoidGriffon"/>
+        <AffectedUnitArray index="5" value="Buoy"/>
+        <AffectedUnitArray index="6" value="BlimpSynoid"/>
+        <AffectedUnitArray index="7" value="UmpireCraft"/>
+        <AffectedUnitArray index="8" value="SynoidCapitalShip"/>
+        <AffectedUnitArray index="9" value="WarDrone"/>
+        <AffectedUnitArray index="10" value="BomberBot"/>
+        <AffectedUnitArray index="11" removed="1"/>
+        <AffectedUnitArray index="12" removed="1"/>
+        <AffectedUnitArray index="13" removed="1"/>
+        <AffectedUnitArray index="14" removed="1"/>
+        <AffectedUnitArray index="15" removed="1"/>
+    </CUpgrade>
+    <CUpgrade default="1" id="SynoidInfantryArmors" parent="TerranInfantryArmors">
+        <Name value="Upgrade/Name/SynoidInfantryArmors"/>
+        <Icon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel1.dds"/>
+        <Race value="Synd"/>
+        <EffectArray index="0" Reference="Unit,Servitor,LifeArmorLevel" Value="1"/>
+        <EffectArray index="1" Reference="Unit,Servitor,LifeArmor" Value="1"/>
+        <EffectArray index="2" Reference="Unit,Prospector,LifeArmorLevel" Value="1"/>
+        <EffectArray index="3" Reference="Unit,Prospector,LifeArmor" Value="1"/>
+        <EffectArray index="4" Reference="Unit,Bloodletter,LifeArmorLevel" Value="1"/>
+        <EffectArray index="5" Reference="Unit,Bloodletter,LifeArmor" Value="1"/>
+        <EffectArray index="6" Reference="Unit,Atrocity,LifeArmorLevel" Value="1"/>
+        <EffectArray index="7" Reference="Unit,Atrocity,LifeArmor" Value="1"/>
+        <EffectArray index="8" Reference="Unit,Cremator,LifeArmorLevel" Value="1"/>
+        <EffectArray index="9" Reference="Unit,Cremator,LifeArmor" Value="1"/>
+        <EffectArray index="10" removed="1"/>
+        <EffectArray index="11" removed="1"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:ArmorBonus"/>
+        <AffectedUnitArray index="0" value="Servitor"/>
+        <AffectedUnitArray index="1" value="Bloodletter"/>
+        <AffectedUnitArray index="2" value="Prospector"/>
+        <AffectedUnitArray index="3" value="Atrocity"/>
+        <AffectedUnitArray index="4" value="Cremator"/>
+    </CUpgrade>
+    <CUpgrade default="1" id="SynoidInfantryWeapons" parent="TerranInfantryWeapons">
+        <Name value="Upgrade/Name/SynoidInfantryWeapons"/>
+        <InfoTooltipPriority value="0"/>
+        <Race value="Synd"/>
+        <EffectArray index="0" Reference="Effect,CK27Rifle,Amount" Value="1"/>
+        <EffectArray index="1" Reference="Effect,BloodletterU,AttributeBonus[Armored]" Value="1"/>
+        <EffectArray index="2" Reference="Effect,Prospector,Amount" Value="1"/>
+        <EffectArray index="3" Reference="Weapon,Bloodletter,Level" Value="1"/>
+        <EffectArray index="4" Reference="Weapon,Servitor,Level" Value="1"/>
+        <EffectArray index="5" Reference="Weapon,Prospector,Level" Value="1"/>
+        <EffectArray index="6" Reference="Effect,HellRoundsU,Amount" Value="1"/>
+        <EffectArray index="7" Reference="Effect,ServitorBU,Amount" Value="1"/>
+        <EffectArray index="8" Reference="Effect,InfernalFlameThrower2,Amount" Value="1"/>
+        <EffectArray index="9" Reference="Weapon,BestatterFlamethrower,Level" Value="1"/>
+        <EffectArray index="10" Reference="Weapon,ServitorB,Level" Value="1"/>
+        <EffectArray index="11" Reference="Weapon,AtrocityMissiles,Level" Value="1"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:AttackBonus"/>
+        <AffectedUnitArray index="0" value="Prospector"/>
+        <AffectedUnitArray index="1" value="Servitor"/>
+        <AffectedUnitArray index="2" value="Bloodletter"/>
+        <AffectedUnitArray index="3" value="Atrocity"/>
+        <AffectedUnitArray value="Cremator"/>
+        <LeaderAlias value="SynoidInfantryWeapons"/>
+    </CUpgrade>
+</Catalog>

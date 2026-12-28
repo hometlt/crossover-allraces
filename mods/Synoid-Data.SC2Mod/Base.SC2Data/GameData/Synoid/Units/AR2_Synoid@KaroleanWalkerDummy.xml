@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorUnit id="AR2_Synoid@KaroleanWalkerDummy" parent="GenericUnitStandard" unitName="AR2_Synoid@KaroleanWalkerDummy">
+        <EditorCategories value=""/>
+        <Model value="Sphere"/>
+    </CActorUnit>
+    <CUnit id="AR2_Synoid@KaroleanWalkerDummy">
+        <DeathRevealRadius value="0"/>
+        <DeathRevealDuration value="0"/>
+        <FlagArray index="Uncommandable" value="1"/>
+        <FlagArray index="Unselectable" value="1"/>
+        <FlagArray index="Untargetable" value="1"/>
+        <FlagArray index="NoDraw" value="1"/>
+        <FlagArray index="Uncloakable" value="1"/>
+        <FlagArray index="Unradarable" value="1"/>
+        <FlagArray index="KillCredit" value="0"/>
+        <FlagArray index="NoScore" value="1"/>
+        <FlagArray index="AIMakeIgnore" value="1"/>
+        <Mover value="Fly"/>
+        <Speed value="0.5"/>
+        <Acceleration value="0.5"/>
+    </CUnit>
+</Catalog>

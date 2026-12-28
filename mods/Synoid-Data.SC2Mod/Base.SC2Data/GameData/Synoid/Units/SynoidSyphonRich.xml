@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorUnit id="SynoidSyphonRich" parent="TerranBuildingEx" unitName="SynoidSyphonRich">
+        <Aliases value="_UnitHuge"/>
+        <Macros value="ExtractAnim"/>
+        <On index="69" Terms="UnitConstruction.SynoidSyphonRich.Start" Send="Create RefineryRichBuild"/>
+        <On Terms="Behavior.HarvestableRichVespeneGeyserGas.Deplete" Send="SetTintColor 255,170,170"/>
+        <On Terms="Behavior.HarvestableRichVespeneGeyserGas.Deplete" Send="AnimGroupRemove D"/>
+        <On Terms="Behavior.HarvestableRichVespeneGeyserGas.Deplete" Send="ModelSwap SyphonOff"/>
+        <On Terms="Behavior.HarvestableRichVespeneGeyserGas.Restore" Send="SetTintColor 255,255,255"/>
+        <On Terms="Behavior.HarvestableRichVespeneGeyserGas.Restore" Send="ModelSwap SyphonRich"/>
+        <On Terms="Behavior.HarvestableRichVespeneGeyserGas.Restore" Send="AnimGroupApply D"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit NoVespene" Send="DeathCustomize Empty"/>
+        <On Terms="UnitBirth.SynoidSyphonRich" Send="TimerSet 0.100000 HideGeyser"/>
+        <Model value="SyphonRich"/>
+        <CreepHeightClass value="Medium"/>
+        <BuildModel value="BeaconExpand"/>
+        <DeathArray index="Normal" ModelLink="RefineryRichDeath"/>
+        <DeathArray index="UnderConstruction" ModelLink="TerranBuildingDeath" SoundLink="Refinery_Explode"/>
+        <DeathCustoms ModelLink="RefineryEmptyDeath" Name="Empty"/>
+        <PlacementModel value="RefineryPlacement"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <BarOffset value="160"/>
+        <BarWidth value="120"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Refinery.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-building-terran-refinery.dds"/>
+        <NameOffset value="110"/>
+        <SoundArray index="Ready" value="Refinery_Ready"/>
+        <SoundArray index="What" value="Refinery_What"/>
+        <StatusHarvesterData Text="UI/HarvesterCountVespene"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Textures\btn-building-terran-refinery.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Refinery.dds"/>
+        </Wireframe>
+        <Scale value="0.900000"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+    </CActorUnit>
+    <CModel id="SyphonRich" parent="RefineryBase">
+        <Model value="Assets\Buildings\Terran\Syphon_Rich.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CUnit id="SynoidSyphonRich" parent="RefineryRich">
+        <Name value="Unit/Name/SynoidSyphonRich"/>
+        <Description value="Button/Tooltip/SynoidSyphonRich"/>
+        <ReviveType value="SynoidSyphonRich"/>
+        <Race value="Synd"/>
+        <BehaviorArray index="0" Link="RegenBioSteel"/>
+        <BehaviorArray index="1" Link="HarvestableRichVespeneGeyserGas"/>
+        <TacticalAI value="RefineryRich2"/>
+        <LeaderAlias value="SynoidSyphonRich"/>
+        <HotkeyAlias value="SynoidSyphonRich"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <AIEvaluateAlias value="SynoidSyphonRich"/>
+        <ReviveInfoBase>
+            <Charge Link="RefineryRich2/Revive"/>
+            <Cooldown Link="RefineryRich2/Revive"/>
+        </ReviveInfoBase>
+        <AbilArray Link="SynoidSalvageRefund"/>
+        <AbilArray Link="NukePackArmCharge"/>
+        <CardLayouts index="0">
+            <LayoutButtons index="2" Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="4"/>
+            <LayoutButtons Face="NukePackArm" Type="AbilCmd" AbilCmd="NukePackArmCharge,On" Row="1" Column="3"/>
+            <LayoutButtons Face="SynoidSalvage" Type="AbilCmd" AbilCmd="SynoidSalvageRefund,Execute" Row="2" Column="2"/>
+        </CardLayouts>
+        <GlossaryPriority value="12"/>
+        <SelectAlias value="SynoidSyphonRich"/>
+        <SubgroupAlias value="SynoidSyphonRich"/>
+        <GlossaryAlias value="SynoidSyphonRich"/>
+    </CUnit>
+</Catalog>

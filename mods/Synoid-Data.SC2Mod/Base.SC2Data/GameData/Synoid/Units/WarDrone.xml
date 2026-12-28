@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorSound id="SynoidWarDroneDeathExplosionSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="UnitDeath.WarDrone" Send="Create"/>
+        <Sound value="Confetti_Explosion_Small"/>
+    </CActorSound>
+    <CActorModel id="SynoidWarningCTEModel2" parent="ModelAnimationStyleContinuous">
+        <Macros value="GlobalLoopMacro"/>
+        <Macros value="GlobalLoopMacroMore"/>
+        <Inherits index="Visibility" value="1"/>
+        <AcceptedTransfers index="Rotation" value="0"/>
+        <On Terms="Behavior.WarningNotinRadius.On" Send="Create"/>
+        <On Terms="Behavior.WarningNotinRadius.Off" Send="AnimBracketStop BSD"/>
+        <On Terms="ActorCreation" Send="SetScale"/>
+        <On Terms="ActorCreation" Send="SetScale 1.000000 1.000000"/>
+        <On Terms="Behavior.WarDronesPsiLink.On" Send="SetTintColor {255,0,0 5.000000} 1.000000"/>
+        <On Terms="Behavior.WarDronesPsiLink.Off" Send="ClearTintColor 1.000000"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+        <Model value="WarningCTEModel2"/>
+        <AutoScaleFactor value="1.000000"/>
+    </CActorModel>
+    <CActorAction id="WarDroneAttack" parent="GenericAttack" effectImpact="WarDroneSet" effectLaunch="WarDroneLM">
+        <LaunchAssets Sound="Civilian_AttackLaunch"/>
+        <ImpactMap index="None" Model="WarDroneImpact" Sound="Terran_SingleBulletAttackImpact"/>
+    </CActorAction>
+    <CActorMissile id="WarDroneAttackMissile" parent="GenericAttackMissile" unitName="SJGriffonWeapon2">
+        <On index="1" Terms="UnitBirth" Send="AnimBracketStart Lifetime {} Turbo"/>
+        <Model value="LiberatorMissile"/>
+        <Scale value="0.800000"/>
+    </CActorMissile>
+    <CActorModel id="SynoidWarningCTEModel" parent="ModelAnimationStyleContinuous">
+        <Macros value="GlobalLoopMacro"/>
+        <Macros value="GlobalLoopMacroMore"/>
+        <Inherits index="Visibility" value="1"/>
+        <AcceptedTransfers index="Rotation" value="0"/>
+        <On Terms="Behavior.WarningNotinRadius.On" Send="Create"/>
+        <On Terms="Behavior.WarningNotinRadius.Off" Send="AnimBracketStop BSD"/>
+        <On Terms="ActorCreation" Send="SetScale"/>
+        <On Terms="ActorCreation" Send="SetScale 1.000000 1.000000"/>
+        <On Terms="Behavior.WarDronesPsiLink.On" Send="SetTintColor {255,0,0 5.000000} 1.000000"/>
+        <On Terms="Behavior.WarDronesPsiLink.Off" Send="ClearTintColor 1.000000"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+        <Model value="WarningCTEModel"/>
+        <AutoScaleFactor value="1.000000"/>
+    </CActorModel>
+    <CActorUnit id="WarDrone" parent="GenericUnitBase" unitName="WarDrone">
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.SJWraith.AttackStart" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <HostSiteOps Ops="SOpSynoidBankerWraith"/>
+        <AnimBlendTime value="0.300000"/>
+        <DeathArray index="Normal" ModelLink="WarDroneDeath" SoundLink="SJGriffon_Explode"/>
+        <PortraitModel value="SynoidFighterPortrait"/>
+        <BarOffset value="25"/>
+        <BarWidth value="45"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\wireframe-xanthos-fighterjet.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\wireframe-xanthos-fighterjet.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <SoundArray index="Ready" value=""/>
+        <SoundArray index="Help" value=""/>
+        <SoundArray index="What" value="SJGriffon_What"/>
+        <SoundArray index="Yes" value="SJGriffon_Yes"/>
+        <SoundArray index="Attack" value="SJGriffon_Attack"/>
+        <SoundArray index="Pissed" value="SJGriffon_Pissed"/>
+        <StatusColors index="Energy">
+            <ColorArray index="0" value="255,255,128,0"/>
+        </StatusColors>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Textures\wireframe-xanthos-fighterjet.dds"/>
+        <VitalColors index="Energy">
+            <ColorArray value="255,255,128,0"/>
+        </VitalColors>
+        <Wireframe>
+            <Image value="Assets\Textures\wireframe-xanthos-fighterjet.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CBehaviorBuff id="WarDronesPsiLink">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisableValidatorArray value="NotInRadius"/>
+        <RemoveValidatorArray value="hasEnergy"/>
+        <FinalEffect value="Suicide"/>
+        <ExpireEffect value="Suicide"/>
+        <Modification>
+            <VitalRegenArray index="Energy" value="-7"/>
+        </Modification>
+        <DamageResponse ModifyFraction="1.25">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CEffectLaunchMissile id="WarDroneLM">
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactEffect value="WarDroneSet"/>
+        <AmmoUnit value="SJGriffonWeapon2"/>
+    </CEffectLaunchMissile>
+    <CEffectApplyBehavior id="SatComWarDronesPsiLink">
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="WarDronesPsiLink"/>
+        <Flags index="UseDuration" value="1"/>
+        <Duration value="40"/>
+    </CEffectApplyBehavior>
+    <CEffectCreatePersistent id="WarDronePersistent">
+        <EditorCategories value="Race:Synoid"/>
+        <ExpireEffect value="WarDroneDamage"/>
+        <PeriodCount value="1"/>
+        <PeriodicPeriodArray value="1"/>
+    </CEffectCreatePersistent>
+    <CEffectSet id="WarDroneSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="WarDroneImpactDamage"/>
+        <EffectArray value="WarDronePersistent"/>
+    </CEffectSet>
+    <CModel id="WarDrone" parent="Unit">
+        <Model value="Assets\Units\Unit_SmallFighters_2.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Occlusion value="Show"/>
+        <PlanetPanelCamera value="Star2CameraMid04"/>
+        <Radius value="0.625000"/>
+        <SelectionRadius value="0.625000"/>
+        <ShadowRadius value="0.625000"/>
+        <TechPurchaseCamera value="Star2CameraMid04"/>
+        <Tipability value="0.750000"/>
+        <UnitGlossaryCamera value="Star2CameraMid04"/>
+        <ScaleMax value="0.650000,0.650000,0.650000"/>
+        <ScaleMin value="0.650000,0.650000,0.650000"/>
+    </CModel>
+    <CModel id="WarDroneDeath" parent="UnitDeath" Race="Terran">
+        <Model value="Assets\Units\Unit_SmallFighters_2_Death.m3"/>
+        <LowQualityModel value="TerranSmallUnitDeath"/>
+        <Occlusion value="Show"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ScaleMax value="0.650000,0.650000,0.650000"/>
+        <ScaleMin value="0.650000,0.650000,0.650000"/>
+    </CModel>
+    <CUnit id="SJGriffonWeapon2" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="MissileDefault"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="WarDrone" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Mob value="Campaign"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Flying0" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Robotic" value="1"/>
+        <LifeStart value="75"/>
+        <LifeMax value="75"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <EnergyStart value="175"/>
+        <EnergyRegenRate value="5"/>
+        <Mover value="Fly"/>
+        <Speed value="3"/>
+        <Acceleration value="2.625"/>
+        <Deceleration value="6"/>
+        <Sight value="8"/>
+        <Height value="4.5"/>
+        <VisionHeight value="5"/>
+        <RepairTime value="42"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <BehaviorArray Link="WarDronesPsiLink"/>
+        <WeaponArray Link="WarDrone"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+        </CardLayouts>
+        <Radius value="0.1875"/>
+        <SeparationRadius value="0.1875"/>
+        <ScoreMake value="25"/>
+        <ScoreKill value="25"/>
+        <SubgroupPriority value="5"/>
+        <MinimapRadius value="0.625"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <GlossaryPriority value="18"/>
+        <GlossaryStrongArray value="SJViking"/>
+        <GlossaryWeakArray value="SJFighter1"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <EnergyMax value="175"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+    </CUnit>
+    <CWeaponStrafe id="WarDrone">
+        <EditorCategories value="Race:Synoid"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-shipweaponslevel0.dds"/>
+        <DisplayEffect value="WarDroneDamage"/>
+        <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Cost>
+            <Vital index="Energy" value="9"/>
+        </Cost>
+        <Period value="3.75"/>
+        <Effect value="WarDroneLM"/>
+    </CWeaponStrafe>
+</Catalog>

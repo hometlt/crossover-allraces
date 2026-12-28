@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUnit id="AnathemaHomingWeaponLM" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="SynoidCapitalShipRightLMWeapon"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="SynoidUmpireSwarmtMPWeapon" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="VikingFighterMissile"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="SynoidSJGriffonWeapon22" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="MissileDefault"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="HellchoirMissiles" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="HellchoirWeaponMover"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="SynoidMineWeapon" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="SJCloakedMineWeapon"/>
+        <BehaviorArray Link="SynoidMineWeaponSearch"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+        <Height value="4"/>
+        <VisionHeight value="4"/>
+    </CUnit>
+    <CUnit id="MengskWraithAirWeaponLeft2" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="MissileDefault"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="MengskWraithAirWeaponRight2" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="MissileDefault"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="MycoChoirReleaseWeapon" parent="MISSILE_INVULNERABLE">
+        <Race value="Synd"/>
+        <Mover value="AutoTurretReleaseWeapon"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="HellstormTurretAirWeapon" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="AcidSporesWeapon"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="MortarArtilleryWeaponMissile" parent="MISSILE">
+        <Race value="Synd"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="IronFletcherWeapon" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="WarHoundWeapon"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="SynoidHailstormMissilesWeapon2" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="HailfireArtilleryWeaponMover"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="WarhoundStinger" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="MissileDefault"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+</Catalog>

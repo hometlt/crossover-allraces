@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorUnit id="InterceptorDrone" parent="GenericUnitBase" unitName="InterceptorDrone">
+        <Aliases value="_UnitMedium"/>
+        <On Terms="Behavior.PointDefenseReady.On" Send="AnimBracketStart Work Work,Start Work Work,End"/>
+        <On Terms="Behavior.PointDefenseReady.Off" Send="AnimBracketStop Work"/>
+        <Model value="SynoidTerraTronMissileSpinner"/>
+        <Scale value="0.500000"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="PointDefenseDrone"/>
+        <DeathArray index="Normal" ModelLink="SynoidTerraTronMissileSpinnerDeath" SoundLink="Raven_TargetingDroneExplode"/>
+        <PlacementModel value="PointDefenseDronePlacement"/>
+        <PlacementSound value="Terran_BuildingPlacement"/>
+        <PlacementActorModel value="PointDefenseDronePlacementModel"/>
+        <PlaceholderActorModel value="PointDefenseDronePlaceholderModel"/>
+        <PortraitModel value="AdjutantPortrait"/>
+        <BarOffset value="20"/>
+        <BarWidth value="36"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-PointDefenseDrone.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-lostviking-terra-tron-missiledrone.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-lostviking-terra-tron-missiledrone.dds"/>
+        <SoundArray index="What" value="Raven_PointDefenseDroneWhat"/>
+        <UnitIcon value="Assets\Textures\btn-lostviking-terra-tron-missiledrone.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-PointDefenseDrone.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorModel id="InterceptorDroneBeamImpact" parent="ModelAnimationStyleContinuous">
+        <On Terms="Effect.InterceptorDroneMissileDamage.Start; At Target" Send="Create"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.125000 Die"/>
+        <On Terms="TimerExpired; TimerName Die" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="$Death"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <Host Subject="_Missile"/>
+    </CActorModel>
+    <CActorBeamSimple id="SynoidPointDefenseDroneAttackBeam2" parent="BeamSimpleAnimationStyleContinuous">
+        <On Terms="Effect.InterceptorDroneMissileDamage.Start; At Caster" Send="Create"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.225000 Die"/>
+        <On Terms="TimerExpired; TimerName Die" Send="Destroy"/>
+        <Model value="InterceptorDroneAttackBeam"/>
+        <HostLaunch Subject="_Selectable" Actor="Find"/>
+        <HostLaunchSiteOps Ops="SOpAttachCenter"/>
+        <HostImpact Subject="_Missile" Actor="Find"/>
+        <HostImpactSiteOps Ops="SOpAttachCenter"/>
+    </CActorBeamSimple>
+    <CActorSound id="SynoidPointDefenseDroneAttackImpactSound2" parent="SoundOneShot">
+        <On Terms="Effect.InterceptorDroneMissileDamage.Start; At Caster" Send="Create"/>
+        <Host Subject="::Creator"/>
+        <Sound value="HighTemplar_PsionicOrbBeamImpact"/>
+    </CActorSound>
+    <CActorSound id="SynoidPointDefenseDroneAttackLaunchSound2" parent="SoundOneShot">
+        <On Terms="Effect.InterceptorDroneMissileDamage.Start; At Caster" Send="Create"/>
+        <Host Subject="SynoidPointDefenseDrone"/>
+        <Sound value="Scout_AirAttackLaunch"/>
+    </CActorSound>
+    <CEffectDamage id="InterceptorDroneImpactU">
+        <EditorCategories value="Race:Synoid"/>
+        <Amount value="40"/>
+        <AreaArray Radius="1" Fraction="0.75" Validator="TargetIsGround"/>
+        <AreaArray Radius="2" Fraction="1" Validator="TargetIsAir"/>
+        <AreaArray Radius="4" Fraction="0.5" Validator="TargetIsAir"/>
+        <SearchFilters value="-;Player,Ally,Neutral,Structure,Stasis,Dead,Hidden,Invulnerable"/>
+        <Death value="Blast"/>
+    </CEffectDamage>
+    <CEffectApplyBehavior id="InterceptorDroneAB">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichUnit Value="Caster"/>
+        <Behavior value="SynoidPointDefenseReady"/>
+    </CEffectApplyBehavior>
+    <CEffectModifyUnit id="InterceptorDroneMissileDamage">
+        <EditorCategories value="Race:Synoid"/>
+        <Marker Link="Weapon/SJPointDefenseLaser">
+            <MatchFlags index="Link" value="1"/>
+        </Marker>
+        <ModifyFlags index="Hide" value="1"/>
+        <ModifyFlags index="NullifyMissile" value="1"/>
+    </CEffectModifyUnit>
+    <CEffectDamage id="InterceptorDroneDummy">
+        <EditorCategories value="Race:Synoid"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Visibility value="Visible"/>
+        <Flags index="Notification" value="1"/>
+    </CEffectDamage>
+    <CEffectSet id="InterceptorDroneSet">
+        <ValidatorArray value="SynoidPointDefenseDroneUnitFilter"/>
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="InterceptorDroneImpactU"/>
+        <EffectArray value="InterceptorDroneMissileDamage"/>
+        <EffectArray value="InterceptorDroneDummy"/>
+        <EffectArray value="InterceptorDroneAB"/>
+    </CEffectSet>
+    <CModel id="SynoidTerraTronMissileSpinner" parent="Unit">
+        <Model value="Assets\Units\Terran\ArcadeTerraTronMissileSpinner\ArcadeTerraTronMissileSpinner.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Flags index="AutoUnload" value="1"/>
+        <ScaleMax value="2.000000,2.000000,2.000000"/>
+        <ScaleMin value="2.000000,2.000000,2.000000"/>
+    </CModel>
+    <CUnit id="InterceptorDrone" parent="ARSynoidDataSyndUnit">
+        <Mob value="Multiplayer"/>
+        <FlagArray index="NoScore" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="AILifetime" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Flying" value="1"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Robotic" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="50"/>
+        <LifeMax value="50"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <EnergyStart value="200"/>
+        <EnergyMax value="200"/>
+        <EnergyRegenRate value="1"/>
+        <Mover value="Fly"/>
+        <Sight value="7"/>
+        <Height value="3"/>
+        <VisionHeight value="4"/>
+        <CostResource index="Minerals" value="100"/>
+        <RepairTime value="33.3332"/>
+        <AttackTargetPriority value="20"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="stop"/>
+        <WeaponArray Link="MissileInterceptor" Turret="PointDefenseDrone"/>
+        <CardLayouts>
+            <LayoutButtons Face="PointDefense" Type="Passive" Row="1" Column="0"/>
+        </CardLayouts>
+        <Radius value="0.625"/>
+        <SeparationRadius value="0.6"/>
+        <SubgroupPriority value="6"/>
+        <MinimapRadius value="0.6"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <LeaderAlias value=""/>
+        <GlossaryPriority value="315"/>
+        <KillDisplay value="Never"/>
+        <RankDisplay value="Never"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+    </CUnit>
+    <CWeaponLegacy id="MissileInterceptor">
+        <EditorCategories value="Race:Synoid"/>
+        <Options index="Hidden" value="1"/>
+        <Options index="ContinuousScan" value="1"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-shipweaponslevel0.dds"/>
+        <TargetFilters value="Air,Missile,Visible;Self,Player,Ally,Neutral,Stasis,Dead,Hidden,Invulnerable"/>
+        <AcquireFilters value="Air,Missile,Visible;Self,Player,Ally,Neutral,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="14"/>
+        <Arc value="360"/>
+        <Marker>
+            <MatchFlags index="Link" value="1"/>
+        </Marker>
+        <Cost>
+            <Vital index="Energy" value="20"/>
+        </Cost>
+        <Period value="5"/>
+        <DamagePoint value="0"/>
+        <Backswing value="0"/>
+        <Effect value="InterceptorDroneSet"/>
+        <RandomDelayMin value="0"/>
+        <RandomDelayMax value="0"/>
+    </CWeaponLegacy>
+</Catalog>

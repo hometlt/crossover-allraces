@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectInstant id="SynoidMidasDetonate">
+        <AbilSetId value="Explode"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="MidasTouchPrep"/>
+        <Cost>
+            <Cooldown TimeUse="0.5"/>
+        </Cost>
+        <CmdButtonArray index="Execute" DefaultButtonFace="Explode"/>
+    </CAbilEffectInstant>
+    <CActorRange id="KaroleanProtectRange" parent="RangeWeapon" weapon="">
+        <On Terms="SelectionLocalUpdate.MidasIgniter.Start" Send="Create"/>
+        <On Terms="SelectionLocalUpdate.MidasIgniter.Stop" Send="Destroy"/>
+        <Icon value="Assets\Textures\radaricon2.dds"/>
+        <Range value="4.000000"/>
+    </CActorRange>
+    <CActorUnit id="MidasIgniter" parent="GenericBurrowerStandard" unitName="MidasIgniter">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <AcceptedHostedPropTransfers index="Scale" value="0"/>
+        <Remove Terms="UnitDeathCustomize; ValidateUnit NotStructure; IsStatus InAir 1" Send="DeathCustomize AntiGravGeneric"/>
+        <Remove Terms="UnitDeathCustomize; ValidateUnit IsZergUnit; IsStatus InAir 1" Send="DeathCustomize AntiGravZerg"/>
+        <On Terms="WeaponStart.PiercingCharge.AttackStart" Send="StatusSet DeathSuicide 1"/>
+        <On Terms="UnitDeathCustomize; IsStatus DeathSuicide 0" Send="Create OrbitalCommand_CalldownMuleImpact"/>
+        <On Terms="UnitDeathCustomize; IsStatus DeathSuicide 1" Send="Create WidowMineAttackImpact"/>
+        <On Terms="UnitMovementUpdate.*.Walk; AnimPlaying Birth" Send="AnimClear Birth"/>
+        <On Terms="UnitBirth.MidasIgniter" Send="TerrainSquibActivateGroup RippleStandard"/>
+        <On Terms="Behavior.KerriganBanelingTimedLife.On" Send="SetStatusBarOn 1 Duration"/>
+        <On Terms="Effect.MidasTouchPrep.Start" Send="SetTintColor {255,255,128 12.000000} 1.000000 Bounce"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <DeathArray index="Normal" ModelLink="WidowMine_Junker_Death" SoundLink=""/>
+        <PlacementModel value="RavenRepairDronePlacement"/>
+        <PortraitModel value="WidowMine_Junker_Collection_Portrait"/>
+        <TerrainSquibs>
+            <GroupName value="RippleStandard"/>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="1.000000"/>
+            <RangeDown value="1.000000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.8007"/>
+        <BarOffset value="35"/>
+        <BarWidth value="36"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\wireframe-terran-widowmine.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-collection-widowmine-junker.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <ShieldArmorIcon value="Assets\Textures\btn-upgrade-zerg-swarmfrenzy.dds"/>
+        <SoundArray index="Ready" value="WidowMine_Ready"/>
+        <SoundArray index="Help" value="WidowMine_Attack"/>
+        <SoundArray index="What" value="WidowMine_What"/>
+        <SoundArray index="Yes" value="WidowMine_Yes"/>
+        <SoundArray index="Attack" value="WidowMine_Yes"/>
+        <SoundArray index="Pissed" value="WidowMine_Pissed"/>
+        <SoundArray index="Movement" value="WidowMine_ArmedBeep"/>
+        <StatusColors index="Shields">
+            <ColorArray index="0" value="255,0,128,0"/>
+        </StatusColors>
+        <UnitIcon value="Assets\Textures\btn-unit-collection-widowmine-junker.dds"/>
+        <VitalColors index="Shields">
+            <ColorArray value="255,0,128,0"/>
+        </VitalColors>
+        <VitalNames index="Shields" value="Vital/ZergShields"/>
+        <Wireframe>
+            <Image value="Assets\Textures\wireframe-terran-widowmine.dds"/>
+        </Wireframe>
+        <WireframeShieldColor value="255,0,128,0"/>
+    </CActorUnit>
+    <CActorModel id="MidasTouchPrepImpact" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Effect.MidasTouchPrep.Start" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter WidowMine_Attack"/>
+        <On Terms="Effect.MidasTouchPrep.Stop" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.MidasTouchPrep.Stop" Target="SoundEmitter" Send="Destroy"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpMoveByDot25"/>
+        <Scale value="2.650000"/>
+    </CActorModel>
+    <CActorSound id="RetributionFieldImpactSound2" parent="SoundOneShot">
+        <On Terms="Effect.RetributionFieldDamage2.Start" Send="Create"/>
+        <Sound value="RetributionFieldImpactSound"/>
+    </CActorSound>
+    <CActorSound id="MidasTouchLaunchSound2" parent="SoundOneShot">
+        <On Terms="Effect.MidasTouchSet.Start" Send="Create"/>
+        <Sound value="Spell_Pulse_Impact"/>
+    </CActorSound>
+    <CActorSound id="MidasTouchLaunchSound" parent="SoundOneShot">
+        <On Terms="Effect.midastouch.Start" Send="Create"/>
+        <Sound value="HighTemplar_PsionicStormImpact"/>
+    </CActorSound>
+    <CActorModel id="RetributionFieldLaunch2" parent="ModelAnimationStyleOneShot">
+        <Inherits index="BaseModelScale" value="1"/>
+        <Inherits index="Scale" value="1"/>
+        <On Terms="Effect.RetributionFieldSearch2.Start; At Caster" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOrigin"/>
+    </CActorModel>
+    <CActorModel id="MidasTouchLaunch" parent="ModelAnimationStyleOneShot">
+        <On Terms="Effect.MidasTouchSet.Start; At Caster" Send="Create"/>
+        <On Terms="ActorCreation" Send="SetTintColor {255,255,128 8.000000}"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+    </CActorModel>
+    <CActorModelMaterial id="MidasTouchGlaze" parent="GlazeParent">
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD GLstand GLstand GLstand OpeningPlayForever"/>
+        <On Terms="Behavior.midastouch.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="ModelMaterialApplyTo ::Main"/>
+        <On Terms="Behavior.midastouch.Off" Send="ModelMaterialRemoveFrom ::Main"/>
+        <On Terms="Behavior.midastouch.Off" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="SetTintColor {255,255,128 5.000000} 0.800000 Bounce"/>
+        <On Terms="Behavior.midastouch.Off" Send="ClearTintColor"/>
+        <ModelFlags index="AutomateGlobalLoops" value="1"/>
+    </CActorModelMaterial>
+    <CBehaviorBuff id="midastouch">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Synoid\btn_MidasIgnitor_Explode_Ability.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Neutral" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <Duration value="18"/>
+        <InitialEffect value="RetributionFieldDamage2"/>
+        <RefreshEffect value="RetributionFieldDamage2"/>
+        <Modification MoveSpeedMultiplier="0.8">
+            <DamageDealtFraction index="Spell" value="-0.5"/>
+            <DamageDealtFraction index="Melee" value="-0.5"/>
+            <DamageDealtFraction index="Ranged" value="-0.5"/>
+            <DamageDealtFraction index="Splash" value="-0.5"/>
+            <DamageDealtFraction index="NoProc" value="-0.5"/>
+            <VitalMaxFractionArray index="Life" value="-0.3"/>
+            <VitalRegenMultiplier index="Energy" value="-1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CEffectCreatePersistent id="MidasTouchPrep">
+        <EditorCategories value="Race:Synoid"/>
+        <ExpireDelay value="1"/>
+        <ExpireEffect value="MidasTouchSet"/>
+        <PeriodCount value="1"/>
+    </CEffectCreatePersistent>
+    <CEffectSet id="MidasTouchSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="MidasTouchSA"/>
+        <EffectArray value="Suicide"/>
+    </CEffectSet>
+    <CEffectEnumArea id="MidasTouchSA">
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactLocation Value="SourceUnit"/>
+        <SearchFilters value="-;Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <AreaArray Radius="4" Effect="midastouch"/>
+    </CEffectEnumArea>
+    <CEffectDamage id="RetributionFieldDamage2">
+        <EditorCategories value="Race:Synoid"/>
+        <ShieldBonus value="15"/>
+        <VitalBonus index="Life" value="15"/>
+        <VitalBonus index="Energy" value="15"/>
+    </CEffectDamage>
+    <CEffectEnumArea id="RetributionFieldSearch2">
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactLocation Value="SourceUnit"/>
+        <SearchFilters value="Ground;Self,Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <AreaArray Radius="1" Effect="RetributionFieldDamage2"/>
+        <SearchFlags index="ExtendByUnitRadius" value="1"/>
+    </CEffectEnumArea>
+    <CEffectApplyBehavior id="midastouch">
+        <EditorCategories value="Race:Synoid"/>
+    </CEffectApplyBehavior>
+    <CModel id="MidasIgniter" parent="Unit">
+        <Model value="Assets\Units\Terran\WidowMine_Junker_Collection\WidowMine_Junker_Collection.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Radius value="0.800000"/>
+        <SelectionRadius value="0.800000"/>
+        <ShadowRadius value="0.800000"/>
+        <ScaleMax value="1.100000,1.100000,0.900000"/>
+        <ScaleMin value="1.100000,1.100000,0.900000"/>
+    </CModel>
+    <CUnit id="MidasIgniter" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Facing value="45"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="AISplash" value="1"/>
+        <FlagArray index="AIHighPrioTarget" value="1"/>
+        <FlagArray index="AIFleeDamageDisabled" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Robotic" value="1"/>
+        <LifeStart value="130"/>
+        <LifeMax value="130"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <ShieldArmorName value="Unit/ShieldArmorName/ZergWildMutation"/>
+        <Speed value="2.8007"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="46.0625"/>
+        <StationaryTurningRate value="999.8437"/>
+        <TurningRate value="999.8437"/>
+        <Sight value="8"/>
+        <Food value="-1"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="50"/>
+        <CostResource index="Vespene" value="50"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="30"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="SynoidMidasDetonate"/>
+        <WeaponArray Link="MidasTouch"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="SynoidMidasIngiterExplode" Type="AbilCmd" AbilCmd="SynoidMidasDetonate,Execute" Row="2" Column="0"/>
+        </CardLayouts>
+        <Radius value="0.6875"/>
+        <SeparationRadius value="0.7"/>
+        <InnerRadius value="0.6875"/>
+        <CargoOverlapFilters value="-;Player,Ally,Neutral,Structure"/>
+        <CargoSize value="2"/>
+        <ScoreMake value="150"/>
+        <ScoreKill value="150"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="9"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <TacticalAI value="Baneling"/>
+        <TacticalAIThink value="AIThinkBaneling"/>
+        <AIEvalFactor value="3"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="7"/>
+        <GlossaryStrongArray value="Marine"/>
+        <GlossaryStrongArray value="Zergling"/>
+        <GlossaryStrongArray value="Zealot"/>
+        <GlossaryWeakArray value="Marauder"/>
+        <GlossaryWeakArray value="Infestor"/>
+        <GlossaryWeakArray value="Stalker"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <KillDisplay value="Always"/>
+        <RankDisplay value="Always"/>
+    </CUnit>
+    <CWeaponLegacy id="MidasTouch">
+        <EditorCategories value="Race:Synoid"/>
+        <Options index="Melee" value="1"/>
+        <Icon value="Assets\Textures\btn-ability-hornerhan-widowmine-deathblossom.dds"/>
+        <DisplayEffect value="RetributionFieldDamage2"/>
+        <TargetFilters value="Ground,Visible;Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <AcquireFilters value="Ground,Visible;Self,Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="0.5"/>
+        <Arc value="360"/>
+        <Period value="1.0625"/>
+        <DamagePoint value="0"/>
+        <Effect value="MidasTouchPrep"/>
+        <LegacyOptions index="LockTurretWhileFiring" value="1"/>
+        <LegacyOptions index="Uninterruptible" value="1"/>
+        <LegacyOptions index="NoDeceleration" value="1"/>
+        <LegacyOptions index="FaceTargetWhileInCooldown" value="0"/>
+        <AllowedMovement value="Moving"/>
+    </CWeaponLegacy>
+</Catalog>

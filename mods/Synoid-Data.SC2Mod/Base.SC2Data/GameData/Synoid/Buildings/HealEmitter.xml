@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectTarget id="HealEmitter">
+        <Alignment value="Negative"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Cost>
+            <Cooldown Link="D8ChargeD8Charge2D8ChargeD8ChargeWHD8ChargeD8Charge2D8ChargeD8ChargeWH2D8ChargeD8Charge2D8ChargeD8ChargeWHD8ChargeD8Charge2D8ChargeHealEmitter" TimeUse="60"/>
+        </Cost>
+        <TargetFilters value="Ground,Visible;-"/>
+        <Range value="6"/>
+        <CastOutroTime value="0.35"/>
+        <AINotifyEffect value="D8Charge"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="HealEmitter"/>
+    </CAbilEffectTarget>
+    <CActorAction id="HealEmitterAttack" parent="GenericAttack" effectImpact="D8ChargeDamage" effectLaunch="D8ChargeLaunchMissile">
+        <On Terms="Effect.HealEmitter.Start; At Caster" Send="Create"/>
+        <LaunchAttachQuery Methods="AMFilterWeaponRight"/>
+        <LaunchAssets Sound="Reaper_D8ChargeAttackLaunch"/>
+        <ImpactMap index="None" Sound="Reaper_D8ChargeExplode"/>
+    </CActorAction>
+    <CActorMissile id="HealEmitterAttackMissile" parent="GenericAttackMissile" unitName="WeaponHealEmitter">
+        <Model value="HealEmitterWeapon"/>
+    </CActorMissile>
+    <CActorUnit id="HealEmitter" parent="GenericUnitBase" unitName="HealEmitter">
+        <Aliases value="_UnitMedium"/>
+        <On Terms="Behavior.PointDefenseReady.On" Send="AnimBracketStart Work Work,Start Work Work,End"/>
+        <On Terms="Behavior.PointDefenseReady.Off" Send="AnimBracketStop Work"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter PsiDecimator_DomePulse_Urgent"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter PsiDecimator_Amb_Lp"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <DeathArray index="Normal" ModelLink="PointDefenseDroneDeath" SoundLink="Raven_TargetingDroneExplode"/>
+        <PlacementModel value="PointDefenseDronePlacement"/>
+        <PlacementSound value="Terran_BuildingPlacement"/>
+        <PlacementActorModel value="PointDefenseDronePlacementModel"/>
+        <PlaceholderActorModel value="PointDefenseDronePlaceholderModel"/>
+        <PortraitModel value="AdjutantPortrait"/>
+        <BarOffset value="20"/>
+        <BarWidth value="36"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-psiemitter.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\btn-synoid-building-psiemitter.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-buildingarmor.dds"/>
+        <SoundArray index="Birth" value="PsiDecimator_DomePulse_Urgent"/>
+        <SoundArray index="What" value="Obelisk_What"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-building-psiemitter.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-psiemitter.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CBehaviorBuff id="EmitterHealSearch">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <DisableValidatorArray value="NotDeadOrConstruction"/>
+        <RemoveValidatorArray value="CasterHasEnergyAndNotDead"/>
+        <Period value="0.35"/>
+        <PeriodicEffect value="HealEmitterSA"/>
+        <FinalEffect value="Suicide2"/>
+    </CBehaviorBuff>
+    <CEffectCreateUnit id="HealEmitter">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetUnitOrPoint"/>
+        <SpawnEffect value="HealEmitterChargeLaunch"/>
+        <SpawnUnit value="HealEmitter"/>
+        <SpawnRange value="1.5"/>
+        <ValidatorArray value="BREitherOr"/>
+    </CEffectCreateUnit>
+    <CEffectLaunchMissile id="HealEmitterLM">
+        <EditorCategories value="Race:Synoid"/>
+        <LaunchLocation Value="CasterUnit"/>
+        <FinishEffect value="RemovePrecursor"/>
+        <AmmoUnit value="WeaponHealEmitter"/>
+        <Movers Link="D8ChargeWeaponCloseRange" IfRangeLTE="1"/>
+        <Movers Link="D8ChargeWeapon" IfRangeLTE="500"/>
+    </CEffectLaunchMissile>
+    <CEffectSet id="HealEmitterChargeLaunch">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="HealEmitterLM"/>
+        <EffectArray value="MakePrecursor"/>
+    </CEffectSet>
+    <CEffectDamage id="Suicide2">
+        <ImpactLocation Value="SourceUnit"/>
+        <Flags index="Kill" value="1"/>
+        <Flags index="NoKillCredit" value="1"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CEffectDamage>
+    <CModel id="HealEmitter" parent="Unit" Race="Terran">
+        <Model value="Assets\Units\DOM_PsiEmitter_MP.m3"/>
+        <PlanetPanelCamera value="Star2CamerMid05"/>
+        <Radius value="0.214200"/>
+        <ScaleMax value="1.500000,1.500000,1.500000"/>
+        <ScaleMin value="1.500000,1.500000,1.500000"/>
+        <SelectionLayer value="1"/>
+        <SelectionRadius value="0.214200"/>
+        <ShadowRadius value="0.214200"/>
+        <SquibTypeDefault value="Metal"/>
+        <TechPurchaseCamera value="Star2CameraMid05"/>
+        <UnitGlossaryCamera value="Star2CameraMid05"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CUnit id="WeaponHealEmitter" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="D8Charge"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="HealEmitter" parent="ARSynoidDataSyndUnit">
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Buried" value="1"/>
+        <FlagArray index="NoScore" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="AILifetime" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Robotic" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="50"/>
+        <LifeMax value="50"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <EnergyStart value="75"/>
+        <EnergyMax value="75"/>
+        <EnergyRegenRate value="1"/>
+        <Sight value="7"/>
+        <CostResource index="Minerals" value="100"/>
+        <RepairTime value="33.3332"/>
+        <AttackTargetPriority value="20"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="stop"/>
+        <BehaviorArray Link="EmitterHealSearch"/>
+        <BehaviorArray Link="SynoidUnPowered"/>
+        <Radius value="0.625"/>
+        <SeparationRadius value="0.6"/>
+        <PlacementFootprint value="Footprint1x1"/>
+        <SubgroupPriority value="6"/>
+        <MinimapRadius value="0.6"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <LeaderAlias value=""/>
+        <GlossaryPriority value="315"/>
+        <KillDisplay value="Never"/>
+        <RankDisplay value="Never"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+    </CUnit>
+</Catalog>

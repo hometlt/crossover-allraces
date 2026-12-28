@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectInstant id="SynoidCenserWithdrawBrainwashLink">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Flags index="AllowMovingSuppressed" value="1"/>
+        <Flags index="BestUnit" value="1"/>
+        <Flags index="Transient" value="1"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidCenserWithdrawBrainwashLink"/>
+        <SharedFlags index="Disabled" value="1"/>
+    </CAbilEffectInstant>
+    <CAbilEffectTarget id="SynoidCensorBrainWashLink">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="SynoidBrainWashLinkSet"/>
+        <Cost>
+            <Vital index="Energy" value="25"/>
+            <Cooldown TimeUse="10"/>
+        </Cost>
+        <TargetFilters value="-;Self,Player,Ally,Neutral,Structure,Heroic,Missile,Destructible,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="6"/>
+        <Arc value="360"/>
+        <AutoCastRange value="6"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidBrainWashLink"/>
+        <Flags index="AllowMovement" value="1"/>
+    </CAbilEffectTarget>
+    <CAbilBehavior id="MeditruckHeal">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <CmdButtonArray index="On" DefaultButtonFace="HealRedirect"/>
+        <CmdButtonArray index="Off" DefaultButtonFace="Cancel"/>
+        <Flags index="Toggle" value="1"/>
+        <Cost>
+            <Cooldown TimeUse="5"/>
+        </Cost>
+        <BehaviorArray value="HealSearch"/>
+        <AbilityCategories index="Aura" value="1"/>
+        <AbilityCategories index="Passive" value="1"/>
+        <AbilityCategories index="Heal" value="1"/>
+    </CAbilBehavior>
+    <CActorSound id="AR2SynoidSensorTurningOffHealArea" parent="SoundOneShot">
+        <On Terms="Behavior.HealSearch.Off" Send="Create"/>
+    </CActorSound>
+    <CActorSound id="BrainWashLinkConversionSound" parent="SoundOneShot">
+        <On Terms="Effect.SynoidBrainWasjControlLinkFinalSwitch.Start" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachTarget"/>
+        <Sound value="SynoidBrainWashLinkConversionSound"/>
+    </CActorSound>
+    <CActorSound id="BrainWashLink2ndConversionSound" parent="SoundOneShot">
+        <On Terms="Effect.SynoidCenserBrainwashApplyPermanentBehavior.Start" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachTarget"/>
+        <Sound value="SynoidBrainWashLink2ndStageConversionSound"/>
+    </CActorSound>
+    <CActorModel id="SynoidBrainwashLink2ndStageConversionImpact" parent="ModelAnimationStyleOneShot">
+        <FogVisibility value="Visible"/>
+        <On Terms="Effect.SynoidCenserBrainwashApplyPermanentBehavior.Start" Send="Create"/>
+        <Model value="SynoidBrainwashLinkConversionSecondImpact"/>
+    </CActorModel>
+    <CActorModel id="SynoidBrainwashLink2ndStageLinkedImpact" parent="ModelAnimationStyleOneShot">
+        <FogVisibility value="Visible"/>
+        <On Terms="Behavior.SynoidCensorBrainWash2ndstageBehavior.On" Send="Create"/>
+        <On Terms="Behavior.SynoidCensorBrainWash2ndstageBehavior.Off" Send="Destroy"/>
+        <HostSiteOps Ops="SOpMoveUpByDot5 SOpAttachCenter"/>
+        <Model value="SynoidBrainwashLinkedSecondImpact"/>
+        <Host Subject="_Unit"/>
+    </CActorModel>
+    <CActorAction id="SynoidCenserBrainWashLinkSiteOperationFinalStage" parent="GenericAttack" effectAttack="" effectImpact="SynoidCensorBrainwashStage2LinkedBehavior" effectLaunch="SynoidBrainwashControlLinkLaunchStageTwo">
+        <On index="0" Terms="Effect.Stop; FromEffectTreeDescendant" Send="ActionImpactPhysics"/>
+        <On index="5" Terms="Effect.Start; At Caster" Send="Create"/>
+        <Missile value="SynoidBrainWashLinkStage2Missile"/>
+        <AccuracyHalfArc value="10.000000"/>
+        <HostImpactSource Subject="VoidRaySwarmEnhancedAttack" ReachAcrossEffectTrees="1"/>
+    </CActorAction>
+    <CActorMissile id="SynoidBrainWashLinkStage2Missile" parent="GenericAttackMissile" unitName="SynoidBrainwashLinkMissile2ndStage">
+        <Model value="SynoidBrainwashLinkMissileStageTwo"/>
+        <DeathActorModel value="StalkerAttackMissile"/>
+    </CActorMissile>
+    <CActorSound id="SynoidBrainwashLinkStage2PeriodicWarning" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <VisibleTo index="All" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On index="0" Terms="Effect.SynoidBrainwashControlLinkLaunchStageTwo.Start" Send="Create"/>
+        <On Terms="SoundDone; SoundIsFinalSound" Send="Destroy"/>
+        <Sound value="SynodCenserBrainwashLinkAttackSoundStageTwo"/>
+    </CActorSound>
+    <CActorModel id="SynoidBrainWashLinkConversionImpact" parent="ModelAnimationStyleOneShot">
+        <FogVisibility value="Visible"/>
+        <On Terms="Effect.SynoidBrainWasjControlLinkFinalSwitch.Start" Send="Create"/>
+        <Model value="SynoidBrainWashLinkConversionFirstImpact"/>
+    </CActorModel>
+    <CActorMissile id="SynoidBrainWashLinkMissile" parent="GenericAttackMissile" unitName="SynoidBrainwashLinkMissile"/>
+    <CActorSound id="SynoidBrainWashLinkPeriodicWarning" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <VisibleTo index="All" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Effect.SynoidBrainWashControlLinkLaunch.Start" Send="Create"/>
+        <Sound value="SynodCensorBrainwashLinkAttackSound"/>
+    </CActorSound>
+    <CActorRange id="SynoidBrainWashLinkRange" parent="RangeAbil" abil="SynoidCensorBrainWashLink">
+        <Range value="6.000000"/>
+    </CActorRange>
+    <CActorRange id="SynoidBrainWashLinkRangeVisibletoall" parent="RangeAbil">
+        <On index="1" Terms="Effect.SynoidBrainWashLinkPersistent.Start" Send="Create"/>
+        <On index="2" Terms="Effect.SynoidBrainWashLinkPersistent.Stop" Send="Destroy"/>
+        <On index="3" removed="1"/>
+        <On index="4" removed="1"/>
+        <Range value="9.000000"/>
+    </CActorRange>
+    <CActorAction id="SynoidBrainWashLinkSiteOperation" parent="GenericAttack" effectAttack="" effectImpact="SynoidCensorBrainwashLinkedBehavior" effectLaunch="SynoidBrainWashControlLinkLaunch">
+        <On index="0" Terms="Effect.Stop; FromEffectTreeDescendant" Send="ActionImpactPhysics"/>
+        <On index="5" Terms="Effect.Start; At Caster" Send="Create"/>
+        <Missile value="SynoidBrainWashLinkMissile"/>
+        <AccuracyHalfArc value="10.000000"/>
+    </CActorAction>
+    <CActorModel id="HealEmitterSplat" parent="ModelAnimationStyleContinuous">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="Behavior.HealSearch.On" Send="Create"/>
+        <On Terms="Behavior.HealSearch.Off" Send="AnimBracketStop BSD"/>
+        <On Terms="ActorCreation" Send="SetOpacity 0.040000"/>
+        <On Terms="ActorCreation" Send="SetScale 1.000000 1.000000"/>
+        <On Terms="ActorCreation" Send="SetTintColor 111,203,210"/>
+    </CActorModel>
+    <CActorModel id="MeditruckMorphImpact" parent="ModelAnimationStyleContinuous">
+        <Aliases value="_Snapshot"/>
+        <Inherits index="BaseModelScale" value="1"/>
+        <Inherits index="CastShadows" value="1"/>
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="CreepEngulfment" value="1"/>
+        <Inherits index="Decal" value="1"/>
+        <Inherits index="ModelMaterials" value="1"/>
+        <Inherits index="Opacity" value="1"/>
+        <Inherits index="Scale" value="1"/>
+        <Inherits index="TeamColor" value="1"/>
+        <Inherits index="TimeScale" value="1"/>
+        <Inherits index="TintColor" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Inherits index="WarpGroup" value="1"/>
+        <On Terms="Behavior.HealSearch.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create CarrierRepairDroneHealSound"/>
+        <On Terms="Destroy" Target="CarrierRepairDroneHealSound" Send="Destroy"/>
+        <On Terms="Behavior.HealSearch.Off" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="SetOpacity 0.350000"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter SOpMoveDownBy2 SOpMoveDownBy2 SOpMoveDownBy2 SOpMoveDownBy2"/>
+        <ModelFlags index="UseSyncSeed" value="1"/>
+    </CActorModel>
+    <CActorUnit id="MediTruck" parent="GenericUnitBase" unitName="MediTruck">
+        <Aliases value="_UnitLarge"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Cyclone_Land"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Cyclone_Land2"/>
+        <On Terms="Behavior.HealSearch.On" Send="AnimBracketStart MorphSCE Stand,Morph,Start Stand,Morph {} OpeningPlayForever"/>
+        <On Terms="Behavior.HealSearch.Off" Send="AnimBracketStop MorphSCE"/>
+        <On Terms="AnimBracketStop; AnimName MorphSCE" Send="AnimPlay MorphStop Stand,Morph,End NonLooping"/>
+        <On Terms="Behavior.NukePackArmNuke.On" Send="AnimBracketStart MorphSCE Stand,Morph,Start Stand,Morph {} OpeningPlayForever"/>
+        <Model value="Meditruck"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <HostSiteOps Ops="SOpMoveBackByDot5"/>
+        <LookAtPriorityList value="CycloneWeaponTurretLookAt"/>
+        <LookAtPriorityList value="CycloneLockOnTurretLookAt"/>
+        <BuildModel value="Meditruck"/>
+        <DeathArray index="Normal" ModelLink="TerranMediumBuildingDeathLowAndSound" SoundLink="Thor_Explode"/>
+        <PlacementModel value="Meditruck"/>
+        <PortraitModel value="MeditruckPortrait"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="1.000000"/>
+            <RangeDown value="1.000000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSiegeTank"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2"/>
+        <BarOffset value="75"/>
+        <BarWidth value="75"/>
+        <ErrorArray Error="CantSeeBuildLocation" Sound="UI_GenericError" GroupSound="UI_GenericError"/>
+        <ErrorArray Error="CantSeeLandLocation" Sound="UI_GenericError" GroupSound="UI_GenericError"/>
+        <ErrorArray Error="CantBuildLocationInvalid" Sound="UI_GenericError" GroupSound="UI_GenericError"/>
+        <ErrorArray Error="CantLandLocationInvalid" Sound="UI_GenericError" GroupSound="UI_GenericError"/>
+        <ErrorArray Error="CouldntReachTarget" Sound="UI_GenericError" GroupSound="UI_GenericError"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\btn-synoid-unit-sentry-blue.dds"/>
+        </GroupIcon>
+        <GroupSoundArray index="What" value="SiegeTank_GroupWhat"/>
+        <GroupSoundArray index="Yes" value="SiegeTank_GroupYes"/>
+        <GroupSoundArray index="Attack" value="SiegeTank_GroupAttack"/>
+        <GroupSoundArray index="Board" value="SiegeTank_GroupBoard"/>
+        <HeroIcon value="Assets\Textures\btn-cradleofdeath-truck.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <SoundArray index="Birth" value="SiegeTank_Birth"/>
+        <SoundArray index="Ready" value="SynoidWarbot_Ready"/>
+        <SoundArray index="Help" value="SynoidWarbot_Pissed"/>
+        <SoundArray index="What" value="SynoidWarbot_What"/>
+        <SoundArray index="Yes" value="SynoidWarbot_Yes"/>
+        <SoundArray index="Attack" value="Cyclone_Attack"/>
+        <SoundArray index="Pissed" value="SynoidWarbot_Pissed"/>
+        <SoundArray index="Movement" value="Cyclone_Move_Start"/>
+        <SoundArray index="Turning" value="SiegeTank_Turning"/>
+        <SoundArray index="Board" value="SiegeTank_Board"/>
+        <SoundArray index="Click" value="SiegeTank_Click"/>
+        <SoundArray index="ClickError" value="SiegeTank_ClickError"/>
+        <SoundArray index="Highlight" value="SiegeTank_Highlight"/>
+        <UnitFlags index="StandAnimBirthVariation" value="0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-sentry-blue.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\wireframe-synoid-censer.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CBehaviorBuff id="SynoidCensorBrainWash2ndstageCasterBehavior">
+        <Alignment value="Positive"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Duration value="28"/>
+        <Modification MoveSpeedMultiplier="0.1">
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <StateFlags index="RevealProgress" value="1"/>
+            <AbilLinkEnableArray value="SynoidCenserWithdrawBrainwashLink"/>
+            <AbilLinkDisableArray value="MeditruckHeal"/>
+        </Modification>
+        <TimeScaleSource Value="Caster"/>
+        <Period value="28"/>
+        <PeriodCount value="1"/>
+        <InfoIcon value="Assets\Icons\Synoid\btn_Synoid_Brainwash_Link.dds"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidCensorBrainWashHiddenCasterBehavior">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <TimeScaleSource Value="Caster"/>
+        <Duration value="28"/>
+        <Period value="28"/>
+        <PeriodCount value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidCensorBrainWash2ndstageBehavior">
+        <Alignment value="Negative"/>
+        <BehaviorCategories index="Stun" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Duration value="1"/>
+        <Modification AttackTargetPriority="-1">
+            <ModifyFlags index="Reveal" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <StateFlags index="Benign" value="1"/>
+            <StateFlags index="Stun" value="1"/>
+            <BehaviorCategoriesEnable index="Stun" value="1"/>
+        </Modification>
+        <InfoIcon value="Assets\Icons\Synoid\btn_Synoid_Brainwash_Link.dds"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidMindControlPermanentBehavior2">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <BehaviorCategories index="User8" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Player Value="Caster"/>
+        <Modification>
+            <BehaviorCategoriesEnable index="User8" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidCensorBrainWashLinkedStageOne">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Duration value="0.7"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="HealSearch">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <DisableValidatorArray value="NotDeadOrConstruction"/>
+        <RemoveValidatorArray value="CasterHasEnergyAndNotDead"/>
+        <Period value="0.8"/>
+        <PeriodicEffect value="HealEmitterSA"/>
+        <Modification>
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <ModifyFlags index="SuppressTurning" value="1"/>
+            <StateFlags index="SuppressPassenger" value="1"/>
+            <LifeArmorBonus value="-2"/>
+            <VitalRegenArray index="Energy" value="-1"/>
+            <AbilLinkEnableArray value="MeditruckHeal"/>
+        </Modification>
+        <Alignment value="Positive"/>
+        <BehaviorCategories index="Passive" value="1"/>
+    </CBehaviorBuff>
+    <CEffectApplyBehavior id="SynoidBrainWashLinkApplyHiddenBehaviortoCaster">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <WhichUnit Effect="SynoidBrainWashLinkSet" Value="Caster"/>
+        <Behavior value="SynoidCensorBrainWashHiddenCasterBehavior"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="SynoidCenserBrainwashApplyPermanentBehavior">
+        <ValidatorArray index="0" value="SynoidBrainwashLink2ndStageCombineNoCasterLinked"/>
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <Behavior value="SynoidMindControlPermanentBehavior2"/>
+    </CEffectApplyBehavior>
+    <CEffectLaunchMissile id="SynoidBrainwashControlLinkLaunchStageTwo">
+        <ValidatorArray index="0" value="SynoidRangeCheckLE9"/>
+        <ValidatorArray value="NotHidden"/>
+        <ValidatorArray value="NotOracleStasisTrapped"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactEffect value="SynoidCensorBrainwashStage2LinkedBehavior"/>
+        <AmmoUnit value="SynoidBrainwashLinkMissile2ndStage"/>
+        <Movers Link="SynoidCenserBrainwashLink2ndStageMover" IfRangeLTE="500"/>
+    </CEffectLaunchMissile>
+    <CEffectApplyBehavior id="SynoidBrainWashLinkApplyBehavior">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <Behavior value="SynoidCensorBrainWash2ndstageBehavior"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="SynoidBrainWashLinkApplyBehaviortoCaster">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <WhichUnit Effect="SynoidBrainWashLinkSet" Value="Caster"/>
+        <Behavior value="SynoidCensorBrainWash2ndstageCasterBehavior"/>
+    </CEffectApplyBehavior>
+    <CEffectSet id="SynoidBrainwashLinkFinalSet">
+        <EditorCategories value=""/>
+        <EffectArray value="SynoidBrainWashLinkApplyBehavior"/>
+        <EffectArray value="SynoidBrainWashLinkApplyBehaviortoCaster"/>
+        <EffectArray value="SynoidBrainwashLinkMindControllingStagePersistent"/>
+        <EffectArray value="SynoidBrainWashLinkApplyHiddenBehaviortoCaster"/>
+    </CEffectSet>
+    <CEffectCreatePersistent id="SynoidBrainwashLinkMindControllingStagePersistent">
+        <EditorCategories value=""/>
+        <PeriodicPeriodArray value="0.2"/>
+        <PeriodCount value="140"/>
+        <PeriodicEffectArray value="SynoidBrainwashControlLinkLaunchStageTwo"/>
+        <WhichLocation Value="TargetUnit"/>
+        <PeriodicValidator value="SynoidBrainwashLink2ndStageCombine"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <FinalEffect value="SynoidCenserBrainwashApplyPermanentBehavior"/>
+    </CEffectCreatePersistent>
+    <CEffectRemoveBehavior id="SynoidCenserWithdrawBrainwashLink">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichUnit Value="Caster"/>
+        <BehaviorLink value="SynoidCensorBrainWash2ndstageCasterBehavior"/>
+    </CEffectRemoveBehavior>
+    <CEffectApplyBehavior id="SynoidCensorBrainwashStage2LinkedBehavior">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Behavior value="SynoidCensorBrainWash2ndstageBehavior"/>
+    </CEffectApplyBehavior>
+    <CEffectSwitch id="SynoidBrainWasjControlLinkFinalSwitch">
+        <EditorCategories value="Race:Synoid"/>
+        <CaseArray Validator="SynoidBrainwashLinkCombine" Effect="SynoidBrainwashLinkFinalSet"/>
+    </CEffectSwitch>
+    <CEffectLaunchMissile id="SynoidBrainWashControlLinkLaunch">
+        <ValidatorArray index="0" value="SynoidRangeCheckLE9"/>
+        <ValidatorArray value="NotHidden"/>
+        <ValidatorArray value="NotOracleStasisTrapped"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactEffect value="SynoidCensorBrainwashLinkedBehavior"/>
+        <AmmoUnit value="SynoidBrainwashLinkMissile"/>
+        <Movers Link="Frenzy" IfRangeLTE="500"/>
+    </CEffectLaunchMissile>
+    <CEffectCreatePersistent id="SynoidBrainWashLinkPersistent">
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <WhichLocation Value="TargetUnit"/>
+        <InitialEffect value="SynoidBrainWashControlLinkLaunch"/>
+        <FinalEffect value="SynoidBrainWasjControlLinkFinalSwitch"/>
+        <PeriodCount value="30"/>
+        <PeriodicValidator value="SynoidBrainwashLinkCombine"/>
+        <PeriodicEffectArray value="SynoidBrainWashControlLinkLaunch"/>
+        <PeriodicPeriodArray value="0.28"/>
+    </CEffectCreatePersistent>
+    <CEffectSet id="SynoidBrainWashLinkSet">
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <EffectArray value="SynoidBrainWashLinkPersistent"/>
+        <EffectArray value="SynoidCensorBrainwashLinkedBehavior"/>
+        <ValidatorArray value="NotFrenzied"/>
+    </CEffectSet>
+    <CEffectApplyBehavior id="SynoidCensorBrainwashLinkedBehavior">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Behavior value="SynoidCensorBrainWashLinkedStageOne"/>
+    </CEffectApplyBehavior>
+    <CModel id="SynoidBrainwashLinkMissile" parent="MissileFX">
+        <Model value="Assets\Effects\Protoss\Adept_Missile\Adept_Missile.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ScaleMax value="0.100000,1.000000,0.100000"/>
+        <ScaleMin value="0.100000,1.000000,0.100000"/>
+    </CModel>
+    <CModel id="MeditruckPortrait" parent="CyclonePortraitBase">
+        <Model value="Assets\Portraits\Terran\Truck_XelNagaCore_Portrait\Truck_XelNagaCore_Portrait.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Image value="Assets\Textures\CyclonePortrait_Static.dds"/>
+        <Lighting value="AdjutantPortrait"/>
+    </CModel>
+    <CModel id="Meditruck" parent="CycloneBase">
+        <Model value="Assets\Models\SentryTank_Blue.m3"/>
+        <ScaleMax value="0.800000,0.900000,1.200000"/>
+        <ScaleMin value="0.800000,0.900000,1.200000"/>
+        <SelectionRadius value="1.400000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CMoverMissile id="SynoidCenserBrainwashLink2ndStageMover">
+        <MotionPhases>
+            <Driver value="Guidance"/>
+            <Acceleration value="3200"/>
+            <MaxSpeed value="30"/>
+            <ClearanceAcceleration value="75"/>
+            <Outro value="-1"/>
+            <ThrowBandYaw value="-360,-360,-360,-360"/>
+            <ThrowBandPitch value="-360,-360,-360,-360"/>
+            <YawPitchRoll value="719.2968"/>
+        </MotionPhases>
+        <MotionPhases YawPitchRoll="MAX"/>
+    </CMoverMissile>
+    <CSound id="SynoidWarbot_Ready" parent="Voice">
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Ready0.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Ready1.ogg"/>
+        <Volume value="-2.000000,-2.000000"/>
+        <EditorCategories value="Race:Synoid"/>
+        <VolumeRolloffPoints Distance="100.000000"/>
+        <VolumeRolloffPoints Distance="1000.000000" Volume="-96.000000"/>
+    </CSound>
+    <CSound id="SynoidWarbot_What" parent="Voice">
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_What0.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_What1.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_What2.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_What3.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_What4.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_What5.ogg"/>
+        <Volume value="-2.000000,-2.000000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CSound>
+    <CSound id="SynoidWarbot_Yes" parent="Voice">
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Yes0.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Yes1.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Yes2.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Yes3.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Yes4.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Yes5.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Yes6.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Yes7.ogg"/>
+        <AssetArray File="Assets\Sounds\Uni\Units\Warbot\Warbot_Yes8.ogg"/>
+        <Volume value="-2.000000,-2.000000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CSound>
+    <CUnit id="SynoidBrainwashLinkMissile2ndStage" parent="MISSILE_INVULNERABLE">
+        <Race value="Synd"/>
+        <Mover value="SynoidCenserBrainwashLink2ndStageMover"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="SynoidBrainwashLinkMissile" parent="MISSILE_INVULNERABLE">
+        <Race value="Synd"/>
+        <Mover value="Frenzy"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="MediTruck" parent="ARSynoidDataSyndUnit">
+        <Description value="Button/Tooltip/BuildMediTruck"/>
+        <DeathRevealRadius value="3"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="AIPressForwardDisabled" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="145"/>
+        <LifeMax value="145"/>
+        <LifeArmor value="2"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <EnergyStart value="50"/>
+        <EnergyMax value="200"/>
+        <EnergyRegenRate value="1.1992"/>
+        <Speed value="3.375"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="64"/>
+        <TurningRate value="360"/>
+        <Sight value="11"/>
+        <Food value="-4"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="200"/>
+        <RepairTime value="45"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="50"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="MeditruckHeal"/>
+        <AbilArray Link="NukePackArmCharge"/>
+        <AbilArray Link="SynoidCensorBrainWashLink"/>
+        <AbilArray Link="SynoidCenserWithdrawBrainwashLink"/>
+        <!--        <AbilArray Link="MeditruckEMP"/>-->
+        <BehaviorArray Link="RegenBioSteel"/>
+        <WeaponArray Turret="CycloneWeaponTurret"/>
+        <WeaponArray Turret="Cyclone"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="HealArea" Type="AbilCmd" AbilCmd="MeditruckHeal,On" Row="2" Column="0"/>
+            <LayoutButtons Face="NukePackArm" Type="AbilCmd" AbilCmd="NukePackArmCharge,On" Row="1" Column="0"/>
+            <LayoutButtons Face="SynoidBrainWashLink" Type="AbilCmd" AbilCmd="SynoidCensorBrainWashLink,Execute" Row="2" Column="1"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="MeditruckHeal,Off" Row="2" Column="2"/>
+            <LayoutButtons>
+                <Face value="SynoidCenserWithdrawBrainwashLink"/>
+                <Type value="AbilCmd"/>
+                <AbilCmd value="SynoidCenserWithdrawBrainwashLink,Execute"/>
+                <ShowInGlossary value="0"/>
+                <Row value="2"/>
+                <Column value="3"/>
+            </LayoutButtons>
+        </CardLayouts>
+        <Radius value="0.75"/>
+        <InnerRadius value="0.75"/>
+        <CargoSize value="4"/>
+        <ScoreMake value="150"/>
+        <ScoreKill value="150"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="14"/>
+        <MinimapRadius value="0.75"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <TacticalAI value="SiegeTank"/>
+        <TacticalAIThink value="AIThinkCyclone"/>
+        <AIKiteRange value="10"/>
+        <AIEvalFactor value="1.5"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="6"/>
+        <GlossaryStrongArray value="Marauder"/>
+        <GlossaryStrongArray value="Roach"/>
+        <GlossaryStrongArray value="Adept"/>
+        <GlossaryWeakArray value="SiegeTank"/>
+        <GlossaryWeakArray value="Zergling"/>
+        <GlossaryWeakArray value="Immortal"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+        </Fidget>
+    </CUnit>
+    <CValidatorCombine id="SynoidBrainwashLink2ndStageCombine">
+        <Type value="And"/>
+        <CombineArray value="SynoidRangeCheckLE9"/>
+        <CombineArray value="SynoidBrainwashLink2ndStageCompareBehaviorCount"/>
+        <CombineArray value="NotOracleStasisTrapped"/>
+        <CombineArray value="NotHidden"/>
+        <CombineArray value="CasterIsNotHidden"/>
+        <CombineArray value="SynoidBrainwashLink2ndStageCompareBehaviorCountCaster"/>
+    </CValidatorCombine>
+    <CValidatorCombine id="SynoidBrainwashLink2ndStageCombineNoCasterLinked">
+        <Type value="And"/>
+        <CombineArray value="SourceNotDead"/>
+        <CombineArray value="NotOracleStasisTrapped"/>
+        <CombineArray value="NotHidden"/>
+        <CombineArray value="CasterIsNotHidden"/>
+        <CombineArray value="SynoidBrainwashLink2ndStageCasternotlinked"/>
+    </CValidatorCombine>
+    <CValidatorUnitCompareBehaviorCount id="SynoidBrainwashLink2ndStageCasternotlinked">
+        <WhichUnit Effect="SynoidBrainWashLinkSet" Value="Caster"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="SynoidBrainwashLinkCompareBehaviorCount">
+        <Value value="1"/>
+        <Behavior value="SynoidCensorBrainWashLinkedStageOne"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="SynoidBrainwashLink2ndStageCompareBehaviorCountCaster">
+        <WhichUnit Effect="SynoidBrainWashLinkSet" Value="Caster"/>
+        <Value value="1"/>
+        <Behavior value="SynoidCensorBrainWash2ndstageCasterBehavior"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="SynoidBrainwashLink2ndStageCompareBehaviorCount">
+        <Value value="1"/>
+        <Behavior value="SynoidCensorBrainWash2ndstageBehavior"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorCombine id="SynoidBrainwashLinkCombine">
+        <Type value="And"/>
+        <CombineArray value="SynoidRangeCheckLE9"/>
+        <CombineArray value="SynoidBrainwashLinkCompareBehaviorCount"/>
+        <CombineArray value="NotOracleStasisTrapped"/>
+        <CombineArray value="NotHidden"/>
+        <CombineArray value="CasterIsNotHidden"/>
+        <CombineArray value="SourceNotDead"/>
+    </CValidatorCombine>
+    <CValidatorLocationCompareRange id="SynoidRangeCheckLE9">
+        <WhichLocation Value="TargetUnit"/>
+        <Compare value="LE"/>
+        <Range value="9"/>
+    </CValidatorLocationCompareRange>
+</Catalog>

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectTarget id="SynoidMindControlLink">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="SynoidMindControlLinkSet"/>
+        <TargetFilters value="-;Self,Player,Ally,Neutral,Heroic,Missile,Destructible,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="13"/>
+        <Arc value="360"/>
+        <AutoCastRange value="13"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidMindControlLink"/>
+        <Cost>
+            <Vital index="Energy" value="150"/>
+            <Cooldown TimeUse="10"/>
+        </Cost>
+    </CAbilEffectTarget>
+    <CAbilEffectInstant id="SynoidSalvageRefundMindControlTower" parent="Refund">
+        <Name value="Abil/Name/SynoidSalvageRefundMindControlTower"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <Cost>
+            <Resource index="Minerals" value="-300"/>
+            <Display index="Minerals" value="1"/>
+            <Display index="Vespene" value="1"/>
+            <Vital index="Life" value="720"/>
+            <Vital index="Energy" value="240"/>
+        </Cost>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidSalvage">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+    </CAbilEffectInstant>
+    <CActorSound id="SynoidMindControlLinkPeriodicWarning" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <VisibleTo index="All" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On Terms="ActorOrphan" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.SynoidMindControlLinkLaunch.Start" Send="Create"/>
+        <On Terms="Effect.SynoidMindControlLinkLaunch.Stop" Send="AnimBracketStop BSD"/>
+        <Sound value="SlaynElementalGrabTentacleAttackEndRelease"/>
+    </CActorSound>
+    <CActorRange id="SynoidMindControlLinkRange" parent="RangeAbil">
+        <On index="1" Terms="Abil.SynoidMindControlLink.TargetOn" Send="Create"/>
+        <On index="2" Terms="Abil.SynoidMindControlLink.TargetOff" Send="Destroy"/>
+        <On index="3" Terms="Abil.SynoidMindControlLink.ButtonHoverOn" Send="Create"/>
+        <On index="4" Terms="Abil.SynoidMindControlLink.ButtonHoverOff" Send="Destroy"/>
+        <Abil Link="SynoidMindControlLink"/>
+    </CActorRange>
+    <CActorRange id="SynoidMindControlLinkRangeVisibletoall" parent="RangeAbil">
+        <On index="1" Terms="Effect.SynoidMindControlLinkPersistent.Start" Send="Create"/>
+        <On index="2" Terms="Effect.SynoidMindControlLinkPersistent.Stop" Send="Destroy"/>
+        <On index="3" removed="1"/>
+        <On index="4" removed="1"/>
+        <Abil Link="SynoidMindControlLink"/>
+    </CActorRange>
+    <CActorAction id="SynoidMindControlLinkSop" parent="GenericAttack" effectAttack="" effectImpact="SynoidMindControlTowerLinkedBehavior" effectLaunch="SynoidMindControlLinkLaunch">
+        <On index="0" Terms="Effect.Stop; FromEffectTreeDescendant" Send="ActionImpactPhysics"/>
+        <On index="5" Terms="Effect.Start; At Caster" Send="Create"/>
+        <Missile value="SynoidMindControlLinkMissile"/>
+        <AccuracyHalfArc value="10.000000"/>
+    </CActorAction>
+    <CActorMissile id="SynoidMindControlLinkMissile" parent="GenericAttackMissile" unitName="SynoidMindControlLinkMissile"/>
+    <CActorModel id="SynoidMindControlLinkConversionImpact" parent="ModelAnimationStyleOneShot">
+        <FogVisibility value="Visible"/>
+        <On Terms="Effect.SynoidMindControlLinkFinalSwitch.Start" Send="Create"/>
+        <Model value="MindControlLinkConversionFirstImpact"/>
+    </CActorModel>
+    <CActorSound id="MindControlLinkConversionSound" parent="SoundOneShot">
+        <On Terms="Effect.SynoidMindControlLinkFinalSwitch.Start" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachTarget"/>
+        <Sound value="SynoidMindControlLinkConversionSound"/>
+    </CActorSound>
+    <CActorUnit id="SynoidMindControlTower" parent="TerranBuildingEx" unitName="SynoidMindControlTower">
+        <Aliases value="_UnitMedium"/>
+        <DeathArray index="Normal" ModelLink="SensorTowerDeath" SoundLink="SensorTower_Explode"/>
+        <DeathArray index="UnderConstruction" ModelLink="TerranBuildingDeath" SoundLink="SensorTower_Explode"/>
+        <EditorModel value="SynoidMindControlTower"/>
+        <PlacementModel value="SynoidMindControlTower"/>
+        <PlacementSound value="Terran_BuildingPlacementSmall"/>
+        <PlacementActorModel value="SensorTowerPlacement"/>
+        <PortraitModel value="SensorTowerPortrait"/>
+        <BarOffset value="160"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe_Synoid_Mind_Control_Tower.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-building-terran-sensordome.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+        <SoundArray index="Construction" value="SynoidMindControlTower_What"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn_Synoid_Mind_Control_Tower.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe_Synoid_Mind_Control_Tower.dds"/>
+        </Wireframe>
+        <BuildModel value="SynoidMindControlTowerBuild"/>
+    </CActorUnit>
+    <CBehaviorBuff id="SynoidMindControlTowerLinked">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Duration value="0.5"/>
+    </CBehaviorBuff>
+    <CEffectLaunchMissile id="SynoidMindControlLinkLaunch">
+        <ValidatorArray index="0" value="SynoidRangeCheckLE13"/>
+        <ValidatorArray value="NotHidden"/>
+        <ValidatorArray value="NotOracleStasisTrapped"/>
+        <EditorCategories value="Race:Synoid"/>
+        <LaunchOffset value="0,0,5"/>
+        <ImpactEffect value="SynoidMindControlTowerLinkedBehavior"/>
+        <AmmoUnit value="SynoidMindControlLinkMissile"/>
+        <Movers Link="Frenzy" IfRangeLTE="500"/>
+    </CEffectLaunchMissile>
+    <CEffectCreatePersistent id="SynoidMindControlLinkPersistent">
+        <EditorCategories value=""/>
+        <InitialEffect value="SynoidMindControlLinkLaunch"/>
+        <FinalEffect value="SynoidMindControlLinkFinalSwitch"/>
+        <PeriodCount value="30"/>
+        <PeriodicEffectArray value="SynoidMindControlLinkLaunch"/>
+        <PeriodicPeriodArray value="0.28"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <WhichLocation Value="TargetUnit"/>
+        <PeriodicValidator value="SynoidMindControlLinkCombine"/>
+    </CEffectCreatePersistent>
+    <CEffectSet id="SynoidMindControlLinkSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="SynoidMindControlLinkPersistent"/>
+        <EffectArray value="SynoidMindControlTowerLinkedBehaviorInitializaton"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <ValidatorArray value="NotFrenzied"/>
+    </CEffectSet>
+    <CEffectSwitch id="SynoidMindControlLinkFinalSwitch">
+        <EditorCategories value="Race:Synoid"/>
+        <CaseArray Validator="SynoidMindControlLinkCombine" Effect="MindControlStormApplyBehavior"/>
+    </CEffectSwitch>
+    <CEffectApplyBehavior id="SynoidMindControlTowerLinkedBehavior">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Behavior value="SynoidMindControlTowerLinked"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="SynoidMindControlTowerLinkedBehaviorInitializaton">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Behavior value="SynoidMindControlTowerLinked"/>
+        <Flags index="UseDuration" value="1"/>
+        <Duration value="1"/>
+    </CEffectApplyBehavior>
+    <CModel id="SynoidMindControlLinkMissile" parent="MissileFX">
+        <Model value="Assets\Effects\Zerg\Void_Kerrigan_QuantumRay_Hand_Charge\Void_Kerrigan_QuantumRay_Hand_Charge.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ScaleMax value="0.100000,1.000000,0.100000"/>
+        <ScaleMin value="0.100000,1.000000,0.100000"/>
+    </CModel>
+    <CModel id="SynoidMindControlTowerBuild" parent="BarracksBuildBase">
+        <EditorCategories value="Race:Synoid"/>
+        <ScaleMax value="0.700000,0.700000,2.000000"/>
+        <ScaleMin value="0.700000,0.700000,2.000000"/>
+    </CModel>
+    <CModel id="SynoidMindControlTower" parent="Unit">
+        <Model value="Assets\Models\MindControlTower.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <SelectionLayer value="2"/>
+    </CModel>
+    <CSound id="SynoidMindControlTower_What" parent="Voice">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Terran\SensorTower\SensorTower_What.ogg" Pitch="21.260000,21.260000"/>
+        <Volume value="-6.000000,-6.000000"/>
+    </CSound>
+    <CUnit id="SynoidMindControlLinkMissile" parent="MISSILE_INVULNERABLE">
+        <Race value="Synd"/>
+        <Mover value="Frenzy"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="SynoidMindControlTower" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="AIDefense" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="900"/>
+        <LifeMax value="900"/>
+        <LifeArmor value="1"/>
+        <EnergyStart value="300"/>
+        <EnergyMax value="300"/>
+        <EnergyRegenRate value="1.1015"/>
+        <StationaryTurningRate value="399.9023"/>
+        <TurningRate value="399.9023"/>
+        <Sight value="10"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="300"/>
+        <RepairTime value="100"/>
+        <AttackTargetPriority value="20"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="SynoidMindControlLink"/>
+        <AbilArray Link="NukePackArmCharge"/>
+        <AbilArray Link="SynoidSalvageRefundMindControlTower"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="SynoidUnPowered"/>
+        <BehaviorArray Link="SynoidDetector14"/>
+        <CardLayouts>
+            <LayoutButtons Face="SynoidMindControlLink" Type="AbilCmd" AbilCmd="SynoidMindControlLink,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="NukePackArm" Type="AbilCmd" AbilCmd="NukePackArmCharge,On" Row="1" Column="3"/>
+            <LayoutButtons Face="SynoidSalvage" Type="AbilCmd" AbilCmd="SynoidSalvageRefundMindControlTower,Execute" Row="2" Column="2"/>
+        </CardLayouts>
+        <Radius value="0.8125"/>
+        <InnerRadius value="0.8125"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <ScoreMake value="300"/>
+        <ScoreKill value="300"/>
+        <SubgroupPriority value="3"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="19"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+    </CUnit>
+    <CValidatorUnitCompareBehaviorCount id="MindControlLinkCompareBehaviorCount">
+        <Value value="1"/>
+        <Behavior value="SynoidMindControlTowerLinked"/>
+        <Compare value="GE"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorCombine id="SynoidMindControlLinkCombine">
+        <CombineArray value="SynoidRangeCheckLE13"/>
+        <CombineArray value="NotOracleStasisTrapped"/>
+        <CombineArray value="NotHidden"/>
+        <CombineArray value="CasterIsNotHidden"/>
+        <CombineArray value="MindControlLinkCompareBehaviorCount"/>
+        <Type value="And"/>
+    </CValidatorCombine>
+    <CValidatorLocationCompareRange id="SynoidRangeCheckLE13">
+        <WhichLocation Value="TargetUnit"/>
+        <Compare value="LE"/>
+        <Range value="13"/>
+    </CValidatorLocationCompareRange>
+</Catalog>

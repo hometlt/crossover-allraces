@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectTarget id="SynoidMindControlStorm">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="SynoidMindControlStormSet"/>
+        <Range value="1000"/>
+        <Arc value="360"/>
+        <CursorEffect value="SynoidMindControlStormSearchArea"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidMindControlStorm"/>
+        <Cost>
+            <Vital index="Energy" value="400"/>
+            <Charge>
+                <CountMax value="1"/>
+                <CountStart value="1"/>
+                <CountUse value="1"/>
+                <TimeUse value="240"/>
+            </Charge>
+            <Cooldown TimeUse="240"/>
+        </Cost>
+    </CAbilEffectTarget>
+    <CAbilEffectInstant id="SynoidSalvageRefundPsiIndoctrinator" parent="Refund">
+        <Name value="Abil/Name/SynoidSalvageRefundPsiIndoctrinator"/>
+        <Cost>
+            <Resource index="Minerals" value="-200"/>
+            <Resource index="Vespene" value="-125"/>
+            <Display index="Minerals" value="1"/>
+            <Display index="Vespene" value="1"/>
+            <Vital index="Life" value="960"/>
+            <Vital index="Energy" value="320"/>
+        </Cost>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidSalvage">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+    </CAbilEffectInstant>
+    <CAbilEffectTarget id="PsiIndoctrinate">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="PsiIndoctrinatorAOEAbilPrep"/>
+        <Range value="500"/>
+        <Arc value="360"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="Indoctrinate"/>
+        <Cost>
+            <Vital index="Energy" value="50"/>
+            <Cooldown TimeUse="5"/>
+        </Cost>
+    </CAbilEffectTarget>
+    <CActorModel id="AR2SynoidTriggeredExplosion" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOriginStationary SOp2DRotation"/>
+    </CActorModel>
+    <CActorSound id="SynoidMindControlStormGlobalWarning" parent="SoundContinuous">
+        <On Terms="Effect.SynoidMindControlStormPersistent.Start" Send="Create"/>
+        <On Terms="Effect.SynoidMindControlStormPersistent.Stop" Send="Destroy"/>
+        <Sound value="SynoidMindControlStormLaunchWarningSound"/>
+    </CActorSound>
+    <CActorSound id="SynoidMindControlStormExplosionSound" parent="SoundOneShot">
+        <VisibleTo index="All" value="1"/>
+        <On Terms="Effect.SynoidMindControlStormPersistent.Stop" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachTarget"/>
+        <Sound value="SlaynElementalGrabTentacleAttackEndRelease"/>
+    </CActorSound>
+    <CActorModel id="SynoidMindControlStormImpactExplosion" parent="ModelAnimationStyleOneShot">
+        <FogVisibility value="Visible"/>
+        <On Terms="Effect.SynoidMindControlStormPersistent.Stop" Send="Create"/>
+    </CActorModel>
+    <CActorModel id="MindControlStormWarningPersistent" parent="ModelAddition">
+        <Aliases index="0" value="MindControlStormWarningPersistent"/>
+        <Inherits index="BaseModelScale" value="0"/>
+        <Inherits index="CastShadows" value="0"/>
+        <Inherits index="CloakEffect" value="0"/>
+        <Inherits index="CreepEngulfment" value="0"/>
+        <Inherits index="Decal" value="0"/>
+        <Inherits index="ModelMaterials" value="0"/>
+        <Inherits index="Opacity" value="0"/>
+        <Inherits index="Scale" value="0"/>
+        <Inherits index="TeamColor" value="0"/>
+        <Inherits index="TimeScale" value="0"/>
+        <Inherits index="TintColor" value="0"/>
+        <Inherits index="Visibility" value="0"/>
+        <Inherits index="WarpGroup" value="0"/>
+        <AcceptedTransfers index="Position" value="0"/>
+        <AcceptedTransfers index="Rotation" value="0"/>
+        <FogVisibility value="Visible"/>
+        <EditorCategories value=""/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On index="1" Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On index="2" Terms="ActorOrphan" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.SynoidMindControlStormPersistent.Start" Send="Create"/>
+        <On Terms="Effect.SynoidMindControlStormPersistent.Stop" Send="AnimBracketStop BSD"/>
+        <AddToProximitySystem value="0"/>
+        <Host Subject=""/>
+        <Scale value="1.300000"/>
+    </CActorModel>
+    <CActorSound id="MindControlStormLaunchSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <VisibleTo index="All" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On Terms="ActorOrphan" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.SynoidMindControlStormPersistent.Start" Send="Create"/>
+        <On Terms="Effect.SynoidMindControlStormPersistent.Stop" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.SynoidMindControlStormPersistent.Stop" Send="Destroy"/>
+        <Sound value="SlaynElementalGrabTentacleAttack_CageLoop"/>
+    </CActorSound>
+    <CActorModel id="MindControlStormWarningImpactArea" parent="ModelAddition">
+        <Aliases index="0" value="MindControlStormWarningPersistent"/>
+        <Inherits index="BaseModelScale" value="0"/>
+        <Inherits index="CastShadows" value="0"/>
+        <Inherits index="CloakEffect" value="0"/>
+        <Inherits index="CreepEngulfment" value="0"/>
+        <Inherits index="Decal" value="0"/>
+        <Inherits index="ModelMaterials" value="0"/>
+        <Inherits index="Opacity" value="0"/>
+        <Inherits index="Scale" value="0"/>
+        <Inherits index="TeamColor" value="0"/>
+        <Inherits index="TimeScale" value="0"/>
+        <Inherits index="TintColor" value="0"/>
+        <Inherits index="Visibility" value="0"/>
+        <Inherits index="WarpGroup" value="0"/>
+        <AcceptedTransfers index="Position" value="0"/>
+        <AcceptedTransfers index="Rotation" value="0"/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On index="1" Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On index="2" Terms="ActorOrphan" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.SynoidMindControlStormPersistent.Start" Send="Create"/>
+        <On Terms="Effect.SynoidMindControlStormPersistent.Stop" Send="AnimBracketStop BSD"/>
+        <AddToProximitySystem value="0"/>
+        <Host Subject=""/>
+        <Model value="MindControlStormImpactAreaIndicator"/>
+    </CActorModel>
+    <CActorSplat id="MindControlStormCursorSplat" parent="ProtossCursorSplat" abil="SynoidMindControlStorm">
+        <Model value="SynoidMindControlStormPrecusor"/>
+    </CActorSplat>
+    <CActorModel id="PsiIndoctrinateSplat" parent="ModelAnimationStyleContinuous">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="Effect.PsiIndoctrinatorAOEAbilPrep.Start; At Effect" Send="Create"/>
+        <On Terms="Effect.PsiIndoctrinatorAOEAbilPrep.Stop" Send="AnimBracketStop BSD"/>
+        <Model value="psiIndoctrinatecursor"/>
+    </CActorModel>
+    <CActorModel id="PsiIndoctrinationPrepImpact" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Effect.PsiIndoctrinatorAOEAbilPrep.Start" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter PsiDecimator_ShieldRetreat"/>
+        <On Terms="Effect.PsiIndoctrinatorAOEAbilPrep.Stop" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.PsiIndoctrinatorAOEAbilPrep.Stop" Target="SoundEmitter" Send="Destroy"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpMoveByDot25"/>
+        <Scale value="0.850000"/>
+        <Model value="MidasTouchPrepImpact"/>
+    </CActorModel>
+    <CActorModel id="PsiIndoctrinationImpact" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Effect.PsiIndoctrinatorAOEAbilSA.Start" Send="Create"/>
+        <On Terms="Effect.PsiIndoctrinatorAOEAbilSA.Start" Send="Create Obliterate_Impact"/>
+        <On Terms="Effect.PsiIndoctrinatorAOEAbilAB.Start" Send="Create Obliterate_Impact"/>
+        <On Terms="Effect.PsiIndoctrinatorAOEAbilABNeg.Start" Send="Create Obliterate_Impact"/>
+        <HostSiteOps Ops="SOpMoveByDot25"/>
+        <Scale value="0.850000"/>
+    </CActorModel>
+    <CActorSplat id="PsiIndoctrinatorAOESplat" parent="ProtossCursorSplat" abil="PsiIndoctrinate">
+        <Model value="psiIndoctrinatecursor"/>
+    </CActorSplat>
+    <CActorUnit id="PsiIndoctrinatorSynoid" parent="TerranBuildingEx" unitName="PsiIndoctrinatorSynoid">
+        <Macros index="1" removed="1"/>
+        <On index="69" Terms="UnitConstruction.PsiIndoctrinatorSynoid.Start" Send="Create SynoidBuild"/>
+        <Model value="PsiIndoctrinator2"/>
+        <ModelFlags index="OutlineOccluder" value="0"/>
+        <CreepHeightClass value=""/>
+        <CreepRateGrow value=""/>
+        <CreepRateShrink value=""/>
+        <BuildModel value=""/>
+        <DeathArray index="Normal" ModelLink="AR2SynoidTriggeredExplosion" SoundLink="Barracks_Explode"/>
+        <DeathActorModel value="AR2SynoidTriggeredExplosion"/>
+        <PlacementModel value="PsiIndoctrinator2"/>
+        <PlacementActorModel value="BiosynthPlacement"/>
+        <PlaceholderActorModel value="BiosynthPlaceholder"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <AbilSoundArray AbilCmd="PsiIndoctrinate,Execute" Sound="Psi_StructurePowerDown"/>
+        <BarOffset value="150"/>
+        <BarWidth value="180"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-psiindoctrinator.dds"/>
+        </GroupIcon>
+        <GroupSoundArray index="What" value=""/>
+        <GroupSoundArray index="Yes" value=""/>
+        <GroupSoundArray index="Attack" value=""/>
+        <GroupSoundArray index="Board" value=""/>
+        <HeroIcon value="Assets\Icons\Synoid\wireframe-terran-psiindoctrinator.dds"/>
+        <SoundArray index="Birth" value=""/>
+        <SoundArray index="Ready" value="PsiDecimator_PreExplosion_PowerFlux"/>
+        <SoundArray index="What" value="PsiDecimator_PreExplosion_PowerFlux"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-building-psiindoctrinator.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-psiindoctrinator.dds"/>
+        </Wireframe>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+    </CActorUnit>
+    <CActorModel id="PsiInhibitionStartImpact" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.PsionicInhibition.On" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="PsiFrenzyStartImpact" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.PsionicFrenzy.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create Psi_Frenzy"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+        <Model value="PsiFrenzyImpact"/>
+    </CActorModel>
+    <CActorModel id="BiosynthPlaceholder">
+        <Aliases value="_Main"/>
+        <Aliases value="_Unit"/>
+        <Aliases value="_Selectable"/>
+        <Filter index="Neutral" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="ActorCreation; ModelIsLowQuality" Send="SetOpacity 0.300000"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Placement"/>
+        <On Terms="ActorCreation" Send="$Stand PlayForever"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="Signal.*.HidePlacement" Send="SetVisibility"/>
+        <On Terms="Signal.*.ShowPlacement" Send="SetVisibility 1"/>
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="AnimSetPausedAll"/>
+        <On Terms="ActorCreation" Send="ClearTeamColor"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise TerranBuildingFacing"/>
+        <Model value="PlacementModel"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CActorModel id="BiosynthPlacement" parent="PlacementModel">
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="AnimSetPausedAll"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise TerranBuildingFacing"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CBehaviorBuff id="PsionicInhibition">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-tosh-mindblast.dds"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Duration value="7"/>
+        <Modification MoveSpeedMultiplier="0.75" AttackSpeedMultiplier="0.75"/>
+        <Cost>
+            <Vital index="Energy" value="11"/>
+        </Cost>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PsionicFrenzy">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-tosh-mindblast.dds"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Duration value="10"/>
+        <Modification>
+            <MoveSpeedMultiplier value="1.5"/>
+            <AttackSpeedMultiplier value="1.5"/>
+            <LifeArmorMultiplier value="0"/>
+            <ShieldArmorMultiplier value="0"/>
+        </Modification>
+        <Cost>
+            <Vital index="Energy" value="11"/>
+        </Cost>
+    </CBehaviorBuff>
+    <CEffectDamage id="MindControlStormAntiStructureDamage">
+        <EditorCategories value="Race:Synoid"/>
+        <Amount value="40"/>
+    </CEffectDamage>
+    <CEffectCreatePersistent id="SynoidMindControlStormPersistent">
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <FinalEffect value="SynoidMindControlStormSearchAreaStructure"/>
+        <PeriodCount value="1"/>
+        <PeriodicEffectArray value="SynoidMindControlStormSearchArea"/>
+        <PeriodicPeriodArray value="9"/>
+        <RevealRadius value="2"/>
+        <AINotifyEffect value="Nuke"/>
+        <RevealFacing value="360"/>
+    </CEffectCreatePersistent>
+    <CEffectEnumArea id="SynoidMindControlStormSearchArea">
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <SearchFilters value="-;Player,Ally,Structure,Missile,Destructible,Stasis,Dead,Hidden,Invulnerable"/>
+        <AreaArray Radius="2" Effect="MindControlStormApplyBehavior"/>
+        <SearchFlags index="CallForHelp" value="1"/>
+        <ImpactLocation Value="TargetPoint"/>
+    </CEffectEnumArea>
+    <CEffectEnumArea id="SynoidMindControlStormSearchAreaStructure">
+        <EditorCategories value="Race:Synoid"/>
+        <SearchFilters value="Structure;Player,Ally,Missile,Destructible,Stasis,Dead,Hidden,Invulnerable"/>
+        <AreaArray Radius="12" Effect="MindControlStormAntiStructureDamage"/>
+        <ImpactLocation Value="TargetPoint"/>
+    </CEffectEnumArea>
+    <CEffectSet id="SynoidMindControlStormSet">
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="HurtEnemy" value="1"/>
+        <AINotifyFlags index="MajorDanger" value="1"/>
+        <EffectArray value="SynoidMindControlStormPersistent"/>
+        <TargetLocationType value="Point"/>
+    </CEffectSet>
+    <CEffectApplyBehavior id="PsiIndoctrinatorAOEAbilAB">
+        <ValidatorArray index="0" value="TargetIsAllyorPlayer"/>
+        <EditorCategories value="Race:Synoid"/>
+        <OwningPlayer Value="Source"/>
+        <Behavior value="PsionicFrenzy"/>
+        <Flags index="UseDuration" value="1"/>
+        <Duration value="10"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="PsiIndoctrinatorAOEAbilABNeg">
+        <ValidatorArray index="0" value="TargetIsEnemy"/>
+        <EditorCategories value="Race:Synoid"/>
+        <OwningPlayer Value="Source"/>
+        <Behavior value="PsionicInhibition"/>
+        <Flags index="UseDuration" value="1"/>
+        <Duration value="7"/>
+    </CEffectApplyBehavior>
+    <CEffectCreatePersistent id="PsiIndoctrinatorAOEAbilPrep">
+        <ValidatorArray value="BREitherOr"/>
+        <EditorCategories value="Race:Synoid"/>
+        <FinalEffect value="PsiIndoctrinatorAOEAbilSA"/>
+        <PeriodCount value="1"/>
+        <PeriodicPeriodArray value="3"/>
+    </CEffectCreatePersistent>
+    <CEffectEnumArea id="PsiIndoctrinatorAOEAbilSA">
+        <ValidatorArray value="BREitherOr"/>
+        <EditorCategories value="Race:Synoid"/>
+        <OwningPlayer Value="Source"/>
+        <ImpactLocation Value="TargetPoint"/>
+        <SearchFilters value="Visible;Self,Ally,Neutral,Robotic,Structure,Missile,Stasis,Hidden,Invulnerable"/>
+        <AreaArray Radius="2.5" Effect="PsiIndoctrinatorAOEAbilAB"/>
+        <AreaArray Radius="2.5" Effect="PsiIndoctrinatorAOEAbilABNeg"/>
+    </CEffectEnumArea>
+    <CModel id="AR2SynoidTriggeredExplosion" parent="CommandCenterMorphDeathBase">
+        <Model value="Assets\Buildings\Terran\TerranLargeBuildingDeathEx1\TerranLargeBuildingDeathEx1.m3"/>
+        <LowQualityModel value="TerranLargeUnitDeathLow"/>
+    </CModel>
+    <CModel id="SynoidMindControlStormImpactExplosion" parent="TempestBase" Prefix="SynoidMindControlStormImpactExplosion">
+        <Model value="Assets\Effects\Protoss\Disruptor_PurificationNova\Disruptor_PurificationNova.m3"/>
+        <Lighting value=""/>
+        <ScaleMax value="0.600000,0.600000,6.000000"/>
+        <ScaleMin value="0.600000,0.600000,6.000000"/>
+        <AnimSpeed value="0.700000"/>
+    </CModel>
+    <CModel id="PsiIndoctrinator2" parent="Building">
+        <Model value="Assets\Buildings\Terran\PsiIndoctrinator_MP_Fix.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Flags index="AutoUnload" value="1"/>
+        <Radius value="1.500000"/>
+        <SelectionLayer value="2"/>
+        <SelectionRadius value="2.500000"/>
+        <ShadowRadius value="1.500000"/>
+        <ScaleMax value="0.650000,0.650000,0.650000"/>
+        <ScaleMin value="0.650000,0.650000,0.650000"/>
+    </CModel>
+    <CUnit id="PsiIndoctrinatorSynoid" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <DeathRevealDuration value="0"/>
+        <Facing value="315"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="1200"/>
+        <LifeMax value="1200"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <EnergyStart value="300"/>
+        <EnergyMax value="400"/>
+        <EnergyRegenRate value="0.5625"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <CostResource index="Minerals" value="200"/>
+        <CostResource index="Vespene" value="125"/>
+        <RepairTime value="60"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="SynoidSalvageRefundPsiIndoctrinator"/>
+        <AbilArray Link="PsiIndoctrinate"/>
+        <AbilArray Link="NukePackArmCharge"/>
+        <AbilArray Link="SynoidMindControlStorm"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="SynoidUnPowered"/>
+        <CardLayouts>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Indoctrinate" Type="AbilCmd" AbilCmd="PsiIndoctrinate,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="NukePackArm" Type="AbilCmd" AbilCmd="NukePackArmCharge,On" Row="1" Column="3"/>
+            <LayoutButtons Face="SynoidSalvage" Type="AbilCmd" AbilCmd="SynoidSalvageRefundPsiIndoctrinator,Execute" Row="2" Column="2"/>
+            <LayoutButtons Face="SynoidMindControlStorm" Type="AbilCmd" AbilCmd="SynoidMindControlStorm,Execute" Row="2" Column="1"/>
+        </CardLayouts>
+        <Radius value="2"/>
+        <SeparationRadius value="2"/>
+        <Footprint value="Footprint3x3Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <ScoreMake value="100"/>
+        <ScoreKill value="500"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="2"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <Fidget DelayMax="0" DelayMin="0"/>
+        <GlossaryPriority value="25"/>
+    </CUnit>
+</Catalog>

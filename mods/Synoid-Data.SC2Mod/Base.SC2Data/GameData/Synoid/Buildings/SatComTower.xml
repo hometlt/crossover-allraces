@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectInstant id="SynoidSalvageRefundSatCom" parent="Refund">
+        <Name value="Abil/Name/SynoidSalvageRefundSatCom"/>
+        <Cost>
+            <Resource index="Minerals" value="-250"/>
+            <Display index="Minerals" value="1"/>
+            <Display index="Vespene" value="1"/>
+            <Vital index="Life" value="480"/>
+            <Vital index="Energy" value="160"/>
+        </Cost>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidSalvage">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+    </CAbilEffectInstant>
+    <CAbilEffectTarget id="SynoidSatComDeployWarDrones2">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <InfoTooltipPriority value="11"/>
+        <Effect index="0" value="SynoidALLRACE2SatComGreaterWarDronesCP2"/>
+        <Flags index="AllowMovement" value="1"/>
+        <Cost>
+            <Resource index="Minerals" value="250"/>
+            <Resource index="Vespene" value="150"/>
+            <Charge>
+                <CountMax value="1"/>
+                <CountStart value="1"/>
+                <CountUse value="1"/>
+                <TimeStart value="140"/>
+                <TimeUse value="280"/>
+            </Charge>
+            <Cooldown Link="SynoidSatComDeployWarDronesSynoidSatComDeployWarDrones2SynoidSatComDeployWarDronesSynoidSynoidSatComDeployWarDrones2"/>
+        </Cost>
+        <Placeholder value="SynoidWarDrone2"/>
+        <Range value="500"/>
+        <Arc value="360"/>
+        <ProducedUnitArray value="SynoidWarDrone2"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidDeployGreaterWarDrones2"/>
+        <PlaceUnit value="SynoidWarDrone2"/>
+    </CAbilEffectTarget>
+    <CAbilEffectTarget id="SatComRepairBots">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="RepairBots"/>
+        <Flags index="AutoCast" value="1"/>
+        <Flags index="AutoCastOn" value="1"/>
+        <Cost>
+            <Cooldown TimeUse="20"/>
+        </Cost>
+        <TargetFilters value="Visible;Self,Neutral,Enemy,Missile,Destructible,Buried,UnderConstruction,Dead,Hidden,Invulnerable,Summoned"/>
+        <Range value="7"/>
+        <Arc value="360"/>
+        <AutoCastFilters value="Visible;Self,Neutral,Enemy,Missile,Destructible,Stasis,UnderConstruction,Dead,Hidden"/>
+        <AutoCastRange value="7"/>
+        <AutoCastValidatorArray value="LifeLTOneThird"/>
+        <AutoCastValidatorArray value="NotRepairBot"/>
+        <AINotifyEffect value="RepairBots"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="DeployRepairBots"/>
+    </CAbilEffectTarget>
+    <CAbilEffectTarget id="SynoidSatcomTowerSpybots">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="SynoidSatcomTowerSpybotSet"/>
+        <Range value="1000"/>
+        <Arc value="360"/>
+        <CursorEffect value="SynoidSatcomTowerSpybotSearchArea"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SatComSpyBot"/>
+        <Cost>
+            <Vital index="Energy" value="200"/>
+            <Cooldown TimeUse="140"/>
+        </Cost>
+    </CAbilEffectTarget>
+    <CActorModel id="AR2SatComTpowerSecondSpybotModel" parent="ModelAnimationStyleOneShot">
+        <On Terms="Effect.SynoidSatcomTowerSpybotCreatePersistent.Start" Send="Create"/>
+        <On Terms="ActorCreation" Send="TimerSet 3.400000 DelayDeath"/>
+        <On Terms="TimerExpired; TimerName DelayDeath" Send="Destroy"/>
+        <HostSiteOps Ops="SOpShadow OracleRevelationOffSet"/>
+        <Model value="AR2SatcomTowerSecondSpybotWarning"/>
+        <ModelFlags index="OutlineOccluder" value="1"/>
+    </CActorModel>
+    <CActorSplat id="AR2SatComSpyBotsCursorSplat" parent="ProtossCursorSplat" abil="SynoidSatcomTowerSpybots"/>
+    <CActorModel id="AR2SatComTpowerSpybotModel" parent="ModelAnimationStyleOneShot">
+        <On Terms="Effect.SynoidSatcomTowerSpybotCreatePersistent.Start" Send="Create"/>
+        <On Terms="ActorCreation" Send="TimerSet 3.400000 DelayDeath"/>
+        <On Terms="TimerExpired; TimerName DelayDeath" Send="Destroy"/>
+        <HostSiteOps Ops="SOpShadow OracleRevelationOffSet"/>
+        <Model value="AR2SatcomTowerSpybotWarning"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+        <ModelFlags index="OutlineOccluder" value="1"/>
+    </CActorModel>
+    <CActorModel id="AR2SatcomTowerSpybotSignalBehavior" parent="ModelAnimationStyleContinuous">
+        <Macros value="GlobalLoopMacro"/>
+        <Macros value="GlobalLoopMacroMore"/>
+        <Inherits index="Visibility" value="1"/>
+        <On Terms="Behavior.SatcomTowerSpybotRevealBehaviorTemporary.On" Send="Create"/>
+        <On Terms="Behavior.SatcomTowerSpybotRevealBehaviorTemporary.Off" Send="AnimBracketStop BSD"/>
+        <On Terms="ActorCreation" Send="SetScale"/>
+        <On Terms="ActorCreation" Send="SetScale 1.000000 1.000000"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead SOpMoveUpByDot5"/>
+        <AutoScaleFactor value="1.000000"/>
+    </CActorModel>
+    <CActorModel id="SynoidSummonGreaterWarDroneImpact" parent="ModelAnimationStyleOneShot">
+        <FogVisibility value="Visible"/>
+        <On Terms="Effect.SynoidSatComGreaterWarDronesCU2.Start" Send="Create"/>
+        <On Terms="ActorCreation" Send="TimerSet 1.000000,0.300000"/>
+        <On Terms="TimerExpired" Send="Destroy"/>
+        <HostSiteOps Ops="SOpMoveUpBy5Dot5"/>
+    </CActorModel>
+    <CActorSound id="SynoidSatcomTowerSpybotWarningSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <VisibleTo index="All" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On Terms="ActorOrphan" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.SynoidSatcomTowerSpybotCreatePersistent.Start" Send="Create"/>
+        <On Terms="Effect.SynoidSatcomTowerSpybotCreatePersistent.Stop" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.SynoidSatcomTowerSpybotCreatePersistent.Stop" Send="Destroy"/>
+    </CActorSound>
+    <CActorSound id="SynoidSatcomTowerSpybotFinalSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <VisibleTo index="All" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On Terms="ActorOrphan" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.SynoidSatcomeTowerSpybotApplyBehaviorFinal.Start" Send="Create"/>
+    </CActorSound>
+    <CActorModel id="SynoidCalldownGreaterWarDrone2" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Effect.SynoidSatComGreaterWarDronesCU2.Start; At Effect" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter WidowMine_Attack"/>
+        <On Terms="Effect.SynoidSatComGreaterWarDronesCU2.Stop" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.SynoidSatComGreaterWarDronesCU2.Stop" Target="SoundEmitter" Send="Destroy"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpMoveByDot25"/>
+        <Model value="SynoidGreaterWarDroneCalldownWarDroneBeacon2"/>
+        <Scale value="2.650000"/>
+    </CActorModel>
+    <CActorModel id="MidasTouchImpact" parent="ModelAnimationStyleContinuous">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <On index="1" Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On index="2" Terms="ActorOrphan" Send="AnimBracketStop BSD"/>
+        <On Terms="Behavior.RepairBots.On" Send="Create"/>
+        <On Terms="Behavior.RepairBots.Off" Send="AnimBracketStop BSD"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="MidasTouchInterferenceImpact"/>
+        <AutoScaleFactor value="1.100000"/>
+    </CActorModel>
+    <CActorModel id="RepairDronesImpact" parent="ModelAnimationStyleContinuous">
+        <On Terms="Behavior.RepairBots.On" Send="Create"/>
+        <On Terms="Behavior.RepairBots.On" Send="Create FireSuppressionBots_Loop"/>
+        <On Terms="Behavior.RepairBots.Off" Send="AnimBracketStop BSD"/>
+        <Host Subject="_Unit"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="SynoidFireSuppressionBots"/>
+    </CActorModel>
+    <CActorUnit id="SatComTower" parent="TerranBuilding" unitName="SatComTower">
+        <Aliases value="_UnitLarge"/>
+        <On index="69" Terms="UnitConstruction.SatComTower.Start" Send="Create HiveMindEmulatorBuild"/>
+        <On Terms="Abil.SatComRepairBots.SourceCastStart" Send="AnimPlay Attack Attack"/>
+        <On Terms="ActorCreation" Send="SetTintColor {255,255,255 1.100000}"/>
+        <Model value="SynoidHousing2"/>
+        <BuildModel value="SynoidHiveMindEmulatorBuild"/>
+        <DeathArray index="Normal" ModelLink="TerranBuildingDeath" SoundLink=""/>
+        <DeathArray index="UnderConstruction" ModelLink="TerranBuildingDeath" SoundLink="Terran_ExplosionMedium"/>
+        <PlacementModel value="SynoidHousing2"/>
+        <PlacementSound value="Terran_BuildingPlacementSmall"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <BarOffset value="125"/>
+        <BarWidth value="80"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\wireframe-terran-dominionhousing01.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\wireframe-terran-dominionhousing01.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+        <SoundArray index="Birth" value="OrbitalCommand"/>
+        <SoundArray index="What" value="OrbitalCommand"/>
+        <SoundArray index="Construction" value="Terran_ConstructionWhat"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Textures\wireframe-terran-dominionhousing01.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\wireframe-terran-dominionhousing01.dds"/>
+        </Wireframe>
+        <StatusColors index="Energy">
+            <ColorArray index="0" value="255,255,128,0"/>
+        </StatusColors>
+        <PlacementActorModel value="SynoidWarbotPlacement"/>
+        <PlaceholderActorModel value="SynoidWarbotPlaceholder"/>
+    </CActorUnit>
+    <CActorRange id="SatComTowerProtectRange" parent="RangeAbil" abil="SatComRepairBots"/>
+    <CActorModelMaterial id="RepairingGlaze" parent="GlazeParent">
+        <On Terms="Behavior.RepairBots.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="ModelMaterialApplyTo ::Main"/>
+        <On Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death"/>
+        <On Terms="Behavior.RepairBots.Off" Send="AnimBracketStop BSD"/>
+        <Model value="RelayTowerRepairBotsGlaze"/>
+        <ModelFlags index="AutomateGlobalLoops" value="1"/>
+    </CActorModelMaterial>
+    <CActorModel id="RelayRepairImpactModel" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death"/>
+        <On Terms="Behavior.RepairBots.On" Send="Create"/>
+        <On Terms="Behavior.RepairBots.Off" Send="AnimBracketStop BSD"/>
+        <On Terms="AnimClear" Send="AnimPlay Stand {} PlayForever"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="RelayTowerRepairBotsImpactModel"/>
+        <AutoScaleFactor value="0.600000"/>
+    </CActorModel>
+    <CBehaviorBuff id="SatcomTowerSpybotRevealBehaviorPermanent">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Synoid\btn-synoid-ability-shortsighted.dds"/>
+        <BehaviorCategories index="Reveal" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Duration value="140"/>
+        <Modification>
+            <ModifyFlags index="Reveal" value="1"/>
+            <ModifyFlags index="Detected" value="1"/>
+        </Modification>
+        <RevealUnit Value="Target"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SatcomTowerSpybotRevealBehaviorTemporary">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Synoid\btn-synoid-ability-shortsighted.dds"/>
+        <BehaviorCategories index="Reveal" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Duration value="3"/>
+        <FinalEffect value="SynoidSatcomeTowerSpybotApplyBehaviorFinal"/>
+        <Modification>
+            <StateFlags index="SuppressCloak" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="RepairBots">
+        <Alignment value="Positive"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <RemoveValidatorArray value="NotFullLife"/>
+        <Duration value="10"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+            <VitalRegenArray index="Life" value="30"/>
+        </Modification>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-repair.dds"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="requistionregen">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisableValidatorArray value="NotDeadOrConstruction"/>
+        <Period value="18"/>
+        <PeriodicEffect value="ReqAB"/>
+    </CBehaviorBuff>
+    <CEffectCreatePersistent id="SynoidSatcomTowerSpybotCreatePersistent">
+        <EditorCategories value="Race:Synoid"/>
+        <PeriodCount value="1"/>
+        <PeriodicEffectArray value="SynoidSatcomTowerSpybotSearchArea"/>
+        <PeriodicPeriodArray value="3.5"/>
+        <RevealRadius value="2"/>
+    </CEffectCreatePersistent>
+    <CEffectEnumArea id="SynoidSatcomTowerSpybotSearchArea">
+        <EditorCategories value="Race:Synoid"/>
+        <AreaArray Radius="2" Effect="SynoidSatcomeTowerSpybotApplyBehavior"/>
+        <SearchFilters value="-;Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+    </CEffectEnumArea>
+    <CEffectSet id="SynoidSatcomTowerSpybotSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="SynoidSatcomTowerSpybotCreatePersistent"/>
+        <TargetLocationType value="UnitOrPoint"/>
+    </CEffectSet>
+    <CEffectApplyBehavior id="SynoidSatcomeTowerSpybotApplyBehavior">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <AINotifyFlags index="MinorDanger" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Behavior value="SatcomTowerSpybotRevealBehaviorTemporary"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="SynoidSatcomeTowerSpybotApplyBehaviorFinal">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="SatcomTowerSpybotRevealBehaviorPermanent"/>
+    </CEffectApplyBehavior>
+    <CEffectRandomPointInCircle id="SynoidSatComGreaterWarDronesRP2">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetPoint"/>
+        <Effect value="SynoidSatComGreaterWarDronesCU2"/>
+        <Radius value="1.2"/>
+    </CEffectRandomPointInCircle>
+    <CEffectSet id="SynoidSatComGreaterWarDronesSet2">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="MercAirDrop"/>
+        <EffectArray value="SynoidGreaterWarDronesTimedLife"/>
+    </CEffectSet>
+    <CEffectCreateUnit id="SynoidSatComGreaterWarDronesCU2">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetPoint"/>
+        <SpawnEffect value="SynoidSatComGreaterWarDronesSet2"/>
+        <SpawnUnit value="SynoidWarDrone2"/>
+    </CEffectCreateUnit>
+    <CEffectCreatePersistent id="SynoidALLRACE2SatComGreaterWarDronesCP2">
+        <ValidatorArray value="BREitherOr"/>
+        <EditorCategories value="Race:Synoid"/>
+        <InitialEffect value="WarDronesBehaviorCost"/>
+        <PeriodCount value="1"/>
+        <PeriodicEffectArray value="SynoidSatComGreaterWarDronesRP2"/>
+        <PeriodicPeriodArray value="0.35"/>
+    </CEffectCreatePersistent>
+    <CEffectApplyBehavior id="SynoidGreaterWarDronesTimedLife">
+        <ValidatorArray index="0" value="CalldownMULETimedLifeTargetFilters"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="MULETimedLife"/>
+        <Flags index="UseDuration" value="1"/>
+        <Duration value="42"/>
+    </CEffectApplyBehavior>
+    <CEffectEnumArea id="ReqSA">
+        <EditorCategories value="Race:Synoid"/>
+        <AreaArray Radius="5" Effect="ReqAB"/>
+    </CEffectEnumArea>
+    <CEffectApplyBehavior id="ReqAB">
+        <ValidatorArray index="0" value="RequisitionUser"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="RequisitionRes"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="RepairBots">
+        <ValidatorArray index="0" value="NotRepairBot"/>
+        <ValidatorArray value="NotFullLife"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CEffectApplyBehavior>
+    <CModel id="SynoidHiveMindEmulatorBuild" parent="TerranBuildingBuildSmall">
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidHousing2" parent="Building" Race="Terran">
+        <Model value="Assets\Buildings\Terran\InfestedDominionHousing\InfestedDominionHousing_01.m3"/>
+        <Radius value="1.125000"/>
+        <SelectionLayer value="2"/>
+        <SelectionRadius value="1.162500"/>
+        <ShadowRadius value="1.162500"/>
+        <Events>
+            <Anim value="Stand,Work,Start"/>
+            <Name value="Garrison02_Infest"/>
+            <Type value="Sound"/>
+            <Time value="0.010000"/>
+            <Payload value="Garrison02_Infest"/>
+        </Events>
+        <Events>
+            <Anim value="Stand,Work,End"/>
+            <Name value="Garrison02_Revert"/>
+            <Type value="Sound"/>
+            <Time value="0.010000"/>
+            <Payload value="Garrison02_Revert"/>
+        </Events>
+        <ScaleMax value="0.800000,0.800000,0.800000"/>
+        <ScaleMin value="0.800000,0.800000,0.800000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CUnit id="SatComTower" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="AIDefense" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="600"/>
+        <LifeMax value="600"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="0"/>
+        <TurningRate value="0"/>
+        <Sight value="7"/>
+        <CostResource index="Minerals" value="250"/>
+        <RepairTime value="50"/>
+        <AttackTargetPriority value="20"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="SatComRepairBots"/>
+        <AbilArray Link="SynoidSalvageRefundSatCom"/>
+        <AbilArray Link="SynoidSatcomTowerSpybots"/>
+        <!--        <AbilArray Link="RequisitionResource"/>-->
+        <AbilArray Link="SatComDeployWarDrones"/>
+        <AbilArray Link="NukePackArmCharge"/>
+        <AbilArray Link="SynoidSatComDeployWarDrones2"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="SynoidUnPowered"/>
+        <BehaviorArray Link="SynoidDetector14"/>
+        <WeaponArray Turret="SynoidHiveMindEmulatorRotate"/>
+        <CardLayouts>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="DeployRepairBots" Type="AbilCmd" AbilCmd="SatComRepairBots,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="SatComSpyBot" Type="AbilCmd" AbilCmd="SynoidSatcomTowerSpybots,Execute" Row="0" Column="1"/>
+            <LayoutButtons Face="DeployWarDrones" Type="AbilCmd" AbilCmd="SatComDeployWarDrones,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="NukePackArm" Type="AbilCmd" AbilCmd="NukePackArmCharge,On" Row="1" Column="3"/>
+            <LayoutButtons Face="SynoidSalvage" Type="AbilCmd" AbilCmd="SynoidSalvageRefundSatCom,Execute" Row="2" Column="2"/>
+            <LayoutButtons Face="SynoidDeployGreaterWarDrones2" Type="AbilCmd" AbilCmd="SynoidSatComDeployWarDrones2,Execute" Row="2" Column="1"/>
+        </CardLayouts>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <ScoreMake value="250"/>
+        <ScoreKill value="250"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="0.75"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <TacticalAI value=""/>
+        <LeaderAlias value=""/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="19"/>
+        <GlossaryStrongArray value="Ultralisk"/>
+        <GlossaryStrongArray value="BroodLord"/>
+        <GlossaryStrongArray value="Mutalisk"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <KillDisplay value="Never"/>
+        <RankDisplay value="Never"/>
+        <AIEvaluateAlias value=""/>
+        <EnergyStart value="200"/>
+        <EnergyMax value="200"/>
+        <EnergyRegenRate value="0.6992"/>
+    </CUnit>
+    <CValidatorUnitCompareBehaviorCount id="NotRepairBot">
+        <Compare value="LE"/>
+        <Behavior value="RepairBots"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitType id="RequisitionUser">
+        <Value value="SatComTower"/>
+    </CValidatorUnitType>
+</Catalog>

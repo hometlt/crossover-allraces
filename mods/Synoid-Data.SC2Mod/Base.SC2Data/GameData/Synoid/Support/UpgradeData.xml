@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUpgrade id="CrematorEnableDefend">
+        <Icon value="Assets\Textures\btn-ability-zeratul-sentry-reflectionshield.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,SynoidCrematorDeflectionBeam,Options[Disabled]" Value="0"/>
+        <EffectArray Operation="Set" Reference="Weapon,SynoidCrematorDeflectionBeam,Options[RequireEnabledAttackAbil]" Value="0"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:Talents"/>
+        <AffectedUnitArray value="Cremator"/>
+    </CUpgrade>
+    <CUpgrade id="GruntHealth" parent="Research">
+        <Flags index="TechTreeCheat" value="1"/>
+        <InfoTooltipPriority value="2"/>
+        <Icon value="Assets\Textures\btn-ability-mengsk-commandcenter-drafttroopers.dds"/>
+        <Race value="Synd"/>
+        <ScoreAmount value="200"/>
+        <ScoreResult value="BuildOrder"/>
+        <EffectArray Reference="Unit,Servitor,LifeStart" Value="30"/>
+        <EffectArray Reference="Unit,Servitor,LifeMax" Value="30"/>
+        <EffectArray Operation="Set" Reference="Weapon,ServitorB,Options[Hidden]" Value="0"/>
+        <EffectArray Operation="Set" Reference="Weapon,ServitorB,Options[Disabled]" Value="0"/>
+        <EffectArray Operation="Set" Reference="Actor,Servitor,GroupIcon.Image[0]" Value="Assets\Textures\wireframe-terran-servitor-upgrade.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Servitor,Wireframe.Image[0]" Value="Assets\Textures\wireframe-terran-servitor-upgrade.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Servitor,UnitIcon" Value="Assets\Icons\Synoid\btn-synoid-unit-servitor-upgrade.dds"/>
+        <EffectArray Operation="Set" Reference="Unit,Servitor,Description" Value="Button/Tooltip/ServitorUpgrade"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:ArmorBonus"/>
+        <AffectedUnitArray value="Servitor"/>
+    </CUpgrade>
+    <CUpgrade id="MagMineCloaked">
+        <Icon value="Assets\Textures\btn-ability-terran-widowminehidden.dds"/>
+        <Race value="Synd"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:Talents"/>
+        <AffectedUnitArray value="MagMineSynoid"/>
+    </CUpgrade>
+    <CUpgrade id="SynoidRegenBioSteel">
+        <Race value="Synd"/>
+        <EffectArray Operation="Set" Reference="Behavior,RegenBioSteel,Modification.VitalRegenArray[Life]" Value="1.199200"/>
+        <EffectArray Reference="Unit,MycoChoir,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,Assembly,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,BioSynthFacility,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,Garrison,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,GreaterProcessor,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,Hangar,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,HellstormTurret,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,MunitionsDepot,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,MycoProcessor,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,PsiIndoctrinatorSynoid,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,SatComTower,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,SateliteUplink,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,SuperAssembly,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,SuperGarrison,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,SuperHangar,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,SynoidSyphon,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,SuperAssembly,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,SynoidSyphonRich,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,SynoidCapitalShip,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,Atrocity,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,Bloodletter,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,Buoy,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,MediTruck,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,Chopper,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,Cremator,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,EnthralledSynoid,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,SynoidGriffon,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,IronFletcher,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,RailCannonWalker,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,MidasIgniter,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,Prospector,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,RancorSynoid,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,Servitor,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,UmpireCraft,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,WarDrone,LifeRegenRate" Value="0.101500"/>
+        <EffectArray Reference="Unit,BlimpSynoid,LifeRegenRate" Value="0.101500"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:Talents"/>
+        <Icon value="Assets\Textures\btn-progression-hornerhan-11-mechhealing.dds"/>
+    </CUpgrade>
+    <CUpgrade id="SynoidUnfriendlyNukeIndicator">
+        <EditorCategories value="Race:Synoid,UpgradeType:Talents"/>
+    </CUpgrade>
+</Catalog>
