@@ -196,7 +196,7 @@ try {
       const header = merged.find(file=>file.path==='DocumentHeader')
       assert(info && header)
       assert.deepEqual(documentInfoDependencies(parseDocumentInfo(String(info.content))),dependencies)
-      const finalDependencies = [...new Set([...dependencies.filter(value=>!/^file:Mods\/crossover-library\/(?:mods\/)?RTSShared\.SC2Mod$/i.test(value)).map(mechanicsDependency),sharedAssetDependency])]
+      const finalDependencies = [...new Set([...dependencies.filter(value=>!/^file:Mods\/crossover-library\/(?:(?:mods\/)?RTSShared|assets\/common-assets)\.SC2Mod$/i.test(value)).map(mechanicsDependency),sharedAssetDependency])]
       const document = parseDocumentInfo(String(info.content))
       const dependenciesNode = {name:'Dependencies',values:[],children:finalDependencies.map(value=>({name:'Value',values:[value],children:[]}))}
       const children = document.root.children.filter(node=>node.name!=='Dependencies')
