@@ -85,6 +85,7 @@ const missing = [
   ...packages.flatMap(p => {
     const info = existsSync(path.join(p.dir, 'DocumentInfo')) ? readFileSync(path.join(p.dir, 'DocumentInfo'), 'utf8') : ''
     return [...info.matchAll(/<Value>(?:[^<,]*,)?file:([^<]+)<\/Value>/g)]
+      .filter(m => !/^Mods[\\/]Void\.SC2Mod$/i.test(m[1].trim())) // stock mod, read from CASC
       .map(m => [path.join(install, ...m[1].split(/[\\/]/)), `dependency ${m[1]} of ${p.label}`])
   }),
   ...packages.map(p => [path.join(p.dir, 'Base.SC2Data', 'GameData.xml'), `unpacked package ${p.label}`]),
