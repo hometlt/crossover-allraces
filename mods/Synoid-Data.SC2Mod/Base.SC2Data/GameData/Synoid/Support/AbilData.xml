@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilMorph id="SynoidBuoyChargePower">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:MorphsandBurrows"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidBuoyChargePower"/>
+        <CmdButtonArray index="Cancel" DefaultButtonFace="Cancel"/>
+        <ActorKey value="GuardianAspect"/>
+        <Flags index="BestUnit" value="1"/>
+        <Flags index="Birth" value="1"/>
+        <Flags index="DisableAbils" value="1"/>
+        <Flags index="FastBuild" value="1"/>
+        <Flags index="Interruptible" value="1"/>
+        <Flags index="Produce" value="1"/>
+        <Flags index="ShowProgress" value="1"/>
+        <Flags index="SuppressMovement" value="1"/>
+        <InfoArray Unit="SynoidBuoyCharging" RandomDelayMin="0.001" RandomDelayMax="0.001"/>
+        <InfoArray Score="1" Unit="SynoidBuoyCharged">
+            <SectionArray index="Abils">
+                <DurationArray index="Delay" value="140"/>
+            </SectionArray>
+            <SectionArray index="Actor">
+                <DurationArray index="Delay" value="140"/>
+            </SectionArray>
+            <SectionArray index="Stats">
+                <DurationArray index="Delay" value="140"/>
+            </SectionArray>
+        </InfoArray>
+        <Alert value="MorphComplete_Zerg"/>
+        <AbilClassEnableArray index="CAbilMove" value="1"/>
+        <AbilClassEnableArray index="CAbilStop" value="1"/>
+        <Range value="7.5"/>
+    </CAbilMorph>
+    <CAbilMorph id="SynoidIronFletcherChargePower">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:MorphsandBurrows"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidIronFletcherChargePower"/>
+        <CmdButtonArray index="Cancel" DefaultButtonFace="Cancel"/>
+        <ActorKey value="GuardianAspect"/>
+        <Flags index="BestUnit" value="1"/>
+        <Flags index="Birth" value="1"/>
+        <Flags index="DisableAbils" value="1"/>
+        <Flags index="FastBuild" value="1"/>
+        <Flags index="Interruptible" value="1"/>
+        <Flags index="Produce" value="1"/>
+        <Flags index="ShowProgress" value="1"/>
+        <Flags index="SuppressMovement" value="1"/>
+        <InfoArray>
+            <Unit value="SynoidChargingIronFletcher"/>
+            <CollideRange value="3"/>
+            <RandomDelayMin value="0.001"/>
+            <RandomDelayMax value="0.001"/>
+        </InfoArray>
+        <InfoArray Score="1" Unit="SynoidChargedIronFletcher">
+            <SectionArray index="Abils">
+                <DurationArray index="Delay" value="9"/>
+            </SectionArray>
+            <SectionArray index="Actor">
+                <DurationArray index="Delay" value="9"/>
+            </SectionArray>
+            <SectionArray index="Stats">
+                <DurationArray index="Delay" value="9"/>
+            </SectionArray>
+        </InfoArray>
+        <Alert value="MorphComplete_Zerg"/>
+        <AbilClassEnableArray index="CAbilMove" value="1"/>
+        <AbilClassEnableArray index="CAbilStop" value="1"/>
+    </CAbilMorph>
+    <CAbilEffectInstant id="SynoidSalvageRefundHellStorm" parent="Refund">
+        <Name value="Abil/Name/SynoidSalvageRefundHellStorm"/>
+        <Cost>
+            <Resource index="Minerals" value="-125"/>
+            <Display index="Minerals" value="1"/>
+            <Display index="Vespene" value="1"/>
+            <Vital index="Life" value="240"/>
+        </Cost>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidSalvage">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+    </CAbilEffectInstant>
+    <CAbilEffectInstant id="SynoidSalvageRefundGarrison" parent="Refund">
+        <Name value="Abil/Name/SynoidSalvageRefundGarrison"/>
+        <Cost>
+            <Resource index="Minerals" value="-150"/>
+            <Display index="Minerals" value="1"/>
+            <Display index="Vespene" value="1"/>
+            <Vital index="Life" value="800"/>
+        </Cost>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidSalvage">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+    </CAbilEffectInstant>
+    <CAbilEffectTarget id="D8ChargeWH">
+        <Alignment value="Negative"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="D8Charge"/>
+        <Cost>
+            <Cooldown Link="D8ChargeD8Charge2D8ChargeD8ChargeWH" TimeUse="60"/>
+        </Cost>
+        <TargetFilters value="Ground,Visible;-"/>
+        <Range value="5"/>
+        <CastOutroTime value="0.35"/>
+        <AINotifyEffect value="D8Charge"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="D8Charge"/>
+    </CAbilEffectTarget>
+    <CAbilTrain id="AssemblyTrain">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <InfoArray index="Train1" Time="25">
+            <Button DefaultButtonFace="WalkerBeacon" Requirements="HaveSateliteUplink"/>
+            <Unit value="WalkerBeacon"/>
+        </InfoArray>
+        <InfoArray index="Train2" Time="33.6">
+            <Button DefaultButtonFace="Rancor" Requirements="RancorReq"/>
+            <Unit value="RancorSynoid"/>
+        </InfoArray>
+        <InfoArray index="Train3" Time="21.4">
+            <Button DefaultButtonFace="IronFletcher"/>
+            <Unit value="IronFletcher"/>
+        </InfoArray>
+        <InfoArray index="Train4" Time="28">
+            <Button DefaultButtonFace="EnthralledSynoid" Requirements="RancorReq"/>
+            <Unit value="EnthralledSynoid"/>
+        </InfoArray>
+        <InfoArray index="Train5" Time="30">
+            <Button DefaultButtonFace="MidasIgniter" Requirements="HaveSateliteUplink"/>
+            <Unit value="MidasIgniter"/>
+        </InfoArray>
+        <InfoArray index="Train6" Time="42">
+            <Button DefaultButtonFace="MediTruck"/>
+            <Unit value="MediTruck"/>
+        </InfoArray>
+        <InfoArray index="Train7" Time="47.6">
+            <Button DefaultButtonFace="Phalanx" Requirements="PhalanxReq"/>
+            <Unit value="RailCannonWalker"/>
+        </InfoArray>
+    </CAbilTrain>
+    <CAbilEffectInstant id="SynoidSalvageRefund" parent="Refund">
+        <Name value="Abil/Name/SynoidSalvageRefund"/>
+        <Cost>
+            <Resource index="Minerals" value="-75"/>
+            <Display index="Minerals" value="1"/>
+            <Display index="Vespene" value="1"/>
+        </Cost>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidSalvage">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+    </CAbilEffectInstant>
+    <CAbilEffectTarget id="Sharpshooter">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="ChopperSharpshooterASet"/>
+        <Cost>
+            <Vital index="Energy" value="65"/>
+            <Charge CountMax="1" CountUse="1" TimeUse="9"/>
+        </Cost>
+        <TargetFilters value="Visible;Self,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="8"/>
+        <RangeSlop value="4"/>
+        <PrepTime value="1.4"/>
+        <UninterruptibleArray index="Prep" value="1"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="Ricoshot"/>
+        <ShowProgressArray index="Prep" value="1"/>
+        <ProgressButtonArray index="Prep" value="Ricoshot"/>
+    </CAbilEffectTarget>
+    <CAbilEffectTarget id="SatComDeployWarDrones">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <InfoTooltipPriority value="11"/>
+        <Effect index="0" value="SatComWarDronesCP"/>
+        <Flags index="AllowMovement" value="1"/>
+        <Flags index="BestUnit" value="0"/>
+        <Cost>
+            <Resource index="Minerals" value="25"/>
+            <Charge CountMax="3" CountUse="1" TimeUse="178"/>
+            <Cooldown Link="SynoidSatComDeployWarDrones"/>
+        </Cost>
+        <Placeholder value="WarDrone"/>
+        <Range value="500"/>
+        <Arc value="360"/>
+        <ProducedUnitArray value="WarDrone"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="DeployWarDrones"/>
+        <PlaceUnit value="WarDrone"/>
+    </CAbilEffectTarget>
+    <CAbilEffectTarget id="SatComSpybots">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="SpyBotsSearch"/>
+        <Flags index="AllowMovement" value="1"/>
+        <Cost>
+            <Cooldown TimeUse="14"/>
+        </Cost>
+        <Range value="500"/>
+        <Arc value="360"/>
+        <CastOutroTime value="0.5"/>
+        <CursorEffect value="SpyBotsSearch"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SatComSpyBot"/>
+    </CAbilEffectTarget>
+    <CAbilBehavior id="NukePackArmCharge">
+        <Name value="Abil/Name/Salvage"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <CmdButtonArray index="On" DefaultButtonFace="OdinNukeCalldown">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <Flags index="BestUnit" value="1"/>
+        <Flags index="Transient" value="1"/>
+        <BehaviorArray value="NukePackArmNuke"/>
+        <Cost/>
+    </CAbilBehavior>
+    <CAbilEffectInstant id="AnathemaLightningStorm">
+        <Alignment value="Negative"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Flags index="AllowMovement" value="1"/>
+        <Flags index="NoDeceleration" value="1"/>
+        <Flags index="Transient" value="1"/>
+        <Cost>
+            <Vital index="Energy" value="200"/>
+            <Cooldown TimeUse="74"/>
+        </Cost>
+        <CursorEffect value="AnathemaLightningStormSearch"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="AnathemaLightningStorm">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+    </CAbilEffectInstant>
+    <CAbilTrain id="HangarTrain">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <Activity value="UI/Building"/>
+        <InfoArray index="Train1" Time="40">
+            <Button DefaultButtonFace="BlimpSynoid" State="Restricted" Requirements="BeSuperHangar"/>
+            <Unit value="BlimpSynoid"/>
+        </InfoArray>
+        <InfoArray index="Train2" Time="60">
+            <Button DefaultButtonFace="Chopper" State="Restricted"/>
+            <Unit value="Chopper"/>
+        </InfoArray>
+        <InfoArray index="Train3" Time="60">
+            <Button DefaultButtonFace="UmpireCraft" State="Restricted" Requirements="BeSuperHangar"/>
+            <Unit value="UmpireCraft"/>
+        </InfoArray>
+        <InfoArray index="Train4" Time="100">
+            <Button DefaultButtonFace="SynoidCapitalShip" State="Restricted" Requirements="AnathemaReq"/>
+            <Unit value="SynoidCapitalShip"/>
+        </InfoArray>
+        <InfoArray index="Train5" Time="42">
+            <Button DefaultButtonFace="SynoidGriffon" State="Restricted"/>
+            <Unit value="SynoidGriffon"/>
+        </InfoArray>
+        <InfoArray index="Train6" Time="60" Effect="MercAirDrop">
+            <Button DefaultButtonFace="Buoy" Requirements="HaveSateliteUplink"/>
+            <Unit value="Buoy"/>
+        </InfoArray>
+        <InfoArray index="Train7" Time="60">
+            <Button DefaultButtonFace="Liberator"/>
+            <Unit value="Liberator"/>
+        </InfoArray>
+    </CAbilTrain>
+    <CAbilEffectTarget id="SeverPsiLink">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="SeverPsiLinkABA"/>
+    </CAbilEffectTarget>
+    <CAbilEffectTarget id="SynoidMineAttack">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Flags index="AutoCast" value="1"/>
+        <Flags index="AutoCastOn" value="1"/>
+        <Cost>
+            <Cooldown TimeUse="2.5"/>
+        </Cost>
+        <Range value="200"/>
+        <Arc value="0.9997"/>
+        <AutoCastFilters value="Air;Self,Player,Ally,Neutral,Missile,Destructible,Stasis,Dead,Hidden,Invulnerable"/>
+        <AutoCastRange value="5"/>
+        <AINotifyEffect value="SJCloakedMineAttack"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="Attack">
+            <Flags index="ShowInGlossary" value="0"/>
+        </CmdButtonArray>
+    </CAbilEffectTarget>
+    <CAbilTrain id="GarrisonTrain">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <InfoArray index="Train1" Time="21.4">
+            <Button DefaultButtonFace="Servitor" State="Restricted"/>
+            <Unit value="Servitor"/>
+        </InfoArray>
+        <InfoArray index="Train2" Time="31">
+            <Button DefaultButtonFace="Atrocity" Requirements="AtrocityReq"/>
+            <Unit value="Atrocity"/>
+        </InfoArray>
+        <InfoArray index="Train3" Time="50">
+            <Button DefaultButtonFace="Bloodletter" Requirements="HaveIndoctrinator"/>
+            <Unit value="Bloodletter"/>
+        </InfoArray>
+        <InfoArray index="Train4" Time="28">
+            <Button DefaultButtonFace="Cremator" Requirements="BeSuperGarrison"/>
+            <Unit value="Cremator"/>
+        </InfoArray>
+    </CAbilTrain>
+    <CAbilBuild id="SynoidBuild">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:MorphsandBurrows"/>
+        <FlagArray index="PeonHide" value="1"/>
+        <FlagArray index="PeonKillFinish" value="1"/>
+        <FlagArray index="RangeIncludesBuilding" value="0"/>
+        <InfoArray index="Build1" Unit="MycoChoir" Time="100">
+            <Button DefaultButtonFace="MycoChoir"/>
+        </InfoArray>
+        <InfoArray index="Build2" Unit="HellstormTurret" Time="55">
+            <Button DefaultButtonFace="DeployHellstormMissileTurret" Requirements="HaveSateliteUplink"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build3" Unit="SatComTower" Time="60">
+            <Button DefaultButtonFace="DeploySatComTower" Requirements="HaveSateliteUplink"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build4" Unit="ARESSynoid" Time="90">
+            <Button DefaultButtonFace="SynoidDeployARES" Requirements="HaveBioSynthFacility"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build5" Unit="SynoidNukePack" Time="5" Alert="CalldownLaunch">
+            <Button DefaultButtonFace="NukePack" Requirements="HaveBioSynthFacility"/>
+        </InfoArray>
+        <InfoArray index="Build6" Unit="HailfireMortar" Time="40">
+            <Button DefaultButtonFace="ChargeAncientXelNagaArtifact" Requirements="HaveMunitionsDepot"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build7" Unit="PowerSupply">
+            <Button DefaultButtonFace="PowerSupply"/>
+        </InfoArray>
+        <InfoArray index="Build8" Unit="PowerMatrixAmplifier">
+            <Button DefaultButtonFace="PowerMatrixAmplifier"/>
+        </InfoArray>
+        <InfoArray index="Build9" Unit="UmpireCraft">
+            <Button DefaultButtonFace="UmpireCraft"/>
+        </InfoArray>
+        <InfoArray index="Build10" Unit="SynoidMindControlTower" Time="100">
+            <Button DefaultButtonFace="SynoidMindControlTower" Requirements="HaveBioSynthFacility"/>
+        </InfoArray>
+    </CAbilBuild>
+    <CAbilMorph id="UpgradeToSuperHangar">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:MorphsandBurrows"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SuperHangar"/>
+        <CmdButtonArray index="Cancel" DefaultButtonFace="CancelMutateMorph"/>
+        <Flags index="BestUnit" value="1"/>
+        <Flags index="DisableAbils" value="1"/>
+        <Flags index="FastBuild" value="1"/>
+        <Flags index="Interruptible" value="1"/>
+        <Flags index="Produce" value="1"/>
+        <Flags index="ShowProgress" value="1"/>
+        <InfoArray Score="1" Unit="SuperHangar">
+            <SectionArray index="Abils">
+                <DurationArray index="Delay" value="50"/>
+            </SectionArray>
+            <SectionArray index="Actor">
+                <DurationArray index="Duration" value="50"/>
+            </SectionArray>
+            <SectionArray index="Facing">
+                <DurationArray index="Delay" value="5"/>
+            </SectionArray>
+            <SectionArray index="Stats">
+                <DurationArray index="Delay" value="50"/>
+            </SectionArray>
+        </InfoArray>
+        <Alert value="UpgradeComplete_Terr"/>
+        <Activity value="UI/Upgrading"/>
+        <ValidatorArray value="BREitherOr"/>
+    </CAbilMorph>
+    <CAbilMorph id="UpgradeToSuperGarrison">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:MorphsandBurrows"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SuperGarrison"/>
+        <CmdButtonArray index="Cancel" DefaultButtonFace="CancelMutateMorph"/>
+        <Flags index="BestUnit" value="1"/>
+        <Flags index="DisableAbils" value="1"/>
+        <Flags index="FastBuild" value="1"/>
+        <Flags index="Interruptible" value="1"/>
+        <Flags index="Produce" value="1"/>
+        <Flags index="ShowProgress" value="1"/>
+        <InfoArray Score="1" Unit="SuperGarrison">
+            <SectionArray index="Abils">
+                <DurationArray index="Delay" value="50"/>
+            </SectionArray>
+            <SectionArray index="Actor">
+                <DurationArray index="Duration" value="50"/>
+            </SectionArray>
+            <SectionArray index="Facing">
+                <DurationArray index="Delay" value="5"/>
+            </SectionArray>
+            <SectionArray index="Stats">
+                <DurationArray index="Delay" value="50"/>
+            </SectionArray>
+        </InfoArray>
+        <Alert value="UpgradeComplete_Terr"/>
+        <Activity value="UI/Upgrading"/>
+        <ValidatorArray value="BREitherOr"/>
+    </CAbilMorph>
+    <CAbilMorph id="UpgradeToSuperAssembly">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:MorphsandBurrows"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SuperAssembly"/>
+        <CmdButtonArray index="Cancel" DefaultButtonFace="CancelMutateMorph"/>
+        <Flags index="BestUnit" value="1"/>
+        <Flags index="DisableAbils" value="1"/>
+        <Flags index="FastBuild" value="1"/>
+        <Flags index="Interruptible" value="1"/>
+        <Flags index="Produce" value="1"/>
+        <Flags index="ShowProgress" value="1"/>
+        <InfoArray Score="1" Unit="SuperAssembly">
+            <SectionArray index="Abils">
+                <DurationArray index="Delay" value="50"/>
+            </SectionArray>
+            <SectionArray index="Actor">
+                <DurationArray index="Duration" value="50"/>
+            </SectionArray>
+            <SectionArray index="Facing">
+                <DurationArray index="Delay" value="5"/>
+            </SectionArray>
+            <SectionArray index="Stats">
+                <DurationArray index="Delay" value="50"/>
+            </SectionArray>
+        </InfoArray>
+        <Alert value="UpgradeComplete_Terr"/>
+        <Activity value="UI/Upgrading"/>
+        <ValidatorArray value="BREitherOr"/>
+    </CAbilMorph>
+</Catalog>

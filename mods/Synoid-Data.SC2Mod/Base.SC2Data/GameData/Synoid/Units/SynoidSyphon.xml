@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorUnit id="SynoidSyphon" parent="TerranBuildingEx" unitName="SynoidSyphon">
+        <Aliases value="_UnitHuge"/>
+        <Macros value="ExtractAnim"/>
+        <On index="69" Terms="UnitConstruction.SynoidSyphon.Start" Send="Create RefineryBuild"/>
+        <On Terms="Behavior.HarvestableVespeneGeyserGas.Deplete" Send="SetTintColor 255,170,170"/>
+        <On Terms="Behavior.HarvestableVespeneGeyserGas.Deplete" Send="AnimGroupRemove D"/>
+        <On Terms="Behavior.HarvestableVespeneGeyserGas.Deplete" Send="ModelSwap SyphonOff"/>
+        <On Terms="Behavior.HarvestableVespeneGeyserGas.Restore" Send="SetTintColor 255,255,255"/>
+        <On Terms="Behavior.HarvestableVespeneGeyserGas.Restore" Send="ModelSwap Syphon"/>
+        <On Terms="Behavior.HarvestableVespeneGeyserGas.Restore" Send="AnimGroupApply D"/>
+        <On Terms="Behavior.ColonyInfestation.On" Send="Create InfestationRefinery"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit NoVespene" Send="DeathCustomize Empty"/>
+        <On Terms="UnitBirth.SynoidSyphon" Send="TimerSet 0.100000 HideGeyser"/>
+        <On Terms="AbilMorph.*.Finish; MorphFrom Refinery" Send="Destroy"/>
+        <On Terms="UnitBirth.RefineryPipes" Send="Create"/>
+        <On Terms="UnitDeathCustomize; Option Model Low" Send="DeathCustomize Low"/>
+        <Model value="Syphon"/>
+        <Scale value="0.900000"/>
+        <CreepHeightClass value="Medium"/>
+        <BuildModel value="BeaconExpand"/>
+        <DeathArray index="Normal" ModelLink="RefineryDeath"/>
+        <DeathArray index="UnderConstruction" ModelLink="TerranBuildingDeath" SoundLink="Refinery_Explode"/>
+        <DeathCustoms ModelLink="RefineryEmptyDeath" Name="Empty"/>
+        <DeathCustoms ModelLink="RefineryDeathLow" SoundLink="Terran_ExplosionMedium" Name="Low"/>
+        <PlacementModel value="RefineryPlacement"/>
+        <PlacementActorModel value="RefineryPlacementModel"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <BarOffset value="160"/>
+        <BarWidth value="120"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Refinery.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-building-terran-refinery.dds"/>
+        <NameOffset value="110"/>
+        <SoundArray index="Ready" value="Refinery_Ready"/>
+        <SoundArray index="What" value="Refinery_What"/>
+        <StatusHarvesterData Text="UI/HarvesterCountVespene"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Textures\btn-building-terran-refinery.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Refinery.dds"/>
+        </Wireframe>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+    </CActorUnit>
+    <CModel id="Syphon" parent="RefineryBase">
+        <Model value="Assets\Buildings\Terran\Syphon.m3"/>
+        <LowQualityModel value="Syphon"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CUnit id="SynoidSyphon" parent="Refinery">
+        <Name value="Unit/Name/SynoidSyphon"/>
+        <Description value="Button/Tooltip/SynoidSyphon"/>
+        <ReviveType value="SynoidSyphon"/>
+        <Race value="Synd"/>
+        <BehaviorArray index="0" Link="RegenBioSteel"/>
+        <BehaviorArray index="1" Link="HarvestableVespeneGeyserGas"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <BuildOnAs index="0" value="SynoidSyphonRich"/>
+        <TacticalAI value="Refinery2"/>
+        <LeaderAlias value="SynoidSyphon"/>
+        <HotkeyAlias value="SynoidSyphon"/>
+        <SelectAlias value="SynoidSyphon"/>
+        <SubgroupAlias value="SynoidSyphon"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <AIEvaluateAlias value="SynoidSyphon"/>
+        <ReviveInfoBase>
+            <Charge Link="Refinery2/Revive"/>
+            <Cooldown Link="Refinery2/Revive"/>
+        </ReviveInfoBase>
+        <AbilArray Link="SynoidSalvageRefund"/>
+        <AbilArray Link="NukePackArmCharge"/>
+        <CardLayouts index="0">
+            <LayoutButtons index="2" Column="4"/>
+            <LayoutButtons Face="NukePackArm" Type="AbilCmd" AbilCmd="NukePackArmCharge,On" Row="1" Column="3"/>
+            <LayoutButtons Face="SynoidSalvage" Type="AbilCmd" AbilCmd="SynoidSalvageRefund,Execute" Row="2" Column="2"/>
+        </CardLayouts>
+        <GlossaryPriority value="12"/>
+        <GlossaryAlias value="SynoidSyphon"/>
+    </CUnit>
+</Catalog>

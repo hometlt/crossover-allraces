@@ -210,76 +210,47 @@ try {
     const unterminated = files.filter(file=>/\.galaxy$/i.test(file.path) &&
       /(?:^|\n)[ \t]*include[ \t]+"[^"\r\n]*"[^\r\n]*$/.test(file.bytes.toString('utf8'))).map(file=>file.path)
     assert.deepEqual(unterminated,[],'Galaxy files end with an include without a line break')
-    if (pvp2) {
-      const expected = ['Esch','LuxoriaCoop']
-      const removed = []
-      const reassigned = []
+    // Eschata (Esch) and Luxoria Co-op are not part of any All Races build. Every record declared under
+    // Synoid-Data GameData/Eschata/ is dropped (Synoid itself names none of them since its records moved
+    // to GameData/Synoid/), and LuxoriaCoop is shipped by the Co-op mod only.
+    {
+      const shared = new Set(['RTSChangelingCustomDisguise','RTSChangelingHasCustomDisguise'])
+      const eschataRoot = path.join(inputDirectory('Synoid-Data.SC2Mod'),'Base.SC2Data','GameData','Eschata')
+      const eschata = []
+      for (const entry of await readdir(eschataRoot,{recursive:true,withFileTypes:true})) {
+        if (!entry.isFile() || !/\.xml$/i.test(entry.name)) continue
+        const xml = await readFile(path.join(entry.parentPath,entry.name),'utf8')
+        const catalog = parseCatalogXmlElements(xml).find(element=>element.name==='Catalog')
+        for (const element of catalog?.children ?? []) {
+          const id = element.attributes?.id
+          if (id && !shared.has(id)) eschata.push([element.name,id])
+        }
+      }
+      assert(eschata.some(([type,id])=>type==='CRace'&&id==='Esch'), 'Eschata race declaration not found')
+      const excluded = [...eschata,['CRace','LuxoriaCoop']]
+      const found = new Map(excluded.map(([type,id])=>[type+'/'+id,0]))
       const catalogs = files.filter(file=>/^Base\.SC2Data\/GameData\/.+\.xml$/i.test(file.path))
+      let cases = 0
       for (const file of catalogs) {
         let xml = file.bytes.toString('utf8')
-        if (!/\b(?:Esch|LuxoriaCoop)\b/.test(xml)) continue
-        const catalog = parseCatalogXmlElements(xml).find(element=>element.name==='Catalog')
-        for (const entry of catalog?.children ?? []) {
-          const id = entry.attributes.id
-          if (entry.name === 'CRace' && expected.includes(id)) {
-            const result = removeCatalogEntityXml(xml,'CRace',id)
-            assert(result.changed, `${file.path}: ${id}: ${result.reason}`)
+        const original = xml
+        for (const [type,id] of excluded) {
+          if (!xml.includes(id)) continue
+          for (;;) {
+            const result = removeCatalogEntityXml(xml,type,id)
+            if (!result.changed) break
             xml = result.text
-            removed.push(id)
-          }
-          // Keep the units and build recipes used by Synoid with a valid race reference.
-          if (entry.name === 'CUnit' && entry.children.some(field=>field.name==='Race'&&field.attributes.value==='Esch')) {
-            const result = patchCatalogField(xml,'CUnit',id,'Race','Synd')
-            assert(result.changed, `${file.path}: ${id}: ${result.reason}`)
-            xml = result.text
-            reassigned.push(id)
+            found.set(type+'/'+id,found.get(type+'/'+id)+1)
           }
         }
-        file.bytes = Buffer.from(xml)
+        // Eschata's case of the Synoid disguise switch and validator (GameData/Eschata/Support/RTSChangeling.xml)
+        xml = xml.replace(/[ \t]*<(?:CaseArray|CombineArray)\b[^<>]*"RTSChangelingTargetEsch"[^<>]*\/>[ \t]*(?:\r?\n)?/g,()=>(cases++,''))
+        if (xml !== original) file.bytes = Buffer.from(xml)
       }
-      assert.deepEqual(removed.sort(),expected,'Unexpected PvP2 race declarations')
-      // Preserve the two disguise routes after the formerly Esch units share Synd's Race field.
-      if (reassigned.length) {
-        const esch = 'RTSChangelingTargetEsch'
-        const servitor = 'DisguiseAsServitor'
-        const comparison = 'CValidatorUnitCompareField'
-        const combine = 'CValidatorCombine'
-        const updated = []
-        const entry = (type,id,body)=>`<${type} id="${id}">${body}</${type}>`
-        const link = id=>`<CombineArray value="${id}"/>`
-        for (const file of catalogs) {
-          let xml = file.bytes.toString('utf8')
-          if (!xml.includes(esch) && !xml.includes(servitor)) continue
-          const insert = (type,id,body) => {
-            const result = insertCatalogEntityXml(xml,type,id,entry(type,id,body))
-            assert(result.changed, `${file.path}: ${id}: ${result.reason}`)
-            xml = result.text
-          }
-          for (const id of [esch,servitor]) {
-            if (!readCatalogEntityDeclaration(xml,comparison,id)) continue
-            const result = removeCatalogEntityXml(xml,comparison,id)
-            assert(result.changed, `${file.path}: ${id}: ${result.reason}`)
-            xml = result.text
-            if (id === esch) {
-              const leaves = reassigned.map(unit=>{
-                assert(/^[A-Za-z0-9_@]+$/.test(unit), `Unexpected unit ID ${unit}`)
-                const leaf = esch + '_' + unit
-                insert('CValidatorUnitType',leaf,`<Value value="${unit}"/>`)
-                return link(leaf)
-              })
-              insert(combine,esch,'<Type value="Or"/>'+leaves.join(''))
-            } else {
-              insert(comparison,servitor+'Race','<Field value="Race"/><Value value="Synd"/>')
-              insert(combine,servitor+'ExcludeEsch',link(esch)+'<Negate value="1"/>')
-              insert(combine,servitor,'<Type value="And"/>'+link(servitor+'Race')+link(servitor+'ExcludeEsch'))
-            }
-            updated.push(id)
-          }
-          file.bytes = Buffer.from(xml)
-        }
-        assert.deepEqual(updated.sort(),[servitor,esch].sort(),'Unexpected Synoid disguise declarations')
-      }
-      report.raceExclusions = {removed,reassignedToSynoid:reassigned.sort()}
+      const missing = [...found].filter(([,count])=>count===0).map(([key])=>key)
+      assert.deepEqual(missing,[],'Eschata or LuxoriaCoop records not found in the merged catalogs')
+      assert.equal(cases,2,'Expected the Eschata case once in RTSChangelingCustomDisguise and RTSChangelingHasCustomDisguise')
+      report.raceExclusions = {removed:['Esch','LuxoriaCoop'],eschataRecords:eschata.length,changelingCases:cases}
     }
     const categoryStrings = new Map()
     for (const layer of selected) {

@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectInstant id="ALLRACE2UmpireCraftRush">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="ALLRACE2UmpireRushSpeedBoost"/>
+        <Flags index="Transient" value="1"/>
+        <Cost>
+            <Cooldown TimeUse="28"/>
+        </Cost>
+        <AINotifyEffect value="ALLRACE2UmpireRushSpeedBoost"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="ALLRACE2SynoidUmpireRush">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+    </CAbilEffectInstant>
+    <CAbilBuild id="UmpireBuild">
+        <TechPlayer value="Upkeep"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <InfoArray index="Build1" Unit="BomberBot">
+            <Resource index="Minerals" value="50"/>
+            <Resource index="Vespene" value="15"/>
+            <Charge>
+                <CountMax value="2"/>
+                <CountStart value="1"/>
+                <CountUse value="1"/>
+                <Link value="Abil/UmpireBuild/BombBot"/>
+                <TimeUse value="45"/>
+            </Charge>
+            <Button DefaultButtonFace="TankBuster"/>
+        </InfoArray>
+    </CAbilBuild>
+    <CAbilEffectTarget id="DeployExplosiveStrider">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <InfoTooltipPriority value="11"/>
+        <Effect index="0" value="ExplosiveStriderReleaseCE"/>
+        <Flags index="AllowMovement" value="1"/>
+        <Cost>
+            <Resource index="Minerals" value="50"/>
+            <Resource index="Vespene" value="15"/>
+            <Vital index="Energy" value="65"/>
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="1"/>
+                <CountUse value="1"/>
+                <TimeUse value="22"/>
+            </Charge>
+            <Cooldown Link="SynoidSatComDeployWarDrones" Location="Unit"/>
+        </Cost>
+        <Placeholder value="BomberBot"/>
+        <Range value="3"/>
+        <ProducedUnitArray value="BomberBot"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="TankBuster"/>
+        <PlaceUnit value="BomberBot"/>
+    </CAbilEffectTarget>
+    <CActorAction id="ExplosiveStriderRelease" parent="GenericAttack" effectImpact="RemovePrecursor" effectLaunch="ExplosiveStriderReleaseLM">
+        <LaunchAssets Sound="Vulture_SpiderMinePlace"/>
+        <ImpactMap index="None" Model="PointDefenseDroneAttackBeamImpact" Sound="Raven_PointDefenseDroneReleaseImpact"/>
+    </CActorAction>
+    <CActorMissile id="ExplosiveStriderReleaseMissile" parent="GenericAttackMissile" unitName="ExplosiveStriderReleaseWeapon"/>
+    <CActorUnit id="UmpireCraft" parent="GenericUnitStandard" unitName="UmpireCraft">
+        <Aliases value="_UnitLarge"/>
+        <Macros value="BuildAnim"/>
+        <Macros value="RavenSpellAnim"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <Macros value="PhysicsDeathsSwarmAir"/>
+        <Macros value="PhysicsDeathsVoidAir"/>
+        <On Terms="Abil.SeekerMissile.SourceCastStart" Send="$Spell"/>
+        <On Terms="Abil.PlacePointDefenseDrone.SourceCastStart" Send="$Spell"/>
+        <On Terms="Abil.BuildAutoTurret.SourceCastStart" Send="$Spell"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Raven_Land"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit HaveVoidShade" Send="DeathCustomize Shadow"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit HaveTerrazineShadow" Send="DeathCustomize Shadow"/>
+        <On Terms="Abil.RavenScramblerMissile.SourceCastStart" Send="$Spell"/>
+        <On Terms="Abil.RavenRepairDrone.SourceCastStart" Send="$Spell"/>
+        <On Terms="Abil.RavenShredderMissile.SourceCastStart" Send="$Spell"/>
+        <HostSiteOps Ops="SOpBankerRaven"/>
+        <Model value="Umpire"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Umpire"/>
+        <DeathArray index="Normal" ModelLink="UmpireDeath" SoundLink="Raven_Explode"/>
+        <DeathCustoms>
+            <ActorModel value="RavenDeathRagdoll"/>
+            <ModelLink value="RavenDeathRagdoll"/>
+            <Name value="RagdollBasic"/>
+            <PhysicsMatchKeysOrdered value="BasicAir,Basic"/>
+            <BodySquibs Name="Basic" Model="TerranSquibDeathRagdoll"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms>
+            <ModelLink value="DeathVoidShadowSmall"/>
+            <SoundLink value="ShadowUnit_DeathFX"/>
+            <VoiceLink value="ShadowUnit_DeathVox"/>
+            <Name value="Shadow"/>
+        </DeathCustoms>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionFlier"/>
+        <PhysicsMatchKeysOrdered value="BasicAir,Basic"/>
+        <PlacementModel value="Umpire"/>
+        <PortraitModel value="PortraitUmpireCraft"/>
+        <StandAnimTurnTime value="3"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.250000,0.500000"/>
+            <RangeDown value="5.000000"/>
+            <RangeDownFade value="1.000000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleMassive15"/>
+        </TerrainSquibs>
+        <AbilSoundArray AbilCmd="DeployExplosiveStrider,255" Sound="Raven_HunterSeekerVO"/>
+        <BarOffset value="55"/>
+        <ErrorArray Error="CantBuildLocationInvalid" Sound="e_cmdBuildTechRequirementsNotMet_Terr"/>
+        <ErrorArray Error="CantFindPlacementLocation" Sound="e_cmdBuildTechRequirementsNotMet_Terr"/>
+        <ErrorArray Error="CantBuildOnThat" Sound="e_cmdBuildTechRequirementsNotMet_Terr"/>
+        <GroupIcon>
+            <Image value="Assets\UI\Synoid\UmpireCraftWireFrame.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-raven.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <SoundArray index="Birth" value="Amb_ElectricArc_UmojanLabScienceComplex"/>
+        <SoundArray index="Ready" value="Synoid_UmpireCraft_Ready"/>
+        <SoundArray index="Help" value="Synoid_UmpireCraft_Help"/>
+        <SoundArray index="What" value="Synoid_UmpireCraft_What"/>
+        <SoundArray index="Yes" value="Synoid_UmpireCraft_What"/>
+        <SoundArray index="Attack" value="Synoid_UmpireCraft_Attack"/>
+        <SoundArray index="Pissed" value="Raven_Pissed"/>
+        <SoundArray index="Movement" value="Raven_Movement"/>
+        <UnitIcon value="Assets\Textures\talent-swann-level05-vespenedrone.dds"/>
+        <Wireframe>
+            <Image value="Assets\UI\Synoid\UmpireCraftWireFrame.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CBehaviorBuff id="SynoidUmpireRushActive">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Icons\Synoid\UmpireRush.dds"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <RemoveValidatorArray value="NotHaveScramblerMissileBehavior"/>
+        <Duration value="4.2"/>
+        <Modification MoveSpeedMultiplier="1.7" AccelerationBonus="500" DecelerationBonus="500"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ExplosiveStriderTimedLife" parent="TimedLife">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <Duration value="20"/>
+    </CBehaviorBuff>
+    <CEffectApplyBehavior id="ALLRACE2UmpireRushSpeedBoost">
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="SynoidUmpireRushActive"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="UmpireBombotDisruptionAB">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="BombDisruption"/>
+    </CEffectApplyBehavior>
+    <CEffectCreateUnit id="ExplosiveStriderReleaseCE">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetPoint"/>
+        <SpawnEffect value="ExplosiveStriderReleaseSet"/>
+        <SpawnUnit value="BomberBot"/>
+    </CEffectCreateUnit>
+    <CEffectLaunchMissile id="ExplosiveStriderReleaseLM">
+        <EditorCategories value="Race:Synoid"/>
+        <LaunchLocation Value="CasterUnit"/>
+        <FinishEffect value="RemovePrecursor"/>
+        <AmmoUnit value="ExplosiveStriderReleaseWeapon"/>
+        <PlaceholderUnit value="BomberBot"/>
+    </CEffectLaunchMissile>
+    <CEffectSet id="ExplosiveStriderReleaseSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="PointDefenseDroneTimedLife2"/>
+        <EffectArray value="ExplosiveStriderReleaseLM"/>
+        <EffectArray value="MakePrecursor"/>
+        <EffectArray value="UmpireBombotDisruptionAB"/>
+    </CEffectSet>
+    <CEffectApplyBehavior id="PointDefenseDroneTimedLife2">
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="ExplosiveStriderTimedLife"/>
+    </CEffectApplyBehavior>
+    <CModel id="ExplosiveStriderReleaseWeapon" parent="MissileFX">
+        <Model value="Assets\Doodads\Barrels\Barrels_00.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="Umpire" parent="RavenBase">
+        <Model value="Assets\Units\Terran\SwannVespeneDrone\SwannVespeneDrone.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="UmpireDeath" parent="RavenDeathBase">
+        <Model value="Assets\Units\Terran\SwannVespeneDrone_Death\SwannVespeneDrone_Death.m3"/>
+        <VariationCount value="1"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="PortraitUmpireCraft" parent="RavenPortraitBase">
+        <Model value="Assets\Portraits\Terran\Raven_Umojan_Portrait\Raven_Umojan_Portrait.m3"/>
+        <Image value="Assets\Textures\Raven_Umojan_Portrait_Static.dds"/>
+        <Lighting value="Raven_Umojan_Portrait"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CSound id="Synoid_UmpireCraft_Ready" parent="Ready">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\ElectricFence_Lp_1.wav" Pitch="11.660000,11.660000"/>
+        <AssetArray File="Assets\Sounds\EmpGenerator_Electric_Arc_02.wav"/>
+        <Volume value="-1.000000,-1.000000"/>
+    </CSound>
+    <CSound id="Synoid_UmpireCraft_Attack" parent="ProtossAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\COD_FlatBedTruck_Electric_Burst_01.wav"/>
+        <AssetArray File="Assets\Sounds\COD_FlatBedTruck_Electric_Burst_02.wav" Pitch="13.030000,13.030000"/>
+        <AssetArray File="Assets\Sounds\COD_FlatBedTruck_StandMorph_Electric_Loop_07.wav" Pitch="10.969999,10.969999"/>
+        <AssetArray File="Assets\Sounds\COD_FlatBedTruck_StandMorph_Electric_Loop_08.wav" Pitch="24.000000,24.000000"/>
+        <AssetArray File="Assets\Sounds\COD_FlatBedTruck_StandMorph_Start_Electric.wav"/>
+        <Volume value="-4.200000,-4.200000"/>
+    </CSound>
+    <CSound id="Synoid_UmpireCraft_What" parent="ProtossAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\COD_FlatBedTruck_StandMorph_Electric_Lp_01.wav" Pitch="6.170000,6.170000"/>
+        <AssetArray File="Assets\Sounds\COD_FlatBedTruck_StandMorph_Electric_Lp_01.wav" Pitch="14.400000,14.400000"/>
+        <AssetArray File="Assets\Sounds\COD_FlatBedTruck_StandMorph_Electric_Lp_02.wav" Pitch="10.290000,10.290000"/>
+        <Volume value="-19.500000,-19.500000"/>
+    </CSound>
+    <CUnit id="ExplosiveStriderReleaseWeapon" parent="MISSILE_INVULNERABLE">
+        <Race value="Synd"/>
+        <Mover value="InfestedTerransLayEggWeapon"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="UmpireCraft" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="AlwaysThreatens" value="1"/>
+        <FlagArray index="AIThreatGround" value="1"/>
+        <FlagArray index="AIThreatAir" value="1"/>
+        <FlagArray index="AICaster" value="1"/>
+        <FlagArray index="AISupport" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Flying" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="300"/>
+        <LifeMax value="300"/>
+        <LifeArmor value="2"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <Mover value="Fly"/>
+        <Speed value="2.9492"/>
+        <Acceleration value="1000"/>
+        <StationaryTurningRate value="999.8437"/>
+        <TurningRate value="999.8437"/>
+        <Sight value="11"/>
+        <Height value="3.75"/>
+        <VisionHeight value="4"/>
+        <Food value="-3"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="225"/>
+        <CostResource index="Vespene" value="150"/>
+        <RepairTime value="48"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="45"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="UmpireBuild"/>
+        <AbilArray Link="ALLRACE2UmpireCraftRush"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="AcquireMove" Type="AbilCmd" AbilCmd="move,AcquireMove" Row="0" Column="4"/>
+            <LayoutButtons Face="TankBuster" Type="AbilCmd" AbilCmd="UmpireBuild,Build1" Row="2" Column="0"/>
+            <LayoutButtons Face="ALLRACE2SynoidUmpireRush" Type="AbilCmd" AbilCmd="ALLRACE2UmpireCraftRush,Execute" Row="2" Column="1"/>
+        </CardLayouts>
+        <Radius value="0.625"/>
+        <SeparationRadius value="0.625"/>
+        <ScoreMake value="375"/>
+        <ScoreKill value="375"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="12"/>
+        <MinimapRadius value="0.625"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <TacticalAIThink value="AIThinkRaven"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="15"/>
+        <GlossaryStrongArray value="Banshee"/>
+        <GlossaryStrongArray value="LurkerMP"/>
+        <GlossaryStrongArray value="DarkTemplar"/>
+        <KillDisplay value="Always"/>
+        <RankDisplay value="Always"/>
+        <WeaponArray Link="SynoidUmpireSwarm"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <AIKiteRange value="4"/>
+    </CUnit>
+</Catalog>

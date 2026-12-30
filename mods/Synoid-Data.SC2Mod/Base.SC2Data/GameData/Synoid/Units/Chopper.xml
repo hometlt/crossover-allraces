@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectTarget id="SynoidCossackMagMine">
+        <Alignment value="Negative"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="SynoidMineAttack"/>
+        <Flags index="AllowMovement" value="1"/>
+        <Flags index="RequireTargetVision" value="0"/>
+        <Cost>
+            <Vital index="Energy" value="50"/>
+        </Cost>
+        <Range value="25"/>
+        <CursorEffect value="RavagerCorrosiveBileCursorDummy"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="MagMine"/>
+    </CAbilEffectTarget>
+    <CActorSound id="SynoidCossackMagMineLaunchSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Abil.SynoidCossackMagMine.SourcePrepStart" Send="Create"/>
+        <Sound value="SkyTank_Death_Explosion"/>
+    </CActorSound>
+    <CActorUnit id="Chopper" parent="GenericUnitStandard" unitName="Chopper">
+        <Aliases value="_UnitLarge"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <Macros value="PhysicsDeathsSwarmAir"/>
+        <Macros value="PhysicsDeathsVoidAir"/>
+        <On Terms="UnitPortrait.*.Configure; ValidateUnit Cloaked" Target="::PortraitGameSelf" Send="AnimBracketStart Visor Morph,Start Morph,Stand Morph,End Instant"/>
+        <On Terms="UnitPortrait.*.Configure; ValidateUnit NotCloaked" Target="::PortraitGameSelf" Send="AnimBracketStop Visor Instant"/>
+        <On Terms="Behavior.BansheeCloak.On" Send="StatusIncrement Cloaked"/>
+        <On Terms="Behavior.CloakFieldEffect.On" Send="StatusIncrement Cloaked"/>
+        <On Terms="Behavior.BansheeCloak.Off" Send="StatusDecrement Cloaked"/>
+        <On Terms="Behavior.CloakFieldEffect.Off" Send="StatusDecrement Cloaked"/>
+        <On Terms="Behavior.BansheeCloak.On; IsStatus Cloaked 1" Target="::PortraitGameSelf" Send="AnimBracketStart Visor Morph,Start Morph,Stand Morph,End"/>
+        <On Terms="Behavior.BansheeCloak.Off; IsStatus Cloaked 0" Target="::PortraitGameSelf" Send="AnimBracketStop Visor"/>
+        <On Terms="Behavior.CloakFieldEffect.On; IsStatus Cloaked 1" Target="::PortraitGameSelf" Send="AnimBracketStart Visor Morph,Start Morph,Stand Morph,End"/>
+        <On Terms="Behavior.CloakFieldEffect.Off; IsStatus Cloaked 0" Target="::PortraitGameSelf" Send="AnimBracketStop Visor"/>
+        <On Terms="Behavior.BansheeCloakCrossSpectrumDampeners.On" Target="::PortraitGameSelf" Send="AnimBracketStart Visor Morph,Start Morph,Stand Morph,End"/>
+        <On Terms="Behavior.BansheeCloakCrossSpectrumDampeners.Off" Target="::PortraitGameSelf" Send="AnimBracketStop Visor"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Banshee_Land"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit HaveVoidShade" Send="DeathCustomize Shadow"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit HaveTerrazineShadow" Send="DeathCustomize Shadow"/>
+        <On Terms="UnitMovementUpdate.*.Walk; ValidateUnit HaveBansheeSpeed" Send="Create BansheeBoostModel"/>
+        <On Terms="UnitMovementUpdate.*.Stand; ValidateUnit HaveBansheeSpeed" Target="BansheeBoostModel" Send="Destroy"/>
+        <On Terms="UnitMovementUpdate.*.Walk; ValidateUnit HaveBansheeSpeed" Send="Create ActorSound_Banshee_MovementBoost"/>
+        <On Terms="UnitMovementUpdate.*.Stand; ValidateUnit HaveBansheeSpeed" Target="ActorSound_Banshee_MovementBoost" Send="Destroy"/>
+        <HostSiteOps Ops="SOpBankerBanshee"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <Baselines index="Walk" BlendIn="0.750000" BlendOut="1.000000"/>
+        <DeathArray index="Normal" ModelLink="BansheeDeath" SoundLink="Banshee_Explode"/>
+        <DeathCustoms>
+            <ActorModel value="BansheeDeathRagdoll"/>
+            <ModelLink value="BansheeDeathRagdoll"/>
+            <Name value="RagdollBasic"/>
+            <PhysicsMatchKeysOrdered value="BasicAir,Basic"/>
+            <BodySquibs Name="Basic" Model="TerranSquibDeathRagdoll"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms>
+            <ModelLink value="DeathVoidShadowMedium"/>
+            <SoundLink value="ShadowUnit_DeathFX"/>
+            <VoiceLink value="ShadowUnit_DeathVox"/>
+            <Name value="Shadow"/>
+        </DeathCustoms>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionFlier"/>
+        <PhysicsMatchKeysOrdered value="BasicAir,Basic"/>
+        <PortraitModel value="SynoidBattlecruiserGiantPortrait"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.250000,0.500000"/>
+            <RangeDown value="5.000000"/>
+            <RangeDownFade value="1.000000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleMassive15"/>
+        </TerrainSquibs>
+        <BarOffset value="60"/>
+        <BarWidth value="90"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-chopper.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\btn-synoid-unit-chopper.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-shipplatinglevel0.dds"/>
+        <NameOffset value="60"/>
+        <SoundArray index="Ready" value="Synoid_Cossack_Ready"/>
+        <SoundArray index="Help" value="Synoid_UmpireCraft_Help"/>
+        <SoundArray index="What" value="Synoid_Cossack_Ready"/>
+        <SoundArray index="Yes" value="Synoid_Cossack_Ready"/>
+        <SoundArray index="Attack" value="Synoid_Cossack_Attack"/>
+        <SoundArray index="Pissed" value="Wraith_What_NP"/>
+        <SoundArray index="Movement" value="BlimpMovement"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-chopper.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-chopper.dds"/>
+        </Wireframe>
+        <Scale value="0.900000,0.900000,0.950000"/>
+        <StatusBarOn index="Charges" value="1"/>
+        <StatusChargeData Text="UI/ChargeText/Ricoshot" AbilCmd="Sharpshooter,Execute"/>
+    </CActorUnit>
+    <CEffectCreatePersistent id="ChopperWeapPer">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetUnit"/>
+        <TimeScaleSource Value="Caster"/>
+        <Flags index="Channeled" value="1"/>
+        <PeriodCount value="2"/>
+        <PeriodicEffectArray value="ChopperU"/>
+        <PeriodicPeriodArray value="0"/>
+    </CEffectCreatePersistent>
+    <CLight id="SynoidBattlecruiserGiantPortrait">
+        <ToDInfoArray Id="NoLight" AmbientColor="0.062745,0.047059,0.019608" OperatorHDR="3">
+            <Param index="HDRExposure" value="1.480000"/>
+            <Param index="HDRBloomThreshold" value="1.950000"/>
+            <Param index="HDRSpecMultiplier" value="6.480000"/>
+            <Param index="HDRGain" value="0.000000"/>
+            <Param index="HDRScale" value="0.000000"/>
+            <Param index="CreepSpecularExp" value="40.000000"/>
+            <Param index="CreepHDRSpecMultiplier" value="5.000000"/>
+            <Param index="ColorizationBlend" value="0.300000"/>
+            <Param index="AOOcclusionRadius" value="1.000000"/>
+            <Param index="AONoOcclusion" value="0.900000"/>
+            <Param index="AOOcclusionPower" value="2.000000"/>
+            <Param index="AODetailOcclusionRadius" value="0.010000"/>
+            <Param index="AODetailNoOcclusion" value="0.060000"/>
+            <Param index="AODetailOcclusionPower" value="4.000000"/>
+            <DirectionalLight index="Key">
+                <Color value="0.819608,1.000000,1.000000"/>
+                <ColorMultiplier value="1.603000"/>
+                <SpecularColor value="0.882353,1.000000,1.000000"/>
+                <SpecColorMultiplier value="1.000000"/>
+                <Direction value="0.242106,0.642070,-0.727414"/>
+            </DirectionalLight>
+            <DirectionalLight index="Fill">
+                <Color value="0.501961,1.000000,1.000000"/>
+                <ColorMultiplier value="1.202000"/>
+                <SpecColorMultiplier value="0.000000"/>
+                <Direction value="0.154757,-0.475447,-0.866026"/>
+            </DirectionalLight>
+            <DirectionalLight index="Back" Color="1.000000,0.109804,0.109804" ColorMultiplier="0.457000" Direction="-0.042449,0.095521,0.994522"/>
+        </ToDInfoArray>
+        <EditorCategories value="LightGroup:PortraitsUnitsTerran"/>
+    </CLight>
+    <CModel id="Chopper" parent="BansheeBase">
+        <Model value="Assets\Units\Juggernaut_Gunship.m3"/>
+        <ScaleMax value="0.800000,0.800000,1.000000"/>
+        <ScaleMin value="0.800000,0.800000,1.000000"/>
+        <AttachProps index="1" Id="Ref_Hit 05">
+            <Keys index="Weapon" value="1"/>
+        </AttachProps>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidBattlecruiserGiantPortrait">
+        <FacialController value="LocalizedData\Facial\DiamondbackPortrait.fxa"/>
+        <Flags index="Facial" value="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Model value="Assets\Portraits\Terran\Truck_XelNagaCore_Portrait\Truck_XelNagaCore_Portrait.m3"/>
+    </CModel>
+    <CSound id="Synoid_Cossack_Attack" parent="ProtossAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Banshee_StartMove_Boost_01.wav"/>
+        <AssetArray File="Assets\Sounds\Banshee_StartMove_Boost_02.wav"/>
+        <AssetArray File="Assets\Sounds\Banshee_StartMove_Boost_03.wav"/>
+        <AssetArray File="Assets\Sounds\Banshee_StartMove_Boost_04.wav"/>
+        <AssetArray File="Assets\Sounds\Banshee_StartMove_Boost_05.wav"/>
+        <AssetArray File="Assets\Sounds\Banshee_StartMove_Boost_06.wav"/>
+        <AssetArray File="Assets\Sounds\Banshee_StartMove_Boost_07.wav"/>
+        <Flags index="Download" value="0"/>
+        <Volume value="-1.000000,-1.000000"/>
+        <Pitch value="1.370000,1.370000"/>
+    </CSound>
+    <CSound id="Synoid_Cossack_Ready" parent="Ready">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Protoss\PhasePrism\PhasePrism_Ready00.ogg" Pitch="15.089999,15.089999"/>
+        <AssetArray File="Assets\Sounds\Protoss\PhasePrism\PhasePrism_Ready01.ogg" Pitch="20.570000,20.570000"/>
+        <AssetArray File="Assets\Sounds\Protoss\PhasePrism\PhasePrism_Ready02.ogg" Pitch="18.510000,18.510000"/>
+        <AssetArray File="Assets\Sounds\Protoss\PhasePrism\PhasePrism_Ready03.ogg" Pitch="24.689999,24.689999"/>
+        <Volume value="-3.000000,-3.000000"/>
+    </CSound>
+    <CUnit id="Chopper" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <ReviveType value="Banshee"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Flying" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="300"/>
+        <LifeMax value="300"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <EnergyStart value="50"/>
+        <EnergyMax value="200"/>
+        <EnergyRegenRate value="0.5625"/>
+        <Mover value="Fly"/>
+        <Speed value="2.75"/>
+        <Acceleration value="3.25"/>
+        <StationaryTurningRate value="1499.9414"/>
+        <TurningRate value="1499.9414"/>
+        <Sight value="10"/>
+        <Height value="3.75"/>
+        <VisionHeight value="4"/>
+        <Food value="-6"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="300"/>
+        <CostResource index="Vespene" value="200"/>
+        <RepairTime value="60"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="50"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="Sharpshooter"/>
+        <AbilArray Link="SynoidCossackMagMine"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <WeaponArray Link="Chopper"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="Ricoshot" Type="AbilCmd" AbilCmd="Sharpshooter,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="MagMine" Type="AbilCmd" AbilCmd="SynoidCossackMagMine,Execute" Row="2" Column="1"/>
+        </CardLayouts>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <ScoreMake value="500"/>
+        <ScoreKill value="500"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="14"/>
+        <MinimapRadius value="0.75"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <TacticalAI value="Banshee"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="9"/>
+        <GlossaryStrongArray value="SiegeTankSieged"/>
+        <GlossaryStrongArray value="Ultralisk"/>
+        <GlossaryStrongArray value="Colossus"/>
+        <GlossaryWeakArray value="VikingFighter"/>
+        <GlossaryWeakArray value="Hydralisk"/>
+        <GlossaryWeakArray value="Phoenix"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <AIEvaluateAlias value="Banshee"/>
+        <ReviveInfoBase>
+            <Charge Link="Banshee/Revive"/>
+            <Cooldown Link="Banshee/Revive"/>
+        </ReviveInfoBase>
+    </CUnit>
+    <CWeaponLegacy id="Chopper">
+        <EditorCategories value="Race:Synoid"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-vehicleweaponslevel0.dds"/>
+        <DisplayEffect value="ChopperU"/>
+        <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="6"/>
+        <Period value="1.6"/>
+        <Effect value="ChopperWeapPer"/>
+        <DisplayAttackCount value="2"/>
+        <AllowedMovement value="Slowing"/>
+    </CWeaponLegacy>
+</Catalog>

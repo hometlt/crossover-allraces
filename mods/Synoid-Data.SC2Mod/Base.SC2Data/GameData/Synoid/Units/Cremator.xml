@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorModel id="DeflectionImpactModel" parent="ModelAnimationStyleOneShot">
+        <Flags index="SuppressSaveLoad" value="0"/>
+        <On Terms="WeaponStart.CrematorDeflection.AttackStart" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter Chopper_Ricochet"/>
+        <HostSiteOps Ops="SOpAttachTarget SOpMoveUpBy1"/>
+        <Model value="AtrocityShieldImpact2"/>
+    </CActorModel>
+    <CActorAction id="HellionAttack2" parent="GenericAttackBase">
+        <On Terms="Effect.InfernalFlameThrower2; At Caster; FromEffectTreeDescendant" Send="ActionDamage"/>
+        <On Terms="Effect.InfernalFlameThrowerCP2.Start; At Caster" Send="Create"/>
+        <LaunchAssets Model="" Sound="FirebatAttackLaunch"/>
+        <Beam value="HellionAttackBeam2"/>
+        <BeamScope value="Caster"/>
+        <Missile value="HellionAttackBaseMissile"/>
+        <ImpactAttachQuery Methods="AMFilterTargetVolumes AMPreferGround AMArcTestWeapon AMVolumesWeightedPick"/>
+        <ImpactMap index="None" Model="HellionAttackDamageReaction2" Sound="Hellion_AttackImpact" ModelReaction="HellionAttackBaseImpactReaction"/>
+        <ImpactMap index="Flesh" Model="IGNORE" ModelReaction="IGNORE"/>
+        <ImpactMap index="Metal" Model="IGNORE" ModelReaction="IGNORE"/>
+        <ImpactMap index="Shield" Model="IGNORE" Sound="HellionAttackBaseImpactShield" ModelReaction="IGNORE"/>
+        <DamageSite value="HellionAttackDamageSite"/>
+        <DamageMap index="None" Model="HellionAttackBaseDamage" Sound="HellionAttackBaseDamage" ModelReaction="HellionAttackBaseDamageReaction"/>
+        <DamageMap index="Flesh" Model="IGNORE" ModelReaction="IGNORE"/>
+        <DamageMap index="Metal" Model="IGNORE" ModelReaction="IGNORE"/>
+        <DamageMap index="Shield" Model="IGNORE" Sound="HellionAttackBaseDamageShield" ModelReaction="IGNORE"/>
+        <ShieldFlashType value="Header"/>
+    </CActorAction>
+    <CActorBeamSimple id="HellionAttackBeam2" parent="GenericAttackBeam">
+        <On Terms="Effect.InfernalFlameThrowerE2; EffectExecuteIndex 24" Send="RefSet ::HostImpact HellionAttackBeamImpactSite"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+    </CActorBeamSimple>
+    <CActorSite id="HellionAttackBeamImpactSite2">
+        <On Terms="Effect.InfernalFlameThrowerE2.Start; EffectExecuteIndex 24; At Caster" Send="Create"/>
+        <HostSiteOps Ops="SOpTargetPoint SOpShadow SOpHeightLaunch"/>
+    </CActorSite>
+    <CActorModel id="HellionAttackDamageReaction2" parent="ModelAnimationStyleOneShot">
+        <On Terms="Effect.InfernalFlameThrower2.Start; At Target; ValidateUnitType NotStructureTarget" Send="Create"/>
+        <On Terms="Effect.InfernalFlameThrower2.Start; At Target; ValidateUnitType NotStructureTarget" Send="Create"/>
+        <On Terms="Effect.InfernalFlameThrower2.Start; At Target; ValidateUnitType NotStructureTarget" Send="Create"/>
+        <Host Subject="_Unit"/>
+        <HostSiteOps Ops="SOpAttachHead SOpForwardCasterCenter"/>
+    </CActorModel>
+    <CActorModel id="HellionAttackDamageReactionStructure2" parent="ModelAnimationStyleOneShot">
+        <On Terms="Effect.InfernalFlameThrower2.Start; At Target; ValidateUnitType IsStructureTarget" Send="Create"/>
+        <On Terms="Effect.InfernalFlameThrower2.Start; At Target; ValidateUnitType IsStructureTarget" Send="Create"/>
+        <On Terms="Effect.InfernalFlameThrower2.Start; At Target; ValidateUnitType IsStructureTarget" Send="Create"/>
+        <Host Subject="_Unit"/>
+        <HostSiteOps Ops="SOpAttachRandomDamage"/>
+        <Model value="SiegeTankSiegedAttackDamage"/>
+    </CActorModel>
+    <CActorUnit id="Cremator" parent="GenericUnitBase" unitName="Cremator">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <Macros value="PhysicsDeathsVoidGround"/>
+        <Macros value="PhysicsDeathsVoidGround"/>
+        <On Terms="WeaponStart.BestatterFlamethrower.AttackStart; WeaponTargetElevation GE 20.000000" Send="AnimPlay Attack Attack,Superior PlayForever,NonLooping,DontResetOnUnhide"/>
+        <On Terms="WeaponStart.BestatterFlamethrower.AttackStart; WeaponTargetElevation LE -20.000000" Send="AnimPlay Attack Attack,Inferior PlayForever,NonLooping,DontResetOnUnhide"/>
+        <On Terms="WeaponStart.BestatterFlamethrower.AttackStart" Send="AnimPlay Attack Attack PlayForever,NonLooping,DontResetOnUnhide"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimClear Attack"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
+        <On Terms="UnitMovementUpdate.*.Walk" Send="AnimClear Attack"/>
+        <Model value="GruntFirebat"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <Baselines index="Walk" AnimProps="Walk,Fast"/>
+        <BuildModel value="GruntFirebat"/>
+        <DeathArray index="Normal" ModelLink="GruntDeath" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathArray index="Blast" ModelLink="MarineDeathBlast"/>
+        <DeathArray index="Eviscerate" ModelLink="GruntDeathEviscerate" SoundLink="Marine_DeathFXEviscerate"/>
+        <DeathArray index="Fire" ModelLink="GruntDeathFire" SoundLink="Marine_DeathFXFire"/>
+        <DeathArray index="Silentkill" SoundLink="Uni_DeathFXSilentKill"/>
+        <DeathArray index="Squish" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathCustoms ModelLink="TerranSmallBiologicalUnitDeathLow" Name="AntiGravTerran"/>
+        <DeathCustoms ModelLink="MarineDeathRagdoll" Name="RagdollBasic">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ActorModel="SpineCrawlerHurlDeathRagdollBloodPrevent" ModelLink="MarineDeathRagdoll" Name="RagdollSpineCrawlerHurl">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ModelLink="MarineDeathFire" Name="Variation14"/>
+        <DeathCustoms>
+            <ModelLink value="DeathVoidShadowSmall"/>
+            <SoundLink value="ShadowUnit_DeathFX"/>
+            <VoiceLink value="ShadowUnit_DeathVox"/>
+            <Name value="Shadow"/>
+        </DeathCustoms>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PlacementModel value="GruntFirebat"/>
+        <PortraitModel value="GruntFirebatPortrait"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.600000"/>
+            <RangeDown value="0.600000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <AbilSoundArray/>
+        <BarOffset value="50"/>
+        <BarWidth value="50"/>
+        <GlossaryAnim value="Spell"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\wireframe-terran-troopermengskflamethrower.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-troopermengskflamethrower.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel0.dds"/>
+        <SoundArray index="Birth" value="Synoid_Cremator_Ready"/>
+        <SoundArray index="Ready" value="Synoid_Cremator_Ready"/>
+        <SoundArray index="Help" value="Firebat_Help"/>
+        <SoundArray index="What" value="Synoid_Cremator_What"/>
+        <SoundArray index="Yes" value=""/>
+        <SoundArray index="Attack" value="Synoid_Cremator_Attack"/>
+        <SoundArray index="Pissed" value="Synoid_Cremator_Pissed"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-troopermengskflamethrower.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\wireframe-terran-troopermengskflamethrower.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CBehaviorBuff id="CrematorDefendEnable">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisableValidatorArray value="CrematorUpgrade"/>
+        <Modification>
+            <WeaponEnableArray value="CrematorDeflection"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CrematorDisableKaroleanBuff">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Modification>
+            <BehaviorLinkDisableArray value="PhalanxProtect"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CEffectDamage id="InfernalFlameThrower2" parent="DU_WEAP">
+        <ValidatorArray value="noMarkers"/>
+        <EditorCategories value="Race:Synoid"/>
+        <AttributeBonus index="Light" value="6"/>
+        <Kind value="Ranged"/>
+        <KindSplash value="Splash"/>
+        <Amount value="9"/>
+        <Death value="Fire"/>
+    </CEffectDamage>
+    <CEffectCreatePersistent id="InfernalFlameThrowerCP2">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="SourcePoint"/>
+        <InitialEffect value="InfernalFlameThrower2"/>
+        <PeriodCount value="20"/>
+        <PeriodicEffectArray value="InfernalFlameThrowerE2"/>
+        <PeriodicOffsetArray value="0,-0.25,0"/>
+        <PeriodicOffsetArray value="0,-0.5,0"/>
+        <PeriodicOffsetArray value="0,-0.75,0"/>
+        <PeriodicOffsetArray value="0,-1,0"/>
+        <PeriodicOffsetArray value="0,-1.25,0"/>
+        <PeriodicOffsetArray value="0,-1.5,0"/>
+        <PeriodicOffsetArray value="0,-1.75,0"/>
+        <PeriodicOffsetArray value="0,-2,0"/>
+        <PeriodicOffsetArray value="0,-2.25,0"/>
+        <PeriodicOffsetArray value="0,-2.5,0"/>
+        <PeriodicOffsetArray value="0,-2.75,0"/>
+        <PeriodicOffsetArray value="0,-3,0"/>
+        <PeriodicOffsetArray value="0,-3.25,0"/>
+        <PeriodicOffsetArray value="0,-3.5,0"/>
+        <PeriodicOffsetArray value="0,-3.75,0"/>
+        <PeriodicOffsetArray value="0,-4,0"/>
+        <PeriodicOffsetArray value="0,-4.25,0"/>
+        <PeriodicOffsetArray value="0,-4.5,0"/>
+        <PeriodicOffsetArray value="0,-4.75,0"/>
+        <PeriodicOffsetArray value="0,-5,0"/>
+        <PeriodicOffsetArray value="0,-5.25,0"/>
+        <PeriodicOffsetArray value="0,-5.5,0"/>
+        <PeriodicOffsetArray value="0,-5.75,0"/>
+        <PeriodicOffsetArray value="0,-6,0"/>
+        <PeriodicOffsetArray value="0,-6.5,0"/>
+        <PeriodicPeriodArray value="0"/>
+    </CEffectCreatePersistent>
+    <CEffectEnumArea id="InfernalFlameThrowerE2">
+        <EditorCategories value="Race:Synoid"/>
+        <ExcludeArray Value="Target"/>
+        <IncludeArray Effect="InfernalFlameThrowerCP2" Value="Target"/>
+        <SearchFilters value="Ground;Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <AreaArray Effect="InfernalFlameThrower2"/>
+        <SearchFlags index="CallForHelp" value="1"/>
+    </CEffectEnumArea>
+    <CEffectApplyBehavior id="CrematorDefenseApplyBehavior">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichUnit Value="Caster"/>
+        <Behavior value="SynoidPointDefenseReady"/>
+    </CEffectApplyBehavior>
+    <CEffectModifyUnit id="CrematorDefenseDamage">
+        <EditorCategories value="Race:Synoid"/>
+        <Marker Link="Weapon/SJPointDefenseLaser">
+            <MatchFlags index="Link" value="1"/>
+        </Marker>
+        <ModifyFlags index="Hide" value="1"/>
+        <ModifyFlags index="NullifyMissile" value="1"/>
+    </CEffectModifyUnit>
+    <CEffectDamage id="CrematorDefenseDummy">
+        <EditorCategories value="Race:Synoid"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Visibility value="Visible"/>
+        <Flags index="Notification" value="1"/>
+    </CEffectDamage>
+    <CEffectSet id="CrematorDefenseSet">
+        <ValidatorArray value="SynoidPointDefenseDroneUnitFilter"/>
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="CrematorDefenseDamage"/>
+        <EffectArray value="CrematorDefenseDummy"/>
+        <EffectArray value="CrematorDefenseApplyBehavior"/>
+    </CEffectSet>
+    <CModel id="GruntFirebat" parent="MarineBase">
+        <Model value="Assets\COOP\Mengsk\Units\Trooper_Mengsk_COOP_Flamethrower\Trooper_Mengsk_COOP_Flamethrower.m3"/>
+        <Radius value="0.400000"/>
+        <SelectionRadius value="0.400000"/>
+        <ShadowRadius value="0.400000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="GruntFirebatPortrait" parent="MarinePortraitBase">
+        <Model value="Assets\COOP\Mengsk\Portraits\Trooper_Mengsk_COOP_Flamethrower_Portrait\Trooper_Mengsk_COOP_Flamethrower_Portrait.m3"/>
+        <FacialController value=""/>
+        <Image value="Assets\Textures\MarinePortrait_Static.dds"/>
+        <Lighting value="HellionMorph_Junker_Portrait"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CRequirement id="CrematorShieldLearned">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="CountUpgradeCrematorEnableDefendCompleteOnly3662679564"/>
+    </CRequirement>
+    <CRequirementCountUpgrade id="CountUpgradeCrematorEnableDefendCompleteOnly3662679564">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="CrematorEnableDefend" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CSound id="Synoid_Cremator_Attack" parent="TerranAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Viking\Viking_Attack00.ogg" Pitch="-4.110000,-4.110000" FacialAnim="Viking_Attack00"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Viking\Viking_Attack01.ogg" Pitch="-4.110000,-4.110000" FacialAnim="Viking_Attack01"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Viking\Viking_Attack02.ogg" Pitch="-5.490000,-5.490000" FacialAnim="Viking_Attack02"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Viking\Viking_Attack06.ogg" Pitch="-5.490000,-5.490000" FacialAnim="Viking_Attack06"/>
+        <Flags index="Download" value="0"/>
+        <Volume value="-4.000000,-4.000000"/>
+    </CSound>
+    <CSound id="Synoid_Cremator_Ready" parent="Ready">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Viking\Viking_What04.ogg" Pitch="-5.490000,-5.490000" FacialAnim="Viking_Ready00"/>
+        <Volume value="-4.000000,-4.000000"/>
+    </CSound>
+    <CSound id="Synoid_Cremator_What" parent="TerranAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Viking\Viking_Attack04.ogg" Pitch="-4.110000,-4.110000" FacialAnim="Viking_What00"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Viking\VikingMech_Yes08.ogg" Pitch="-5.490000,-5.490000" FacialAnim="Viking_What01"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Viking\Viking_AssaultMode00.ogg" Pitch="-6.860000,-6.860000" FacialAnim="Viking_What02"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Viking\VikingMech_Pissed01.ogg" Pitch="-5.490000,-5.490000" FacialAnim="Viking_What03"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Reaper\Reaper_Attack01.ogg" Pitch="-5.490000,-5.490000" FacialAnim="Viking_What04"/>
+        <Volume value="-4.000000,-4.000000"/>
+    </CSound>
+    <CSound id="Synoid_Cremator_Pissed" parent="TerranAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Viking\Viking_Pissed04.ogg" Pitch="-5.490000,-5.490000" FacialAnim="Viking_Pissed04"/>
+        <Flags index="Download" value="0"/>
+        <Select value="Sequential"/>
+        <Volume value="-4.000000,-4.000000"/>
+    </CSound>
+    <CUnit id="Cremator" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <LifeStart value="145"/>
+        <LifeMax value="145"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor"/>
+        <Speed value="2.3007"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="46.0625"/>
+        <StationaryTurningRate value="999.8437"/>
+        <TurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <Food value="-1"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="100"/>
+        <CostResource index="Vespene" value="25"/>
+        <RepairTime value="20"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="10"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <BehaviorArray Link="CrematorDefendEnable"/>
+        <BehaviorArray Link="CrematorDisableKaroleanBuff"/>
+        <WeaponArray Link="BestatterFlamethrower"/>
+        <WeaponArray Link="SynoidCrematorDeflectionBeam" Turret="PointDefenseDrone"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+        </CardLayouts>
+        <Radius value="0.375"/>
+        <SeparationRadius value="0.375"/>
+        <InnerRadius value="0.375"/>
+        <CargoSize value="1"/>
+        <ScoreMake value="125"/>
+        <ScoreKill value="125"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="8"/>
+        <MinimapRadius value="0.375"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <TacticalAI value="Marine"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="3"/>
+        <GlossaryStrongArray value="Marauder"/>
+        <GlossaryStrongArray value="Mutalisk"/>
+        <GlossaryStrongArray value="Immortal"/>
+        <GlossaryWeakArray value="SiegeTank"/>
+        <GlossaryWeakArray value="Baneling"/>
+        <GlossaryWeakArray value="Colossus"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+            <ChanceArray index="Turn" value="33"/>
+        </Fidget>
+        <TauntDuration index="Cheer" value="5"/>
+        <TauntDuration index="Dance" value="5"/>
+    </CUnit>
+    <CValidatorPlayerRequirement id="CrematorUpgrade">
+        <Find value="1"/>
+        <Value value="CrematorShieldLearned"/>
+    </CValidatorPlayerRequirement>
+    <CWeaponLegacy id="BestatterFlamethrower">
+        <EditorCategories value="Race:Synoid"/>
+        <Icon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel0.dds"/>
+        <DisplayEffect value="InfernalFlameThrower2"/>
+        <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <MinScanRange value="5.5"/>
+        <Range value="3.6"/>
+        <Marker>
+            <MatchFlags index="Id" value="1"/>
+        </Marker>
+        <Period value="1.25"/>
+        <DamagePoint value="0.25"/>
+        <Backswing value="0"/>
+        <Effect value="InfernalFlameThrowerCP2"/>
+        <LegacyOptions index="LockTurretWhileFiring" value="1"/>
+    </CWeaponLegacy>
+    <CWeaponLegacy id="CrematorDeflection">
+        <EditorCategories value="Race:Synoid"/>
+        <Options index="Disabled" value="1"/>
+        <Options index="Hidden" value="1"/>
+        <Options index="OnlyFireWhileInAttackOrder" value="0"/>
+        <Options index="OnlyFireAtAttackOrderTarget" value="0"/>
+        <Options index="ContinuousScan" value="1"/>
+        <Options index="RequireEnabledAttackAbil" value="0"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-shipweaponslevel0.dds"/>
+        <TargetFilters value="Air,Missile,Visible;Self,Player,Ally,Neutral,Stasis,Dead,Hidden,Invulnerable"/>
+        <AcquireFilters value="Air,Missile,Visible;Self,Player,Ally,Neutral,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="4"/>
+        <Arc value="180"/>
+        <Marker>
+            <MatchFlags index="Link" value="1"/>
+        </Marker>
+        <Cost>
+            <Charge>
+                <CountMax value="2"/>
+                <CountStart value="2"/>
+                <CountUse value="1"/>
+                <TimeUse value="2.5"/>
+            </Charge>
+        </Cost>
+        <Period value="2"/>
+        <DamagePoint value="0"/>
+        <Backswing value="0"/>
+        <Effect value="CrematorDefenseSet"/>
+        <LegacyOptions index="FaceTargetWhileInCooldown" value="0"/>
+        <AllowedMovement value="Moving"/>
+        <RandomDelayMin value="0"/>
+        <RandomDelayMax value="0"/>
+    </CWeaponLegacy>
+</Catalog>

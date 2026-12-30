@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorSound id="SynoidGreaterWarDroneDeathExplosionSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="UnitDeath.SynoidWarDrone2" Send="Create"/>
+        <Sound value="SynoidGreaterWallDroneExplosion"/>
+    </CActorSound>
+    <CActorUnit id="SynoidWarDrone2" parent="GenericUnitBase" unitName="SynoidWarDrone2">
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.SJWraith.AttackStart" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <HostSiteOps Ops="SOpSynoidBankerWraith"/>
+        <AnimBlendTime value="0.300000"/>
+        <DeathArray index="Normal" ModelLink="SynoidGreaterWarDroneDeath2" SoundLink="SJGriffon_Explode"/>
+        <PortraitModel value="SynoidFighterPortrait"/>
+        <BarOffset value="25"/>
+        <BarWidth value="100"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\btn-Synoid-Greater-WarDrone.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\Synoid-Greater-War-Drone-Wireframe.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <SoundArray index="Ready" value=""/>
+        <SoundArray index="Help" value=""/>
+        <SoundArray index="What" value="SJGriffon_What"/>
+        <SoundArray index="Yes" value="SJGriffon_Yes"/>
+        <SoundArray index="Attack" value="SJGriffon_Attack"/>
+        <SoundArray index="Pissed" value="SJGriffon_Pissed"/>
+        <StatusColors index="Energy">
+            <ColorArray index="0" value="255,255,128,0"/>
+        </StatusColors>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-Synoid-Greater-WarDrone.dds"/>
+        <VitalColors index="Energy">
+            <ColorArray value="255,255,128,0"/>
+        </VitalColors>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\Synoid-Greater-War-Drone-Wireframe.dds"/>
+        </Wireframe>
+        <RingRadius value="0.400000"/>
+    </CActorUnit>
+    <CBehaviorBuff id="SynoidGreaterWarDronesPsiLink2">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisableValidatorArray value="NotInRadius"/>
+        <Modification>
+            <VitalRegenArray index="Energy" value="-3"/>
+        </Modification>
+        <InfoIcon value="Assets\Icons\Synoid\btn-Synoid-Greater-WarDrone.dds"/>
+    </CBehaviorBuff>
+    <CModel id="SynoidWarDrone2" parent="Unit">
+        <Model value="Assets\Models\SynoidGreaterWarDrone.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Occlusion value="Show"/>
+        <PlanetPanelCamera value="Star2CameraMid04"/>
+        <Radius value="0.700000"/>
+        <SelectionRadius value="0.700000"/>
+        <ShadowRadius value="0.700000"/>
+        <TechPurchaseCamera value="Star2CameraMid04"/>
+        <Tipability value="0.750000"/>
+        <UnitGlossaryCamera value="Star2CameraMid04"/>
+        <RadiusLoose value="0.700000"/>
+    </CModel>
+    <CModel id="SynoidGreaterWarDroneDeath2" parent="UnitDeath" Race="Terran">
+        <Model value="Assets\Doodads\DOM_Explosion_Med\DOM_Explosion_Med.m3"/>
+        <LowQualityModel value="TerranSmallUnitDeath"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Occlusion value="Show"/>
+        <ScaleMax value="0.700000,0.700000,0.700000"/>
+        <ScaleMin value="0.700000,0.700000,0.700000"/>
+    </CModel>
+    <CUnit id="SynoidWarDrone2" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Mob value="Campaign"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Flying0" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Robotic" value="1"/>
+        <LifeStart value="340"/>
+        <LifeMax value="340"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <EnergyRegenRate value="9"/>
+        <Mover value="Fly"/>
+        <Speed value="2"/>
+        <Acceleration value="2.625"/>
+        <Deceleration value="6"/>
+        <Sight value="14"/>
+        <Height value="4.5"/>
+        <VisionHeight value="5"/>
+        <RepairTime value="42"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <BehaviorArray Link="SynoidGreaterWarDronesPsiLink2"/>
+        <BehaviorArray Link="SynoidDetector14"/>
+        <BehaviorArray Link="AR2SynoidVerifiyAttackPosition"/>
+        <WeaponArray Link="SynoidGreaterWarDrone2"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.5"/>
+        <SeparationRadius value="0.16"/>
+        <ScoreMake value="400"/>
+        <ScoreKill value="400"/>
+        <SubgroupPriority value="5"/>
+        <MinimapRadius value="0.625"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="18"/>
+        <GlossaryStrongArray value="SJViking"/>
+        <GlossaryWeakArray value="SJFighter1"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <EnergyStart value="150"/>
+        <EnergyMax value="150"/>
+    </CUnit>
+</Catalog>

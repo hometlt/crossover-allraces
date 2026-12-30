@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CValidatorUnitType id="ALLRACE2NotSynoidGriffon">
+        <Value value="SynoidGriffon"/>
+        <Find value="0"/>
+    </CValidatorUnitType>
+    <CValidatorCombine id="ALLRACE2NotSynoidGriffonAndNotEnemy">
+        <CombineArray value="ALLRACE2NotSynoidGriffon"/>
+        <CombineArray value="TargetIsEnemy"/>
+    </CValidatorCombine>
+    <CValidatorUnitCompareBehaviorCount id="AR2_Synoid@ValidateInterferenceMatrix">
+        <WhichUnit Value="Source"/>
+        <Value value="1"/>
+        <Behavior value="GriffonWeaponSwapDefense"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="Synoid@ValidateWeaponSiteBehavior">
+        <WhichUnit Value="Source"/>
+        <Value value="1"/>
+        <Behavior value="AR2SynoidVerifiyAttackPosition"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="ValidateWeaponSiteBehavior13stack">
+        <WhichUnit Value="Source"/>
+        <Compare value="GE"/>
+        <Value value="1"/>
+        <Behavior value="AR2SynoidVerifiyAttackPosition"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="Synoid@ValidateWeaponSiteBehavior2ndstack">
+        <WhichUnit Value="Source"/>
+        <Value value="2"/>
+        <Behavior value="AR2SynoidVerifiyAttackPosition"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="Synoid@ValidateWeaponSiteBehavior3rdstack">
+        <WhichUnit Value="Source"/>
+        <Value value="3"/>
+        <Behavior value="AR2SynoidVerifiyAttackPosition"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorLocationCompareRange id="CasterisLessorEqual14">
+        <WhichLocation Value="TargetUnit"/>
+        <Compare value="LE"/>
+        <Range value="14"/>
+    </CValidatorLocationCompareRange>
+    <CValidatorUnitCompareBehaviorCount id="SynoidHasDetector122">
+        <Compare value="GT"/>
+        <Behavior value="SynoidDetector14"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareOrderCount id="HangarNotMorphing">
+        <AbilLink value="UpgradeToSuperHangar"/>
+    </CValidatorUnitCompareOrderCount>
+    <CValidatorLocationEnumArea id="BREitherOr">
+        <ResultFailed value="CantBuildTooFarFromBuildPowerSource"/>
+        <AreaArray Radius="7.5" Validator="BuildRangeMediumBC"/>
+        <AreaArray Radius="15" Validator="BuildRangeLargeBC"/>
+        <AreaArray Radius="7.5" Validator="BuildRangeBuoy"/>
+        <SearchFilters value="-;Ally,Neutral,Enemy,Stasis,UnderConstruction,Dead"/>
+    </CValidatorLocationEnumArea>
+    <CValidatorUnitType id="BuildRangeBuoy">
+        <Value value="SynoidBuoyCharged"/>
+        <Type value="TechAlias"/>
+    </CValidatorUnitType>
+    <CValidatorUnitCompareOrderCount id="AssemblyNotMorphing">
+        <AbilLink value="UpgradeToSuperAssembly"/>
+    </CValidatorUnitCompareOrderCount>
+    <CValidatorUnitFilters id="OwnorAlliedTarget">
+        <Filters value="-;Self,Neutral,Enemy"/>
+    </CValidatorUnitFilters>
+    <CValidatorUnitCompareOrderCount id="GarrisonNotMorphing">
+        <AbilLink value="UpgradeToSuperGarrison"/>
+    </CValidatorUnitCompareOrderCount>
+    <CValidatorPlayerRequirement id="ServitorUpgrade">
+        <Find value="1"/>
+        <Value value="GruntHealthLearned"/>
+    </CValidatorPlayerRequirement>
+    <CValidatorUnitFilters id="SynoidValidatorTargetIsnotVisible">
+        <Filters value="-;Visible"/>
+    </CValidatorUnitFilters>
+    <CValidatorUnitCompareBehaviorCount id="WarningLargeBC">
+        <Compare value="GT"/>
+        <Behavior value="SynoidLargeBuild"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="WarningMediumBC">
+        <Compare value="GT"/>
+        <Behavior value="SynoidMediumBuild"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitType id="BuildRangeUnpoweredAlias">
+        <Value value="Alias_TeastUnpowered"/>
+        <Type value="TechAlias"/>
+    </CValidatorUnitType>
+    <CValidatorLocationCompareRange id="CasterisLessorEqual12">
+        <WhichLocation Value="TargetUnit"/>
+        <Compare value="LE"/>
+        <Range value="12"/>
+    </CValidatorLocationCompareRange>
+    <CValidatorLocationCompareRange id="CasterisLessorEqual65">
+        <WhichLocation Value="TargetUnit"/>
+        <Compare value="LE"/>
+        <Range value="6.5"/>
+    </CValidatorLocationCompareRange>
+    <CValidatorUnitFilters id="IsMissile">
+        <Filters value="Missile;-"/>
+    </CValidatorUnitFilters>
+    <CValidatorUnitCompareBehaviorCount id="IsNotChronoBoosted2">
+        <ResultFailed value="Error,Error/AlreadyChronoBoosted"/>
+        <Behavior value="EmpProduction"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorLocationEnumArea id="NotInRadius">
+        <ResultFailed value="CantBuildTooFarFromBuildPowerSource"/>
+        <AreaArray Radius="7.5" Validator="BuildRangeMediumBC"/>
+        <AreaArray Radius="15" Validator="BuildRangeLargeBC"/>
+        <Compare value="Eq"/>
+        <SearchFilters value="-;Ally,Neutral,Enemy,Stasis,UnderConstruction,Dead"/>
+    </CValidatorLocationEnumArea>
+    <CValidatorUnitCompareBehaviorCount id="BuildRangeLargeBC">
+        <Compare value="GT"/>
+        <Behavior value="SynoidLargeBuild"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorLocationEnumArea id="WarningNotinRadius">
+        <ResultFailed value="CantBuildTooFarFromBuildPowerSource"/>
+        <AreaArray Radius="3.5" Validator="WarningMediumBC"/>
+        <AreaArray Radius="9" Validator="WarningLargeBC"/>
+        <Compare value="Eq"/>
+        <SearchFilters value="-;Ally,Neutral,Enemy,Stasis,UnderConstruction,Dead"/>
+    </CValidatorLocationEnumArea>
+    <CValidatorUnitCompareBehaviorCount id="BuildRangeMediumBC">
+        <Compare value="GT"/>
+        <Behavior value="SynoidMediumBuild"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorPlayerRequirement id="biosteelreq">
+        <Value value="UnknownRequirement"/>
+        <Find value="1"/>
+    </CValidatorPlayerRequirement>
+    <CValidatorPlayerRequirement id="magminecloakreq">
+        <Find value="1"/>
+        <Value value="MagmineCloakReq"/>
+    </CValidatorPlayerRequirement>
+    <CValidatorPlayerRequirement id="SynoidHaveUnfriendlyNukeIndicator">
+        <ResultNoPlayer value="Error"/>
+        <Find value="1"/>
+        <Value value="SynoidHaveUnfriendlyNukeIndicator"/>
+    </CValidatorPlayerRequirement>
+    <CValidatorCombine id="SynoidWarbotChargeKnockbackValidators">
+        <Type value="And"/>
+        <CombineArray value="NotStructure"/>
+    </CValidatorCombine>
+    <CValidatorCombine id="SynoidWarbotChargeTargetCloseAndWarbotChargeAbort">
+        <Type value="And"/>
+        <CombineArray value="SynoidWarbotChargeTargetClose"/>
+        <CombineArray value="SynoidWarbotChargeAbort"/>
+    </CValidatorCombine>
+    <CValidatorLocationCompareRange id="SynoidWarbotChargeTargetClose">
+        <Compare value="GT"/>
+    </CValidatorLocationCompareRange>
+    <CValidatorUnitCompareBehaviorCount id="SynoidWarbotChargeAbort">
+        <WhichUnit Value="Source"/>
+        <Behavior value="SynoidWarbotChargeAbort"/>
+        <Compare value="LE"/>
+        <ResultFailed value="CantTargetThatUnit"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="NotSynoidWarbotCharged">
+        <Behavior value="SynoidWarbotChargeKnockback"/>
+        <Compare value="LE"/>
+        <ResultFailed value="CantTargetThatUnit"/>
+    </CValidatorUnitCompareBehaviorCount>
+</Catalog>

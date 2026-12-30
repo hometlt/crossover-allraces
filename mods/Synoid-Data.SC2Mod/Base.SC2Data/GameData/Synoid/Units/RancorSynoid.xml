@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectTarget id="SynoidSawbladeThrow">
+        <Alignment value="Negative"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="WarhoundSawbladeLM"/>
+        <Cost>
+            <Cooldown TimeUse="75"/>
+        </Cost>
+        <TargetFilters value="Visible;Self,Ally,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="9"/>
+        <AutoCastFilters value="Visible;Self,Player,Ally,Missile,Buried,Cloaked,Stasis,Dead,Hidden,Invulnerable"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="WarhoundSawblade"/>
+    </CAbilEffectTarget>
+    <CActorRange id="SynoidRancorSawbladeRange" parent="RangeAbil">
+        <On index="1" Terms="Abil.SynoidSawbladeThrow.TargetOn" Send="Create"/>
+        <On index="2" Terms="Abil.SynoidSawbladeThrow.TargetOff" Send="Destroy"/>
+        <On index="3" Terms="Abil.SynoidSawbladeThrow.ButtonHoverOn" Send="Create"/>
+        <On index="4" Terms="Abil.SynoidSawbladeThrow.ButtonHoverOff" Send="Destroy"/>
+        <Abil Link="SynoidSawbladeThrow"/>
+    </CActorRange>
+    <CActorModel id="RancorSynoidDeath" parent="ModelAnimationStyleOneShot"/>
+    <CActorSound id="WarhoundSawbladeUImpactSound" parent="SoundOneShot">
+        <On Terms="Effect.WarhoundSawbladeUAir" Send="Create"/>
+        <On Terms="Effect.WarhoundSawbladeU" Send="Create"/>
+        <Sound value="SS_SawBounce"/>
+    </CActorSound>
+    <CActorModel id="WarhoundSawbladeImpact" parent="ModelAddition">
+        <EditorCategories value=""/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Walk Death"/>
+        <On index="2" Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On Terms="Behavior.WarhoundSawblade.Create" Send="Create"/>
+        <On Terms="Behavior.WarhoundSawblade.Destroy" Send="Destroy"/>
+        <On Terms="Behavior.WarhoundSawbladeAir.Create" Send="Create"/>
+        <On Terms="Behavior.WarhoundSawbladeAir.Destroy" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="SetScaleAbsolute"/>
+        <Model value="WarhoundSawbladeWeapon"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+        <ModelFlags index="AutomateGlobalLoops" value="1"/>
+        <ModelFlags index="UseSyncSeed" value="0"/>
+    </CActorModel>
+    <CActorAction id="WarhoundSawbladeAttack" parent="GenericAttack" effectImpact="WarhoundSawbladeABSet" effectLaunch="WarhoundSawbladeLM">
+        <LaunchAssets Model="SiegeTankAttackLaunch" Sound="SS_TerraTronSawAttackLaunch"/>
+        <Missile value="WarhoundSawbladeMissile"/>
+        <ImpactMap index="None" Model="RavenScramblerMissileImpact" Sound="SS_SawBounce"/>
+        <ImpactSite value="GenericAttackImpactSite SOpAttachCenter"/>
+    </CActorAction>
+    <CActorUnit id="RancorSynoid" parent="GenericUnitBase" unitName="RancorSynoid">
+        <Aliases value="_UnitLarge"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <Macros value="PhysicsDeathsVoidGround"/>
+        <On Terms="WeaponStart.WarhoundStinger.AttackStart" Send="AnimBracketStart Attack Attack,Cover"/>
+        <On Terms="WeaponStop.WarhoundStinger.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="WeaponStart.WarHoundMelee.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.WarHoundMelee.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Warhound_Land"/>
+        <On Terms="Abil.SynoidSawbladeThrow.SourceCastStart" Send="AnimPlay Attack Attack NonLooping"/>
+        <On Terms="ActorCreation" Send="SetTintColor {255,255,255 2.000000}"/>
+        <Model value="Rancor"/>
+        <Scale value="0.900000"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Rancor"/>
+        <DeathArray index="Normal" ModelLink="RancorSynoidDeath" SoundLink="SiegeTank_Explode"/>
+        <DeathCustoms ModelLink="WarhoundDeathRagdoll" Name="RagdollBasic">
+            <BodySquibs Name="Basic" Model="TerranSquibDeathRagdoll"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ModelLink="TerranLargeUnitDeathLow" Name="Low"/>
+        <DeathCustoms>
+            <ModelLink value="DeathVoidShadowMedium"/>
+            <SoundLink value="ShadowUnit_DeathFX"/>
+            <VoiceLink value="ShadowUnit_DeathVox"/>
+            <Name value="Shadow"/>
+        </DeathCustoms>
+        <DeathActorModel value="RancorSynoidDeath"/>
+        <PlacementModel value="Rancor"/>
+        <PortraitModel value="Lurker_RCZ_Portrait"/>
+        <StandAnimTurnTime value="3.33"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="2.000000"/>
+            <RangeDown value="2.000000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleWarhound"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.1484"/>
+        <BarOffset value="115"/>
+        <BarWidth value="90"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\synoid\wireframe-synoid-unit-rancor.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\demonic_engine.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <NameOffset value="40"/>
+        <SoundArray index="Ready" value="Immortal_Ready_NP"/>
+        <SoundArray index="What" value="Immortal_What_NP"/>
+        <SoundArray index="Yes" value="Immortal02_Attack_NP"/>
+        <SoundArray index="Attack" value="Immortal02_Attack_NP"/>
+        <SoundArray index="Pissed" value="Immortal_Ready_NP"/>
+        <SoundArray index="Movement" value="WarHound_Movement"/>
+        <UnitIcon value="Assets\Icons\Synoid\demonic_engine.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\synoid\wireframe-synoid-unit-rancor.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorMissile id="WarhoundSawbladeMissile" parent="GenericAttackMissile" unitName="WarhoundSawblade">
+        <On index="1" Terms="UnitBirth" Send="AnimBracketStart Lifetime Walk GLstand"/>
+        <Model value="WarhoundSawbladeWeapon"/>
+        <Scale value="0.600000"/>
+    </CActorMissile>
+    <CBehaviorBuff id="WarhoundSawblade">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-blackhole.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <MaxStackCount value="5"/>
+        <Duration value="8"/>
+        <Period value="0.67"/>
+        <PeriodCount value="8"/>
+        <PeriodicEffect value="WarhoundSawbladeU"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="WarhoundSawbladeAir">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-blackhole.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <MaxStackCount value="5"/>
+        <Duration value="8"/>
+        <Period value="0.67"/>
+        <PeriodCount value="8"/>
+        <PeriodicEffect value="WarhoundSawbladeUAir"/>
+    </CBehaviorBuff>
+    <CEffectApplyBehavior id="WarhoundSawbladeAB">
+        <ValidatorArray index="0" value="TargetIsGround"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="WarhoundSawblade"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="WarhoundSawbladeABAir">
+        <ValidatorArray index="0" value="SynoidRancorSawBladeAirCombine"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="WarhoundSawbladeAir"/>
+    </CEffectApplyBehavior>
+    <CEffectSet id="WarhoundSawbladeABSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="WarhoundSawbladeABAir"/>
+        <EffectArray value="WarhoundSawbladeAB"/>
+    </CEffectSet>
+    <CEffectDamage id="WarhoundSawbladeU">
+        <EditorCategories value="Race:Synoid"/>
+        <Amount value="10"/>
+        <AreaArray Radius="1.6" Fraction="1"/>
+        <SearchFilters value="Ground;Ally,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <SearchFlags index="CenterAtLaunch" value="1"/>
+    </CEffectDamage>
+    <CEffectDamage id="WarhoundSawbladeUAir">
+        <EditorCategories value="Race:Synoid"/>
+        <Amount value="10"/>
+        <AreaArray Radius="1.6" Fraction="1"/>
+        <SearchFilters value="Air;Ally,Stasis,Dead,Hidden,Invulnerable"/>
+        <SearchFlags index="CenterAtLaunch" value="1"/>
+    </CEffectDamage>
+    <CEffectLaunchMissile id="WarhoundSawbladeLM">
+        <ValidatorArray index="0" value="WarhoundStingerLMTargetFilters"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactEffect value="WarhoundSawbladeABSet"/>
+        <AmmoUnit value="WarhoundSawblade"/>
+    </CEffectLaunchMissile>
+    <CModel id="RancorSynoidDeath" parent="UnitDeath" Race="Terran">
+        <Model value="Assets\Effects\Terran\TerranLargeUnitDeath\TerranLargeUnitDeath.m3"/>
+        <LowQualityModel value="TerranLargeUnitDeathLow"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Radius value="0.900000"/>
+        <ScaleMax value="0.500000,0.500000,0.800000"/>
+        <ScaleMin value="0.500000,0.500000,0.800000"/>
+        <SelectionRadius value="1.400000"/>
+        <ShadowRadius value="2.000000"/>
+        <Lighting value=""/>
+    </CModel>
+    <CUnit id="RancorSynoid" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="TurnBeforeMove" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="180"/>
+        <LifeMax value="180"/>
+        <LifeArmor value="3"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <Speed value="2.3007"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="46.0625"/>
+        <TurningRate value="360"/>
+        <Sight value="11"/>
+        <Food value="-4"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="275"/>
+        <CostResource index="Vespene" value="175"/>
+        <RepairTime value="45"/>
+        <AttackTargetPriority value="20"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="HealEmitter"/>
+        <AbilArray Link="SynoidSawbladeThrow"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <WeaponArray Link="WarHoundMelee"/>
+        <WeaponArray Link="WarhoundStinger" Turret="Immortal"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="WarhoundSawblade" Type="AbilCmd" AbilCmd="SynoidSawbladeThrow,Execute" Row="2" Column="0"/>
+        </CardLayouts>
+        <Radius value="0.8125"/>
+        <SeparationRadius value="0.625"/>
+        <InnerRadius value="0.5"/>
+        <CargoSize value="4"/>
+        <ScoreMake value="450"/>
+        <ScoreKill value="450"/>
+        <SubgroupPriority value="15"/>
+        <MinimapRadius value="1"/>
+        <EditorCategories value="ObjectFamily:Melee,ObjectType:Unit"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="11"/>
+        <GlossaryStrongArray value="Stalker"/>
+        <GlossaryStrongArray value="SiegeTankSieged"/>
+        <GlossaryWeakArray value="Roach"/>
+        <GlossaryWeakArray value="Zealot"/>
+        <GlossaryWeakArray value="Marauder"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <TauntDuration index="Dance" value="5"/>
+    </CUnit>
+    <CUnit id="WarhoundSawblade" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="MissileDefault"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CValidatorUnitType id="SynoidRancorSawBladeValidatorTargetisColossus">
+        <OtherUnit Value="Target"/>
+        <Value value="Colossus"/>
+    </CValidatorUnitType>
+    <CValidatorCombine id="SynoidRancorSawBladeAirCombine">
+        <CombineArray value="TargetIsNotGround"/>
+        <CombineArray value="TargetIsAir"/>
+        <CombineArray value="SynoidRancorSawBladeValidatorTargetisColossus"/>
+    </CValidatorCombine>
+</Catalog>

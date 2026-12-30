@@ -1,0 +1,686 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectTarget id="ALLRACE2SynoidUltrasonicPulse">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="UltrasonicPulsePersistent"/>
+        <Flags index="AllowMovement" value="1"/>
+        <Cost>
+            <Vital index="Energy" value="125"/>
+            <Charge Link="Abil/UltrasonicPulse"/>
+            <Cooldown Link="Abil/UltrasonicPulse" TimeUse="1"/>
+        </Cost>
+        <Range value="10"/>
+        <CastOutroTime value="0.5"/>
+        <CursorEffect value="UltrasonicPulseSearchArea"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidUltrasonicPulse"/>
+    </CAbilEffectTarget>
+    <CAbilEffectTarget id="BloodLetterPsionicPulse">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Effect index="0" value="PsionicPulseSet"/>
+        <Range value="10"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidPsionicPulse"/>
+        <Cost>
+            <Vital index="Energy" value="50"/>
+            <Charge TimeUse="14"/>
+        </Cost>
+    </CAbilEffectTarget>
+    <CAbilBehavior id="SynoidBloodletterCloaking">
+        <AbilSetId value="Clok"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <CmdButtonArray index="On" DefaultButtonFace="SynoidBloodLetterCloak">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <CmdButtonArray index="Off" DefaultButtonFace="SynoidBloodLetterDecloak">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <Flags index="Toggle" value="1"/>
+        <Flags index="Transient" value="1"/>
+        <Cost>
+            <Vital index="Energy" value="25"/>
+        </Cost>
+        <BehaviorArray value="SynoidBloodletterCloak"/>
+    </CAbilBehavior>
+    <CAbilEffectTarget id="HoloZergling">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="ZerglingProjection"/>
+        <Cost>
+            <Vital index="Energy" value="50"/>
+            <Charge CountMax="1" CountUse="1" TimeUse="15"/>
+        </Cost>
+        <Range value="8"/>
+        <ProducedUnitArray value="ZerglingHolo"/>
+        <PlaceUnit value="ZerglingHolo"/>
+        <Effect index="0" value="HoloZerglingCE"/>
+    </CAbilEffectTarget>
+    <CActorModel id="ALLRACE2PsionicPulseAreaIndicatorWarningActor1" parent="ModelAddition">
+        <Aliases index="0" value="ALLRACE2PsionicPulseAreaIndicatorWarningActor1"/>
+        <Inherits index="BaseModelScale" value="0"/>
+        <Inherits index="CastShadows" value="0"/>
+        <Inherits index="CloakEffect" value="0"/>
+        <Inherits index="CreepEngulfment" value="0"/>
+        <Inherits index="Decal" value="0"/>
+        <Inherits index="ModelMaterials" value="0"/>
+        <Inherits index="Opacity" value="0"/>
+        <Inherits index="Scale" value="0"/>
+        <Inherits index="TeamColor" value="0"/>
+        <Inherits index="TimeScale" value="0"/>
+        <Inherits index="TintColor" value="0"/>
+        <Inherits index="Visibility" value="0"/>
+        <Inherits index="WarpGroup" value="0"/>
+        <AcceptedTransfers index="Position" value="0"/>
+        <AcceptedTransfers index="Rotation" value="0"/>
+        <EditorCategories value=""/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On index="1" Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On index="2" Terms="ActorOrphan" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.PsionicPulseCreatePersistent.Start" Send="Create"/>
+        <On Terms="Effect.PsionicPulseCreatePersistent.Stop" Send="AnimBracketStop BSD"/>
+        <AddToProximitySystem value="0"/>
+        <Host Subject=""/>
+        <Model value="SynoidPsionicPulsePrecursor"/>
+    </CActorModel>
+    <CActorModel id="ALLRACE2PsionicPulseAreaIndicatorWarningActor2" parent="ModelAddition">
+        <Aliases index="0" value="ALLRACE2PsionicPulseAreaIndicatorWarningActor1"/>
+        <Inherits index="BaseModelScale" value="0"/>
+        <Inherits index="CastShadows" value="0"/>
+        <Inherits index="CloakEffect" value="0"/>
+        <Inherits index="CreepEngulfment" value="0"/>
+        <Inherits index="Decal" value="0"/>
+        <Inherits index="ModelMaterials" value="0"/>
+        <Inherits index="Opacity" value="0"/>
+        <Inherits index="Scale" value="0"/>
+        <Inherits index="TeamColor" value="0"/>
+        <Inherits index="TimeScale" value="0"/>
+        <Inherits index="TintColor" value="0"/>
+        <Inherits index="Visibility" value="0"/>
+        <Inherits index="WarpGroup" value="0"/>
+        <AcceptedTransfers index="Position" value="0"/>
+        <AcceptedTransfers index="Rotation" value="0"/>
+        <EditorCategories value=""/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On index="1" Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On index="2" Terms="ActorOrphan" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.PsionicPulseCreatePersistent.Start" Send="Create"/>
+        <On Terms="Effect.PsionicPulseCreatePersistent.Stop" Send="AnimBracketStop BSD"/>
+        <AddToProximitySystem value="0"/>
+        <Host Subject=""/>
+        <HostSiteOps Ops="SynoidPsionicPulseLightingEffectOffset" HoldPosition="1" HoldRotation="1"/>
+        <Model value="SynoidPsionicPulseExplosionVisual"/>
+    </CActorModel>
+    <CActorModel id="ALLRACE2PsionicPulseExplosionEffect" parent="ModelAnimationStyleOneShot">
+        <On Terms="Effect.PsionicPulseSearchArea.Start" Send="Create"/>
+        <On Terms="Effect.PsionicPulseSearchArea.Stop" Send="AnimBracketStop BSD"/>
+        <HostSiteOps Ops="SOpShadow"/>
+        <Model value="GhostEMPAttackImpactEffect"/>
+        <Scale value="0.300000,0.300000,2.200000"/>
+    </CActorModel>
+    <CActorRange id="SynoidPsionicPulseRange" parent="RangeAbil">
+        <On index="1" Terms="Abil.BloodLetterPsionicPulse.TargetOn" Send="Create"/>
+        <On index="2" Terms="Abil.BloodLetterPsionicPulse.TargetOff" Send="Destroy"/>
+        <On index="3" Terms="Abil.BloodLetterPsionicPulse.ButtonHoverOn" Send="Create"/>
+        <On index="4" Terms="Abil.BloodLetterPsionicPulse.ButtonHoverOff" Send="Destroy"/>
+        <Abil Link="BloodLetterPsionicPulse"/>
+    </CActorRange>
+    <CActorRange id="SynoidHoloZerglingProjectionRange" parent="RangeAbil">
+        <On index="1" Terms="Abil.HoloZergling.TargetOn" Send="Create"/>
+        <On index="2" Terms="Abil.HoloZergling.TargetOff" Send="Destroy"/>
+        <On index="3" Terms="Abil.HoloZergling.ButtonHoverOn" Send="Create"/>
+        <On index="4" Terms="Abil.HoloZergling.ButtonHoverOff" Send="Destroy"/>
+        <Abil Link="HoloZergling"/>
+    </CActorRange>
+    <CActorSplat id="UltrasonicPulseCursorSplat" parent="ProtossCursorSplat" abil="PsiStorm">
+        <On index="0" Terms="Abil.ALLRACE2SynoidUltrasonicPulse.Cursor" Send="Create"/>
+        <Model value="TerranAOECursorSplat"/>
+    </CActorSplat>
+    <CActorRange id="SynoidBloodletterUltrasonicPulseRange" parent="RangeAbil" abil="AnathemaLightningStorm">
+        <FogVisibility value="Visible"/>
+        <On index="1" Terms="Abil.ALLRACE2SynoidUltrasonicPulse.TargetOn" Send="Create"/>
+        <On index="2" Terms="Abil.ALLRACE2SynoidUltrasonicPulse.TargetOff" Send="Destroy"/>
+        <On index="3" Terms="Abil.ALLRACE2SynoidUltrasonicPulse.ButtonHoverOn" Send="Create"/>
+        <On index="4" Terms="Abil.ALLRACE2SynoidUltrasonicPulse.ButtonHoverOff" Send="Destroy"/>
+        <Abil Link="ALLRACE2SynoidUltrasonicPulse"/>
+    </CActorRange>
+    <CActorSound id="SynoidBloodletterPsionicPulseExplosion" parent="SoundOneShot">
+        <On Terms="Effect.PsionicPulseCreatePersistent.Stop" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachTarget"/>
+        <Sound value="SensorTower_Explode"/>
+    </CActorSound>
+    <CActorModel id="SynoidBloodletterUltrasonicPulseAreaImpact" parent="ModelAnimationStyleOneShot">
+        <On Terms="Effect.UltrasonicPulsePersistent.Start" Send="Create"/>
+        <On Terms="Effect.UltrasonicPulsePersistent.Stop" Send="AnimBracketStop BSD"/>
+        <HostSiteOps Ops="SOpShadow"/>
+        <Model value="SynoidUltrasonicPulse"/>
+    </CActorModel>
+    <CActorSound id="SynoidUltrasonicPulseSound" parent="SoundOneShot">
+        <FogVisibility value="Visible"/>
+        <On Terms="Abil.ALLRACE2SynoidUltrasonicPulse.SourceCastStop" Send="Create"/>
+        <Sound value="Korhal_Explosion_Mn"/>
+        <Layers Sound="Korhal_Explosion_Deep_Meaty_Cu">
+            <Chance value="100"/>
+            <Pitch value="46.000000,48.000000"/>
+            <PlayDelay value="23,700"/>
+            <Volume value="6.000000,6.000000"/>
+        </Layers>
+        <Layers Sound="Korhal_Explosion_Deep_Meaty_Cu">
+            <Chance value="100"/>
+            <Pitch value="12.000000,14.000000"/>
+            <PlayDelay value="23,700"/>
+            <Volume value="6.000000,6.000000"/>
+        </Layers>
+        <Layers Sound="Korhal_Explosion_Deep_Meaty_Cu">
+            <Chance value="100"/>
+            <Pitch value="16.000000,20.000000"/>
+            <PlayDelay value="23,700"/>
+            <Volume value="6.000000,6.000000"/>
+        </Layers>
+        <Layers Sound="Korhal_Explosion_Deep_Meaty_Cu">
+            <Chance value="100"/>
+            <Pitch value="24.000000,30.000000"/>
+            <PlayDelay value="23,700"/>
+            <Volume value="6.000000,6.000000"/>
+        </Layers>
+        <Layers Sound="Korhal_Explosion_Deep_Meaty_Cu">
+            <Chance value="100"/>
+            <Pitch value="34.000000,40.000000"/>
+            <PlayDelay value="23,700"/>
+            <Volume value="6.000000,6.000000"/>
+        </Layers>
+        <Layers Sound="Korhal_Explosion_Deep_Meaty_Cu">
+            <Chance value="100"/>
+            <Pitch value="20.000000,24.000000"/>
+            <PlayDelay value="23,700"/>
+            <Volume value="6.000000,6.000000"/>
+        </Layers>
+        <Layers Sound="Korhal_Explosion_Deep_Meaty_Cu">
+            <Chance value="100"/>
+            <Pitch value="30.000000,34.000000"/>
+            <PlayDelay value="23,700"/>
+            <Volume value="6.000000,6.000000"/>
+        </Layers>
+    </CActorSound>
+    <CActorModel id="SynoidUltrasonicPulseStun" parent="ModelAddition">
+        <Aliases index="0" removed="1"/>
+        <Macros value="GlobalLoopMacro"/>
+        <Macros value="GlobalLoopMacroMore"/>
+        <Flags index="RespondsToUnitPlayerChange" value="1"/>
+        <Inherits index="BaseModelScale" value="0"/>
+        <Inherits index="CastShadows" value="0"/>
+        <Inherits index="CloakEffect" value="0"/>
+        <Inherits index="CreepEngulfment" value="0"/>
+        <Inherits index="Decal" value="0"/>
+        <Inherits index="ModelMaterials" value="0"/>
+        <Inherits index="Opacity" value="0"/>
+        <Inherits index="Scale" value="0"/>
+        <Inherits index="TeamColor" value="0"/>
+        <Inherits index="TimeScale" value="0"/>
+        <Inherits index="TintColor" value="0"/>
+        <Inherits index="WarpGroup" value="0"/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On index="1" Terms="AnimBracketState.*.AfterClosing; AnimName BSD" Send="Destroy"/>
+        <On index="2" Terms="ActorOrphan" Send="AnimBracketStop BSD"/>
+        <On Terms="Behavior.SynoidUltrasonicPulseStun.On" Send="Create"/>
+        <On Terms="Behavior.SynoidUltrasonicPulseStun.Off" Send="AnimBracketStop BSD"/>
+        <HostSiteOps Ops="AttachHeadTop"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+        <ModelFlags index="UseSyncSeed" value="0"/>
+        <AutoScaleFactor value="2.000000"/>
+    </CActorModel>
+    <CActorSound id="SynoidPsionicPulseLaunchsound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Abil.BloodLetterPsionicPulse.SourcePrepStart" Send="Create"/>
+        <Sound value="Shakuras_Explosion_Flak_Second"/>
+    </CActorSound>
+    <CActorSiteOpLocalOffset id="SynoidPsionicPulseLightingEffectOffset">
+        <Aliases value="_ActorAction"/>
+        <On Terms="ActorCreation.ALLRACE2PsionicPulseAreaIndicatorWarningActor2" Send="Create"/>
+        <On Terms="ActorDestruction.ALLRACE2PsionicPulseAreaIndicatorWarningActor2" Send="Destroy"/>
+        <LocalOffset value="0.000000,5.500000,0.000000"/>
+    </CActorSiteOpLocalOffset>
+    <CActorSound id="HoloZerglingArrivalSound" parent="SoundOneShot">
+        <On Terms="Effect.HoloZerglingArrival.Start" Send="Create"/>
+        <Sound value="ExplosiveGlaiveImpactSound"/>
+    </CActorSound>
+    <CActorAction id="ZerglingHoloRelease" parent="GenericAttack" effectImpact="HoloZerglingArrival" effectLaunch="ZerglingHoloReleaseLM">
+        <LaunchAssets Sound="HighTemplar_PsionicOrbLaunch"/>
+        <ImpactMap index="None" Model="PointDefenseDroneAttackBeamImpact" Sound="ExplosiveGlaiveImpactSound"/>
+    </CActorAction>
+    <CActorMissile id="ZerglingHoloReleaseMissile" parent="GenericAttackMissile" unitName="ZerglingHoloRelease">
+        <Model value="ZerglingHoloReleaseWeapon"/>
+    </CActorMissile>
+    <CActorUnit id="Bloodletter" parent="GenericUnitStandard" unitName="Bloodletter">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <On Terms="Abil.SpectreNuke.SourceCastStart" Send="AnimPlay SpellA Spell,A"/>
+        <On Terms="Abil.SpectreNuke.SourceCastStop" Send="AnimClear SpellA"/>
+        <On Terms="Abil.SpectreNuke.SourceChannelStart" Send="AnimPlay SpellB Spell,B PlayForever"/>
+        <On Terms="Abil.SpectreNuke.SourceChannelStop" Send="AnimClear SpellB"/>
+        <On Terms="Abil.SpectreNuke.SourceFinishStart" Send="AnimPlay SpellC Spell,C"/>
+        <On Terms="Abil.SpectreNuke.SourceFinishStop" Send="AnimClear SpellC"/>
+        <On Terms="Abil.Obliterate.SourcePrepStart" Send="AnimPlay Charge Spell"/>
+        <On Terms="Abil.Obliterate.SourcePrepStart" Send="AnimSetTimeScale Charge 0.150000"/>
+        <On Terms="Abil.Obliterate.SourcePrepStop" Send="AnimClear Charge"/>
+        <!--        <On Terms="Abil.UltrasonicPulse.SourceCastStart" Send="AnimPlay Attack Attack 0 0.000000"/>-->
+        <!--        <On Terms="Abil.UltrasonicPulse.SourceCastStart" Send="AnimSetTimeScale Attack 2.500000"/>-->
+        <On Terms="Behavior.SpectreHoldFireB.On" Send="AnimGroupApply Cover"/>
+        <On Terms="Behavior.SpectreHoldFireB.On" Send="AnimPlay MorphStart Cover,Start"/>
+        <On Terms="Behavior.SpectreHoldFireB.On" Send="AnimClear MorphEnd"/>
+        <On Terms="Behavior.SpectreHoldFireB.Off" Send="AnimPlay MorphEnd Cover,End"/>
+        <On Terms="Behavior.SpectreHoldFireB.Off" Send="AnimClear MorphStart"/>
+        <On Terms="Behavior.SpectreHoldFireB.Off" Send="AnimGroupRemove Cover"/>
+        <On Terms="UnitPortrait.*.Configure; ValidateUnit TargetIsCloaked" Target="::PortraitGameSelf" Send="AnimBracketStart Visor Morph,Start Morph,Stand Morph,End Instant"/>
+        <On Terms="UnitPortrait.*.Configure; ValidateUnit NotCloaked" Target="::PortraitGameSelf" Send="AnimBracketStop Visor Instant"/>
+        <On Terms="Behavior.SpectreCloaking.On" Target="::PortraitGameSelf" Send="AnimBracketStart Visor Morph,Start Morph,Stand Morph,End"/>
+        <On Terms="Behavior.SpectreCloaking.Off" Target="::PortraitGameSelf" Send="AnimBracketStop Visor"/>
+        <On Terms="Behavior.SpectreCloakingFree.On" Target="::PortraitGameSelf" Send="AnimBracketStart Visor Morph,Start Morph,Stand Morph,End"/>
+        <On Terms="Behavior.SpectreCloakingFree.Off" Target="::PortraitGameSelf" Send="AnimBracketStop Visor"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Ghost_Land"/>
+        <!--        <On Terms="Abil.UltrasonicPulseEnhanced.SourcePrepStart" Send="AnimPlay Prep Stand,Work"/>-->
+        <!--        <On Terms="Abil.UltrasonicPulseEnhanced.SourceCastStart" Send="AnimPlay Spell Attack 0 0.000000 -1.000000 2.500000 AsTimeScale"/>-->
+        <Model value="Ghost_Eidolon"/>
+        <AnimBlendTime value="-0.800000"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Ghost_Eidolon"/>
+        <DeathArray index="Normal" ModelLink="Ghost_Eidolon_Death" SoundLink="Spectre_Explode"/>
+        <PlacementModel value="Ghost_Eidolon"/>
+        <PortraitModel value="Ghost_Eidolon_Portrait"/>
+        <WalkAnimMoveSpeed value="3"/>
+        <BarOffset value="50"/>
+        <BarWidth value="42"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\wireframe-collection-covertops-ghost.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-collection-ghost-eidolon.dds"/>
+        <HighlightTooltip value="Unit/Name/Spectre"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel0.dds"/>
+        <SoundArray index="Birth" value=""/>
+        <SoundArray index="Ready" value="Synoid_Bloodletter_Ready"/>
+        <SoundArray index="Help" value="Synoid_Bloodletter_Help"/>
+        <SoundArray index="What" value="Synoid_Bloodletter_What"/>
+        <SoundArray index="Yes" value="Synoid_Bloodletter_Yes"/>
+        <SoundArray index="Attack" value="Synoid_Bloodletter_Attack"/>
+        <SoundArray index="Pissed" value="Spectre_Pissed"/>
+        <UnitIcon value="Assets\Textures\btn-unit-collection-ghost-eidolon.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\wireframe-collection-covertops-ghost.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorAction id="BloodletterUnitAttack" parent="GenericAttack" effectAttack="BloodletterU">
+        <LaunchAssets Sound="Nova_SniperRifle_AttackLaunch_Boomy"/>
+        <ContainerAssets Sound="Spectre_AttackLaunch"/>
+        <ImpactMap index="None" Model="SpecterAttackImpact" Sound="Spectre_AttackImpact"/>
+        <Beam value="SynoidBloodletterAttackBeam"/>
+        <AcquisitionYawHalfArc value="15.000000"/>
+        <AcquisitionPitchHalfArc value="10.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorModel id="BloodletterBloodTinyLight" parent="ZergBloodModel">
+        <Supporter Subject=""/>
+        <On Terms="Behavior.BloodletterBleed.On" Send="Create"/>
+        <On Terms="Behavior.BloodletterBleed.Off" Send="$Death"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="ZergBuildingBloodTinyLight"/>
+        <AutoScaleFactor value="1.500000"/>
+    </CActorModel>
+    <CBehaviorBuff id="SynoidBloodletterCloak">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-cloak.dds"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <RemoveValidatorArray value="CanSpendEnergy"/>
+        <RemoveValidatorArray value="hasEnergy"/>
+        <Modification>
+            <StateFlags index="Cloak" value="1"/>
+            <VitalRegenArray index="Energy" value="-3"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidBloodLetterCasterStunned">
+        <InfoFlags index="Hidden" value="1"/>
+        <BehaviorCategories index="Stun" value="1"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Caster"/>
+        <Duration value="1"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+        </Modification>
+        <InfoIcon value="Assets\Icons\Synoid\btn_Synoid_Psionic_Pulse_Ability.dds"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidUltrasonicPulseStun">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Synoid\btn_UltrasonicPulse.dds"/>
+        <EditorCategories value="Race:Human,AbilityorEffectType:Units"/>
+        <Duration value="2.8"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+            <StateFlags index="SuppressCloak" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BloodletterBleed">
+        <Alignment value="Negative"/>
+        <Period value="0.3"/>
+        <PeriodCount value="16"/>
+        <PeriodicEffect value="BloodletterBleedU"/>
+        <PeriodicDisplayEffect value="BloodletterBleedU"/>
+        <DeathType value="Silentkill"/>
+        <MaxStackCount value="99"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-viking-piercingattacks.dds"/>
+    </CBehaviorBuff>
+    <CEffectModifyUnit id="SynoidBloodletterU">
+        <ValidatorArray value="TargetIsEnemy"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactUnit Value="Source"/>
+        <VitalArray index="Energy">
+            <Change value="10"/>
+        </VitalArray>
+    </CEffectModifyUnit>
+    <CEffectSwitch id="SynoidBloodletterPsionicPulseTargetSwitch">
+        <EditorCategories value="Race:Synoid"/>
+        <CaseArray Validator="IsStructure" Effect="SynoidBloodletterPsionicPulseDamageStructure"/>
+        <CaseDefault value="PsionicPulseDamage"/>
+    </CEffectSwitch>
+    <CEffectApplyBehavior id="SynoidPsionicPulseStunCasterAB">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichUnit Value="Caster"/>
+        <Behavior value="SynoidBloodLetterCasterStunned"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="SynoidUltrasonicPulseApplyBehavior">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Human"/>
+        <Behavior value="SynoidUltrasonicPulseStun"/>
+    </CEffectApplyBehavior>
+    <CEffectCreatePersistent id="PsionicPulseCreatePersistent">
+        <EditorCategories value="Race:Synoid"/>
+        <InitialDelay value="1"/>
+        <PeriodCount value="1"/>
+        <PeriodicEffectArray value="PsionicPulseSearchArea"/>
+        <PeriodicPeriodArray value="2"/>
+    </CEffectCreatePersistent>
+    <CEffectDamage id="PsionicPulseDamage">
+        <EditorCategories value="Race:Synoid"/>
+        <Amount value="140"/>
+    </CEffectDamage>
+    <CEffectDamage id="SynoidBloodletterPsionicPulseDamageStructure">
+        <EditorCategories value="Race:Synoid"/>
+        <Amount value="50"/>
+    </CEffectDamage>
+    <CEffectEnumArea id="PsionicPulseSearchArea">
+        <EditorCategories value="Race:Synoid"/>
+        <SearchFilters value="-;Player,Ally,Air,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <AreaArray Radius="0.6" Effect="SynoidBloodletterPsionicPulseTargetSwitch"/>
+        <RevealerParams Duration="6"/>
+        <SearchFlags index="ExtendByUnitRadius" value="1"/>
+    </CEffectEnumArea>
+    <CEffectSet id="PsionicPulseSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="PsionicPulseCreatePersistent"/>
+        <EffectArray value="SynoidPsionicPulseStunCasterAB"/>
+        <TargetLocationType value="Point"/>
+    </CEffectSet>
+    <CEffectDamage id="BloodletterBleedU">
+        <EditorCategories value="Race:Synoid"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Amount value="2"/>
+        <Death value="Silentkill"/>
+    </CEffectDamage>
+    <CEffectApplyBehavior id="BloodletterBleedAB">
+        <ValidatorArray index="0" value="NotStructureTarget"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="BloodletterBleed"/>
+        <Flags index="UseDuration" value="1"/>
+        <Duration value="7.265"/>
+    </CEffectApplyBehavior>
+    <CEffectSet id="BloodletterBleedSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="BloodletterU"/>
+        <EffectArray value="BloodletterBleedAB"/>
+        <EffectArray value="SynoidBloodletterU"/>
+    </CEffectSet>
+    <CEffectCreatePersistent id="UltrasonicPulsePersistent">
+        <EditorCategories value="Race:Human"/>
+        <PeriodCount value="1"/>
+        <PeriodicEffectArray value="UltrasonicPulseSearchArea"/>
+        <PeriodicPeriodArray value="0.2"/>
+    </CEffectCreatePersistent>
+    <CEffectEnumArea id="UltrasonicPulseSearchArea">
+        <EditorCategories value="Race:Human"/>
+        <SearchFilters value="-;Structure,Missile,Destructible,Stasis,Dead,Hidden,Invulnerable"/>
+        <AreaArray Radius="1.5" Effect="SynoidUltrasonicPulseApplyBehavior"/>
+    </CEffectEnumArea>
+    <CEffectLaunchMissile id="ZerglingHoloReleaseLM">
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactEffect value="HoloZerglingArrival"/>
+        <AmmoUnit value="ZerglingHoloRelease"/>
+        <Movers Link="SynoidConsumeDNAFeedback"/>
+    </CEffectLaunchMissile>
+    <CEffectSet id="HoloZerglingSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="HoloZerglingAB"/>
+        <EffectArray value="ZerglingHoloReleaseLM"/>
+        <EffectArray value="MakePrecursor"/>
+    </CEffectSet>
+    <CEffectCreatePersistent id="HoloZergling">
+        <EditorCategories value="Race:Synoid"/>
+        <PeriodCount value="1"/>
+        <PeriodicEffectArray value="HoloZerglingCE"/>
+        <PeriodicPeriodArray value="0.09"/>
+    </CEffectCreatePersistent>
+    <CEffectApplyBehavior id="HoloZerglingAB">
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="AutoTurretTimedLife"/>
+        <Flags index="UseDuration" value="1"/>
+        <Duration value="25"/>
+    </CEffectApplyBehavior>
+    <CEffectCreateUnit id="HoloZerglingCE">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetPoint"/>
+        <SpawnEffect value="HoloZerglingSet"/>
+        <SpawnUnit value="ZerglingHolo"/>
+        <SpawnCount value="2"/>
+    </CEffectCreateUnit>
+    <CEffectDamage id="BloodletterU" parent="DU_WEAP">
+        <EditorCategories value="Race:Synoid"/>
+        <AttributeBonus index="Armored" value="5"/>
+        <Kind value="Ranged"/>
+        <Amount value="15"/>
+    </CEffectDamage>
+    <CEffectSet id="HoloZerglingArrival">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="RemovePrecursor"/>
+    </CEffectSet>
+    <CModel id="SynoidUltrasonicPulse" parent="TempestBase">
+        <Model value="Assets\Effects\Protoss\Disruptor_PurificationNova\Disruptor_PurificationNova.m3"/>
+        <ScaleMax value="0.500000,0.500000,2.000000"/>
+        <ScaleMin value="0.500000,0.500000,2.000000"/>
+    </CModel>
+    <CModel id="SynoidUltrasonicPulseStun" parent="TempestBase">
+        <Model value="Assets\Effects\Neutral\Stun_Void\Stun_Void.m3"/>
+        <Lighting value="SynoidUltrasonicPulse"/>
+        <ScaleMax value="1.400000,1.400000,1.400000"/>
+        <ScaleMin value="1.400000,1.400000,1.400000"/>
+    </CModel>
+    <CMoverMissile id="SynoidConsumeDNAFeedback">
+        <MotionPhases>
+            <Driver value="Throw"/>
+            <Acceleration value="3200"/>
+            <MaxSpeed value="7"/>
+            <ArrivalTestType value="2D"/>
+            <BlendType value="Linear"/>
+            <Outro value="4,4.5"/>
+            <ThrowVector value="0,-1,0"/>
+            <ThrowBandYaw value="180,-180,14.9963,-14.9963"/>
+            <ThrowBandPitch value="90,4.9987"/>
+        </MotionPhases>
+        <MotionPhases>
+            <Driver value="Guidance"/>
+            <Acceleration value="3200"/>
+            <MaxSpeed value="10"/>
+            <TurnType value="Optimal"/>
+            <ArrivalTestType value="2D"/>
+            <BlendType value="Linear"/>
+            <RotationActorType value="LookAtTarget"/>
+            <YawPitchRoll value="MAX"/>
+        </MotionPhases>
+    </CMoverMissile>
+    <CSound id="Synoid_Bloodletter_Help" parent="Alert">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray>
+            <File value="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_EnterBunker00.ogg"/>
+            <Pitch value="3.430000,3.430000"/>
+            <FacialAnim value="GhostFemale_GhostFemale_026"/>
+            <FacialGroup value="GhostFemale_GhostFemale_026"/>
+            <FacialFile value="LocalizedData\Sounds\TerranUnitVO\GhostFemale\GhostFemale_GhostFemale_026.fxe"/>
+        </AssetArray>
+        <Mode value="3DWorld"/>
+        <Volume value="-1.000000,-1.000000"/>
+    </CSound>
+    <CSound id="Synoid_Bloodletter_Yes" parent="TerranAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes00.ogg" FacialAnim="Ghost_Yes00"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes01.ogg" FacialAnim="Ghost_Yes01"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes02.ogg" FacialAnim="Ghost_Yes02"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes03.ogg" FacialAnim="Ghost_Yes03"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes04.ogg" FacialAnim="Ghost_Yes04"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes05.ogg" FacialAnim="Ghost_Yes05"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes06.ogg" FacialAnim="Ghost_Yes06"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes07.ogg" FacialAnim="Ghost_Yes07"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes08.ogg" FacialAnim="Ghost_Yes08"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes09.ogg" FacialAnim="Ghost_Yes09"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Yes10.ogg" FacialAnim="Ghost_Yes10"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Reaper\Reaper_Pissed11.ogg" Pitch="0.690000,0.690000" FacialGroup=""/>
+        <Pitch value="3.430000,3.430000"/>
+        <Volume value="-1.000000,-1.000000"/>
+    </CSound>
+    <CSound id="Synoid_Bloodletter_Attack" parent="TerranAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Attack02.ogg" Pitch="1.370000,1.370000" FacialAnim="Ghost_Attack02"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Attack03.ogg" Pitch="2.740000,2.740000" FacialAnim="Ghost_Attack03"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Attack04.ogg" Pitch="3.430000,3.430000" FacialAnim="Ghost_Attack04"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Attack05.ogg" Pitch="2.740000,2.740000" FacialAnim="Ghost_Attack05"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Reaper\Reaper_Pissed08.ogg" Pitch="4.800000,4.800000" FacialAnim="Ghost_Attack06"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_NuclearStrike00.ogg" Pitch="2.740000,2.740000" FacialGroup=""/>
+        <Flags index="Download" value="0"/>
+        <Volume value="-1.000000,-1.000000"/>
+    </CSound>
+    <CSound id="Synoid_Bloodletter_What" parent="TerranAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_What00.ogg" Pitch="3.430000,3.430000" FacialAnim="Ghost_What00"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Pissed16.ogg" Pitch="4.110000,4.110000" FacialAnim="Ghost_What01"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Pissed12.ogg" Pitch="2.060000,2.060000" FacialAnim="Ghost_What02"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Pissed11.ogg" Pitch="4.800000,4.800000" FacialAnim="Ghost_What03"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Cloak00.ogg" Pitch="3.430000,3.430000" FacialAnim="Ghost_What04"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_ExitBunker00.ogg" Pitch="4.110000,4.110000" FacialAnim="Ghost_What05"/>
+        <Volume value="-1.000000,-1.000000"/>
+    </CSound>
+    <CSound id="Synoid_Bloodletter_Ready" parent="Ready">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Pissed01.ogg" Pitch="2.740000,2.740000"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Pissed00.ogg" Pitch="3.430000,3.430000"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Reaper\Reaper_ExitBunker01.ogg" Pitch="3.430000,3.430000"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Pissed07.ogg" Pitch="2.060000,2.060000"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Pissed06.ogg" Pitch="3.430000,3.430000"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Ghost\Ghost_Pissed02.ogg" Pitch="4.110000,4.110000" FacialGroup=""/>
+        <Volume value="-1.000000,-1.000000"/>
+    </CSound>
+    <CUnit id="ZerglingHoloRelease" parent="MISSILE_INVULNERABLE">
+        <Race value="Synd"/>
+        <Mover value="SynoidConsumeDNAFeedback"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="Bloodletter" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Mob value="Campaign"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <Attributes index="Psionic" value="1"/>
+        <LifeStart value="80"/>
+        <LifeMax value="80"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor"/>
+        <EnergyStart value="25"/>
+        <EnergyMax value="175"/>
+        <EnergyRegenRate value="0.5625"/>
+        <Speed value="2.3554"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="46.0625"/>
+        <StationaryTurningRate value="999.8437"/>
+        <TurningRate value="999.8437"/>
+        <Sight value="11"/>
+        <Food value="-2"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="150"/>
+        <CostResource index="Vespene" value="150"/>
+        <RepairTime value="41.667"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="30"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="GhostWeaponsFree"/>
+        <AbilArray Link="GhostHoldFire"/>
+        <AbilArray Link="SynoidBloodletterCloaking"/>
+        <!--        <AbilArray Link="UltrasonicPulse"/>-->
+        <AbilArray Link="HoloZergling"/>
+        <AbilArray Link="BloodLetterPsionicPulse"/>
+        <AbilArray Link="ALLRACE2SynoidUltrasonicPulse"/>
+        <WeaponArray Link="Bloodletter"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="SynoidUltrasonicPulse" Type="AbilCmd" AbilCmd="ALLRACE2SynoidUltrasonicPulse,Execute" Row="2" Column="2"/>
+            <LayoutButtons Face="AttackGhost" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="SpectreNuke,255" Row="2" Column="4"/>
+            <LayoutButtons Face="SpectreWeaponsFree" Type="AbilCmd" AbilCmd="GhostWeaponsFree,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="BloodletterBleed" Type="Passive" Row="1" Column="0"/>
+            <LayoutButtons Face="ZerglingProjection" Type="AbilCmd" AbilCmd="HoloZergling,Execute" Row="2" Column="1"/>
+            <LayoutButtons Face="SynoidPsionicPulse" Type="AbilCmd" AbilCmd="BloodLetterPsionicPulse,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="SynoidBloodLetterCloak" Type="AbilCmd" AbilCmd="SynoidBloodletterCloaking,On" Row="2" Column="3"/>
+            <LayoutButtons Face="SynoidBloodLetterDecloak" Type="AbilCmd" AbilCmd="SynoidBloodletterCloaking,Off" Row="2" Column="3"/>
+        </CardLayouts>
+        <Radius value="0.375"/>
+        <SeparationRadius value="0.375"/>
+        <CargoSize value="2"/>
+        <ScoreMake value="500"/>
+        <ScoreKill value="1000"/>
+        <SubgroupPriority value="16"/>
+        <MinimapRadius value="0.375"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <TacticalAI value="SpecterUnit"/>
+        <TacticalAIThink value="AIThinkGhost"/>
+        <GlossaryPriority value="16"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+            <ChanceArray index="Turn" value="33"/>
+        </Fidget>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+    </CUnit>
+    <CUpgrade id="BloodletterMoreZerglings">
+        <Flags index="TechTreeCheat" value="1"/>
+        <Icon value="Assets\Textures\btn-ability-mengsk-topbar-dogsofwar-level01.dds"/>
+        <EffectArray Reference="Abil,HoloZergling,Cost[0].Charge.CountMax" Value="2"/>
+        <AffectedUnitArray value="Bloodletter"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:Talents"/>
+    </CUpgrade>
+    <CWeaponLegacy id="Bloodletter">
+        <EditorCategories value="Race:Synoid"/>
+        <Icon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel0.dds"/>
+        <DisplayEffect value="BloodletterU"/>
+        <TargetFilters value="Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="7"/>
+        <Period value="2"/>
+        <DamagePoint value="0.083"/>
+        <Backswing value="1.167"/>
+        <Effect value="BloodletterBleedSet"/>
+        <RandomDelayMin value="-0.063"/>
+    </CWeaponLegacy>
+</Catalog>

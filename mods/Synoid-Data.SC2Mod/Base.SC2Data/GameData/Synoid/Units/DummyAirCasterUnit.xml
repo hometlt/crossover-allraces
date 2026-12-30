@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorUnit id="DummyAirCasterUnit" parent="GenericUnitStandard" unitName="DummyAirCasterUnit">
+        <EditorCategories value=""/>
+        <Model value="Sphere"/>
+    </CActorUnit>
+    <CUnit id="DummyAirCasterUnit">
+        <DeathRevealRadius value="0"/>
+        <DeathRevealDuration value="0"/>
+        <FlagArray index="Uncommandable" value="1"/>
+        <FlagArray index="Unselectable" value="1"/>
+        <FlagArray index="Untargetable" value="1"/>
+        <FlagArray index="NoDraw" value="1"/>
+        <FlagArray index="Uncloakable" value="1"/>
+        <FlagArray index="Unradarable" value="1"/>
+        <FlagArray index="KillCredit" value="0"/>
+        <FlagArray index="Invulnerable" value="1"/>
+        <FlagArray index="NoScore" value="1"/>
+        <FlagArray index="AIMakeIgnore" value="1"/>
+        <Mover value="Fly"/>
+        <Speed value="0.5"/>
+        <Acceleration value="0.5"/>
+        <Height value="15"/>
+    </CUnit>
+</Catalog>

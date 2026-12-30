@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectInstant id="SynoidSalvageRefundGreaterProcessor" parent="Refund">
+        <Name value="Abil/Name/SynoidSalvageRefundGreaterProcessor"/>
+        <DataCollection value="SynoidSalvageRefundGarrison"/>
+        <Cost>
+            <Resource index="Minerals" value="-150"/>
+            <Display index="Minerals" value="1"/>
+            <Display index="Vespene" value="1"/>
+            <Vital index="Life" value="640"/>
+        </Cost>
+        <AINotifyEffect value="SynoidSalvageRefundGarrison"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidSalvage">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+    </CAbilEffectInstant>
+    <CActorUnit id="GreaterProcessor" parent="ZergBuildingEx" unitName="GreaterProcessor">
+        <Aliases value="_UnitHuge"/>
+        <On index="69" Terms="UnitConstruction.GreaterProcessor.Start" Send="Create SynoidBuild"/>
+        <On Terms="AbilMorph.*.Finish; MorphTo GreaterProcessor" Send="Create"/>
+        <BuildModel value="HitTestSphere"/>
+        <DeathArray index="Normal" ModelLink="TerranBuildingDeath" SoundLink="SupplyDepot_Explode"/>
+        <DeathArray index="UnderConstruction" SoundLink="GreaterSpire_Explode"/>
+        <DeathCustoms ModelLink="TerranBuildingDeath" Name="Detached"/>
+        <PlacementSound value="Terran_BuildingPlacementSmall"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <BarOffset value="150"/>
+        <BarWidth value="120"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\wireframe-terran-macroprocessor.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\btn-synoid-building-macroprocessor.dds"/>
+        <NameOffset value="70"/>
+        <SoundArray index="Ready" value="SynoidHiveMindEmulator_What"/>
+        <SoundArray index="What" value="SynoidHiveMindEmulator_What"/>
+        <SoundArray index="Construction" value="Terran_ConstructionWhat"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-building-macroprocessor.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\wireframe-terran-macroprocessor.dds"/>
+        </Wireframe>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+    </CActorUnit>
+    <CBehaviorBuff id="SynoidUnPoweredSuper">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-command-stop.dds"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="NotInRadiusSuper"/>
+        <BuffFlags index="Countdown" value="0"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <BuffFlags index="RemoveDamageResponseExhausted" value="0"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+            <StateFlags index="SuppressCombat" value="1"/>
+            <StateFlags index="SuppressDetection" value="1"/>
+            <StateFlags index="Uncommandable" value="1"/>
+        </Modification>
+        <StackAlias value="Alias_TeastUnpowered"/>
+    </CBehaviorBuff>
+    <CModel id="GreaterProcessor" parent="GreaterSpireBase">
+        <Model value="Assets\Buildings\Terran\SpaceTurbine_00_MP.m3"/>
+        <SquibTypeDefault value="Metal"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CRequirement id="RequiresGreaterProcessorHide">
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Show" Link="CountBehaviorSynoidUnPoweredSuperCompleteOnlyAtUnit"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CRequirement>
+    <CRequirementCountBehavior id="CountBehaviorSynoidUnPoweredSuperCompleteOnlyAtUnit">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidUnPoweredSuper" State="CompleteOnlyAtUnit"/>
+    </CRequirementCountBehavior>
+    <CUnit id="GreaterProcessor" parent="ARSynoidDataSyndBuilding">
+        <TechAliasArray value="MycoProcessor"/>
+        <TechAliasArray value="Alias_SynProcessor"/>
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Phased" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="800"/>
+        <LifeMax value="800"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/ZergBuildingArmor"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <Food value="12"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="150"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5CancelToSelection"/>
+        <AbilArray Link="SynoidSalvageRefundGreaterProcessor"/>
+        <AbilArray Link="NukePackArmCharge"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="SynoidMediumBuild"/>
+        <CardLayouts>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5CancelToSelection,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="NukePackArm" Type="AbilCmd" AbilCmd="NukePackArmCharge,On" Row="1" Column="3"/>
+            <LayoutButtons Face="SynoidSalvage" Type="AbilCmd" AbilCmd="SynoidSalvageRefundGreaterProcessor,Execute" Row="2" Column="2"/>
+        </CardLayouts>
+        <Radius value="1"/>
+        <SeparationRadius value="1"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2Contour"/>
+        <ScoreMake value="150"/>
+        <ScoreKill value="150"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="22"/>
+        <MinimapRadius value="1"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <GlossaryPriority value="13"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <LifeRegenRate value="2.8007"/>
+    </CUnit>
+    <CValidatorLocationEnumArea id="BREitherOrUpgrade">
+        <ResultFailed value="CantBuildTooFarFromBuildPowerSource"/>
+        <AreaArray Radius="7.5" Validator="BuildRangeGreaterProcessor"/>
+        <AreaArray Radius="12" Validator="BuildRangeLargeBC"/>
+        <SearchFilters value="-;Ally,Neutral,Enemy,Stasis,UnderConstruction,Dead"/>
+    </CValidatorLocationEnumArea>
+    <CValidatorUnitType id="BuildRangeGreaterProcessor">
+        <Value value="GreaterProcessor"/>
+        <Type value="TechAlias"/>
+    </CValidatorUnitType>
+    <CValidatorLocationEnumArea id="NotInRadiusSuper">
+        <ResultFailed value="CantBuildTooFarFromBuildPowerSource"/>
+        <AreaArray Radius="7.5" Validator="BuildRangeGreaterProcessor"/>
+        <AreaArray Radius="12" Validator="BuildRangeLargeBC"/>
+        <Compare value="Eq"/>
+        <SearchFilters value="-;Ally,Neutral,Enemy,Stasis,UnderConstruction,Dead"/>
+    </CValidatorLocationEnumArea>
+</Catalog>

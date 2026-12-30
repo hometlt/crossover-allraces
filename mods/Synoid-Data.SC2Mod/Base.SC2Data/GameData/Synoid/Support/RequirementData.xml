@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CRequirement id="GruntHealthLearned">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="CountUpgradeGruntHealthCompleteOnly4244784893"/>
+    </CRequirement>
+    <CRequirement id="PhalanxReq">
+        <EditorCategories value="TechType:Unit,Race:Synoid"/>
+        <NodeArray index="Use" Link="AndCountUnitSuperAssemblyCompleteOnlyAtUnit2608271855CountUnitMunitionsDepotCompleteOnly1449312441"/>
+    </CRequirement>
+    <CRequirement id="AtrocityReq">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <NodeArray index="Use" Link="AndCountUnitSuperGarrisonCompleteOnlyAtUnit3504861303CountUnitBioSynthFacilityCompleteOnly4277854860"/>
+    </CRequirement>
+    <CRequirement id="BeSuperHangar">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <NodeArray index="Use" Link="CountUnitSuperHangarCompleteOnlyAtUnit2123093537"/>
+    </CRequirement>
+    <CRequirement id="AnathemaReq">
+        <EditorCategories value="TechType:Unit,Race:Synoid"/>
+        <NodeArray index="Use" Link="AndCountUnitSuperHangarCompleteOnlyAtUnit2123093537CountUnitMunitionsDepotCompleteOnly1449312441"/>
+    </CRequirement>
+    <CRequirement id="RancorReq">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <NodeArray index="Use" Link="AndCountUnitSuperAssemblyCompleteOnlyAtUnit4139041212CountUnitBioSynthFacilityCompleteOnly4277854860"/>
+    </CRequirement>
+    <CRequirement id="BeSuperGarrison">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <NodeArray index="Use" Link="CountUnitSuperGarrisonCompleteOnlyAtUnit2211348053"/>
+    </CRequirement>
+    <CRequirement id="RequiresGreaterProcessor">
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="CountBehaviorRequiresGreaterProcessorCompleteOnlyAtUnit2662242631"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CRequirement>
+    <CRequirement id="UnknownRequirement">
+        <NodeArray index="Use" Link="CountUpgradeSynoidRegenBioSteelCompleteOnly"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CRequirement>
+    <CRequirement id="MagmineCloakReq">
+        <NodeArray index="Use" Link="CountUpgradeMagMineCloakedCompleteOnly"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CRequirement>
+    <CRequirement id="WarDroneCost">
+        <EditorCategories value="Race:Synoid,TechType:Ability"/>
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="GTE970214956CountBehaviorRequisitionResCompleteOnlyAtUnit75"/>
+    </CRequirement>
+    <CRequirement id="HaveIndoctrinator">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="CountUnitPsiIndoctrinatorSynoidCompleteOnly113639909TechTreeCheat"/>
+    </CRequirement>
+    <CRequirement id="HaveMunitionsDepot">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="CountUnitMunitionsDepotCompleteOnly1449312441"/>
+    </CRequirement>
+    <CRequirement id="HaveSateliteUplink">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat"/>
+    </CRequirement>
+    <CRequirement id="HaveBioSynthFacility">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="CountUnitBioSynthFacilityCompleteOnly4277854860TechTreeCheat"/>
+    </CRequirement>
+    <CRequirement id="UmpireReq">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <NodeArray index="Use" Link="AndCountUnitSateliteUplinkCompleteOnly383681811CountUnitSuperHangarCompleteOnlyAtUnit3438003430"/>
+    </CRequirement>
+    <CRequirement id="SynoidARESReq">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <NodeArray index="Use" Link="AndCountUnitAssemblyCompleteOnly2661977898CountUnitMunitionsDepotCompleteOnly383681811"/>
+    </CRequirement>
+    <CRequirement id="SynoidHaveUnfriendlyNukeIndicator">
+        <NodeArray index="Use" Link="CountUpgradeSynoidUnfriendlyNukeIndicatorCompleteOnly"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CRequirement>
+</Catalog>

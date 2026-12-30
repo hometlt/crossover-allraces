@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilBuild id="MycoChoirCalldown">
+        <Name value="Abil/Name/CommandDomeDeploy"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:MorphsandBurrows"/>
+        <FlagArray index="InstantPlacement" value="1"/>
+        <FlagArray index="PeonMaintained" value="0"/>
+        <InfoArray index="Build1" Unit="PowerSupply" Time="30">
+            <Cooldown Location="Player"/>
+            <Button DefaultButtonFace="PowerSupply"/>
+            <ValidatorArray value="BREitherOr"/>
+            <ValidatorArray value="HasVision"/>
+        </InfoArray>
+        <InfoArray index="Build2" Unit="Garrison" Time="65">
+            <Cooldown Location="Player"/>
+            <Button DefaultButtonFace="Garrison" State="Restricted" Requirements="HavePowerGenerator"/>
+            <ValidatorArray value="BREitherOr"/>
+            <ValidatorArray value="HasVision"/>
+        </InfoArray>
+        <InfoArray index="Build3" Unit="SynoidSyphon" Time="30">
+            <Button DefaultButtonFace="Refinery" State="Restricted"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build4" Unit="SateliteUplink" Time="45">
+            <Button DefaultButtonFace="SatUplink" Requirements="HavePowerGenerator"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build5" Unit="BioSynthFacility" Time="50">
+            <Button DefaultButtonFace="BioSynthFacility" Requirements="HaveGarrison"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build6" Unit="Assembly" Time="65">
+            <Cooldown TimeUse="0.5"/>
+            <Button DefaultButtonFace="Assembly" Requirements="HaveGarrison"/>
+            <ValidatorArray value="BREitherOr"/>
+            <ValidatorArray value="HasVision"/>
+        </InfoArray>
+        <InfoArray index="Build7" Unit="MunitionsDepot" Time="65">
+            <Button DefaultButtonFace="MunitionsDepot" Requirements="HaveAssembly"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build8" Unit="PsiIndoctrinatorSynoid" Time="56">
+            <Button DefaultButtonFace="DeployPsiIndoctrinator" Requirements="IndoctrinatorReq"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build9" Unit="Hangar" Time="70">
+            <Button DefaultButtonFace="DeployHangar" Requirements="HaveAssembly"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build10" Unit="PowerMatrixAmplifier" Time="80">
+            <Button DefaultButtonFace="PowerMatrixAmplifier" Requirements="HaveHangar"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <InfoArray index="Build11" Unit="MycoProcessor" Time="30">
+            <Button DefaultButtonFace="MycoProcessor"/>
+            <ValidatorArray value="BREitherOr"/>
+        </InfoArray>
+        <Range value="500"/>
+        <EffectArray index="Start" value="MycoChoirLaunchMissileSet"/>
+    </CAbilBuild>
+    <CAbilEffectTarget id="ExplodingGeneratorDrop">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="ExplosiveGeneratorDropAB"/>
+        <Flags index="Transient" value="1"/>
+        <Cost>
+            <Resource index="Minerals" value="15"/>
+            <Cooldown Link="SupplyDropSupplyDrop2SupplyDropExplodingGeneratorDrop"/>
+        </Cost>
+        <TargetFilters value="Structure,Visible;Neutral,Enemy,Stasis,UnderConstruction"/>
+        <Range value="500"/>
+        <Arc value="360"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="ExplodingGeneratorDrop"/>
+    </CAbilEffectTarget>
+    <CAbilTrain id="CommDomTrain">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <Activity value="UI/Assembling"/>
+        <InfoArray index="Train1" Time="17">
+            <Button DefaultButtonFace="Prospector"/>
+            <Unit value="Prospector"/>
+        </InfoArray>
+        <InfoArray index="Train2" Time="19.6">
+            <Button DefaultButtonFace="Buoy" Requirements="HaveSateliteUplink"/>
+            <Unit value="Buoy"/>
+        </InfoArray>
+        <Alert value="TrainWorkerComplete"/>
+    </CAbilTrain>
+    <CActorModel id="MycoChoirBuildIndicator" parent="ModelAnimationStyleContinuous">
+        <EditorCategories value=""/>
+        <On Terms="Effect.MycoChoirLaunchMissileSet.Start; At Target" Send="Create"/>
+        <On Terms="Effect.CreepTumorBuildRB.Start" Send="AnimBracketStop BSD"/>
+        <Model value="ArtilleryMortarCursor"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorSound id="MycoChoirBuildImpactSound" parent="SoundOneShot">
+        <On Terms="Effect.MycoChoirBuildImpactDummy.Start" Send="Create"/>
+        <Sound value="ArtanisVoid_LightningStrikeImpact"/>
+    </CActorSound>
+    <CActorAction id="MycoChoirMissileAttack" parent="GenericAttack" effectImpact="MycoChoirBuildImpactDummy" effectLaunch="MycoChoirBuildLaunchMissile">
+        <LaunchSiteOps Ops="SOpAttachOrigin SOpShadow"/>
+        <Missile value="MycoChoirBuildMissileAttackMissile"/>
+        <ImpactSiteOps Ops="SOpAttachOrigin SOpShadow"/>
+        <ShieldFlashType value="None"/>
+        <LaunchAssets Sound="Artanis_LightningDash"/>
+        <ImpactMap index="None" Model="SynoidBuildImpact" Sound="Protoss_BuildingWarpFinish"/>
+    </CActorAction>
+    <CActorMissile id="MycoChoirBuildMissileAttackMissile" parent="GenericAttackMissile" unitName="MycoChoirBuildMissile">
+        <ModelFlags index="AutomateGlobalLoops" value="1"/>
+    </CActorMissile>
+    <CActorModel id="MycoChoirBuildBeaconModel" parent="ModelAnimationStyleContinuous">
+        <On Terms="Abil.MycoChoirCalldown.BuiltStart" Send="Create"/>
+        <On Terms="Abil.MycoChoirCalldown.BuiltStop" Send="AnimBracketStop BSD"/>
+        <Host Subject="_Selectable"/>
+        <Model value="SynoidBeaconExpand"/>
+        <Scale value="1.500000"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="ExplodingGeneratorImpactModel" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <On Terms="Effect.ExplosiveGeneratorDmg.Start" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="SiegeTankSiegedAttackImpact"/>
+        <AutoScaleFactor value="0.600000"/>
+    </CActorModel>
+    <CActorUnit id="CommandOutpost" parent="TerranBuildingEx" unitName="MycoChoir">
+        <Aliases value="_UnitHuge"/>
+        <Macros index="1" value="BuildingFlattenTerrainMacro"/>
+        <Macros value="SnowVisualBuildingMacroMP"/>
+        <Macros value="QueueAnim"/>
+        <Macros value="MacroTownhallDeco_Protoss"/>
+        <Macros value="ProtossPlayerDecalMacro"/>
+        <Macros value="SprayHelperMacro"/>
+        <AcceptedHostedPropTransfers index="Decal" value="0"/>
+        <Remove Terms="UnitConstruction; ValidateUnit NoDarkProtoss" Send="TextureSelectById NexusDarkDiffuse"/>
+        <Remove Terms="UnitConstruction; ValidateUnit NoDarkProtoss" Send="TextureSelectById NexusDarkSpecular"/>
+        <Remove Terms="UnitConstruction; ValidateUnit NoDarkProtoss" Send="TextureSelectById NexusDarkEmissive"/>
+        <On index="69" Terms="UnitDeathCustomize; CreepEngulfs" Send="CreepEngulfmentStopTransition"/>
+        <On index="70" Terms="ActorCreation; CreepIntersects" Send="CreepEngulfmentStartTransition"/>
+        <On index="71" Terms="UnitBirth.MycoChoir" Target="" Send="Create PlayerLogoDoodadList"/>
+        <On index="72" Terms="UnitBirth.MycoChoir; PlayerHasClanDecal" Target="" Send="Create ProtossClanFlag"/>
+        <On index="73" Terms="UnitBirth.MycoChoir; PlayerHasTrophy" Send="Create ProtossPlayerTrophy"/>
+        <On index="74" Terms="UnitConstruction.*.Start" Send="Create SynoidBuild"/>
+        <On index="75" Terms="UnitConstruction.*.Finish" Target="SynoidBuild" Send="Destroy"/>
+        <On index="76" removed="1"/>
+        <On index="77" removed="1"/>
+        <On index="78" removed="1"/>
+        <On index="79" removed="1"/>
+        <Model value="MycoSynopticChoir"/>
+        <EventDataSound Name="BuildingWarpIn" Actor="UnitSound" Sound="Protoss_BuildingWarpIn"/>
+        <CreepHeightClass value="Medium"/>
+        <BuildModel value="CommandCenter_Remastered_Build"/>
+        <DeathArray index="Normal" ModelLink="TerranBuildingDeath"/>
+        <DeathArray index="UnderConstruction" ModelLink="NexusDeathUnderConstruction" SoundLink="Nexus_Explode"/>
+        <DeathCustoms ModelLink="TZNexusDeath" Name="DarkProtoss"/>
+        <DeathCustoms ModelLink="ProtossWarpInDeath" Name="Variation0"/>
+        <PlacementModel value="MycoSynopticChoir"/>
+        <PlacementActorModel value="CommandOutpostPlacementModel"/>
+        <PlaceholderActorModel value="CommandOutpostPlaceholder"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <BarOffset value="225"/>
+        <BarWidth value="200"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-mycochoir.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\wireframe-terran-mycochoir.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+        <NameOffset value="170"/>
+        <SoundArray index="Ready" value="CommandCenter_Ready"/>
+        <SoundArray index="What" value="CommandCenter_What"/>
+        <StatusHarvesterData Text="UI/HarvesterCountMinerals" SearchFilters="HarvestableResource;Player,Ally,Enemy" SearchRadius="8"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-building-mycochoir.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-mycochoir.dds"/>
+        </Wireframe>
+        <HighlightTooltip value="Unit/Name/CommandOutpost"/>
+    </CActorUnit>
+    <CActorModel id="SupplyDropModel2">
+        <Aliases value="_SnapshotExtra"/>
+        <Inherits index="CastShadows" value="1"/>
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="CreepEngulfment" value="1"/>
+        <Inherits index="Decal" value="1"/>
+        <Inherits index="LocalTintColor" value="1"/>
+        <Inherits index="ModelMaterials" value="1"/>
+        <Inherits index="Opacity" value="1"/>
+        <Inherits index="Scale" value="1"/>
+        <Inherits index="TeamColor" value="1"/>
+        <Inherits index="TimeScale" value="1"/>
+        <Inherits index="TintColor" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Inherits index="WarpGroup" value="1"/>
+        <On Terms="Behavior.ExplosiveGenerator.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="TimerSet 1.300000 DelayDropSupply"/>
+        <On Terms="ActorCreation" Send="Create OrbitalCommand_CalldownExtraSuppliesDrop"/>
+        <On Terms="TimerExpired; TimerName DelayDropSupply" Send="Create OrbitalCommand_CalldownExtraSuppliesImpact"/>
+        <On Terms="TimerExpired; TimerName DelayDropSupply" Target="OrbitalCommand_CalldownExtraSuppliesDrop" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Birth" Send="$Stand PlayForever"/>
+        <On Terms="AnimDone; AnimName Birth" Send="AliasAdd _Snapshot"/>
+        <On Terms="AnimDone; AnimName Spell" Send="$Stand PlayForever"/>
+        <On Terms="AnimDone; AnimName Spell" Send="AliasAdd _Snapshot"/>
+        <On Terms="AnimDone; AnimName Spell" Send="AnimGroupApply Burrow Burrow Unburrow ClosingFull,Instant"/>
+        <On Terms="ActorCreation" Target="_Unit" Send="Signal Incoming"/>
+        <On Terms="ActorCreation" Send="$Birth"/>
+        <On Terms="Signal.*.Raised" Send="StatusSet Raised 1"/>
+        <On Terms="UnitDeathCustomize; IsStatus Raised 0" Send="Create SupplyPodFallingLoweredDeath"/>
+        <On Terms="UnitDeathCustomize; IsStatus Raised 1" Send="Create SupplyPodFallingDeath"/>
+        <On Terms="UnitDeathCustomize" Send="Destroy"/>
+        <On Terms="UnitDeath; ModelIsLowQuality" Send="Destroy"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOrigin"/>
+        <Scale value="4.000000"/>
+    </CActorModel>
+    <CActorProgress id="SynoidConstructionProgress">
+        <On Terms="Abil.SynoidBuild.BuiltStart" Send="Create"/>
+        <On Terms="ProgressLevel.SynoidConstructionProgress.Start; Level 0" Send="SetTransferOverrideAnim Build,A,Stand"/>
+        <On Terms="ProgressLevel.SynoidConstructionProgress.Stop; Level 0" Send="SetTransferOverrideAnim"/>
+        <On Terms="Abil.MycoChoirCalldown.BuiltStart" Send="Create"/>
+        <StageArray AnimProps="Build,A,Start" BlendTime="0.000000"/>
+        <StageArray AnimProps="Build,A,Stand"/>
+        <StageArray AnimProps="Build,B,Start"/>
+        <StageArray AnimProps="Build,B,Stand"/>
+        <StageArray AnimProps="Build,C,Start"/>
+        <StageArray AnimProps="Build,C,Stand"/>
+        <StageArray AnimProps="Build,D"/>
+    </CActorProgress>
+    <CBehaviorBuff id="ExplosiveGeneratorTimer">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisableValidatorArray value="NotDeadOrConstruction"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Duration value="30"/>
+        <ExpireEffect value="ExplosiveGeneratorAB"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ExplosiveGenerator">
+        <Alignment value="Positive"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="ExplosiveGeneratorDmg"/>
+        </Modification>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-psidisruption.dds"/>
+    </CBehaviorBuff>
+    <CEffectSet id="MycoChoirBuildImpactDummy">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="CreepTumorBuildRB"/>
+    </CEffectSet>
+    <CEffectLaunchMissile id="MycoChoirBuildLaunchMissile">
+        <ValidatorArray value="NotDead"/>
+        <EditorCategories value="Race:Synoid"/>
+        <FinishEffect value="CreepTumorBuildRB"/>
+        <Flags index="TravelValidation" value="1"/>
+        <AmmoUnit value="MycoChoirBuildMissile"/>
+        <Movers Link="MycoChoirBuildWeaponMover"/>
+        <ImpactEffect value="MycoChoirBuildImpactDummy"/>
+    </CEffectLaunchMissile>
+    <CEffectSet id="MycoChoirLaunchMissileSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="CreepTumorBuildAB"/>
+        <EffectArray value="MycoChoirBuildLaunchMissile"/>
+    </CEffectSet>
+    <CEffectApplyBehavior id="ExplosiveGeneratorDropAB">
+        <ValidatorArray index="0" value="UnknownValidator"/>
+        <ValidatorArray value="NotExplosiveGenerator"/>
+        <ValidatorArray value="NotExplosiveGeneratorTimer"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="ExplosiveGeneratorTimer"/>
+    </CEffectApplyBehavior>
+    <CEffectApplyBehavior id="ExplosiveGeneratorAB">
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="ExplosiveGenerator"/>
+    </CEffectApplyBehavior>
+    <CEffectDamage id="ExplosiveGeneratorDmg">
+        <EditorCategories value="Race:Synoid"/>
+        <AttributeBonus index="Light" value="20"/>
+        <KindSplash value="Splash"/>
+        <Amount value="45"/>
+        <Death value="Blast"/>
+        <AreaArray Radius="3.5" Fraction="1"/>
+        <SearchFilters value="Ground;Player,Ally,Neutral,Missile,Buried,Stasis,Dead,Hidden,Invulnerable"/>
+    </CEffectDamage>
+    <CModel id="MycoChoirBuildMissile" parent="CreepTumorMissileBase" Race="Neutral">
+        <Model value="Assets\Effects\Protoss\AmonShards_Orange_AnimaShower_Missile\AmonShards_Orange_AnimaShower_Missile.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Events index="0" removed="1"/>
+        <Events index="1" removed="1"/>
+        <Events index="2" removed="1"/>
+        <Events index="3" removed="1"/>
+        <Lighting value="AmonTentacleCWeapon"/>
+        <SelectionLayer value="2"/>
+    </CModel>
+    <CMoverMissile id="MycoChoirBuildWeaponMover">
+        <MotionPhases>
+            <Driver value="Ballistic"/>
+            <Acceleration value="-1"/>
+            <Speed value="6"/>
+            <MaxSpeed value="20"/>
+            <Gravity value="45"/>
+            <ClearanceLookahead value="3"/>
+            <ThrowBandYaw value="-360,-360,-360,-360"/>
+            <ThrowBandPitch value="-360,-360,-360,-360"/>
+            <YawPitchRoll value="5759.6484"/>
+        </MotionPhases>
+    </CMoverMissile>
+    <CRequirement id="HaveHangar">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="CountUnitAlias_SyndHangarCompleteOnly3384340511TechTreeCheat"/>
+    </CRequirement>
+    <CRequirement id="IndoctrinatorReq">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <NodeArray index="Use" Link="AndCountUnitBioSynthFacilityCompleteOnly4277854860CountUnitMunitionsDepotCompleteOnly1449312441"/>
+    </CRequirement>
+    <CRequirement id="HaveAssembly">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="CountUnitAlias_SyndAssemblyCompleteOnly2444698069TechTreeCheat"/>
+    </CRequirement>
+    <CRequirement id="HavePowerGenerator">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="CountUnitAlias_SynProcessorCompleteOnly1132973752TechTreeCheat"/>
+    </CRequirement>
+    <CRequirement id="HaveGarrison">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="CountUnitAlias_SyndGarrisonCompleteOnly4152295526TechTreeCheat"/>
+    </CRequirement>
+    <CRequirementAnd id="AndCountUnitBioSynthFacilityCompleteOnly4277854860CountUnitMunitionsDepotCompleteOnly1449312441">
+        <OperandArray value="CountUnitBioSynthFacilityCompleteOnly4277854860"/>
+        <OperandArray value="CountUnitMunitionsDepotCompleteOnly1449312441"/>
+    </CRequirementAnd>
+    <CRequirementCountUnit id="CountUnitAlias_SynProcessorCompleteOnly1132973752TechTreeCheat">
+        <Count Link="Alias_SynProcessor" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitAlias_SyndAssemblyCompleteOnly2444698069TechTreeCheat">
+        <Count Link="Alias_SyndAssembly" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitAlias_SyndGarrisonCompleteOnly4152295526TechTreeCheat">
+        <Count Link="Alias_SyndGarrison" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitAlias_SyndHangarCompleteOnly3384340511TechTreeCheat">
+        <Count Link="Alias_SyndHangar" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CUnit id="MycoChoirBuildMissile" parent="MISSILE_INVULNERABLE">
+        <Race value="Synd"/>
+        <Mover value="MycoChoirBuildWeaponMover"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="MycoChoir" parent="ARSynoidDataSyndBuilding">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventReveal" value="1"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="TownCamera" value="1"/>
+        <ResourceDropOff index="Minerals" value="1"/>
+        <ResourceDropOff index="Vespene" value="1"/>
+        <ResourceDropOff index="Terrazine" value="1"/>
+        <ResourceDropOff index="Custom" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Phased" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="1800"/>
+        <LifeMax value="1800"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="11"/>
+        <Food value="15"/>
+        <CostCategory value="Economy"/>
+        <CostResource index="Minerals" value="400"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5Passive"/>
+        <AbilArray Link="CommDomTrain"/>
+        <AbilArray Link="RallyNexus"/>
+        <AbilArray Link="MycoChoirCalldown"/>
+        <AbilArray Link="ExplodingGeneratorDrop"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="SynoidLargeBuild"/>
+        <WeaponArray Turret="Nexus"/>
+        <EffectArray index="Create" value="NexusCreateSet"/>
+        <EffectArray index="Birth" value="NexusBirthSet"/>
+        <CardLayouts>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5Passive,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Prospector" Type="AbilCmd" AbilCmd="CommDomTrain,Train1" Row="0" Column="0"/>
+            <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="RallyNexus,Rally1" Row="1" Column="4"/>
+            <LayoutButtons Face="DeployStructure" Type="Submenu" SubmenuCardId="0002" Row="2" Column="0"/>
+            <LayoutButtons Face="Buoy" Type="AbilCmd" AbilCmd="CommDomTrain,Train2" Row="0" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="0002">
+            <LayoutButtons Face="MycoProcessor" Type="AbilCmd" AbilCmd="MycoChoirCalldown,Build11" Row="0" Column="0"/>
+            <LayoutButtons Face="Cancel" Type="CancelSubmenu" Row="2" Column="4"/>
+            <LayoutButtons Face="Garrison" Type="AbilCmd" AbilCmd="MycoChoirCalldown,Build2" Row="1" Column="0"/>
+            <LayoutButtons Face="Assembly" Type="AbilCmd" AbilCmd="MycoChoirCalldown,Build6" Row="1" Column="1"/>
+            <LayoutButtons Face="Refinery" Type="AbilCmd" AbilCmd="MycoChoirCalldown,Build3" Row="0" Column="4"/>
+            <LayoutButtons Face="BioSynthFacility" Type="AbilCmd" AbilCmd="MycoChoirCalldown,Build5" Row="2" Column="0"/>
+            <LayoutButtons Face="MunitionsDepot" Type="AbilCmd" AbilCmd="MycoChoirCalldown,Build7" Row="2" Column="1"/>
+            <LayoutButtons Face="DeployHangar" Type="AbilCmd" AbilCmd="MycoChoirCalldown,Build9" Row="1" Column="2"/>
+            <LayoutButtons Face="SatUplink" Type="AbilCmd" AbilCmd="MycoChoirCalldown,Build4" Row="0" Column="1"/>
+            <LayoutButtons Face="DeployPsiIndoctrinator" Type="AbilCmd" AbilCmd="MycoChoirCalldown,Build8" Row="2" Column="2"/>
+        </CardLayouts>
+        <Radius value="2"/>
+        <SeparationRadius value="2"/>
+        <Footprint value="Footprint5x5Contour"/>
+        <PlacementFootprint value="Footprint5x5DropOff"/>
+        <ScoreMake value="400"/>
+        <ScoreKill value="400"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="28"/>
+        <MinimapRadius value="2.5"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <TacticalAI value="Nexus"/>
+        <TacticalAIThink value="AIThinkNexus"/>
+        <GlossaryPriority value="10"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <KillDisplay value="Never"/>
+        <TechTreeProducedUnitArray value="Prospector"/>
+        <TechTreeProducedUnitArray value="Buoy"/>
+        <LifeRegenRate value="2.8007"/>
+    </CUnit>
+    <CValidatorUnitCompareBehaviorCount id="NotExplosiveGeneratorTimer">
+        <Compare value="LE"/>
+        <Behavior value="ExplosiveGeneratorTimer"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="NotExplosiveGenerator">
+        <Compare value="LE"/>
+        <Behavior value="ExplosiveGenerator"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitType id="UnknownValidator">
+        <Value value="PowerSupply"/>
+    </CValidatorUnitType>
+</Catalog>

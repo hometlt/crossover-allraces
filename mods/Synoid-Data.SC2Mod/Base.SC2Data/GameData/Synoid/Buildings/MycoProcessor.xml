@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectInstant id="SynoidSalvageRefundProcessor" parent="Refund">
+        <Name value="Abil/Name/SynoidSalvageRefundProcessor"/>
+        <Cost>
+            <Resource index="Minerals" value="-100"/>
+            <Display index="Minerals" value="1"/>
+            <Display index="Vespene" value="1"/>
+            <Vital index="Life" value="320"/>
+        </Cost>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidSalvage">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+    </CAbilEffectInstant>
+    <CAbilMorph id="UpgradeToGreaterProcessor">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:MorphsandBurrows"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="GreaterProcessor"/>
+        <CmdButtonArray index="Cancel" DefaultButtonFace="CancelMutateMorph"/>
+        <Flags index="BestUnit" value="1"/>
+        <Flags index="DisableAbils" value="1"/>
+        <Flags index="FastBuild" value="1"/>
+        <Flags index="Interruptible" value="1"/>
+        <Flags index="Produce" value="1"/>
+        <Flags index="ShowProgress" value="1"/>
+        <InfoArray Score="1" Unit="GreaterProcessor">
+            <SectionArray index="Abils">
+                <DurationArray index="Delay" value="30"/>
+            </SectionArray>
+            <SectionArray index="Actor">
+                <DurationArray index="Duration" value="30"/>
+            </SectionArray>
+            <SectionArray index="Facing">
+                <DurationArray index="Delay" value="5"/>
+            </SectionArray>
+            <SectionArray index="Stats">
+                <DurationArray index="Delay" value="30"/>
+            </SectionArray>
+        </InfoArray>
+        <Alert value="UpgradeComplete_Terr"/>
+        <Activity value="UI/Upgrading"/>
+    </CAbilMorph>
+    <CActorRange id="BuildRangeMedium">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <Filter index="Ally" value="1"/>
+        <Filter index="Neutral" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <On Terms="UnitBirth.MycoProcessor" Send="Create"/>
+        <On Terms="UnitDeath.MycoProcessor" Send="Destroy"/>
+        <Range value="7.500000"/>
+        <IconArcLength value="1.750000"/>
+    </CActorRange>
+    <CActorUnit id="MycoProcessor" parent="TerranBuildingEx" unitName="MycoProcessor">
+        <Aliases value="_UnitLarge"/>
+        <On index="69" Terms="UnitConstruction.MycoProcessor.Start" Send="Create ProcessorBuild ProcessorBuild"/>
+        <On Terms="AbilMorph.*.Start; MorphTo GreaterProcessor" Send="StatusSet Morphing 1"/>
+        <On Terms="AbilMorph.*.Start; MorphTo GreaterProcessor" Send="Create ProcessorBuild"/>
+        <On Terms="AbilMorph.*.Start; MorphTo GreaterProcessor" Target="ProcessorBuild" Send="Signal Started"/>
+        <On Terms="AbilMorph.*.Start; MorphTo GreaterProcessor" Send="AnimSetPausedAll"/>
+        <On Terms="AbilMorph.*.Cancel; MorphTo GreaterProcessor" Send="StatusSet Morphing 0"/>
+        <On Terms="AbilMorph.*.Cancel; MorphTo GreaterProcessor" Target="ProcessorBuild" Send="Signal Finished"/>
+        <On Terms="AbilMorph.*.Cancel; MorphTo GreaterProcessor" Send="AnimClear Morph"/>
+        <On Terms="AbilMorph.*.Cancel; MorphTo GreaterProcessor" Send="AnimClear ::Progress"/>
+        <On Terms="AbilMorph.*.Cancel; MorphTo GreaterProcessor" Send="AnimBaselineStart"/>
+        <On Terms="AbilMorph.*.Cancel; MorphTo GreaterProcessor" Send="AnimSetPausedAll 0"/>
+        <On Terms="AbilMorph.*.Finish; MorphTo GreaterProcessor" Target="ProcessorBuild" Send="Signal Finished"/>
+        <On Terms="AbilMorph.*.Finish; MorphTo GreaterProcessor" Send="Destroy"/>
+        <CreepHeightClass value="Small"/>
+        <BuildModel value="HitTestSphere"/>
+        <DeathArray index="Normal" ModelLink="TerranBuildingDeath" SoundLink="SupplyDepot_Explode"/>
+        <DeathArray index="UnderConstruction" ModelLink="TerranBuildingDeath" SoundLink="SupplyDepot_Explode"/>
+        <PlacementModel value="MycoProcessor"/>
+        <PlacementSound value="Terran_BuildingPlacementSmall"/>
+        <PlacementActorModel value="SynoidWarbotPlacement"/>
+        <PlaceholderActorModel value="SynoidWarbotPlaceholder"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <BarOffset value="70"/>
+        <BarWidth value="80"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-microprocessor.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\btn-synoid-building-microprocessor.dds"/>
+        <NameOffset value="40"/>
+        <SoundArray index="Ready" value="SynoidHiveMindEmulator_What"/>
+        <SoundArray index="What" value="SynoidHiveMindEmulator_What"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-building-microprocessor.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-microprocessor.dds"/>
+        </Wireframe>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+    </CActorUnit>
+    <CBehaviorBuff id="RequisitionSource">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Period value="2.68"/>
+        <PeriodicEffect value="ReqSA"/>
+        <DisableValidatorArray value="NotDeadOrConstruction"/>
+        <DisableValidatorArray value="ProcessorNotMorphing"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="RequisitionSourceUpgrade">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Period value="1.34"/>
+        <PeriodicEffect value="ReqSA"/>
+        <DisableValidatorArray value="NotDeadOrConstruction"/>
+        <DisableValidatorArray value="ProcessorNotMorphing"/>
+    </CBehaviorBuff>
+    <CModel id="MycoProcessor" parent="SupplyDepotBase">
+        <Model value="Assets\Buildings\Terran\SpaceTurbine_01_MP.m3"/>
+        <ScaleMax value="1.000000,1.000000,1.000000"/>
+        <ScaleMin value="1.000000,1.000000,1.000000"/>
+        <SelectionRadius value="1.050000"/>
+        <ShadowRadius value="1.050000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CUnit id="MycoProcessor" parent="ARSynoidDataSyndBuilding">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Phased" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="400"/>
+        <LifeMax value="400"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <Food value="8"/>
+        <CostCategory value="Economy"/>
+        <CostResource index="Minerals" value="100"/>
+        <RepairTime value="30"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="SynoidSalvageRefundProcessor"/>
+        <AbilArray Link="UpgradeToGreaterProcessor"/>
+        <AbilArray Link="NukePackArmCharge"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="SynoidMediumBuild"/>
+        <CardLayouts>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelUpgradeMorph" Type="AbilCmd" AbilCmd="UpgradeToGreaterProcessor,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="GreaterProcessor" Type="AbilCmd" AbilCmd="UpgradeToGreaterProcessor,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="NukePackArm" Type="AbilCmd" AbilCmd="NukePackArmCharge,On" Row="1" Column="3"/>
+            <LayoutButtons Face="SynoidSalvage" Type="AbilCmd" AbilCmd="SynoidSalvageRefundProcessor,Execute" Row="2" Column="2"/>
+        </CardLayouts>
+        <Radius value="1.25"/>
+        <SeparationRadius value="1.25"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <ScoreMake value="100"/>
+        <ScoreKill value="100"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="26"/>
+        <MinimapRadius value="1.25"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <TacticalAI value="SupplyDepot"/>
+        <TechAliasArray value="Alias_SynProcessor"/>
+        <GlossaryPriority value="11"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+    </CUnit>
+    <CValidatorUnitCompareOrderCount id="ProcessorNotMorphing">
+        <AbilLink value="UpgradeToGreaterProcessor"/>
+    </CValidatorUnitCompareOrderCount>
+</Catalog>

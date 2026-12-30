@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CBehaviorBuff id="AR2SynoidAtrocityAttackLockingMovement">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <Duration value="0.62"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AR2SynoidKaroleanWalkerAttackLockingMovement">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <Duration value="1.7"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AR2SynoidVerifiyAttackPosition">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <MaxStackCount value="3"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidMindControlPermanentBehavior">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <BehaviorCategories index="User8" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Player Value="Caster"/>
+        <Modification>
+            <BehaviorCategoriesEnable index="User8" value="1"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidGriffonInterferenceMatrixFriendlyBuffEffect">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Icons\Synoid\GriffonInterceptormode.dds"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Duration value="0.2"/>
+        <DamageResponse>
+            <Kind index="Spell" value="0"/>
+            <ModifyAmount value="-1"/>
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidGriffonInterferenceMatrixUnfriendlyNegativeeffect">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Icons\Synoid\Interceptor_Mode_Passive.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <RemoveValidatorArray value="NotOracleStasisTrapped"/>
+        <BuffFlags index="Countdown" value="0"/>
+        <Duration value="0.2"/>
+        <Modification MoveSpeedMultiplier="0.6"/>
+        <DamageResponse>
+            <Kind index="Spell" value="0"/>
+            <Kind index="Splash" value="0"/>
+            <Kind index="NoProc" value="0"/>
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidDetector14" parent="Detector">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-status-detector.dds"/>
+        <Modification Detect="14"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidStrcutureExplode">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="VolatileBurst"/>
+        </Modification>
+        <AINotifyEffect value="VolatileBurstU"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BombDisruption">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="HealingEmitterImpact">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-emp.dds"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Duration value="0.1875"/>
+        <ExpireEffect value="HealEmitterPersistentcost"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="GriffonWeaponSwapDefense">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Modification>
+            <MoveSpeedMultiplier value="1.1"/>
+            <AttackSpeedMultiplier value="0.2"/>
+            <WeaponRange value="-2"/>
+            <EnergyDamageRatioMultiplier value="0.6"/>
+            <StateFlags index="SuppressEnergyRegen" value="1"/>
+            <EnergyDamageRatioBonus value="1"/>
+            <VitalRegenArray index="Energy" value="-5"/>
+        </Modification>
+        <Period value="0.1"/>
+        <InfoIcon value="Assets\Icons\Synoid\GriffonInterceptormode.dds"/>
+        <PeriodicEffect value="ALLRACE2GriffonInterferenceMatrixAuraSearch"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="IronFletcherStack">
+        <Alignment value="Negative"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <MaxStackCount value="20"/>
+        <Duration value="4.2"/>
+        <DamageResponse>
+            <ModifyAmount value="2"/>
+            <Chance value="1"/>
+        </DamageResponse>
+        <InfoIcon value="Assets\Textures\btn-upgrade-swann-pulsecannon.dds"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="LightsOut">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-unit-terran-tychusfirebat-revive.dds"/>
+        <BehaviorCategories index="Stun" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Neutral" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <TimeScaleSource Value="Caster"/>
+        <Duration value="10"/>
+        <Player Value="Source"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+            <DamageTakenFraction index="Spell" value="0.5"/>
+            <DamageTakenFraction index="Melee" value="0.5"/>
+            <DamageTakenFraction index="Ranged" value="0.5"/>
+            <DamageTakenFraction index="Splash" value="0.5"/>
+            <DamageTakenFraction index="NoProc" value="0.5"/>
+            <LifeArmorBonus value="-6"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MagMineCloaked">
+        <Alignment value="Positive"/>
+        <BehaviorFlags index="Permanent" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisableValidatorArray value="magminecloakreq"/>
+        <Modification>
+            <StateFlags index="Cloak" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PhalanxProtect">
+        <Alignment value="Positive"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Duration value="0.27"/>
+        <Modification RangedWeaponRange="3"/>
+        <InfoIcon value="Assets\Textures\btn-techupgrade-terran-shapedblast.dds"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PsiLinkSeveredCT">
+        <Player Value="Hostile"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="RegenBioSteel">
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-repair.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisableValidatorArray value="NotFullLife"/>
+        <DisableValidatorArray value="biosteelreq"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SalvageSynoid">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Duration value="14"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidMineWeaponSearch">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Period value="0.125"/>
+        <PeriodicEffect value="SynoidMineWeaponSearch"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SetBuildingBurndown">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Structures,Race:Synoid"/>
+        <Requirements value="FireSuppressionSystemsNotResearched"/>
+        <Period value="0.3332"/>
+        <PeriodicEffect value="BurndownDamage"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpyBotRevelation">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-status-detector.dds"/>
+        <RemoveValidatorArray value="NotOracleStasisTrapped"/>
+        <RemoveValidatorArray value="NoPurificationNova"/>
+        <Duration value="28"/>
+        <FinalEffect value="SpybotsDestroy"/>
+        <ExpireEffect value="SpybotsDestroy"/>
+        <Modification>
+            <ModifyFlags index="Reveal" value="1"/>
+            <StateFlags index="SuppressCloak" value="1"/>
+        </Modification>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PsychicBreak">
+        <Alignment value="Negative"/>
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="NukePackArmNuke" parent="Salvage">
+        <Name value="Behavior/Name/NukePackArmNuke"/>
+        <DisplayDuration index="Enemy" value="1"/>
+        <Duration value="11"/>
+        <FinalEffect value="NukeSuicide"/>
+        <ExpireEffect value="NukeDamage"/>
+        <Modification>
+            <ModifyFlags index="SuppressMoving" value="0"/>
+            <ModifyFlags index="SuppressTurning" value="0"/>
+            <StateFlags index="SuppressPassenger" value="1"/>
+            <AbilLinkEnableArray index="0" value="SalvageShared"/>
+            <AbilLinkEnableArray index="1" removed="1"/>
+        </Modification>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <InitialEffect value="NydusAlertDummy"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <AINotifyEffect value="Nuke"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AnathemaLightningStormStun">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-purifierstasisending.dds"/>
+        <BehaviorCategories index="Stun" value="1"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Duration value="5"/>
+        <Modification>
+            <ModifyFlags index="DisableAbils" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="1"/>
+            <ModifyFlags index="SuppressTurning" value="1"/>
+            <StateFlags index="Stun" value="1"/>
+            <StateFlags index="SuppressAttack" value="1"/>
+            <StateFlags index="SuppressCloak" value="1"/>
+            <StateFlags index="SuppressDetection" value="1"/>
+            <StateFlags index="SuppressRadar" value="1"/>
+            <StateFlags index="SuppressShields" value="1"/>
+            <StateFlags index="SuppressEnergy" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SuperBuildingBoost">
+        <Alignment value="Positive"/>
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-chronoboost.dds"/>
+        <BehaviorCategories index="Fast" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <TimeScaleSource Value="Global"/>
+        <Modification TimeScale="1.8"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="RequiresGreaterProcessor">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidMediumBuild">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Period value="0.125"/>
+        <PeriodicEffect value="UnpoweredPersistentSearch"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidLargeBuild">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Period value="0.125"/>
+        <PeriodicEffect value="UnpoweredPersistentSearchLarge"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidPowered">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <BuffFlags index="Countdown" value="0"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <BuffFlags index="RemoveDamageResponseExhausted" value="0"/>
+        <TimeScaleSource Value="Caster"/>
+        <Duration value="0.5"/>
+        <Modification>
+            <BehaviorLinkDisableArray value="SynoidUnPowered"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EmpProduction">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-chronoboost.dds"/>
+        <BehaviorCategories index="Slow" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <TimeScaleSource Value="Global"/>
+        <Modification TimeScale="0.85" AttackSpeedMultiplier="0.85">
+            <VitalRegenArray index="Energy" value="-0.1015"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UmpireLockdownCaster">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <BuffFlags index="Channeling" value="1"/>
+        <Modification>
+            <VitalRegenArray index="Energy" value="-5"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="UmpireShieldingCaster2">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <BuffFlags index="Channeling" value="1"/>
+        <Modification>
+            <VitalRegenArray index="Energy" value="-5"/>
+        </Modification>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SynoidUnPowered">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-command-stop.dds"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="NotInRadius"/>
+        <BuffFlags index="Countdown" value="0"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <BuffFlags index="RemoveDamageResponseExhausted" value="0"/>
+        <Modification>
+            <StateFlags index="Stun" value="1"/>
+            <StateFlags index="SuppressCombat" value="1"/>
+            <StateFlags index="SuppressDetection" value="1"/>
+            <StateFlags index="Uncommandable" value="1"/>
+        </Modification>
+        <StackAlias value="Alias_TeastUnpowered"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="AnathemaEMPCloak">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Duration value="8"/>
+        <Modification MoveSpeedBonus="0.25">
+            <StateFlags index="Cloak" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="WarningNotinRadius">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisableValidatorArray value="WarningNotinRadius"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="RequisitionRes">
+        <BehaviorFlags index="Permanent" value="1"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <MaxStackCount value="100"/>
+        <DisableValidatorArray value="NotDeadOrConstruction"/>
+    </CBehaviorBuff>
+</Catalog>

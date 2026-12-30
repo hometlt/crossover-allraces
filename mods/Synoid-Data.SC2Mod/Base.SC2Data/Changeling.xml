@@ -2,11 +2,9 @@
 <Catalog>
     <CEffectSwitch id="RTSChangelingCustomDisguise">
         <CaseArray Validator="DisguiseAsServitor" Effect="DisguiseAsServitorCU"/>
-        <CaseArray Validator="RTSChangelingTargetEsch" Effect="RTSChangelingVarangianCU"/>
     </CEffectSwitch>
     <CValidatorCombine id="RTSChangelingHasCustomDisguise">
         <CombineArray value="DisguiseAsServitor"/>
-        <CombineArray value="RTSChangelingTargetEsch"/>
     </CValidatorCombine>
     <CEffectCreateUnit id="DisguiseAsServitorCU" parent="RTSChangelingCreateDisguise">
         <SpawnUnit value="ChangelingServitor"/>

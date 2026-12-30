@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Desc>
+    <Frame type="TechTreePanel" name="GameUI/UIContainer/FullscreenUpperContainer/HelpMenuDialogGame/PanelFrame/TechTreePanel" file="GameUI">
+        <Frame type="Frame" name="CategoryFrame_Luxoria">
+            <Anchor relative="$parent" />
+            <Visible val="false" />
+            <!--Line1-->
+            <Frame type="TechTreeStructureFrame" name="SerpentCore" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent" pos="Min" offset="10" />
+                <Height val="130" />
+                <Width val="300" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="PyramidLU" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/SerpentCore" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/SerpentCore" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="GlobeLU" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/PyramidLU" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/PyramidLU" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
+            <!--Line2-->
+            <Frame type="TechTreeStructureFrame" name="SerpentBrazierLU" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/SerpentCore" pos="Max" offset="10" />
+                <Anchor side="Left" relative="$parent/SerpentCore" pos="Min" offset="0" />
+                <Height val="130" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="MysticWellLU" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/SerpentBrazierLU" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/SerpentBrazierLU" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="KeepLU" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/MysticWellLU" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/MysticWellLU" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
+            <!--Line3-->
+            <Frame type="TechTreeStructureFrame" name="TempleLU" template="TechTreePanel_ARC/TTSFT_Wide_Crimson">
+                <Anchor side="Top" relative="$parent/SerpentBrazierLU" pos="Max" offset="10" />
+                <Anchor side="Left" relative="$parent/SerpentBrazierLU" pos="Min" offset="0" />
+                <Height val="180" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="CatacombsLU" template="TechTreePanel_ARC/TTSFT_Crimson">
+                <Anchor side="Top" relative="$parent/TempleLU" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/KeepLU" pos="Min" offset="0" />
+                <Height val="130" />
+            </Frame>
+            <!--Line4-->
+            <Frame type="TechTreeStructureFrame" name="TowerLU" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/TempleLU" pos="Max" offset="10" />
+                <Anchor side="Left" relative="$parent/TempleLU" pos="Min" offset="0" />
+                <Height val="130" />
+            </Frame>
+            <!--=====================================================================================================================
+
+            SerpentCore          PyramidLU            GlobeLU
+                ↓                                       ↓
+            SerpentBrazierLU     MysticWellLU         KeepLU (Sunhold)
+                └────────┬────────────┘                 ↓
+            TempleLU (Shrine)                          CatacombsLU
+                ↓
+            TowerLU
+
+            Built by AcolyteLU (BuildAcolyteLU). Requirements: KeepLU ← HaveGlobelu; TempleLU ← HaveWellorBrazier;
+            TowerLU ← HaveShrinelu; CatacombsLU ← HaveSunholdlu.
+            ======================================================================================================================-->
+        </Frame>
+    </Frame>
+</Desc>

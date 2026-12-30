@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CRequirementConst id="15">
+        <Value value="75"/>
+    </CRequirementConst>
+    <CRequirementAnd id="AndCountUnitAssemblyCompleteOnly2661977898CountUnitMunitionsDepotCompleteOnly383681811">
+        <OperandArray value="CountUnitAssemblyCompleteOnly2661977898"/>
+        <OperandArray value="CountUnitMunitionsDepotCompleteOnly383681811"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndCountUnitSateliteUplinkCompleteOnly383681811CountUnitSuperHangarCompleteOnlyAtUnit3438003430">
+        <OperandArray value="CountUnitSateliteUplinkCompleteOnly383681811"/>
+        <OperandArray value="CountUnitSuperHangarCompleteOnlyAtUnit3438003430"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndCountUnitSuperAssemblyCompleteOnlyAtUnit2608271855CountUnitMunitionsDepotCompleteOnly1449312441">
+        <OperandArray value="CountUnitSuperAssemblyCompleteOnlyAtUnit2608271855"/>
+        <OperandArray value="CountUnitMunitionsDepotCompleteOnly1449312441"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndCountUnitSuperAssemblyCompleteOnlyAtUnit4139041212CountUnitBioSynthFacilityCompleteOnly4277854860">
+        <OperandArray value="CountUnitSuperAssemblyCompleteOnlyAtUnit4139041212"/>
+        <OperandArray value="CountUnitBioSynthFacilityCompleteOnly4277854860"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndCountUnitSuperGarrisonCompleteOnlyAtUnit3504861303CountUnitBioSynthFacilityCompleteOnly4277854860">
+        <OperandArray value="CountUnitSuperGarrisonCompleteOnlyAtUnit3504861303"/>
+        <OperandArray value="CountUnitBioSynthFacilityCompleteOnly4277854860"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndCountUnitSuperHangarCompleteOnlyAtUnit2123093537CountUnitMunitionsDepotCompleteOnly1449312441">
+        <OperandArray value="CountUnitSuperHangarCompleteOnlyAtUnit2123093537"/>
+        <OperandArray value="CountUnitMunitionsDepotCompleteOnly1449312441"/>
+    </CRequirementAnd>
+    <CRequirementCountBehavior id="CountBehaviorRequiresGreaterProcessorCompleteOnlyAtUnit2662242631">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="RequiresGreaterProcessor" State="CompleteOnlyAtUnit"/>
+    </CRequirementCountBehavior>
+    <CRequirementCountBehavior id="CountBehaviorRequisitionResCompleteOnlyAtUnit">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="RequisitionRes" State="CompleteOnlyAtUnit"/>
+    </CRequirementCountBehavior>
+    <CRequirementCountUnit id="CountUnitBioSynthFacilityCompleteOnly4277854860">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="BioSynthFacility" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitBioSynthFacilityCompleteOnly4277854860TechTreeCheat">
+        <Count Link="BioSynthFacility" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitMunitionsDepotCompleteOnly1449312441">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="MunitionsDepot" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitMunitionsDepotCompleteOnlyTechTreeCheat">
+        <Count Link="MunitionsDepot" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitPsiIndoctrinatorSynoidCompleteOnly113639909TechTreeCheat">
+        <Count Link="PsiIndoctrinatorSynoid" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitSateliteUplinkCompleteOnly383681811TechTreeCheat">
+        <Count Link="SateliteUplink" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitSuperAssemblyCompleteOnlyAtUnit2608271855">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SuperAssembly" State="CompleteOnlyAtUnit"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitSuperAssemblyCompleteOnlyAtUnit4139041212">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SuperAssembly" State="CompleteOnlyAtUnit"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitSuperGarrisonCompleteOnlyAtUnit2211348053">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SuperGarrison" State="CompleteOnlyAtUnit"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitSuperGarrisonCompleteOnlyAtUnit3504861303">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SuperGarrison" State="CompleteOnlyAtUnit"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUnit id="CountUnitSuperHangarCompleteOnlyAtUnit2123093537">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SuperHangar" State="CompleteOnlyAtUnit"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUpgrade id="CountUpgradeGruntHealthCompleteOnly4244784893">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="GruntHealth" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeMagMineCloakedCompleteOnly">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="MagMineCloaked" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidRegenBioSteelCompleteOnly">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidRegenBioSteel" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementGTE id="GTE970214956CountBehaviorRequisitionResCompleteOnlyAtUnit75">
+        <OperandArray index="0" value="CountBehaviorRequisitionResCompleteOnlyAtUnit"/>
+        <OperandArray index="1" value="75"/>
+    </CRequirementGTE>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidUnfriendlyNukeIndicatorCompleteOnly">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidUnfriendlyNukeIndicator" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+</Catalog>

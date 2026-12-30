@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorSplat id="KaroleanBuildRangeSplat">
+        <Aliases value="_Scalable"/>
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="SetTintColor 255,128,64"/>
+        <On Terms="ActorCreation" Send="SetOpacity 1.000000"/>
+        <On Terms="ActorCreation.RailCannonWalker" Send="Create"/>
+        <On Terms="ActorCreation" Send="SetTintColor {255,153,0 16.000000} 4.000000 Bounce start"/>
+        <On Terms="UnitPlayerChange" Send="FilterUpdate"/>
+        <On Terms="SetTintColor; AnimPlayable" Send="SetTintColor {255,128,0 6.000000} 2.000000 Bounce"/>
+        <HostSiteOps Ops="SOpAttachOrigin"/>
+        <FadeOut value="0.000000"/>
+        <HoldTime value="-1.000000"/>
+        <Layer value="PowerLayer"/>
+        <Model value="TeastBuildRangeSplat"/>
+        <Scale value="2.000000"/>
+    </CActorSplat>
+    <CActorSound id="Phalanx_Weapon_Prep_Sound" parent="SoundOneShot"/>
+    <CActorModel id="PhalanxPowerUp" parent="ModelAnimationStyleContinuous">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <On Terms="ActorCreation" Send="Create Phalanx_Weapon_Prep_Sound"/>
+        <On Terms="Effect.PhalanxWeapPer.Start; At Caster" Send="Create"/>
+        <On Terms="Effect.PhalanxWeapPer.Stop" Send="Destroy"/>
+        <Host Subject="_Unit"/>
+        <HostSiteOps Ops="SOpAttachWeapon"/>
+        <Scale value="0.600000"/>
+    </CActorModel>
+    <CActorUnit id="RailCannonWalker" parent="GenericUnitBase" unitName="RailCannonWalker">
+        <Aliases value="_UnitHuge"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Thor_Land"/>
+        <On Terms="Effect.SynoidKaroleanWalkerLaserRetargetingSet.Start" Send="AnimPlay Attack Attack"/>
+        <On Terms="Effect.PhalanxWeapPer.Start" Send="Create PhalanxPowerUp"/>
+        <Model value="Phalanx"/>
+        <EventDataFootprint index="0" Actor="" Model=""/>
+        <BuildModel value="Phalanx"/>
+        <DeathArray index="Normal" ModelLink="PhalanxDeath" SoundLink="Thor_Explode"/>
+        <PlacementModel value="Phalanx"/>
+        <PortraitModel value="PhalanxPortrait"/>
+        <StandAnimTurnTime value="5"/>
+        <StandAnimTurnTimeScaleMin value="0.750000"/>
+        <WalkAnimMoveSpeed value="2"/>
+        <BarOffset value="120"/>
+        <BarWidth value="140"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-crusader.dds"/>
+        </GroupIcon>
+        <GroupSoundArray index="What" value="Medivac_What_NP"/>
+        <GroupSoundArray index="Yes" value="Medivac_Attack_NP"/>
+        <GroupSoundArray index="Attack" value="Medivac_Attack_NP"/>
+        <HeroIcon value="Assets\Icons\Synoid\crusader_heroicon.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <NameOffset value="80"/>
+        <SoundArray index="Birth" value="Thor_Birth"/>
+        <SoundArray index="Ready" value="Medivac_Ready_NP"/>
+        <SoundArray index="Help" value="Medivac_Death_NP"/>
+        <SoundArray index="What" value="Medivac_What_NP"/>
+        <SoundArray index="Yes" value="Medivac_Attack_NP"/>
+        <SoundArray index="Attack" value="Medivac_Attack_NP"/>
+        <SoundArray index="Pissed" value="Medivac_What_NP"/>
+        <SoundArray index="Movement" value="Thor_Movement"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-crusader.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-crusader.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CBehaviorBuff id="PhalanxProtectSearch">
+        <Alignment value="Positive"/>
+        <BehaviorFlags index="Permanent" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <Period value="0.2624"/>
+        <PeriodicEffect value="PhalanxProtectSearch"/>
+        <InfoFlags index="Hidden" value="1"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PhalanxReveal">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-protoss-hallucination.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DisableValidatorArray value="CasterIsAttacking"/>
+        <Modification>
+            <ModifyFlags index="Reveal" value="1"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CEffectApplyBehavior id="PhalanxProtectAB">
+        <ValidatorArray index="0" value="NotPhalanx"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="PhalanxProtect"/>
+    </CEffectApplyBehavior>
+    <CEffectEnumArea id="PhalanxProtectSearch">
+        <EditorCategories value="Race:Synoid"/>
+        <SearchFilters value="Ground,Visible;Self,Neutral,Enemy,Structure,Stasis,Dead,Hidden,Invulnerable"/>
+        <AreaArray Radius="2" Effect="PhalanxProtectAB"/>
+    </CEffectEnumArea>
+    <CModel id="PhalanxPowerUp" parent="OneShotSpellFX">
+        <Model value="Assets\Effects\Zerg\Void_Kerrigan_QuantumRay_Hand_Charge\Void_Kerrigan_QuantumRay_Hand_Charge.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="PhalanxDeath" parent="UnitDeath" Race="Terran">
+        <Model value="Assets\Effects\Effect_Space_DOM_Explosion_Lg.m3"/>
+        <Flags index="Download" value="0"/>
+        <Flags index="PreventedWhenPhysicsPerformanceConstrained" value="1"/>
+        <Flags index="RequiresPhysicsToOperate" value="1"/>
+        <Flags index="TeenSafe" value="1"/>
+        <Lighting value="ThorDeathRagdoll"/>
+        <Occlusion value="Show"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="PhalanxPortrait" parent="ThorPortraitBase">
+        <Model value="Assets\Units\Crusader_Portrait.m3"/>
+        <Image value="Assets\UI\Synoid\crusader_portrait_static.dds"/>
+        <Lighting value="DiamondbackPortrait"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CSound id="Phalanx_Weapon_Prep_Sound" parent="Ambience_Object">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Doodad_DominionEnergyCannon_PreCast_00.wav" Pitch="1.500000,2.000000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Doodad_DominionEnergyCannon_PreCast_01.wav" Pitch="1.500000,2.000000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Doodad_DominionEnergyCannon_PreCast_02.wav" Pitch="1.500000,2.000000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Doodad_DominionEnergyCannon_PreCast_03.wav" Pitch="1.500000,2.000000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Doodad_DominionEnergyCannon_PreCast_04.wav" Pitch="1.500000,2.000000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Doodad_DominionEnergyCannon_PreCast_05.wav" Pitch="1.500000,2.000000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Doodad_DominionEnergyCannon_PreCast_06.wav" Pitch="1.500000,2.000000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Doodad_DominionEnergyCannon_PreCast_07.wav" Pitch="1.500000,2.000000" FacialGroup=""/>
+        <DupeDestroyCount value="12"/>
+        <DupeMuteCount value="8"/>
+        <VolumeRolloffPoints Distance="20.000000"/>
+        <VolumeRolloffPoints Distance="30.000000" Volume="-96.000000"/>
+        <Pitch value="2.500000,2.500000"/>
+    </CSound>
+    <CUnit id="RailCannonWalker" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Facing value="135"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="TurnBeforeMove" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Colossus" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Massive" value="1"/>
+        <LifeStart value="600"/>
+        <LifeMax value="600"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <Speed value="2.3007"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="46.0625"/>
+        <StationaryTurningRate value="199.8632"/>
+        <TurningRate value="199.8632"/>
+        <Sight value="11"/>
+        <Food value="-5"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="300"/>
+        <CostResource index="Vespene" value="200"/>
+        <RepairTime value="60"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="160"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="PhalanxReveal"/>
+        <BehaviorArray Link="PhalanxProtectSearch"/>
+        <WeaponArray Link="Phalanx"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="AttackTowards" Type="AbilCmd" AbilCmd="attack,Towards" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="PhalanxProtect" Type="Passive" Row="1" Column="0"/>
+            <LayoutButtons Face="AR2_Synoid@KaroleanWalkerAttackBarrage" Type="AbilCmd" AbilCmd="attack,Barrage" Row="1" Column="4"/>
+        </CardLayouts>
+        <Radius value="1.375"/>
+        <SeparationRadius value="1"/>
+        <InnerRadius value="0.8125"/>
+        <CargoSize value="8"/>
+        <ScoreMake value="500"/>
+        <ScoreKill value="500"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="5"/>
+        <MinimapRadius value="1"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <TacticalAIThink value="AIThinkThor"/>
+        <GlossaryPriority value="14"/>
+        <GlossaryStrongArray value="SiegeTankSkinPreview"/>
+        <GlossaryStrongArray value="LurkerMP"/>
+        <GlossaryStrongArray value="Stalker"/>
+        <GlossaryWeakArray value="Marauder"/>
+        <GlossaryWeakArray value="Zergling"/>
+        <GlossaryWeakArray value="Immortal"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="10"/>
+            <ChanceArray index="Idle" value="90"/>
+        </Fidget>
+        <TauntDuration index="Cheer" value="5"/>
+        <TauntDuration index="Dance" value="5"/>
+    </CUnit>
+    <CValidatorUnitType id="BuildRangeKarolean">
+        <Value value="RailCannonWalker"/>
+        <Type value="TechAlias"/>
+    </CValidatorUnitType>
+    <CValidatorUnitType id="NotPhalanx">
+        <Value value="RailCannonWalker"/>
+        <Find value="0"/>
+    </CValidatorUnitType>
+</Catalog>
