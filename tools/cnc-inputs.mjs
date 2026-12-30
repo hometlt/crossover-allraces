@@ -12,9 +12,9 @@ export const cncExtraInputs = [
   ['wh-dow-data.SC2Mod', 'crossover-warhammer'],
   ['wh-data.SC2Mod', 'crossover-warhammer'],
   ['eaw-data.SC2Mod', 'crossover-starwars'],
-  // HTXL factions, prefixed by crossover-htxl/tools/prefix-factions.mjs.
+  // HTXL factions: the sources carry their own HX*_ prefixes since 30.12.2026.
   ...['Common', 'CovertOps', 'Golden', 'HTXL', 'Ihanrii', 'Moebius', 'Purifier', 'Taldarim', 'Umoya', 'Webby']
-    .map(name => ['HTXL-' + name + '.SC2Mod', 'crossover-htxl/generated']),
+    .map(name => [name + '.SC2Mod', 'crossover-htxl']),
 ]
 
 // Asset archives of the CNC build. Each lists the source asset mods (folder names, case-insensitive);
