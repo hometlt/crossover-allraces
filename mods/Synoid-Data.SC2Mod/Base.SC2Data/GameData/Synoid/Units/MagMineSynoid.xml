@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectTarget id="DeployMagMine">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <InfoTooltipPriority value="11"/>
+        <Effect index="0" value="BuildMagMineCU"/>
+        <Flags index="AllowMovement" value="1"/>
+        <Placeholder value="MagMineSynoid"/>
+        <Range value="3"/>
+        <ProducedUnitArray value="MagMineSynoid"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="MagMine"/>
+        <PlaceUnit value="MagMineSynoid"/>
+        <Cost>
+            <Vital index="Energy" value="125"/>
+            <Cooldown TimeUse="64"/>
+        </Cost>
+        <Activity value="UI/ChopperActivity/DeployMagmine"/>
+        <PrepTime value="7"/>
+        <ShowProgressArray index="Prep" value="1"/>
+        <ProgressButtonArray index="Prep" value="MagMine"/>
+    </CAbilEffectTarget>
+    <CActorUnit id="MagMineSynoid" parent="GenericUnitStandard" unitName="MagMineSynoid">
+        <AcceptedTransfers index="Status" value="0"/>
+        <On Terms="Behavior.SJHyperionLightningStormStun.On" Send="AnimClear Work"/>
+        <On Terms="Behavior.SJHyperionLightningStormStun.On" Target="SJInitialTargetBeam" Send="Destroy"/>
+        <On Terms="Abil.SynoidMineAttack.SourceCastStart" Send="AnimPlay Work Stand,Work 0 0.000000 0.000000 2.500000 AsDuration"/>
+        <On Terms="Abil.SynoidMineAttack.SourceCastStart" Send="Create SJInitialTargetBeam"/>
+        <HostSiteOps Ops="SOpBankerViking"/>
+        <Model value="SynoidMagMine"/>
+        <Baselines index="Walk" BlendIn="1.500000" BlendOut="2.000000"/>
+        <BuildModel value="SynoidMagMineBirth"/>
+        <DeathArray index="Normal" ModelLink="TerranLargeUnitDeath" SoundLink="SJCloakedMine_Death"/>
+        <DeathArray index="Timeout" ModelLink="SynoidMagMine" SoundLink="SJCloakedMine_Death"/>
+        <PlacementModel value="SynoidMagMinePlacement"/>
+        <PortraitModel value="SynoidFighterPortrait"/>
+        <BarOffset value="30"/>
+        <BarWidth value="42"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-SpaceMine.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-doodad-magmine.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-shipplatinglevel0.dds"/>
+        <SoundArray index="Attack" value="SJCloakedMine_Attack"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Textures\btn-doodad-magmine.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-SpaceMine.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorModel id="MagmineBirthImpact" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="UnitBirth.MagMineSynoid.Normal" Send="Create SoundEmitter CorsairMP_AttackImpact"/>
+        <HostSiteOps Ops="SOpMoveByDot25"/>
+        <Scale value="0.850000"/>
+        <Model value="MindControlLinkConversionFirstImpact"/>
+    </CActorModel>
+    <CActorSquib id="SharpshooterDetonateExplode">
+        <On Terms="Behavior.MagMineDetonateBehavior.DamageHandled" Send="Create"/>
+        <On Terms="ActorCreation" Send="SetTintColor {255,0,0 10.000000}"/>
+        <HostSiteOps Ops="SOpTargetPointStationary"/>
+        <MaxScale value="8.000000"/>
+        <Map index="None" Model="ChopperSharpshooterDetonateImpact" Sound="Sharpshooter_DetonateExplode"/>
+    </CActorSquib>
+    <CActorMissile id="SynoidMineAttackMissile" parent="GenericAttackMissile" unitName="SynoidMineWeapon">
+        <On Terms="ActorCreation" Send="Create SoundEmitter SJCloakedMine_FlyByLoop"/>
+        <Model value="SynoidMagMine"/>
+        <HostSiteOps Ops="SOpBankerBanshee"/>
+    </CActorMissile>
+    <CBehaviorBuff id="MagMineDetonateBehavior">
+        <EditorCategories value="AbilityorEffectType:Units,Race:Synoid"/>
+        <DamageResponse Handled="MagMineDetonationDamage">
+            <RequireEffectArray value="ChopperSharpshooterAU"/>
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CEffectDamage id="MagMineDetonationDamage">
+        <EditorCategories value="Race:Synoid"/>
+        <LaunchLocation Value="CasterUnitOrPoint"/>
+        <ImpactLocation Value="CasterUnit"/>
+        <ArmorReduction value="1"/>
+        <Type value="Normal"/>
+        <Amount value="25"/>
+        <Death value="Blast"/>
+        <AreaArray Radius="4" Fraction="1"/>
+        <AreaArray Radius="3" Fraction="3"/>
+        <AreaArray Radius="1.25" Fraction="5"/>
+        <SearchFilters value="-;Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <SearchFlags index="CallForHelp" value="1"/>
+        <DamageInheritEffect value="Suicide"/>
+    </CEffectDamage>
+    <CEffectCreateUnit id="BuildMagMineCU">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="TargetPoint"/>
+        <SpawnUnit value="MagMineSynoid"/>
+    </CEffectCreateUnit>
+    <CModel id="SynoidMagMine" parent="Unit" Race="Terran">
+        <Model value="Assets\Units\SpaceMine_MP.m3"/>
+        <Events>
+            <Anim value="Stand,Work"/>
+            <Name value="SJCloakedMine_StandWork"/>
+            <Type value="Sound"/>
+            <Time value="0.640000"/>
+            <Payload value="SJCloakedMine_StandWork"/>
+        </Events>
+        <Events>
+            <Anim value="Stand,Work"/>
+            <Name value="SJCloakedMine_StandWork"/>
+            <Type value="Sound"/>
+            <Time value="1.310000"/>
+            <Payload value="SJCloakedMine_StandWork"/>
+        </Events>
+        <Events>
+            <Anim value="Stand,Work"/>
+            <Name value="SJCloakedMine_StandWork"/>
+            <Type value="Sound"/>
+            <Time value="1.980000"/>
+            <Payload value="SJCloakedMine_StandWork"/>
+        </Events>
+        <Events>
+            <Anim value="Stand,Work"/>
+            <Name value="SJCloakedMine_StandWork"/>
+            <Type value="Sound"/>
+            <Time value="2.650000"/>
+            <Payload value="SJCloakedMine_StandWork"/>
+        </Events>
+        <Events>
+            <Anim value="Stand,Work"/>
+            <Name value="SJCloakedMine_StandWork"/>
+            <Type value="Sound"/>
+            <Time value="3.310000"/>
+            <Payload value="SJCloakedMine_StandWork"/>
+        </Events>
+        <Events>
+            <Anim value="Stand,Work"/>
+            <Name value="SJCloakedMine_StandWork"/>
+            <Type value="Sound"/>
+            <Time value="3.990000"/>
+            <Payload value="SJCloakedMine_StandWork"/>
+        </Events>
+        <Events>
+            <Anim value="Stand,Work"/>
+            <Name value="SJCloakedMine_StandWork"/>
+            <Type value="Sound"/>
+            <Time value="4.660000"/>
+            <Payload value="SJCloakedMine_StandWork"/>
+        </Events>
+        <Occlusion value="Show"/>
+        <PlanetPanelCamera value="Star2CameraLow07"/>
+        <Radius value="1.000000"/>
+        <ScaleMax value="0.450000,1.100000,0.450000"/>
+        <ScaleMin value="0.450000,1.100000,0.450000"/>
+        <SelectionOffset value="0.000000,0.000000,-0.100000"/>
+        <SquibTypeDefault value="Metal"/>
+        <UnitGlossaryCamera value="Star2CameraLow07"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidMagMinePlacement" parent="Placement" Prefix="Units\" Race="Terran">
+        <Model value="Assets\Units\Terran\MiraHorner_MagMine_Coop_Placement\MiraHorner_MagMine_Coop_Placement.m3"/>
+        <Occlusion value="Show"/>
+        <PlanetPanelCamera value="Star2CameraLow07"/>
+        <Radius value="1.000000"/>
+        <ScaleMax value="0.450000,1.100000,0.450000"/>
+        <ScaleMin value="0.450000,1.100000,0.450000"/>
+        <SelectionOffset value="0.000000,0.000000,-0.100000"/>
+        <SquibTypeDefault value="Metal"/>
+        <UnitGlossaryCamera value="Star2CameraLow07"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidMagMineBirth" parent="RaceLaunchFX" Prefix="Units\" Race="Terran">
+        <Model value="Assets\Units\Terran\MiraHorner_MagMine_Coop_Birth\MiraHorner_MagMine_Coop_Birth.m3"/>
+        <Occlusion value="Show"/>
+        <PlanetPanelCamera value="Star2CameraLow07"/>
+        <Priority value="32"/>
+        <Radius value="1.000000"/>
+        <ScaleMax value="0.450000,1.100000,0.450000"/>
+        <ScaleMin value="0.450000,1.100000,0.450000"/>
+        <SelectionOffset value="0.000000,0.000000,-0.100000"/>
+        <SquibTypeDefault value="Metal"/>
+        <UnitGlossaryCamera value="Star2CameraLow07"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CUnit id="MagMineSynoid" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="TurnBeforeMove" value="1"/>
+        <FlagArray index="AIThreatGround" value="1"/>
+        <FlagArray index="AIThreatAir" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Flying" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Summoned" value="1"/>
+        <LifeStart value="100"/>
+        <LifeMax value="100"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranShipPlating"/>
+        <Mover value="Fly"/>
+        <Acceleration value="3"/>
+        <StationaryTurningRate value="999.8437"/>
+        <TurningRate value="999.8437"/>
+        <Sight value="10"/>
+        <Height value="4"/>
+        <VisionHeight value="4"/>
+        <CostCategory value="Army"/>
+        <RepairTime value="41.6667"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="SynoidMineAttack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="SynoidMineAttack,Execute" Row="2" Column="0"/>
+        </CardLayouts>
+        <Radius value="0.25"/>
+        <SeparationRadius value="0.25"/>
+        <ScoreMake value="200"/>
+        <ScoreKill value="400"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="12"/>
+        <MinimapRadius value="0.75"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <EquipmentArray Weapon="SJCloakedMineExplodeDummy"/>
+        <GlossaryPriority value="20"/>
+        <GlossaryStrongArray value="SJHyperion"/>
+        <GlossaryWeakArray value="SJFighter1"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="MagMineCloaked"/>
+        <BehaviorArray Link="MagMineDetonateBehavior"/>
+    </CUnit>
+</Catalog>

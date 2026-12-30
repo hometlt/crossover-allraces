@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorModel id="NuclearChargePlacementModel">
+        <Aliases value="_Main"/>
+        <Aliases value="_Unit"/>
+        <Aliases value="_Selectable"/>
+        <Filter index="Neutral" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="ActorCreation; ModelIsLowQuality" Send="SetOpacity 0.300000"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Placement"/>
+        <On Terms="ActorCreation" Send="$Stand PlayForever"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="Signal.*.HidePlacement" Send="SetVisibility"/>
+        <On Terms="Signal.*.ShowPlacement" Send="SetVisibility 1"/>
+        <On Terms="ActorCreation" Send="Create nukepackCursorSplat"/>
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="ClearTeamColor"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise"/>
+        <Model value="PlacementModel"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CActorModel id="NukePackIndicator" parent="ModelAnimationStyleOneShot">
+        <Flags index="SuppressSaveLoad" value="0"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="UnitBirth.SynoidNukePack" Send="Create"/>
+        <On Terms="Effect.OdinNukeDamage.Start" Send="Destroy"/>
+        <On Terms="ActorCreation; ValidatePlayer SynoidHaveUnfriendlyNukeIndicator" Send="SetFilter Enemy"/>
+        <On Terms="Behavior.NukePackArmNuke.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter Ghost_NukeLaunch"/>
+        <HostSiteOps Ops="SOpShadow"/>
+        <Model value="GhostNukeIndicator"/>
+    </CActorModel>
+    <CActorModel id="NukePackTeamGlow" parent="ModelAddition">
+        <Model value="SynoidGlow"/>
+        <Scale value="1.200000"/>
+    </CActorModel>
+    <CActorUnit id="SynoidNukePack" parent="GenericUnitStandard" unitName="SynoidNukePack">
+        <On Terms="ActorCreation" Send="Create NukePackTeamGlow"/>
+        <On Terms="UnitBirth" Send="AnimGroupApply Stand,Work Stand,Work,Start Stand,Work,End"/>
+        <Model value="NukePackSynoid"/>
+        <BuildModel value="NukePack"/>
+        <DeathArray index="Normal" ModelLink="TerranBuildingDeath" SoundLink="Raven_AutoTurretExplode"/>
+        <DeathArray index="UnderConstruction" ModelLink="TerranBuildingDeath" SoundLink="Raven_AutoTurretExplode"/>
+        <PlacementModel value="NukePackSynoid"/>
+        <PlacementSound value="Terran_BuildingPlacement"/>
+        <PlacementActorModel value="NuclearChargePlacementModel"/>
+        <PlaceholderActorModel value="SynoidWarbotPlaceholder"/>
+        <BarOffset value="75"/>
+        <BarWidth value="85"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-nukepack.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\btn-synoid-unit-nukepack.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+        <MinimapIcon value="Assets\Textures\nukeicon5a.dds"/>
+        <MinimapIconBackgroundScale value="0.750000"/>
+        <MinimapIconTintColor value="255,255,0,0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-nukepack.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-nukepack.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorSplat id="nukepackCursorSplat" parent="TerranCursorSplat" abil="">
+        <On index="0" Terms="ActorCreation" Send="Create CursorRegion"/>
+        <On index="1" Terms="ActorDestruction" Target="CursorRegion" Send="Destroy"/>
+        <On index="2" Terms="ActorOrphan" Target="" Send="Destroy"/>
+        <On index="3" removed="1"/>
+        <Model value="nukeCursorSplat"/>
+        <Scale value="8.000000,8.000000,1.000000"/>
+    </CActorSplat>
+    <CModel id="NukePackSynoid" parent="Building" Race="Terran">
+        <Model value="Assets\Units\Terran\NukePack\NukePack.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Events>
+            <Anim value="Stand,Work,Start"/>
+            <Name value="SynoidNukePack_StandWorkStart"/>
+            <Type value="Sound"/>
+            <Time value="0.010000"/>
+            <Payload value="SynoidNukePack_StandWorkStart"/>
+        </Events>
+        <Flags index="AutoUnload" value="1"/>
+        <Occlusion value="Show"/>
+        <Radius value="0.750000"/>
+        <ScaleMax value="1.200000,1.200000,1.200000"/>
+        <ScaleMin value="1.200000,1.200000,1.200000"/>
+        <SelectionLayer value="2"/>
+        <SelectionOffset value="0.000000,0.000000,0.100000"/>
+        <SelectionRadius value="0.700000"/>
+        <ShadowRadius value="0.624700"/>
+    </CModel>
+    <CSound id="SynoidNukePack_StandWorkStart" parent="Spell">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Terran\NukePack\NukePack_StandWorkStart.wav"/>
+        <Volume value="-9.000000,-9.000000"/>
+    </CSound>
+    <CUnit id="SynoidNukePack" parent="ARSynoidDataSyndUnit">
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="250"/>
+        <LifeMax value="250"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="4"/>
+        <Height value="0.1"/>
+        <CostResource index="Minerals" value="100"/>
+        <CostResource index="Vespene" value="100"/>
+        <RepairTime value="50"/>
+        <AttackTargetPriority value="20"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="NukePackArmCharge"/>
+        <BehaviorArray Link="NukePackArmNuke"/>
+        <CardLayouts>
+            <LayoutButtons Face="NukePackArm" Type="AbilCmd" AbilCmd="NukePackArmCharge,On" Row="2" Column="0"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Footprint value="Footprint2x2IgnoreCreepContour"/>
+        <PlacementFootprint value="Footprint2x2IgnoreCreepContour"/>
+        <SubgroupPriority value="2"/>
+        <MinimapRadius value="0.75"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+    </CUnit>
+</Catalog>

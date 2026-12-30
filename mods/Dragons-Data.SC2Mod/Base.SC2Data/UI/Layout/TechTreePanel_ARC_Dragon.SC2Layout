@@ -137,7 +137,7 @@
                 <Anchor side="Top" relative="$parent/GreaterDeepOne" pos="Min" offset="0" />
                 <Anchor side="Left" relative="$parent/GreaterDeepOne" pos="Max" offset="#TechTreeHorizontalGap" />
             </Frame>
-            <Frame type="TechTreeStructureFrame" name="GenesisPitLesser" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+            <Frame type="TechTreeStructureFrame" name="GenesisPitLesser" template="TechTreePanel_ARC/TTSFT_Crimson">
                 <Anchor side="Top" relative="$parent/AugmentationPitLesser" pos="Min" offset="0" />
                 <Anchor side="Left" relative="$parent/AugmentationPitLesser" pos="Max" offset="#TechTreeHorizontalGap" />
             </Frame>
@@ -185,7 +185,7 @@
                 <Anchor side="Top" relative="$parent/ToweringDeepOne" pos="Min" offset="0" />
                 <Anchor side="Left" relative="$parent/ToweringDeepOne" pos="Max" offset="#TechTreeHorizontalGap" />
             </Frame>
-            <Frame type="TechTreeStructureFrame" name="GenesisPitGreater" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+            <Frame type="TechTreeStructureFrame" name="GenesisPitGreater" template="TechTreePanel_ARC/TTSFT_Crimson">
                 <Anchor side="Top" relative="$parent/AugmentationPitGreater" pos="Min" offset="0" />
                 <Anchor side="Left" relative="$parent/AugmentationPitGreater" pos="Max" offset="#TechTreeHorizontalGap" />
             </Frame>
@@ -221,7 +221,7 @@
                 <Anchor side="Top" relative="$parent/AugmentationPitGreater" pos="Max" offset="0" />
                 <Anchor side="Left" relative="$parent/AugmentationPitGreater" pos="Min" offset="0" />
             </Frame>
-            <Frame type="TechTreeStructureFrame" name="GenesisPitTowering" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+            <Frame type="TechTreeStructureFrame" name="GenesisPitTowering" template="TechTreePanel_ARC/TTSFT_Wide_Crimson">
                 <Anchor side="Top" relative="$parent/AugmentationPitTowering" pos="Min" offset="0" />
                 <Anchor side="Left" relative="$parent/AugmentationPitTowering" pos="Max" offset="#TechTreeHorizontalGap" />
             </Frame>

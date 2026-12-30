@@ -11,7 +11,7 @@
                 <Height val="130" />
                 <Width val="300" />
             </Frame>
-            <Frame type="TechTreeStructureFrame" name="UmojanCommandCenter" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+            <Frame type="TechTreeStructureFrame" name="UmojanCommandCenter" template="TechTreePanel_ARC/TTSFT_Crimson">
                 <Anchor side="Top" relative="$parent/UmojanSupplyCache" pos="Min" offset="0" />
                 <Anchor side="Left" relative="$parent/UmojanSupplyCache" pos="Max" offset="#TechTreeHorizontalGap" />
                 <Height val="130" />
@@ -52,14 +52,14 @@
                 <Anchor side="Left" relative="$parent/UmojanFactory" pos="Max" offset="#TechTreeHorizontalGap" />
                 <Height val="130" />
             </Frame>
-            <Frame type="TechTreeStructureFrame" name="UmojanScienceFacilityBase" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+            <Frame type="TechTreeStructureFrame" name="UmojanScienceFacilityRed" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
                 <Anchor side="Top" relative="$parent/UmojanGhostAcademy" pos="Min" offset="0" />
                 <Anchor side="Left" relative="$parent/UmojanGhostAcademy" pos="Max" offset="#TechTreeHorizontalGap" />
                 <Height val="130" />
             </Frame>
             <Frame type="TechTreeStructureFrame" name="UmojanBunker" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
-                <Anchor side="Top" relative="$parent/UmojanScienceFacilityBase" pos="Min" offset="0" />
-                <Anchor side="Left" relative="$parent/UmojanScienceFacilityBase" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Anchor side="Top" relative="$parent/UmojanScienceFacilityRed" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/UmojanScienceFacilityRed" pos="Max" offset="#TechTreeHorizontalGap" />
                 <Height val="130" />
             </Frame>
             <Frame type="TechTreeStructureFrame" name="UmojanStarport" template="TechTreePanel_ARC/TTSFT_Crimson">
@@ -77,15 +77,30 @@
                 <Anchor side="Left" relative="$parent/UmojanStarport" pos="Min" offset="0" />
                 <Height val="180" />
             </Frame>
+            <Frame type="TechTreeStructureFrame" name="UmojanEnergyGenerator" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/UmojanRefinery" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/UmojanRefinery" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UmojanEnergyBarricade" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/UmojanAATurret" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/UmojanAATurret" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
+            <Frame type="TechTreeStructureFrame" name="UmojanSentryGun" template="TechTreePanel_ARC/TTSFT_NoProduction_Crimson">
+                <Anchor side="Top" relative="$parent/UmojanEnergyBarricade" pos="Min" offset="0" />
+                <Anchor side="Left" relative="$parent/UmojanEnergyBarricade" pos="Max" offset="#TechTreeHorizontalGap" />
+                <Height val="130" />
+            </Frame>
             <!--=====================================================================================================================
 
-            UmojanSupplyCache    UmojanCommandCenter       UmojanRefinery
+            UmojanSupplyCache    UmojanCommandCenter       UmojanRefinery   UmojanEnergyGenerator
                 ↓                       ↓
              UmojanBarracks      UmojanEngineeringBay
                 │                        ├─────────────────┐
-                │                UmojanEngineeringTower   UmojanAATurret
+                │                UmojanEngineeringTower   UmojanAATurret   UmojanEnergyBarricade   UmojanSentryGun
                 ├──────────────────────┬────────────────────────┬───────────────────────┐
-             UmojanFactory      UmojanGhostAcademy    UmojanScienceFacilityBase   UmojanBunker
+             UmojanFactory      UmojanGhostAcademy    UmojanScienceFacilityRed   UmojanBunker
                 ├────────────────────┐
             UmojanStarport      UmojanArmory
                  │

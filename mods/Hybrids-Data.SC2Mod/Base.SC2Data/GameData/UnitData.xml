@@ -235,6 +235,7 @@
             <LayoutButtons Face="ZHBRDestructionOrb@Extended" Type="AbilCmd" AbilCmd="ZHBRDestructionOrb,Execute" Row="0" Column="1"/>
             <LayoutButtons Face="HybridDominatorDomination@Extended" Type="AbilCmd" AbilCmd="ZHBRDominatorDomination@ZHBRDomination,Execute" Row="0" Column="2"/>
         </CardLayouts>
+        <CostCategory value="Army"/>
     </CUnit>
     <CUnit default="1" id="DefaultSettingsZHBRAirUnit">
         <DeathRevealRadius value="3"/>
@@ -418,6 +419,8 @@
             <LayoutButtons Face="ZHBRDestructionOrb@Extended" Type="AbilCmd" AbilCmd="ZHBRDestructionOrb,Execute" Row="0" Column="1"/>
             <LayoutButtons Face="HybridDominatorDomination@Extended" Type="AbilCmd" AbilCmd="ZHBRDominatorDomination@ZHBRDomination,Execute" Row="0" Column="2"/>
         </CardLayouts>
+        <VisionHeight value="4"/>
+        <CostCategory value="Army"/>
     </CUnit>
     <CUnit id="Archon">
         <Collide index="Air4" value="1"/>
@@ -566,9 +569,7 @@
         <Acceleration value="3.5"/>
         <Sight value="10"/>
         <Height value="4"/>
-        <VisionHeight value="4"/>
         <Food value="-4"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="150"/>
         <CostResource index="Vespene" value="200"/>
         <KillXP value="35"/>
@@ -648,9 +649,7 @@
         <TurningRate value="819.8437"/>
         <Sight value="12"/>
         <Height value="3.75"/>
-        <VisionHeight value="4"/>
         <Food value="-5"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="300"/>
         <CostResource index="Vespene" value="250"/>
         <AbilArray Link="ZHBRVoidChasm"/>
@@ -1201,7 +1200,6 @@
         <Speed value="3.1992"/>
         <Sight value="9"/>
         <Food value="-4"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="200"/>
         <CostResource index="Vespene" value="75"/>
         <BehaviorArray Link="ZHBRVoid@PowerUserNetwork"/>
@@ -1309,9 +1307,7 @@
         <Acceleration value="3.5"/>
         <Sight value="11"/>
         <Height value="3.75"/>
-        <VisionHeight value="4"/>
         <Food value="-3"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="175"/>
         <CostResource index="Vespene" value="125"/>
         <AbilArray index="0" Link="ZHBRPsyon@Stop"/>
@@ -1376,7 +1372,6 @@
         <ShieldRegenRate value="4"/>
         <Speed value="1.375"/>
         <Sight value="9"/>
-        <CostCategory value="Army"/>
         <BehaviorArray index="1" Link="ZHBRRestorationHealthLow"/>
         <BehaviorArray Link="ZHBRVoid@PowerUserNetwork"/>
         <BehaviorArray Link="ZHBREvaporator@AttackRangeBuff"/>
@@ -1493,9 +1488,7 @@
         <TurningRate value="720"/>
         <Sight value="11"/>
         <Height value="3.75"/>
-        <VisionHeight value="4"/>
         <Food value="-3"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="200"/>
         <CostResource index="Vespene" value="100"/>
         <RepairTime value="50"/>
@@ -1576,9 +1569,7 @@
         <TurningRate value="720"/>
         <Sight value="13"/>
         <Height value="4"/>
-        <VisionHeight value="4"/>
         <Food value="-7"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="450"/>
         <CostResource index="Vespene" value="350"/>
         <AbilArray Link="ZHBRNemesisDisintegrator"/>
@@ -1658,9 +1649,7 @@
         <TurningRate value="720"/>
         <Sight value="13"/>
         <Height value="4"/>
-        <VisionHeight value="4"/>
         <Food value="-7"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="450"/>
         <CostResource index="Vespene" value="350"/>
         <AbilArray Link="ZHBRNemesisDisintegrator"/>
@@ -1772,9 +1761,7 @@
         <TurningRate value="1499.9414"/>
         <Sight value="10"/>
         <Height value="3.75"/>
-        <VisionHeight value="4"/>
         <Food value="-2"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="125"/>
         <CostResource index="Vespene" value="125"/>
         <KillXP value="40"/>
@@ -1851,9 +1838,7 @@
         <StationaryTurningRate value="539.4726"/>
         <TurningRate value="539.4726"/>
         <Height value="3.75"/>
-        <VisionHeight value="4"/>
         <Food value="-2"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="125"/>
         <CostResource index="Vespene" value="75"/>
         <KillXP value="400"/>
@@ -1927,9 +1912,7 @@
         <TurningRate value="720"/>
         <Sight value="11"/>
         <Height value="3.75"/>
-        <VisionHeight value="4"/>
         <Food value="-1"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="75"/>
         <CostResource index="Vespene" value="25"/>
         <AttackTargetPriority value="19"/>
@@ -2716,7 +2699,6 @@
         <LateralAcceleration value="46"/>
         <Sight value="10"/>
         <Food value="-3"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="175"/>
         <CostResource index="Vespene" value="175"/>
         <AbilArray Link="ZHBRDeepTunnel"/>
@@ -2799,7 +2781,6 @@
         <Height value="1"/>
         <VisionHeight value="4"/>
         <Food value="-7"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="350"/>
         <CostResource index="Vespene" value="450"/>
         <KillXP value="80"/>
@@ -2885,7 +2866,6 @@
         <Height value="1"/>
         <VisionHeight value="4"/>
         <Food value="-7"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="350"/>
         <CostResource index="Vespene" value="450"/>
         <KillXP value="80"/>
@@ -2963,7 +2943,6 @@
         <TurningRate value="494.4726"/>
         <Sight value="11"/>
         <Food value="-5"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="200"/>
         <CostResource index="Vespene" value="300"/>
         <AbilArray Link="ZHBRPsionicTornado"/>
@@ -3032,7 +3011,6 @@
         <Speed value="3.0507"/>
         <Sight value="8"/>
         <Food value="-2"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="125"/>
         <CostResource index="Vespene" value="50"/>
         <KillXP value="5"/>
@@ -3113,7 +3091,6 @@
         <ShieldRegenRate value="4.5"/>
         <Speed value="2.9531"/>
         <Sight value="9"/>
-        <CostCategory value="Army"/>
         <BehaviorArray index="1" Link="ZHBRRestorationHealthLow"/>
         <BehaviorArray Link="ChangelingDisable"/>
         <BehaviorArray Link="ZHBRTimeDisableRestorationShield"/>
@@ -3274,7 +3251,6 @@
         <Speed value="2.9492"/>
         <Sight value="11"/>
         <Food value="-6"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="450"/>
         <CostResource index="Vespene" value="250"/>
         <KillXP value="80"/>
@@ -3360,7 +3336,6 @@
         <Sight value="11"/>
         <VisionHeight value="1"/>
         <Food value="-6"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="450"/>
         <CostResource index="Vespene" value="250"/>
         <KillXP value="80"/>
@@ -3440,7 +3415,6 @@
         <Speed value="3.1992"/>
         <Sight value="10"/>
         <Food value="-3"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="150"/>
         <CostResource index="Vespene" value="100"/>
         <KillXP value="5"/>
@@ -3513,7 +3487,6 @@
         <Speed value="2.75"/>
         <Sight value="11"/>
         <Food value="-4"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="225"/>
         <CostResource index="Vespene" value="125"/>
         <BehaviorArray index="1" Link="ZHBRRestorationHealthLow"/>
@@ -3602,7 +3575,6 @@
         <Sight value="10"/>
         <Height value="0.5"/>
         <Food value="-3"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="125"/>
         <CostResource index="Vespene" value="175"/>
         <KillXP value="40"/>
@@ -3678,7 +3650,6 @@
         <Speed value="2.9531"/>
         <Sight value="9"/>
         <Food value="-2"/>
-        <CostCategory value="Army"/>
         <CostResource index="Minerals" value="125"/>
         <BehaviorArray index="1" Link="ZHBRRestorationHealthLow"/>
         <BehaviorArray Link="ZHBRTimeDisableRestorationShield"/>

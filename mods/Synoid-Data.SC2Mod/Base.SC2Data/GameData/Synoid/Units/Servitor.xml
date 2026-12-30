@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorSound id="Grunt_Death" parent="Marine_Death">
+        <On index="1" Terms="UnitDeath.Servitor; PassChance 100.000000"/>
+        <Sound value="Grunt_Death"/>
+    </CActorSound>
+    <CActorAction id="GruntAttack" parent="GenericAttack" effectAttack="CK27Rifle">
+        <LaunchAssets Sound="TychusChaingunAttackLaunch"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch" Sound="Marine_BunkerAttackLaunch"/>
+        <ImpactMap index="None" Model="MarineAttackImpact" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact"/>
+        <ImpactPhysics Name="BulletImpact" MatchKeys="Basic" Physics="MarineAttackDeathForce"/>
+        <DamageMap index="None" Sound=""/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorUnit id="Servitor" parent="GenericUnitBase" unitName="Servitor">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <Macros value="PhysicsDeathsVoidGround"/>
+        <Macros value="PhysicsDeathsVoidGround"/>
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation GE 20.000000" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation LE -20.000000" Send="AnimBracketStart Attack Attack,Inferior"/>
+        <On Terms="WeaponStart.*.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
+        <On Terms="Upgrade.GruntHealth.Add" Send="ModelSwap GruntUpgrade"/>
+        <On Terms="Upgrade.GruntHealth.Remove" Send="ModelSwap Grunt"/>
+        <On Terms="ActorCreation; ValidatePlayer ServitorUpgrade" Send="ModelSwap GruntUpgrade"/>
+        <Model value="Grunt"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <Baselines index="Walk" AnimProps="Walk,Fast"/>
+        <BuildModel value="Grunt"/>
+        <DeathArray index="Normal" ModelLink="GruntDeath" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathArray index="Blast" ModelLink="MarineDeathBlast"/>
+        <DeathArray index="Eviscerate" ModelLink="GruntDeathEviscerate" SoundLink="Marine_DeathFXEviscerate"/>
+        <DeathArray index="Fire" ModelLink="GruntDeathFire" SoundLink="Marine_DeathFXFire"/>
+        <DeathArray index="Silentkill" SoundLink="Uni_DeathFXSilentKill"/>
+        <DeathArray index="Squish" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathCustoms ModelLink="TerranSmallBiologicalUnitDeathLow" Name="AntiGravTerran"/>
+        <DeathCustoms ModelLink="MarineDeathRagdoll" Name="RagdollBasic">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ActorModel="SpineCrawlerHurlDeathRagdollBloodPrevent" ModelLink="MarineDeathRagdoll" Name="RagdollSpineCrawlerHurl">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ModelLink="MarineDeathFire" Name="Variation14"/>
+        <DeathCustoms>
+            <ModelLink value="DeathVoidShadowSmall"/>
+            <SoundLink value="ShadowUnit_DeathFX"/>
+            <VoiceLink value="ShadowUnit_DeathVox"/>
+            <Name value="Shadow"/>
+        </DeathCustoms>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PlacementModel value="Grunt"/>
+        <PortraitModel value="GruntPortrait"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.600000"/>
+            <RangeDown value="0.600000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <AbilSoundArray/>
+        <BarOffset value="50"/>
+        <BarWidth value="36"/>
+        <GlossaryAnim value="Spell"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-servitor.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\btn-synoid-unit-servitor.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel0.dds"/>
+        <SoundArray index="Ready" value="Grunt_Ready"/>
+        <SoundArray index="Help" value="Grunt_Help"/>
+        <SoundArray index="What" value="Grunt_What"/>
+        <SoundArray index="Yes" value="Grunt_Yes"/>
+        <SoundArray index="Pissed" value="Grunt_Pissed"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-servitor.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-servitor.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CEffectDamage id="CK27Rifle" parent="DU_WEAP">
+        <EditorCategories value="Race:Synoid"/>
+        <Kind value="Ranged"/>
+        <Amount value="6"/>
+    </CEffectDamage>
+    <CModel id="GruntUpgrade" parent="MarineBase">
+        <Model value="Assets\Units\ExoGruntRocketPod2_byCerberus.m3"/>
+        <Radius value="0.300000"/>
+        <SelectionRadius value="0.300000"/>
+        <ShadowRadius value="0.300000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="GruntPortrait" parent="MarinePortraitBase">
+        <Model value="Assets\COOP\Mengsk\Portraits\Trooper_Mengsk_COOP_Rocket_Portrait\Trooper_Mengsk_COOP_Rocket_Portrait.m3"/>
+        <Image value="Assets\Textures\MarinePortrait_Static.dds"/>
+        <Lighting value="Ghost_Umojan_Portrait"/>
+        <FacialController value=""/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="Grunt" parent="MarineBase">
+        <Model value="Assets\Units\ExoGruntRadiopack_byCerberus.m3"/>
+        <Radius value="0.300000"/>
+        <SelectionRadius value="0.300000"/>
+        <ShadowRadius value="0.300000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CSound id="Grunt_Help" parent="Alert">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Scientist_Help00.ogg" Pitch="1.370000,1.370000" FacialAnim="Marine_Help00"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_Help01.ogg" Pitch="4.110000,4.110000" FacialGroup=""/>
+        <Mode value="3DWorld"/>
+        <Volume value="-1.000000,-1.000000"/>
+    </CSound>
+    <CSound id="Grunt_Pissed" parent="TerranAck">
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_Pissed00.ogg" Pitch="4.110000,4.110000" FacialAnim="Marine_Pissed00"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_Pissed01.ogg" Pitch="4.110000,4.110000" FacialAnim="Marine_Pissed01"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_Pissed02.ogg" Pitch="3.430000,3.430000" FacialAnim="Marine_Pissed02"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_Pissed04.ogg" Pitch="3.430000,3.430000" FacialAnim="Marine_Pissed04"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Scientist_Pissed01.ogg" Pitch="2.740000,2.740000" FacialAnim="Marine_Pissed05"/>
+        <Flags index="Download" value="0"/>
+        <Select value="Sequential"/>
+        <Volume value="-1.000000,-1.000000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CSound>
+    <CSound id="Grunt_Ready" parent="Ready">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Scientist_Yes00.ogg" Pitch="2.060000,2.060000" FacialAnim="Marine_Ready00"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Scientist_What00.ogg"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Scientist_What04.ogg"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Scientist_What06.ogg"/>
+        <Volume value="-1.000000,-1.000000"/>
+    </CSound>
+    <CSound id="Grunt_What" parent="TerranAck">
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_What00.ogg" Pitch="4.110000,4.110000" FacialAnim="Marine_What00"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_What01.ogg" Pitch="4.110000,4.110000" FacialAnim="Marine_What01"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_What02.ogg" Pitch="4.110000,4.110000" FacialAnim="Marine_What02"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_What03.ogg" Pitch="4.110000,4.110000" FacialAnim="Marine_What03"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_What04.ogg" Pitch="4.800000,4.800000" FacialAnim="Marine_What04"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_What05.ogg" Pitch="4.800000,4.800000" FacialAnim="Marine_What05"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_What06.ogg" Pitch="5.490000,5.490000" FacialGroup=""/>
+        <Volume value="-1.000000,-1.000000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CSound>
+    <CSound id="Grunt_Yes" parent="TerranAck">
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Scientist_Yes02.ogg" Pitch="0.690000,0.690000" FacialAnim="Marine_What00"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_Yes02.ogg" Pitch="4.110000,4.110000" FacialAnim="Marine_What02"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_Yes03.ogg" Pitch="3.430000,3.430000" FacialAnim="Marine_What03"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_Yes04.ogg" Pitch="3.430000,3.430000" FacialAnim="Marine_What04"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Trooper_Yes05.ogg" Pitch="2.740000,2.740000" FacialAnim="Marine_What05"/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Scientist_Yes06.ogg" Pitch="1.370000,1.370000" FacialGroup=""/>
+        <AssetArray File="LocalizedData\Sounds\VO\Terran\Scientist_Yes05.ogg" Pitch="0.690000,0.690000" FacialGroup=""/>
+        <Volume value="-1.000000,-1.000000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CSound>
+    <CUnit id="Servitor" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <LifeStart value="45"/>
+        <LifeMax value="45"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor"/>
+        <Speed value="2.3007"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="46.0625"/>
+        <StationaryTurningRate value="999.8437"/>
+        <TurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <Food value="-1"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="50"/>
+        <RepairTime value="20"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="10"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <WeaponArray Link="Servitor"/>
+        <WeaponArray Link="ServitorB"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="EverymanMissiles" Type="Passive" Requirements="GruntHealthLearned" Row="1" Column="0"/>
+        </CardLayouts>
+        <Radius value="0.3125"/>
+        <SeparationRadius value="0.3125"/>
+        <InnerRadius value="0.3125"/>
+        <CargoSize value="1"/>
+        <ScoreMake value="50"/>
+        <ScoreKill value="50"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="7"/>
+        <MinimapRadius value="0.3125"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <TacticalAI value="Marine"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="2"/>
+        <GlossaryStrongArray value="Marauder"/>
+        <GlossaryStrongArray value="Mutalisk"/>
+        <GlossaryStrongArray value="Immortal"/>
+        <GlossaryWeakArray value="SiegeTank"/>
+        <GlossaryWeakArray value="Baneling"/>
+        <GlossaryWeakArray value="Colossus"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+            <ChanceArray index="Turn" value="33"/>
+        </Fidget>
+        <TauntDuration index="Cheer" value="5"/>
+        <TauntDuration index="Dance" value="5"/>
+    </CUnit>
+    <CWeaponLegacy id="Servitor">
+        <Name value="Weapon/Name/CK-27 rifle"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Icon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel0.dds"/>
+        <DisplayEffect value="CK27Rifle"/>
+        <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <MinScanRange value="6"/>
+        <Period value="0.75"/>
+        <DamagePoint value="0.05"/>
+        <Backswing value="0.65"/>
+        <Effect value="CK27Rifle"/>
+    </CWeaponLegacy>
+</Catalog>

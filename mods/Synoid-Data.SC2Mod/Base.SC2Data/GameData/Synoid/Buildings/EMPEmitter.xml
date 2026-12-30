@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorModel id="EMPEmitterDebuff" parent="ModelAddition">
+        <On Terms="Behavior.EMPEmitterDrain.On" Send="Create"/>
+        <On Terms="Behavior.EMPEmitterDrain.Off" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter HighTemplar_PsionicStormImpact"/>
+        <HostSiteOps Ops="SOpAttachOrigin"/>
+        <AutoScaleFactor value="1.000000"/>
+        <Scale value="2.000000"/>
+    </CActorModel>
+    <CActorUnit id="UmpireEMPEmitter" parent="GenericUnitBase" unitName="EMPEmitter">
+        <Aliases value="_UnitMedium"/>
+        <On Terms="Behavior.PointDefenseReady.On" Send="AnimBracketStart Work Work,Start Work Work,End"/>
+        <On Terms="Behavior.PointDefenseReady.Off" Send="AnimBracketStop Work"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter PsiDecimator_DomePulse_Urgent"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter PsiDecimator_Amb_Lp"/>
+        <Model value="EMPemitter"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="EMPemitter"/>
+        <DeathArray index="Normal" ModelLink="PointDefenseDroneDeath" SoundLink="Raven_TargetingDroneExplode"/>
+        <PlacementModel value="PointDefenseDronePlacement"/>
+        <PlacementSound value="Terran_BuildingPlacement"/>
+        <PlacementActorModel value="PointDefenseDronePlacementModel"/>
+        <PlaceholderActorModel value="PointDefenseDronePlaceholderModel"/>
+        <PortraitModel value="AdjutantPortrait"/>
+        <BarOffset value="20"/>
+        <BarWidth value="36"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-psiemitter.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Icons\Synoid\btn-synoid-building-psiemitter.dds"/>
+        <HighlightTooltip value="Unit/Name/UmpireEMPEmitter"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-buildingarmor.dds"/>
+        <SoundArray index="Birth" value="PsiDecimator_DomePulse_Urgent"/>
+        <SoundArray index="What" value="Obelisk_What"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-building-psiemitter.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-psiemitter.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CBehaviorBuff id="EMPEmitterDrain">
+        <Alignment value="Negative"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-emp.dds"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Duration value="0.1875"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EmitterEMPSearch">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <DisableValidatorArray value="NotDeadOrConstruction"/>
+        <RemoveValidatorArray value="CasterHasEnergyAndNotDead"/>
+        <Period value="0.125"/>
+        <PeriodicEffect value="EMPEmitterSA"/>
+        <FinalEffect value="Suicide"/>
+        <Modification>
+            <VitalRegenArray index="Energy" value="-5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CEffectApplyBehavior id="EMPEmitterAB">
+        <ValidatorArray index="0" value=""/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="EMPEmitterDrain"/>
+    </CEffectApplyBehavior>
+    <CEffectModifyUnit id="EMPEmitterMU">
+        <EditorCategories value="Race:Synoid"/>
+        <VitalArray index="Shields">
+            <Change value="-1"/>
+        </VitalArray>
+        <VitalArray index="Energy">
+            <Change value="-1.5"/>
+        </VitalArray>
+    </CEffectModifyUnit>
+    <CEffectSet id="EMPEmitterSet">
+        <ValidatorArray value="CanHaveShieldsOrEnergy"/>
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="EMPEmitterAB"/>
+        <EffectArray value="EMPEmitterMU"/>
+    </CEffectSet>
+    <CEffectEnumArea id="EMPEmitterSA">
+        <EditorCategories value="Race:Synoid"/>
+        <SearchFilters value="Visible;Self,Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <AreaArray Radius="5" Effect="EMPEmitterSet"/>
+    </CEffectEnumArea>
+    <CUnit id="EMPEmitter" parent="ARSynoidDataSyndBuilding">
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Buried" value="1"/>
+        <FlagArray index="NoScore" value="1"/>
+        <FlagArray index="AILifetime" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Robotic" value="1"/>
+        <LifeStart value="50"/>
+        <LifeMax value="50"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <EnergyStart value="200"/>
+        <EnergyMax value="200"/>
+        <EnergyRegenRate value="1"/>
+        <Sight value="7"/>
+        <CostResource index="Minerals" value="100"/>
+        <RepairTime value="33.3332"/>
+        <AttackTargetPriority value="20"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="stop"/>
+        <BehaviorArray Link="EmitterEMPSearch"/>
+        <Radius value="0.625"/>
+        <SeparationRadius value="0.6"/>
+        <PlacementFootprint value="Footprint2x2IgnoreCreepContour"/>
+        <SubgroupPriority value="6"/>
+        <MinimapRadius value="0.6"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <LeaderAlias value=""/>
+        <GlossaryPriority value="315"/>
+        <KillDisplay value="Never"/>
+        <RankDisplay value="Never"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+    </CUnit>
+</Catalog>

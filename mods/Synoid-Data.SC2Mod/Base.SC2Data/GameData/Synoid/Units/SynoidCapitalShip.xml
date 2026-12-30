@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilBehavior id="AnathemaWeaponSwap">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <CmdButtonArray index="On" DefaultButtonFace="EnableAshigaraBatteries"/>
+        <CmdButtonArray index="Off" DefaultButtonFace="DisableAshigaraBatteries">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <Flags index="Toggle" value="1"/>
+        <Flags index="Transient" value="1"/>
+        <Cost>
+            <Cooldown TimeUse="14"/>
+        </Cost>
+        <BehaviorArray value="AnathemaWeaponSwap"/>
+        <ValidatorArray value="CasterHas10Energy"/>
+    </CAbilBehavior>
+    <CAbilEffectTarget id="FirePoolYamato">
+        <Alignment value="Negative"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <Effect index="0" value="SynoidYamato2"/>
+        <Flags index="AllowMovement" value="1"/>
+        <Flags index="NoDeceleration" value="1"/>
+        <Cost>
+            <Vital index="Energy" value="100"/>
+            <Cooldown Link="SynoidYamatoSJPirateYamato2SJPirateYamatoFirePoolYamato" TimeUse="35"/>
+        </Cost>
+        <TargetFilters value="Ground;Ally,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="10"/>
+        <PrepTime value="3"/>
+        <ShowProgressArray index="Prep" value="1"/>
+        <UninterruptibleArray index="Prep" value="1"/>
+        <UninterruptibleArray index="Cast" value="1"/>
+        <UninterruptibleArray index="Channel" value="1"/>
+        <UninterruptibleArray index="Finish" value="1"/>
+        <CursorEffect value="SynoidFirePoolU"/>
+        <AINotifyEffect value="SynoidYamato2"/>
+        <ProgressButtonArray index="Prep" value="AnathemaMyoko"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="AnathemaMyoko"/>
+        <Activity value="UI/SynYamato"/>
+    </CAbilEffectTarget>
+    <CActorSound id="SynoidAnathemaMovementSound" parent="SoundContinuous">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <InheritType value="OneShot"/>
+        <Supporter Subject=""/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachTarget"/>
+    </CActorSound>
+    <CActorModel id="SynoidCapitalShipDeath" parent="ModelAnimationStyleOneShot">
+        <FogVisibility value="Visible"/>
+    </CActorModel>
+    <CActorSound id="SynoidAnathemaMyokoCannonImpactSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Effect.SynoidFirepoolAAOE.Start" Send="Create"/>
+        <Sound value="Uni_IceExplosions_Large"/>
+    </CActorSound>
+    <CActorSound id="SynoidAnathemaMyokoCannonPersistentSound2" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Effect.SynoidYamatoBAOE.Start" Send="Create"/>
+        <On Terms="Effect.SynoidYamatoBAOE.Stop" Send="Destroy"/>
+        <Sound value="Generic_ProtossFire_Small"/>
+    </CActorSound>
+    <CActorSound id="SynoidMyokoCannonLaunchSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Abil.FirePoolYamato.SourcePrepStart" Send="Create"/>
+        <Sound value="SkyTank_LaserBeam_Charge"/>
+    </CActorSound>
+    <CActorSound id="SynoidAshgaraBatteryLaunchSound2" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Abil.AnathemaWeaponSwap" Send="Create"/>
+        <Sound value="SlaynElemental_Death_Charge"/>
+    </CActorSound>
+    <CActorRange id="AshigaraProtectRange2" parent="RangeWeapon" weapon="SynoidCapitalShip">
+        <On Terms="SelectionLocalUpdate.LurkerMPBurrowed.Start" Send="Create"/>
+        <On Terms="SelectionLocalUpdate.LurkerMPBurrowed.Stop" Send="Destroy"/>
+        <Flags index="SuppressSaveLoad" value="1"/>
+    </CActorRange>
+    <CActorRange id="AshigaraProtectRange" parent="RangeWeapon" weapon="SynoidCapitalShip">
+        <Flags index="SuppressSaveLoad" value="1"/>
+    </CActorRange>
+    <CActorModel id="AnathemaYamatoCursorModel" parent="TerranCursorModel" abil="FirePoolYamato">
+        <Model value="TerranAOECursorSplat"/>
+        <Scale value="1.500000"/>
+    </CActorModel>
+    <CActorModel id="AnathemaClusterRangeIndicator" parent="ModelAddition">
+        <On Terms="Behavior.AnathemaWeaponSwap.On" Send="Create"/>
+        <On Terms="Behavior.AnathemaWeaponSwap.Off" Send="AnimBracketStop BSD"/>
+        <HostSiteOps Ops="SOpShadow"/>
+    </CActorModel>
+    <CActorAction id="SynoidYamatoBAttack2" parent="GenericAttack" effectImpact="SynoidYamatoBAOE" effectLaunch="SynoidYamatoB2">
+        <LaunchAttachQuery Methods="Weapon 13"/>
+        <LaunchAssets Sound="SynoidCapitalShip_YamatoAttackLaunch"/>
+        <Missile value="SynoidYamatoBAttackMissile"/>
+        <ImpactSiteOps Ops="SOpForwardLaunchGuide SOp2DRotation" HoldPosition="1"/>
+        <ImpactAttachQuery Methods="Origin"/>
+        <ImpactMap index="None" Model="SynoidYamatoBAttackImpact" Sound="Protoss_ExplosionLarge"/>
+        <ImpactMap index="Miss" Model="None"/>
+        <ShieldFlashType value="Full"/>
+    </CActorAction>
+    <CActorModel id="SynoidSalariumAttackGroundFire" parent="ModelAnimationStyleContinuous">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <On Terms="Effect.SynoidYamatoBAOE.Start; At Effect" Send="Create"/>
+        <On Terms="Effect.SynoidYamatoBAOE.Stop" Send="AnimBracketStop BSD"/>
+        <On Terms="ActorCreation" Send="Create MechaFlameLoopLarge"/>
+        <HostSiteOps Ops="SOpShadow"/>
+        <Model value="SOAMothershipLineAttackGroundFire2"/>
+    </CActorModel>
+    <CActorAction id="AnathemaClusterWeaponLeftAttack" parent="GenericAttack" effectImpact="AnathemaClusterWeaponDamage" effectLaunch="AnathemaClusterWeaponLeftLM">
+        <LaunchAttachQuery Methods=""/>
+        <LaunchAssets Sound="Cyclone_Missile_Launch"/>
+        <Missile value="AnathemaClusterWeaponMissile"/>
+        <ImpactMap index="None" Model="SynoidCapitalShipImpact" Sound="SynoidCapitalShip_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact"/>
+    </CActorAction>
+    <CActorAction id="AnathemaClusterWeaponRightAttack" parent="GenericAttack" effectImpact="AnathemaClusterWeaponDamage" effectLaunch="AnathemaClusterWeaponRightLM">
+        <LaunchAttachQuery Methods=""/>
+        <LaunchAssets Sound="Cyclone_Missile_Launch"/>
+        <Missile value="AnathemaClusterWeaponMissile"/>
+        <ImpactMap index="None" Model="SynoidCapitalShipImpact" Sound="SynoidCapitalShip_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact"/>
+    </CActorAction>
+    <CActorMissile id="AnathemaClusterWeaponMissile" parent="GenericAttackMissile" unitName="AnathemaClusterWeapon">
+        <Model value="SynoidCapitalShipLMWeapon"/>
+    </CActorMissile>
+    <CActorUnit id="SynoidCapitalShip" parent="Battlecruiser" unitName="SynoidCapitalShip">
+        <Aliases index="2" removed="1"/>
+        <Macros index="1" removed="1"/>
+        <Macros index="2" removed="1"/>
+        <Macros index="3" removed="1"/>
+        <On index="0" Terms="UnitBirth.SynoidCapitalShip" Send="Create SoundEmitter SynoidCapitalShip_Ambience"/>
+        <On index="1" Terms="UnitBirth.SynoidCapitalShip"/>
+        <On index="2" Terms="UnitRevive.SynoidCapitalShip"/>
+        <On index="3" Terms="UnitRevive.SynoidCapitalShip"/>
+        <On index="4" Terms="UnitConstruction.SynoidCapitalShip.Start"/>
+        <On index="5" Terms="UnitConstruction.SynoidCapitalShip.Finish"/>
+        <On index="69" Terms="Abil.FirePoolYamato.SourcePrepStart" Send="$Spell"/>
+        <On index="70" Terms="Abil.FirePoolYamato.TargetPrepStop" Send="AnimClear Spell"/>
+        <On index="71" Terms="Abil.FirePoolYamato.SourcePrepStart" Send="Create SoundEmitter PirateCapitalShip_YamatoAttackChargeUp"/>
+        <On index="72" Terms="Behavior.LightsOut.On" Send="Create SoundEmitter Psi_StructurePowerDown_Delay"/>
+        <On index="73" Terms="Behavior.LightsOut.On" Send="Create SoundEmitter Protoss_StructurePowerDown_Delay"/>
+        <On index="74" Terms="Behavior.LightsOut.Off" Send="Create SoundEmitter Purifier_PowerUp"/>
+        <On index="75" Terms="Behavior.LightsOut.On" Send="AnimSetPausedAll"/>
+        <On index="76" Terms="Behavior.LightsOut.Off" Send="AnimSetPausedAll 0"/>
+        <On index="77" Terms="Behavior.LightsOut.On" Send="Create SoundEmitter Raven_ScrambleMissileImpact"/>
+        <On index="78" removed="1"/>
+        <On index="79" removed="1"/>
+        <On index="80" removed="1"/>
+        <On index="81" removed="1"/>
+        <On index="82" removed="1"/>
+        <On index="83" removed="1"/>
+        <On index="84" removed="1"/>
+        <On index="85" removed="1"/>
+        <On index="86" removed="1"/>
+        <On index="87" removed="1"/>
+        <On index="88" removed="1"/>
+        <On index="89" removed="1"/>
+        <On index="90" removed="1"/>
+        <On index="91" removed="1"/>
+        <On index="92" removed="1"/>
+        <On index="93" removed="1"/>
+        <On index="94" removed="1"/>
+        <On index="95" removed="1"/>
+        <On index="96" removed="1"/>
+        <On index="97" removed="1"/>
+        <Model value="SynoidPirateCapitalShip"/>
+        <Scale value="0.600000"/>
+        <ModelFlags index="OutlineEmitter" value="0"/>
+        <BuildModel value="SynoidPirateCapitalShip"/>
+        <DeathArray index="Normal" ModelLink="SynoidCapitalShipDeath" SoundLink="SynoidCapitalShip_dieExplosion" VoiceLink="TeastCapitalShipDeathVoice"/>
+        <DeathCustoms index="5" removed="1"/>
+        <DeathCustoms index="6" removed="1"/>
+        <DeathCustoms index="7" removed="1"/>
+        <DeathCustoms index="8" removed="1"/>
+        <DeathCustoms index="9" removed="1"/>
+        <DeathCustoms index="10" removed="1"/>
+        <DeathCustoms index="11" removed="1"/>
+        <DeathCustoms index="12" removed="1"/>
+        <DeathActorModel value="SynoidCapitalShipDeath"/>
+        <PlacementModel value="SynoidPirateCapitalShip"/>
+        <PortraitModel value="SynoidCapitalShipPortrait"/>
+        <TerrainSquibs index="0" removed="1"/>
+        <GroupIcon>
+            <Image index="0" value="Assets\Textures\wireframe-terran-cerberus.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-cerberus.dds"/>
+        <HighlightTooltip value="Unit/Name/SynoidCapitalShip"/>
+        <UnitFlags index="StandAnimBirthVariation" value="0"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-cerberus.dds"/>
+        <Wireframe>
+            <Image index="0" value="Assets\Textures\wireframe-terran-cerberus.dds"/>
+        </Wireframe>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <SoundArray index="Birth" value="Synoid_Anathema_Ready"/>
+        <SoundArray index="Ready" value="Synoid_Anathema_Ready"/>
+        <SoundArray index="Help" value="Synoid_Anathema_Help"/>
+        <SoundArray index="What" value="Synoid_Anathema_What"/>
+        <SoundArray index="Yes" value="Synoid_Anathema_Yes"/>
+        <SoundArray index="Attack" value="Synoid_Anathema_Attack"/>
+        <SoundArray index="Pissed" value="Synoid_Anathema_Pissed"/>
+        <SoundArray index="Movement" value="SynoidAnathemaMovementSound"/>
+        <FogVisibility value="Hidden"/>
+    </CActorUnit>
+    <CActorMissile id="SynoidYamatoAAttackMissile" parent="GenericAttackMissile" unitName="SynoidYamatoAWeapon"/>
+    <CActorMissile id="SynoidYamatoBAttackMissile" parent="GenericAttackMissile" unitName="SynoidYamatoBWeapon"/>
+    <CBehaviorBuff id="AnathemaWeaponSwap">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <FinalEffect value="AnathemaLightsOut"/>
+        <Modification MoveSpeedMultiplier="0.85">
+            <VitalRegenArray index="Energy" value="-7"/>
+            <VitalRegenMultiplier index="Energy" value="1"/>
+            <WeaponEnableArray value="SynoidCapitalShip"/>
+            <WeaponDisableArray value="AnathemaHoming"/>
+        </Modification>
+        <InfoIcon value="Assets\Textures\btn-ability-hornerhan-battlecruiser-laser.dds"/>
+    </CBehaviorBuff>
+    <CEffectModifyUnit id="AnathemaAshigaraWeaponCost">
+        <EditorCategories value="Race:Synoid"/>
+        <VitalArray index="Energy">
+            <Change value="-2"/>
+        </VitalArray>
+    </CEffectModifyUnit>
+    <CEffectCreatePersistent id="AnathemaClusterWeaponDebugLaunchCostCP">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="CasterUnit"/>
+        <ExpireEffect value="AnathemaAshigaraWeaponCost"/>
+    </CEffectCreatePersistent>
+    <CEffectApplyBehavior id="AnathemaLightsOut">
+        <ValidatorArray index="0" value="CasterLT10Energy"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="LightsOut"/>
+    </CEffectApplyBehavior>
+    <CEffectCreatePersistent id="AnathemaClusterWeaponPersistent">
+        <EditorCategories value="Race:Synoid"/>
+        <WhichLocation Value="CasterUnit"/>
+        <TimeScaleSource Value="Caster"/>
+        <Flags index="Channeled" value="1"/>
+        <PeriodCount value="120"/>
+        <PeriodicValidator value="CasterNotDead"/>
+        <PeriodicEffectArray value="AnathemaClusterWeaponLeftSearch"/>
+        <PeriodicEffectArray value="AnathemaClusterWeaponRightSearch"/>
+        <PeriodicPeriodArray value="0"/>
+        <PeriodicPeriodArray value="0.05"/>
+    </CEffectCreatePersistent>
+    <CEffectLaunchMissile id="AnathemaClusterWeaponLeftLM">
+        <EditorCategories value="Race:Synoid"/>
+        <LaunchEffect value="AnathemaClusterWeaponDebugLaunchCostCP"/>
+        <ImpactEffect value="AnathemaClusterWeaponDamage"/>
+        <Flags index="ValidateWeapon" value="0"/>
+        <AmmoUnit value="AnathemaClusterWeapon"/>
+        <Movers Link="AnathemaLeftLMWeapon"/>
+    </CEffectLaunchMissile>
+    <CEffectEnumArea id="AnathemaClusterWeaponLeftSearch">
+        <EditorCategories value="Race:Synoid"/>
+        <IncludeArray Value="Target"/>
+        <SearchFilters value="Ground,Visible;Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <TargetSorts>
+            <SortArray value="TSRandom"/>
+        </TargetSorts>
+        <AreaArray MaxCount="1" Radius="6" Effect="AnathemaClusterWeaponLeftLM"/>
+        <SearchFlags index="CallForHelp" value="1"/>
+        <SearchFlags index="ExtendByUnitRadius" value="1"/>
+    </CEffectEnumArea>
+    <CEffectSet id="SynoidYamato2">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="SynoidYamatoA2"/>
+        <EffectArray value="SynoidYamatoB2"/>
+        <TargetLocationType value="Point"/>
+    </CEffectSet>
+    <CEffectLaunchMissile id="SynoidYamatoA2">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactLocation Value="TargetUnitOrPoint"/>
+        <ImpactEffect value="SynoidFirepoolAAOE"/>
+        <AmmoUnit value="SynoidYamatoAWeapon"/>
+    </CEffectLaunchMissile>
+    <CEffectDamage id="SynoidFirepoolAAOE">
+        <EditorCategories value="Race:Synoid"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Visibility value="Visible"/>
+        <Flags index="Notification" value="1"/>
+        <Amount value="90"/>
+        <Death value="Blast"/>
+        <AreaArray Radius="1.5" Fraction="1"/>
+        <SearchFilters value="Ground;Ally,Stasis,Dead,Hidden,Invulnerable"/>
+        <SearchFlags index="CallForHelp" value="1"/>
+    </CEffectDamage>
+    <CEffectLaunchMissile id="SynoidYamatoB2">
+        <ValidatorArray index="0" removed="1"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ImpactLocation Value="TargetUnitOrPoint"/>
+        <ImpactEffect value="SynoidYamatoBAOE"/>
+        <AmmoUnit value="SynoidYamatoBWeapon"/>
+    </CEffectLaunchMissile>
+    <CEffectCreatePersistent id="SynoidYamatoBAOE">
+        <EditorCategories value="Race:Synoid"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <WhichLocation Value="TargetUnitOrPoint"/>
+        <PeriodCount value="36"/>
+        <PeriodicEffectArray value="SynoidFirePoolU"/>
+        <PeriodicPeriodArray value="0.8"/>
+    </CEffectCreatePersistent>
+    <CEffectLaunchMissile id="AnathemaClusterWeaponRightLM">
+        <EditorCategories value="Race:Synoid"/>
+        <LaunchEffect value="AnathemaClusterWeaponDebugLaunchCostCP"/>
+        <ImpactEffect value="AnathemaClusterWeaponDamage"/>
+        <Flags index="ValidateWeapon" value="0"/>
+        <AmmoUnit value="AnathemaClusterWeapon"/>
+        <Movers Link="AnathemaRightLMWeapon"/>
+    </CEffectLaunchMissile>
+    <CEffectEnumArea id="AnathemaClusterWeaponRightSearch">
+        <EditorCategories value="Race:Synoid"/>
+        <IncludeArray Value="Target"/>
+        <SearchFilters value="Ground,Visible;Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <TargetSorts>
+            <SortArray value="TSRandom"/>
+        </TargetSorts>
+        <AreaArray MaxCount="1" Radius="6" Effect="AnathemaClusterWeaponRightLM"/>
+        <SearchFlags index="CallForHelp" value="1"/>
+        <SearchFlags index="ExtendByUnitRadius" value="1"/>
+    </CEffectEnumArea>
+    <CEffectDamage id="SynoidFirePoolU" parent="DU_WEAP">
+        <EditorCategories value="Race:Synoid"/>
+        <AttributeBonus index="Light" value="5"/>
+        <Visibility value="Visible"/>
+        <Kind value="Ranged"/>
+        <KindSplash value="Splash"/>
+        <Amount value="10"/>
+        <Death value="Fire"/>
+        <AreaArray Radius="1.5" Fraction="1"/>
+        <SearchFilters value="Ground;Ally,Stasis,Dead,Hidden,Invulnerable"/>
+    </CEffectDamage>
+    <CLight id="SynoidCapitalShipPortrait" parent="default">
+        <ToDInfoArray index="0" AmbientColor="0.454902,0.223529,0.223529">
+            <Param index="HDRExposure" value="1.480000"/>
+            <Param index="HDRBloomThreshold" value="1.950000"/>
+            <Param index="HDREmisMultiplier" value="2.000000"/>
+            <Param index="CreepSpecularExp" value="40.000000"/>
+            <Param index="CreepHDRSpecMultiplier" value="5.900000"/>
+            <DirectionalLight index="Key">
+                <Color value="0.976471,0.686275,0.537255"/>
+                <ColorMultiplier value="0.790000"/>
+                <SpecularColor value="0.964706,0.901961,0.749020"/>
+                <SpecColorMultiplier value="1.460000"/>
+                <Direction value="-0.579760,0.316227,-0.750919"/>
+            </DirectionalLight>
+            <DirectionalLight index="Fill" Color="0.992157,0.858824,0.658824" ColorMultiplier="0.270000" Direction="-0.436449,0.581930,0.686199"/>
+            <DirectionalLight index="Back" Color="0.003922,0.082353,0.376471" ColorMultiplier="2.430000" Direction="0.865716,-0.142697,-0.479764"/>
+        </ToDInfoArray>
+        <EditorCategories value="LightGroup:PortraitsUnitsTerran"/>
+    </CLight>
+    <CModel id="SynoidCapitalShipDeath" parent="OneShotSpellFX">
+        <Model value="Assets\Effects\Terran\Mutator_MissileMadness_Explosion\Mutator_MissileMadness_Explosion.m3"/>
+        <AnimSpeed value="0.700000"/>
+        <EditorCategories value="Race:Synoid"/>
+        <ScaleMax value="1.600000,1.600000,1.600000"/>
+        <ScaleMin value="1.600000,1.600000,1.600000"/>
+    </CModel>
+    <CModel id="SynoidCapitalShipPortrait" parent="FXAPortrait" Race="Terran">
+        <Model value="Assets\Portraits\Terran\BattlecruiserMercenaryPortrait\BattlecruiserMercenaryPortrait.m3"/>
+        <FacialController value="LocalizedData\Facial\BattlecruiserPortrait.fxa"/>
+        <Image value="Assets\Textures\BattlecruiserMercenaryPortrait_Static.dds"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidYamatoAWeapon" parent="MissileFX">
+        <Model value="Assets\Effects\Terran\CerberusYamatoMissile\CerberusYamatoMissile.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidYamatoBWeapon" parent="MissileFX">
+        <Model value="Assets\Effects\Terran\CerberusYamatoMissile\CerberusYamatoMissile.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CMoverMissile id="AnathemaLeftLMWeapon">
+        <MotionPhases>
+            <Driver value="Throw"/>
+            <Acceleration value="5"/>
+            <Speed value="6"/>
+            <MaxSpeed value="5"/>
+            <Outro value="0.4,0.85"/>
+            <ThrowRotationType value="ThrowForward"/>
+            <ThrowVector value="1.75,-1.25,-0.7"/>
+        </MotionPhases>
+        <MotionPhases Outro="1,1.5" ThrowVector="0,-1.25,0.2"/>
+        <MotionPhases>
+            <Driver value="Guidance"/>
+            <Acceleration value="10"/>
+            <MaxSpeed value="10"/>
+            <YawPitchRoll value="MAX"/>
+        </MotionPhases>
+    </CMoverMissile>
+    <CMoverMissile id="AnathemaRightLMWeapon">
+        <MotionPhases>
+            <Driver value="Throw"/>
+            <Acceleration value="5"/>
+            <Speed value="6"/>
+            <MaxSpeed value="5"/>
+            <Outro value="0.4,0.85"/>
+            <ThrowRotationType value="ThrowForward"/>
+            <ThrowVector value="-1.75,-1.25,-0.7"/>
+        </MotionPhases>
+        <MotionPhases Outro="1,1.5" ThrowVector="0,-1.25,0.2"/>
+        <MotionPhases>
+            <Driver value="Guidance"/>
+            <Acceleration value="10"/>
+            <MaxSpeed value="10"/>
+            <YawPitchRoll value="MAX"/>
+        </MotionPhases>
+    </CMoverMissile>
+    <CSound id="Synoid_Anathema_Pissed" parent="TerranAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Pissed00.ogg" Pitch="10.969999,10.969999" FacialAnim="Battlecruiser_Pissed00"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Pissed01.ogg" Pitch="13.030000,13.030000" FacialAnim="Battlecruiser_Pissed01"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_EnergyLow00.ogg" Pitch="10.969999,10.969999" FacialAnim="Battlecruiser_Pissed02"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Pissed04.ogg" Pitch="10.290000,10.290000" FacialAnim="Battlecruiser_Pissed04"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Pissed05.ogg" Pitch="8.230000,8.230000" FacialAnim="Battlecruiser_Pissed05"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Pissed06.ogg" Pitch="11.660000,11.660000" FacialAnim="Battlecruiser_Pissed06"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Pissed08.ogg" Pitch="11.660000,11.660000" FacialAnim="Battlecruiser_Pissed08"/>
+        <Flags index="Download" value="0"/>
+        <Select value="Sequential"/>
+    </CSound>
+    <CSound id="Synoid_Anathema_Help" parent="Alert">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Help00.ogg" Pitch="10.290000,10.290000" FacialAnim="Battlecruiser_Help00"/>
+        <Mode value="3DWorld"/>
+        <Volume value="0.000000,0.000000"/>
+    </CSound>
+    <CSound id="Synoid_Anathema_Yes" parent="TerranAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Marauder\Marauder_Yes04.ogg" Pitch="10.290000,10.290000" FacialAnim="Battlecruiser_Yes00"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Yes01.ogg" Pitch="13.030000,13.030000" FacialAnim="Battlecruiser_Yes01"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Yes02.ogg" Pitch="23.309999,23.309999" FacialAnim="Battlecruiser_Yes02"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Yes03.ogg" Pitch="10.969999,10.969999" FacialAnim="Battlecruiser_Yes03"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Medivac\Medivac_Yes07.ogg" Pitch="7.540000,7.540000" FacialAnim="Battlecruiser_Yes04"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Banshee\Banshee_Yes10.ogg" Pitch="4.800000,4.800000" FacialAnim="Battlecruiser_Yes05"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Banshee\Banshee_Yes05.ogg" Pitch="6.170000,6.170000" FacialAnim="Battlecruiser_Yes06"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Yes08.ogg" Pitch="15.089999,15.089999" FacialAnim="Battlecruiser_Yes08"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Yes09.ogg" Pitch="13.710000,13.710000" FacialAnim="Battlecruiser_Yes09"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Yes10.ogg" Pitch="12.340000,12.340000" FacialAnim="Battlecruiser_Yes10"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Yes11.ogg" Pitch="13.710000,13.710000" FacialAnim="Battlecruiser_Yes11"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Yes12.ogg" Pitch="11.660000,11.660000" FacialAnim="Battlecruiser_Yes12"/>
+    </CSound>
+    <CSound id="Synoid_Anathema_What" parent="TerranAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Marauder\Marauder_ExitBunker00.ogg" Pitch="10.969999,10.969999" FacialAnim="Battlecruiser_What00"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_What01.ogg" Pitch="7.540000,7.540000" FacialAnim="Battlecruiser_What01"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_What02.ogg" Pitch="13.030000,13.030000" FacialAnim="Battlecruiser_What02"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_What03.ogg" Pitch="10.969999,10.969999" FacialAnim="Battlecruiser_What03"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_EnergyLow01.ogg" Pitch="10.969999,10.969999" FacialAnim="Battlecruiser_What04"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_What05.ogg" Pitch="12.340000,12.340000" FacialAnim="Battlecruiser_What05"/>
+    </CSound>
+    <CSound id="Synoid_Anathema_Attack" parent="TerranAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Attack00.ogg" Pitch="9.599999,9.599999" FacialAnim="Battlecruiser_Attack00"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Attack01.ogg" Pitch="13.030000,13.030000" FacialAnim="Battlecruiser_Attack01"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_MissilePodUpgrade00.ogg" Pitch="13.710000,13.710000" FacialAnim="Battlecruiser_Attack02"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Attack04.ogg" Pitch="11.660000,11.660000" FacialAnim="Battlecruiser_Attack03"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Pissed03.ogg" Pitch="9.599999,9.599999" FacialAnim="Battlecruiser_Attack04"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Attack05.ogg" Pitch="10.969999,10.969999" FacialAnim="Battlecruiser_Attack05"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Pissed10.ogg" Pitch="10.290000,10.290000" FacialGroup=""/>
+        <Flags index="Download" value="0"/>
+        <DupeDestroyCount value="12"/>
+        <DupeMuteCount value="12"/>
+    </CSound>
+    <CSound id="Synoid_Anathema_Ready" parent="Ready">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_Ready00.ogg" Pitch="12.340000,12.340000" FacialAnim="Battlecruiser_Ready00"/>
+        <AssetArray File="LocalizedData\Sounds\TerranUnitVO\Battlecruiser\Battlecruiser_PlasmaUpgrade00.ogg" Pitch="10.290000,10.290000" FacialGroup=""/>
+    </CSound>
+    <CSound id="SynoidAnathemaMovementSound" parent="Movement">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Protoss\Sentry\Sentry_Death00.wav" FacialGroup=""/>
+        <Flags index="Download" value="1"/>
+        <DupeDestroyCount value="6"/>
+        <DupeMuteCount value="3"/>
+        <Pitch value="-25.000000,-24.000000"/>
+        <ResourcePriority value="32"/>
+        <Volume value="-4.470000,-3.470000"/>
+        <VolumeRolloffPoints Distance="8.000000"/>
+        <VolumeRolloffPoints Distance="24.000000" Volume="-96.000000"/>
+    </CSound>
+    <CUnit id="AnathemaClusterWeapon" parent="MISSILE">
+        <Race value="Synd"/>
+        <Mover value="ATSLaserBatteryLMWeapon"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="SynoidCapitalShip" parent="AccelerationZoneBase">
+        <Name value="Unit/Name/SynoidCapitalShip"/>
+        <Description value="Button/Tooltip/SynoidCapitalShip"/>
+        <Facing value="0"/>
+        <Race value="Synd"/>
+        <Mob value="None"/>
+        <FlagArray index="Turnable" value="1"/>
+        <FlagArray index="CreateVisible" value="0"/>
+        <FlagArray index="Uncommandable" value="0"/>
+        <FlagArray index="Untooltipable" value="1"/>
+        <FlagArray index="Untargetable" value="0"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="Invulnerable" value="0"/>
+        <FlagArray index="NoPortraitTalk" value="0"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="0"/>
+        <FlagArray index="AIFleeDamageDisabled" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <EditorFlags index="NeutralDefault" value="0"/>
+        <PlaneArray index="Ground" value="0"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Burrow" value="0"/>
+        <Collide index="Ground" value="0"/>
+        <Collide index="Structure" value="0"/>
+        <Collide index="RoachBurrow" value="0"/>
+        <Collide index="ForceField" value="0"/>
+        <Collide index="Small" value="0"/>
+        <Collide index="Flying" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Massive" value="1"/>
+        <Attributes index="Structure" value="0"/>
+        <LifeStart value="600"/>
+        <LifeMax value="600"/>
+        <LifeArmor value="3"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <EnergyStart value="50"/>
+        <EnergyMax value="200"/>
+        <EnergyRegenRate value="1.5"/>
+        <Mover value="Fly"/>
+        <Speed value="2.5"/>
+        <Acceleration value="1"/>
+        <Sight value="15"/>
+        <Height value="3.75"/>
+        <VisionHeight value="4"/>
+        <Food value="-6"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="500"/>
+        <CostResource index="Vespene" value="250"/>
+        <RepairTime value="90"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="FirePoolYamato"/>
+        <AbilArray Link="AnathemaWeaponSwap"/>
+        <AbilArray Link="AnathemaLightningStorm"/>
+        <BehaviorArray index="0" Link="MassiveVoidRayVulnerability"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <WeaponArray Link="SynoidCapitalShip" Turret="Cerberus"/>
+        <WeaponArray Link="AnathemaHoming"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="AnathemaMyoko" Type="AbilCmd" AbilCmd="FirePoolYamato,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="EnableAshigaraBatteries" Type="AbilCmd" AbilCmd="AnathemaWeaponSwap,On" Row="2" Column="2"/>
+            <LayoutButtons Face="AnathemaLightningStorm" Type="AbilCmd" AbilCmd="AnathemaLightningStorm,Execute" Row="2" Column="1"/>
+        </CardLayouts>
+        <Radius value="1.25"/>
+        <SeparationRadius value="1.25"/>
+        <ScoreMake value="750"/>
+        <ScoreKill value="750"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="17"/>
+        <MinimapRadius value="1.25"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <TacticalAI value="TeastCapitalShip"/>
+        <TacticalAIThink value="AIThinkBattleCruiser"/>
+        <AIEvalFactor value="0.9"/>
+        <Mass value="0.6"/>
+        <LeaderAlias value="SynoidCapitalShip"/>
+        <HotkeyAlias value="SynoidCapitalShip"/>
+        <TechAliasArray value="Alias_SynUni"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <GlossaryPriority value="210"/>
+        <GlossaryStrongArray value="SJHyperion"/>
+        <GlossaryWeakArray value="SJFighter1"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <ReviveInfoBase>
+            <Charge Link="TeastCapitalShip/Revive"/>
+            <Cooldown Link="TeastCapitalShip/Revive"/>
+        </ReviveInfoBase>
+    </CUnit>
+    <CUnit id="SynoidYamatoAWeapon" parent="MISSILE_INVULNERABLE">
+        <Race value="Synd"/>
+        <Mover value="YamatoWeapon"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUnit id="SynoidYamatoBWeapon" parent="MISSILE_INVULNERABLE">
+        <Race value="Synd"/>
+        <Mover value="YamatoWeapon"/>
+        <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
+    </CUnit>
+    <CUpgrade id="ServitorMissiles">
+        <Flags index="UpgradeCheat" value="0"/>
+        <EffectArray Operation="Set" Reference="Weapon,ServitorB,Options[Hidden]" Value="0"/>
+        <EffectArray Operation="Set" Reference="Weapon,ServitorB,Options[Disabled]" Value="0"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:Talents"/>
+        <AffectedUnitArray value="SynoidCapitalShip"/>
+        <LeaderAlias value="SynoidHailstormMissilePods"/>
+    </CUpgrade>
+    <CValidatorUnitCompareVital id="CasterLT10Energy">
+        <WhichUnit Value="Caster"/>
+        <Compare value="LE"/>
+        <Value value="10"/>
+        <Vital value="Energy"/>
+    </CValidatorUnitCompareVital>
+    <CWeaponLegacy id="SynoidCapitalShip">
+        <EditorCategories value="Race:Synoid"/>
+        <Options index="Disabled" value="1"/>
+        <Options index="Hidden" value="1"/>
+        <Options index="OnlyFireWhileInAttackOrder" value="0"/>
+        <Options index="OnlyFireAtAttackOrderTarget" value="0"/>
+        <Options index="ContinuousScan" value="1"/>
+        <Options index="LinkedCooldown" value="0"/>
+        <Options index="DisplayCooldown" value="1"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-shipweaponslevel0.dds"/>
+        <DisplayEffect value="AnathemaClusterWeaponDamage"/>
+        <DisplayAttackCount value="240"/>
+        <TargetFilters value="Ground,Visible;Worker,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <AcquirePrioritization value="ByAngle"/>
+        <Range value="6"/>
+        <Arc value="360"/>
+        <Period value="5"/>
+        <Effect value="AnathemaClusterWeaponPersistent"/>
+        <AllowedMovement value="Moving"/>
+    </CWeaponLegacy>
+</Catalog>

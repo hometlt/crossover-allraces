@@ -16,4 +16,12 @@
         <Field value="Race"/>
         <Value value="Esch"/>
     </CValidatorUnitCompareField>
+    <!-- Eschata's case of the Synoid disguise switch (Changeling.xml); appended so the switch
+         keeps Servitor first and Eschata second, and drops out when Eschata is not loaded. -->
+    <CEffectSwitch id="RTSChangelingCustomDisguise">
+        <CaseArray Validator="RTSChangelingTargetEsch" Effect="RTSChangelingVarangianCU"/>
+    </CEffectSwitch>
+    <CValidatorCombine id="RTSChangelingHasCustomDisguise">
+        <CombineArray value="RTSChangelingTargetEsch"/>
+    </CValidatorCombine>
 </Catalog>

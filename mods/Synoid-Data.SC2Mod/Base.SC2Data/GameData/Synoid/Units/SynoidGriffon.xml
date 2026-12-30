@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilBehavior id="LaserDefenseMatrix">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Units"/>
+        <CmdButtonArray index="On" DefaultButtonFace="WidowMineBurrow">
+            <Flags index="AllowSelfCast" value="1"/>
+        </CmdButtonArray>
+        <CmdButtonArray index="Off" DefaultButtonFace="Cancel">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <Flags index="AutoCast" value="1"/>
+        <Flags index="AutoCastOn" value="1"/>
+        <Flags index="Toggle" value="1"/>
+        <Flags index="Transient" value="1"/>
+        <BehaviorArray value="GriffonWeaponSwapDefense"/>
+        <ValidatorArray value="CasterHas10Energy"/>
+        <AutoCastValidatorArray value="CasterLifeLT10Percent"/>
+    </CAbilBehavior>
+    <CActorUnit id="SynoidGriffon" parent="GenericUnitStandard" unitName="SynoidGriffon">
+        <Aliases value="_UnitSmall"/>
+        <On Terms="Behavior.GriffonWeaponSwapDefense.On" Send="AnimBracketStart MorphSCE Stand,Morph Stand,Morph Stand,Morph,End"/>
+        <On Terms="Behavior.GriffonWeaponSwapDefense.Off" Send="AnimBracketStop MorphSCE"/>
+        <On Terms="Behavior.GriffonWeaponSwapDefense.On" Send="GlowStart"/>
+        <On Terms="Behavior.GriffonWeaponSwapDefense.On" Send="GlowStop"/>
+        <DeathArray index="Normal" ModelLink="SynoidGriffonDeath" SoundLink="SJFighter_Explode" VoiceLink="TacFighterDeath"/>
+        <DeathArray index="Blast" ModelLink="SynoidGriffonDeathRagdoll" SoundLink="SJFighter_Explode" VoiceLink="TacFighterDeath"/>
+        <PortraitModel value="FighterPilotPortrait2"/>
+        <BarOffset value="22"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\wireframe-terran-griffon.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-griffon.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <SoundArray index="Ready" value="Synoid_Griffon_Ready"/>
+        <SoundArray index="Help" value="Synoid_UmpireCraft_Help"/>
+        <SoundArray index="What" value="Synoid_Griffon_What"/>
+        <SoundArray index="Yes" value="Synoid_Griffon_Yes"/>
+        <SoundArray index="Attack" value="Synoid_Griffon_Attack"/>
+        <SoundArray index="Pissed" value="Diamondback_Pissed"/>
+        <SoundArray index="Movement" value="Wraith_Movement"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-griffon.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\wireframe-terran-griffon.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CEffectModifyUnit id="SynoidPointDefenseLaserDamage">
+        <EditorCategories value="Race:Synoid"/>
+        <ModifyFlags index="Hide" value="1"/>
+        <ModifyFlags index="NullifyMissile" value="1"/>
+        <Marker Link="Weapon/SJPointDefenseLaser">
+            <MatchFlags index="Link" value="1"/>
+        </Marker>
+    </CEffectModifyUnit>
+    <CEffectDamage id="SynoidPointDefenseLaserDummy">
+        <EditorCategories value="Race:Synoid"/>
+        <ResponseFlags index="Acquire" value="1"/>
+        <ResponseFlags index="Flee" value="1"/>
+        <Visibility value="Visible"/>
+        <Flags index="Notification" value="1"/>
+    </CEffectDamage>
+    <CEffectSet id="SynoidPointDefenseLaserSet">
+        <EditorCategories value="Race:Synoid"/>
+        <EffectArray value="SynoidPointDefenseLaserDamage"/>
+        <EffectArray value="SynoidPointDefenseLaserDummy"/>
+        <EffectArray value="SynoidPointDefenseApplyBehavior"/>
+        <ValidatorArray value="SynoidPointDefenseDroneUnitFilter"/>
+    </CEffectSet>
+    <CEffectApplyBehavior id="SynoidPointDefenseApplyBehavior">
+        <EditorCategories value="Race:Synoid"/>
+        <Behavior value="SynoidPointDefenseReady"/>
+        <WhichUnit Value="Caster"/>
+    </CEffectApplyBehavior>
+    <CModel id="SynoidGriffonDeathRagdoll" parent="BansheeDeathRagdollBase">
+        <Model value="Assets\Models\PredatorFighterDeathRagdoll.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="FighterPilotPortrait2" parent="Portrait" Race="Terran">
+        <Model value="Assets\Portraits\Terran\FighterPilotPortrait\FighterPilotPortrait.m3"/>
+        <Image value="Assets\Textures\FighterPilotPortrait_Static.dds"/>
+        <Lighting value="FirebatPortrait"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CModel id="SynoidGriffon" parent="Unit">
+        <Model value="Assets\Models\PredatorFighter.m3"/>
+        <EditorCategories value="Race:Synoid"/>
+        <Occlusion value="Show"/>
+        <PlanetPanelCamera value="Star2CameraMid04"/>
+        <Radius value="0.625000"/>
+        <SelectionOffset value="0.000000,0.000000,-0.200000"/>
+        <SelectionRadius value="0.700000"/>
+        <ShadowRadius value="0.625000"/>
+        <TechPurchaseCamera value="Star2CameraMid04"/>
+        <Tipability value="0.750000"/>
+        <UnitGlossaryCamera value="Star2CameraMid04"/>
+    </CModel>
+    <CModel id="SynoidGriffonDeath" parent="UnitDeath" Race="Terran">
+        <Model value="Assets\Models\PredatorFighterDeath.m3"/>
+        <LowQualityModel value="TerranSmallUnitDeath"/>
+        <Occlusion value="Show"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CSound id="Synoid_Griffon_Yes" parent="Voice">
+        <EditorCategories value="Race:Protoss"/>
+        <AssetArray File="Assets\Sounds\VoidSeeker_PsytrousOxideMovement0.wav"/>
+        <AssetArray File="Assets\Sounds\Protoss\Observer\Observer_Yes06.ogg" Pitch="-13.030000,-13.030000"/>
+        <AssetArray File="Assets\Sounds\VoidSeeker_PsytrousOxideMovement1.wav" Pitch="-4.110000,-4.110000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\VoidSeeker_PsytrousOxideMovement2.wav" Pitch="-3.430000,-3.430000" FacialGroup=""/>
+        <Volume value="-2.000000,-2.000000"/>
+    </CSound>
+    <CSound id="Synoid_Griffon_Attack" parent="ProtossAck">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\BattleViking_01.wav"/>
+        <AssetArray File="Assets\Sounds\BattleViking_02.wav"/>
+        <AssetArray File="Assets\Sounds\BattleViking_03.wav"/>
+        <AssetArray File="Assets\Sounds\BattleViking_04.wav"/>
+        <AssetArray File="Assets\Sounds\BattleViking_05.wav"/>
+        <AssetArray File="Assets\Sounds\BattleViking_08.wav" Pitch="12.340000,12.340000"/>
+        <AssetArray File="Assets\Sounds\BattleViking_09.wav"/>
+        <Flags index="Download" value="0"/>
+        <Pitch value="8.230000,8.230000"/>
+        <Volume value="-1.000000,-1.000000"/>
+    </CSound>
+    <CSound id="Synoid_Griffon_What" parent="Voice">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Protoss\Phoenix\Phoenix_Movement01.wav" Pitch="5.490000,5.490000"/>
+        <AssetArray File="Assets\Sounds\Protoss\Phoenix\Phoenix_Movement02.wav" Pitch="4.110000,4.110000"/>
+        <AssetArray File="Assets\Sounds\Protoss\Phoenix\Phoenix_Movement03.wav" Pitch="5.490000,5.490000"/>
+        <AssetArray File="Assets\Sounds\Protoss\Phoenix\Phoenix_Movement02.wav" Pitch="-8.910000,-8.910000"/>
+        <AssetArray File="Assets\Sounds\Protoss\Phoenix\Phoenix_Movement03.wav" Pitch="-6.170000,-6.170000"/>
+        <AssetArray File="Assets\Sounds\Protoss\Phoenix\Phoenix_Movement01.wav" Pitch="-6.170000,-6.170000" FacialGroup=""/>
+        <Volume value="-2.000000,-2.000000"/>
+    </CSound>
+    <CSound id="Synoid_Griffon_Ready" parent="Ready">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Oracle_Movement_00.wav" Pitch="3.430000,3.430000"/>
+        <AssetArray File="Assets\Sounds\Oracle_Movement_02.wav"/>
+        <AssetArray File="Assets\Sounds\Oracle_Movement_01.wav" Pitch="3.430000,3.430000" FacialGroup=""/>
+        <Volume value="-2.000000,-2.000000"/>
+    </CSound>
+    <CUnit id="SynoidGriffon" parent="ARSynoidDataSyndUnit">
+        <DeathRevealRadius value="3"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Flying" value="1"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="200"/>
+        <LifeMax value="200"/>
+        <LifeArmorName value="Unit/LifeArmorName/SynoidMechPlating"/>
+        <EnergyStart value="50"/>
+        <EnergyMax value="350"/>
+        <EnergyRegenRate value="0.75"/>
+        <Mover value="Fly"/>
+        <Speed value="4.25"/>
+        <Acceleration value="3.5"/>
+        <StationaryTurningRate value="1499.9414"/>
+        <TurningRate value="1499.9414"/>
+        <Sight value="11"/>
+        <Height value="3.75"/>
+        <VisionHeight value="4"/>
+        <Food value="-2"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="125"/>
+        <CostResource index="Vespene" value="100"/>
+        <AttackTargetPriority value="20"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="LaserDefenseMatrix"/>
+        <WeaponArray Link="Synoifbiobattery"/>
+        <WeaponArray Link="GriffonPointDefenseLaser" Turret="Battlecruiser"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons>
+                <Face value="SynoidGriffinActivateDefenseFieldPassive"/>
+                <Type value="Passive"/>
+                <Behavior value="GriffonWeaponSwapDefense"/>
+                <ShowInGlossary value="0"/>
+                <Row value="2"/>
+                <Column value="4"/>
+            </LayoutButtons>
+            <LayoutButtons Face="SynoidGriffinActivateDefenseField" Type="AbilCmd" AbilCmd="LaserDefenseMatrix,On" Row="2" Column="0"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="LaserDefenseMatrix,Off" Row="2" Column="1"/>
+        </CardLayouts>
+        <SeparationRadius value="0.8"/>
+        <ScoreMake value="225"/>
+        <ScoreKill value="225"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="13"/>
+        <MinimapRadius value="0.8"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <GlossaryCategory value="Unit/Category/SynoidUnits"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <LifeArmor value="1"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="AR2SynoidVerifiyAttackPosition"/>
+        <GlossaryPriority value="8"/>
+    </CUnit>
+    <CWeaponLegacy id="GriffonPointDefenseLaser">
+        <EditorCategories value="Race:Synoid"/>
+        <Options index="Disabled" value="1"/>
+        <Options index="Hidden" value="1"/>
+        <Options index="OnlyFireWhileInAttackOrder" value="0"/>
+        <Options index="OnlyFireAtAttackOrderTarget" value="0"/>
+        <Options index="ContinuousScan" value="1"/>
+        <Options index="LinkedCooldown" value="0"/>
+        <Icon value="Assets\Textures\btn-upgrade-terran-shipweaponslevel0.dds"/>
+        <TargetFilters value="Missile,Visible;Self,Player,Ally,Neutral,Stasis,Dead,Hidden,Invulnerable"/>
+        <AcquireFilters value="Air,Missile,Visible;Self,Player,Ally,Neutral,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="6"/>
+        <Marker>
+            <MatchFlags index="Link" value="1"/>
+        </Marker>
+        <Cost>
+            <Vital index="Energy" value="10"/>
+        </Cost>
+        <Period value="0"/>
+        <DamagePoint value="0"/>
+        <Backswing value="0"/>
+        <Effect value="SynoidPointDefenseLaserSet"/>
+        <RandomDelayMin value="0"/>
+        <RandomDelayMax value="0"/>
+        <Arc value="360"/>
+        <LegacyOptions index="FaceTargetWhileInCooldown" value="0"/>
+    </CWeaponLegacy>
+</Catalog>

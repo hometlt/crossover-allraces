@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Catalog>
-    <CUnit id="TalDarimAutomationFacility">
+    <CUnit default="1" id="ARTalDarimDataPrTDUnit">
+        <Race value="PrTD"/>
+        <ShieldRegenDelay value="10"/>
+        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
+    </CUnit>
+    <CUnit id="TalDarimAutomationFacility" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -29,9 +33,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="450"/>
         <ShieldsMax value="450"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -78,10 +80,9 @@
         <Mover value="PhotonCannonWeapon"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="TalDarimStararch">
+    <CUnit id="TalDarimStararch" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -107,9 +108,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="600"/>
         <ShieldsMax value="600"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -149,10 +148,9 @@
         <TechTreeProducedUnitArray value="VoidRay"/>
         <TechTreeProducedUnitArray value="Carrier"/>
     </CUnit>
-    <CUnit id="TalDarimFracturerRich">
+    <CUnit id="TalDarimFracturerRich" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -180,9 +178,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="450"/>
         <ShieldsMax value="450"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -212,10 +208,9 @@
         <GlossaryAlias value="TalDarimFracturer"/>
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
     </CUnit>
-    <CUnit id="TalDarimCyberneticsKernel">
+    <CUnit id="TalDarimCyberneticsKernel" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -241,9 +236,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="550"/>
         <ShieldsMax value="550"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -282,9 +275,8 @@
         <TechTreeUnlockedUnitArray value="MothershipCore"/>
         <TechTreeUnlockedUnitArray value="Adept"/>
     </CUnit>
-    <CUnit id="TalDarimBloodShrine">
+    <CUnit id="TalDarimBloodShrine" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -310,9 +302,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="500"/>
         <ShieldsMax value="500"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -343,10 +333,9 @@
         <TechTreeUnlockedUnitArray value="DarkTemplar"/>
         <TechTreeUnlockedUnitArray value="Archon"/>
     </CUnit>
-    <CUnit id="TalDarimFleetLodestar">
+    <CUnit id="TalDarimFleetLodestar" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -372,9 +361,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="500"/>
         <ShieldsMax value="500"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -409,10 +396,9 @@
         <TechTreeUnlockedUnitArray value="Carrier"/>
         <TechTreeUnlockedUnitArray value="Tempest"/>
     </CUnit>
-    <CUnit id="TalDarimDuplicator">
+    <CUnit id="TalDarimDuplicator" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -438,9 +424,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="400"/>
         <ShieldsMax value="400"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -477,9 +461,8 @@
         <GlossaryPriority value="26"/>
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
     </CUnit>
-    <CUnit id="TalDarimAutomationBay">
+    <CUnit id="TalDarimAutomationBay" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -505,9 +488,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="500"/>
         <ShieldsMax value="500"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -541,10 +522,9 @@
         <TechTreeUnlockedUnitArray value="Colossus"/>
         <TechTreeUnlockedUnitArray value="Disruptor"/>
     </CUnit>
-    <CUnit id="TalDarimFracturer">
+    <CUnit id="TalDarimFracturer" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -572,9 +552,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="450"/>
         <ShieldsMax value="450"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -606,9 +584,8 @@
         <GlossaryPriority value="14"/>
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
     </CUnit>
-    <CUnit id="TalDarimPeristyle">
+    <CUnit id="TalDarimPeristyle" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -634,9 +611,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="200"/>
         <ShieldsMax value="200"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -668,10 +643,9 @@
         <GlossaryPriority value="18"/>
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
     </CUnit>
-    <CUnit id="TalDarimArchway">
+    <CUnit id="TalDarimArchway" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -697,9 +671,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="500"/>
         <ShieldsMax value="500"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -746,10 +718,9 @@
         <TechTreeProducedUnitArray value="HighTemplar"/>
         <TechTreeProducedUnitArray value="DarkTemplar"/>
     </CUnit>
-    <CUnit id="TalDarimWarmistress">
+    <CUnit id="TalDarimWarmistress" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="45"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDestroy" value="1"/>
@@ -768,9 +739,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="1000"/>
         <ShieldsMax value="1000"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Mover value="Fly"/>
         <Speed value="1.4062"/>
         <Acceleration value="1.375"/>
@@ -831,9 +800,8 @@
         <GlossaryWeakArray value="VoidRay"/>
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
     </CUnit>
-    <CUnit id="TalDarimCustodes">
+    <CUnit id="TalDarimCustodes" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -848,9 +816,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossArmor"/>
         <ShieldsStart value="10"/>
         <ShieldsMax value="10"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="2.8125"/>
         <Acceleration value="1000"/>
         <LateralAcceleration value="46"/>
@@ -917,9 +883,8 @@
         <LifeRegenRate value="1"/>
         <BehaviorArray Link="TalDarimSoulDrinkerSP"/>
     </CUnit>
-    <CUnit id="TalDarimMonitor">
+    <CUnit id="TalDarimMonitor" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="Cloaked" value="1"/>
@@ -934,9 +899,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossPlating"/>
         <ShieldsStart value="30"/>
         <ShieldsMax value="30"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Mover value="Fly"/>
         <Speed value="2"/>
         <Acceleration value="2.125"/>
@@ -1000,9 +963,8 @@
         <GlossaryWeakArray value="PhotonCannon"/>
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
     </CUnit>
-    <CUnit id="TalDarimDreadnought">
+    <CUnit id="TalDarimDreadnought" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -1020,9 +982,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossPlating"/>
         <ShieldsStart value="200"/>
         <ShieldsMax value="200"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Mover value="Fly"/>
         <Speed value="1.875"/>
         <Acceleration value="1.0625"/>
@@ -1100,9 +1060,8 @@
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
         <BehaviorArray Link="TalDarimSoulDrinker"/>
     </CUnit>
-    <CUnit id="TalDarimLocust">
+    <CUnit id="TalDarimLocust" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Worker" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
@@ -1121,9 +1080,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossArmor"/>
         <ShieldsStart value="20"/>
         <ShieldsMax value="20"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="2.8125"/>
         <Acceleration value="2.5"/>
         <LateralAcceleration value="46"/>
@@ -1227,8 +1184,7 @@
         <GlossaryPriority value="10"/>
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
     </CUnit>
-    <CUnit id="TalDarimRiddlerPlasmaBomb">
-        <Race value="PrTD"/>
+    <CUnit id="TalDarimRiddlerPlasmaBomb" parent="ARTalDarimDataPrTDUnit">
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="NoPortraitTalk" value="1"/>
@@ -1245,9 +1201,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="30"/>
         <ShieldsMax value="30"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Sight value="4"/>
         <AttackTargetPriority value="10"/>
         <AbilArray Link="TalDarimRiddlerPlasmaBombActivate"/>
@@ -1272,9 +1226,8 @@
         <Height value="2.75"/>
         <VisionHeight value="4"/>
     </CUnit>
-    <CUnit id="TalDarimRiddler">
+    <CUnit id="TalDarimRiddler" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -1297,9 +1250,7 @@
         <EnergyRegenRate value="0.5625"/>
         <ShieldsStart value="60"/>
         <ShieldsMax value="60"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Mover value="Fly"/>
         <Speed value="4"/>
         <Acceleration value="3"/>
@@ -1370,9 +1321,8 @@
         <RankDisplay value="Always"/>
         <BehaviorArray Link="TalDarimSoulDrinker"/>
     </CUnit>
-    <CUnit id="TalDarimOutrider">
+    <CUnit id="TalDarimOutrider" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="UseLineOfSight" value="1"/>
         <FlagArray index="ArmySelect" value="1"/>
@@ -1385,9 +1335,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossPlating"/>
         <ShieldsStart value="100"/>
         <ShieldsMax value="100"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Mover value="Fly"/>
         <Speed value="2.8125"/>
         <Acceleration value="1.875"/>
@@ -1456,9 +1404,8 @@
         <Race value="PrTD"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="TalDarimSlayer">
+    <CUnit id="TalDarimSlayer" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -1475,9 +1422,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossArmor"/>
         <ShieldsStart value="80"/>
         <ShieldsMax value="80"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="2.9531"/>
         <Acceleration value="1000"/>
         <LateralAcceleration value="46"/>
@@ -1557,9 +1502,8 @@
         <Mover value="StalkerWeapon"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="TalDarimChampion">
+    <CUnit id="TalDarimChampion" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -1577,9 +1521,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossArmor"/>
         <ShieldsStart value="90"/>
         <ShieldsMax value="90"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="2.5"/>
         <Acceleration value="1000"/>
         <LateralAcceleration value="46.0625"/>
@@ -1642,9 +1584,8 @@
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
         <TauntDuration index="Dance" value="5"/>
     </CUnit>
-    <CUnit id="TalDarimSupplicant">
+    <CUnit id="TalDarimSupplicant" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -1661,9 +1602,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossArmor"/>
         <ShieldsStart value="100"/>
         <ShieldsMax value="100"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="2.25"/>
         <Acceleration value="1000"/>
         <LateralAcceleration value="46.0625"/>
@@ -1757,9 +1696,8 @@
             <LayoutButtons index="9" removed="1"/>
         </CardLayouts>
     </CUnit>
-    <CUnit id="TalDarimWarPrism">
+    <CUnit id="TalDarimWarPrism" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -1775,9 +1713,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossPlating"/>
         <ShieldsStart value="100"/>
         <ShieldsMax value="100"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Mover value="Fly"/>
         <Speed value="2.5"/>
         <Acceleration value="2.125"/>
@@ -1886,10 +1822,9 @@
         <GlossaryPriority value="0"/>
         <AIEvaluateAlias value="TalDarimWarPrismTurret"/>
     </CUnit>
-    <CUnit id="TalDarimAscendantArchives">
+    <CUnit id="TalDarimAscendantArchives" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="45"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -1915,9 +1850,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="500"/>
         <ShieldsMax value="500"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -1949,10 +1882,9 @@
         <TechTreeUnlockedUnitArray value="HighTemplar"/>
         <TechTreeUnlockedUnitArray value="Archon"/>
     </CUnit>
-    <CUnit id="TalDarimDeathCouncil">
+    <CUnit id="TalDarimDeathCouncil" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -1978,9 +1910,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="500"/>
         <ShieldsMax value="500"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -2081,10 +2011,9 @@
         <Race value="PrTD"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="TalDarimCynosure">
+    <CUnit id="TalDarimCynosure" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventReveal" value="1"/>
@@ -2119,9 +2048,7 @@
         <EnergyRegenRate value="0.5625"/>
         <ShieldsStart value="1000"/>
         <ShieldsMax value="1000"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="11"/>
@@ -2163,10 +2090,9 @@
         <TechTreeProducedUnitArray value="Probe"/>
         <TechTreeProducedUnitArray value="MothershipCore"/>
     </CUnit>
-    <CUnit id="TalDarimReliquaryofSouls">
+    <CUnit id="TalDarimReliquaryofSouls" parent="ARTalDarimDataPrTDUnit">
         <!--BehaviorArray Link="SOACheatDeathSupply4"/-->
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -2194,9 +2120,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossPlating"/>
         <ShieldsStart value="150"/>
         <ShieldsMax value="150"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="2"/>
         <Acceleration value="1000"/>
         <Deceleration value="1000"/>
@@ -2248,10 +2172,9 @@
         <Race value="PrTD"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="TalDarimBloodHunter">
+    <CUnit id="TalDarimBloodHunter" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <ReviveType value="DarkTemplar"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -2269,9 +2192,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossArmor"/>
         <ShieldsStart value="80"/>
         <ShieldsMax value="80"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="2.8125"/>
         <Acceleration value="1000"/>
         <LateralAcceleration value="46.0625"/>
@@ -2417,10 +2338,9 @@
             <Cooldown Link="TalDarimUnitDeathStarWeapon1/Revive"/>
         </ReviveInfoBase>
     </CUnit>
-    <CUnit id="TalDarimWrathwalker">
+    <CUnit id="TalDarimWrathwalker" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <ReviveType value="Colossus"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDestroy" value="1"/>
@@ -2441,9 +2361,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossArmor"/>
         <ShieldsStart value="150"/>
         <ShieldsMax value="150"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Mover value="Colossus"/>
         <Speed value="2"/>
         <Acceleration value="1000"/>
@@ -2520,9 +2438,8 @@
         <Mover value="TalDarimWrathwalkerWeapon"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="TalDarimHavoc">
+    <CUnit id="TalDarimHavoc" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="AISupport" value="1"/>
@@ -2542,9 +2459,7 @@
         <EnergyRegenRate value="0.5625"/>
         <ShieldsStart value="40"/>
         <ShieldsMax value="40"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="2.75"/>
         <Acceleration value="10"/>
         <Sight value="11"/>
@@ -2641,9 +2556,8 @@
         <GlossaryPriority value="40"/>
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
     </CUnit>
-    <CUnit id="TalDarimPariah">
+    <CUnit id="TalDarimPariah" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -2658,8 +2572,6 @@
         <LifeMax value="250"/>
         <LifeArmor value="1"/>
         <LifeArmorName value="Unit/LifeArmorName/ProtossArmor"/>
-        <ShieldRegenDelay value="10"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="2.8125"/>
         <Acceleration value="1000"/>
         <LateralAcceleration value="46.0625"/>
@@ -2726,9 +2638,8 @@
         <BehaviorArray Link="TalDarimSoulDrinker"/>
         <LifeRegenRate value="-12.5"/>
     </CUnit>
-    <CUnit id="TalDarimDestroyer">
+    <CUnit id="TalDarimDestroyer" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -2742,9 +2653,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossPlating"/>
         <ShieldsStart value="100"/>
         <ShieldsMax value="100"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Mover value="Fly"/>
         <Speed value="2.25"/>
         <Acceleration value="2"/>
@@ -2813,9 +2722,8 @@
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
         <BehaviorArray Link="TalDarimSoulDrinker"/>
     </CUnit>
-    <CUnit id="TalDarimDeathStar">
+    <CUnit id="TalDarimDeathStar" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -2833,9 +2741,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossPlating"/>
         <ShieldsStart value="250"/>
         <ShieldsMax value="250"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Mover value="Fly"/>
         <Speed value="1.875"/>
         <Acceleration value="1.0625"/>
@@ -2898,10 +2804,9 @@
         <Mover value="MissileDefault"/>
         <EditorCategories value="ObjectFamily:Melee,ObjectType:Projectile"/>
     </CUnit>
-    <CUnit id="TalDarimVanguard">
+    <CUnit id="TalDarimVanguard" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <ReviveType value="Immortal"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDestroy" value="1"/>
@@ -2918,9 +2823,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossArmor"/>
         <ShieldsStart value="150"/>
         <ShieldsMax value="150"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="2.25"/>
         <Acceleration value="1000"/>
         <Sight value="9"/>
@@ -2998,10 +2901,9 @@
         <Race value="PrTD"/>
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
-    <CUnit id="TalDarimParticleCannon">
+    <CUnit id="TalDarimParticleCannon" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
         <Facing value="315"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
@@ -3028,9 +2930,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="250"/>
         <ShieldsMax value="250"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -3069,10 +2969,9 @@
         <GlossaryCategory value="Unit/Category/TalDarimUnits"/>
         <TurretArray value="TalDarimParticleCannonTurret"/>
     </CUnit>
-    <CUnit id="TalDarimPrismaticTower">
+    <CUnit id="TalDarimPrismaticTower" parent="ARTalDarimDataPrTDUnit">
         <DeathTime value="-1"/>
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <FlagArray index="Turnable" value="0"/>
         <FlagArray index="PreventDefeat" value="1"/>
         <FlagArray index="PreventDestroy" value="1"/>
@@ -3098,9 +2997,7 @@
         <LifeArmorName value="Unit/LifeArmorName/ProtossBuildingPlating"/>
         <ShieldsStart value="750"/>
         <ShieldsMax value="750"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <StationaryTurningRate value="719.4726"/>
         <TurningRate value="719.4726"/>
         <Sight value="9"/>
@@ -3136,9 +3033,8 @@
         <GlossaryCategory value="Unit/Category/TalDarimUnits"/>
         <GlossaryPriority value="201"/>
     </CUnit>
-    <CUnit id="TalDarimAscendant">
+    <CUnit id="TalDarimAscendant" parent="ARTalDarimDataPrTDUnit">
         <DeathRevealRadius value="3"/>
-        <Race value="PrTD"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
         <FlagArray index="UseLineOfSight" value="1"/>
@@ -3165,9 +3061,7 @@
         <EnergyRegenRate value="0.5625"/>
         <ShieldsStart value="60"/>
         <ShieldsMax value="60"/>
-        <ShieldRegenDelay value="10"/>
         <ShieldRegenRate value="2"/>
-        <ShieldArmorName value="Unit/ShieldArmorName/ProtossPlasmaShields"/>
         <Speed value="1.875"/>
         <Acceleration value="1000"/>
         <Deceleration value="1000"/>

@@ -1,0 +1,1376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorRange id="AR2SynoidBuildRangeBuoy" parent="RangeWeapon" unitName="SynoidBuoyCharged" weapon="BuoyDudWeapon" abil="SynoidBuoyChargePower">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <On Terms="UnitCreation.SynoidBuoyCharged" Send="Create"/>
+        <On Terms="AbilMorph.SynoidBuoyChargePower.Finish; MorphTo SynoidBuoyCharged; MorphFrom SynoidBuoyCharging" Send="Create"/>
+        <On Terms="AbilMorph; MorphTo SynoidBuoyCharged; MorphFrom SynoidBuoyCharging" Send="Create"/>
+        <Abil Link="SynoidBuoyChargePower"/>
+        <Range value="7.500000"/>
+    </CActorRange>
+    <CActorSiteOpUp id="AR2SynoidSOpRollClockwise45">
+        <Up value="-1.000000,0.000000,0.000000"/>
+    </CActorSiteOpUp>
+    <CActorModel id="AR2_Synoid@KaroleanWalkerBurningEffect" parent="ModelAnimationStyleOneShotUNIT">
+        <EditorCategories value=""/>
+        <On Terms="Effect.KaroleanWalker3rdLayerDamage.Start; At Target" Send="Create"/>
+        <On Terms="TimerExpired" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.400000,0.400000"/>
+        <On Terms="ActorCreation" Send="SetOpacity 0.500000"/>
+    </CActorModel>
+    <CActorAction id="GreaterWarDroneAttackHighEnergy" parent="GenericAttack" effectImpact="SynoidGreaterWarDronePersistentHighEnergy" effectLaunch="SynoidGreaterWarDroneLMHighEnergy">
+        <LaunchSiteOps Ops="SOpAttachWeapon02 SOpMoveUpByDot25 SOpMoveByDot5"/>
+        <LaunchAssets Model="SynoidGreaterWarDroneAttackLaunch" Sound="Civilian_AttackLaunch"/>
+        <Missile value="SynoidGreaterWarDroneAttackMissile2"/>
+        <ImpactMap index="None" Model="WarDroneImpact2" Sound="Terran_SingleBulletAttackImpact"/>
+    </CActorAction>
+    <CActorSiteOpLocalOffset id="Synoid@SOpMoveLeftBy1">
+        <LocalOffset value="-1.000000,0.000000,0.000000"/>
+    </CActorSiteOpLocalOffset>
+    <CActorAction id="SynoidBioAttackActorFarLeft" parent="GenericAttackBase">
+        <On Terms="Effect.Synoid@BioBatteryFarLeft.Start" Send="Create"/>
+        <On Terms="Effect.SynoidBioBatteryDamage; FromEffectTreeDescendant" Send="ActionDamage"/>
+        <On Terms="Effect.Synoid@BioBatteryFarLeft.Stop" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.100000"/>
+        <On Terms="TimerExpired" Send="Destroy"/>
+        <LaunchSiteOps Ops="SOpAttachWeapon00"/>
+        <Beam value="SynoidBioAttackBeam"/>
+    </CActorAction>
+    <CActorAction id="SynoidBioAttackActorTopLeft" parent="GenericAttackBase">
+        <On Terms="Effect.Synoid@BioBatteryTopLeft.Start" Send="Create"/>
+        <On Terms="Effect.SynoidBioBatteryDamage; FromEffectTreeDescendant" Send="ActionDamage"/>
+        <On Terms="Effect.Synoid@BioBatteryTopLeft.Stop" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.100000"/>
+        <On Terms="TimerExpired" Send="Destroy"/>
+        <LaunchSiteOps Ops="SOpAttachWeapon04"/>
+        <Beam value="SynoidBioBeamInterferenceMatrix"/>
+    </CActorAction>
+    <CActorAction id="SynoidBioAttackActorRight" parent="GenericAttackBase">
+        <On Terms="Effect.Synoid@BioBatteryRight.Start" Send="Create"/>
+        <On Terms="Effect.SynoidBioBatteryDamage; FromEffectTreeDescendant" Send="ActionDamage"/>
+        <On Terms="Effect.Synoid@BioBatteryRight.Stop" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.100000"/>
+        <On Terms="TimerExpired" Send="Destroy"/>
+        <Beam value="SynoidBioAttackBeam"/>
+        <LaunchSiteOps Ops="SOpAttachWeapon02"/>
+    </CActorAction>
+    <CActorAction id="SynoidBioAttackActorFarRight" parent="GenericAttackBase">
+        <On Terms="Effect.Synoid@BioBatteryFarRight.Start" Send="Create"/>
+        <On Terms="Effect.SynoidBioBatteryDamage; FromEffectTreeDescendant" Send="ActionDamage"/>
+        <On Terms="Effect.Synoid@BioBatteryFarRight.Stop" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.100000"/>
+        <On Terms="TimerExpired" Send="Destroy"/>
+        <LaunchSiteOps Ops="SOpAttachWeapon03"/>
+        <Beam value="SynoidBioAttackBeam"/>
+    </CActorAction>
+    <CActorAction id="SynoidBioAttackActorTopRight" parent="GenericAttackBase">
+        <On Terms="Effect.Synoid@BioBatteryTopRight.Start" Send="Create"/>
+        <On Terms="Effect.SynoidBioBatteryDamage; FromEffectTreeDescendant" Send="ActionDamage"/>
+        <On Terms="Effect.Synoid@BioBatteryTopRight.Stop" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.100000"/>
+        <On Terms="TimerExpired" Send="Destroy"/>
+        <LaunchSiteOps Ops="SOpAttachWeapon05"/>
+        <Beam value="SynoidBioBeamInterferenceMatrix"/>
+    </CActorAction>
+    <CActorBeamSimple id="SynoidBioBeamInterferenceMatrix" parent="BeamSimpleAnimationStyleContinuous">
+        <Aliases value="_VoidRaySwarmAttackBeam"/>
+        <Macros value="ActionTargetTeleportDestroy"/>
+        <Supporter Subject="_Unit" Scope="Caster" Actor="Find"/>
+        <On Terms="ActorCreation" Target="::Host" Send="Signal VoidRaySwarmAttackBeamModel"/>
+        <On Terms="Signal.*.PowerDown" Send="AnimClear Attack"/>
+        <On Terms="Signal.*.PowerDown" Send="AnimPlay Attack Attack,02"/>
+        <On Terms="Signal.*.PowerUp" Send="AnimClear Attack"/>
+        <On Terms="Signal.*.PowerUp" Send="AnimPlay Attack Attack,06"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="Effect.Synoid@BioBatteryTopLeft; At Effect" Send="TimerSet 0.125000 DelayDestroy"/>
+        <On Terms="Effect.Synoid@BioBatteryTopRight; At Effect" Send="TimerSet 0.125000 DelayDestroy"/>
+        <On Terms="TimerExpired; TimerName DelayDestroy" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="SetTintColor {239,54,1 2.000000}"/>
+        <Host Subject="_Unit" Scope="Caster" Actor="Find"/>
+        <Model value="VoidRayAttackBeam"/>
+        <Scale value="0.100000,1.000000,0.100000"/>
+    </CActorBeamSimple>
+    <CActorSound id="SynoidDarkArchonConfusionImpactActorSound" parent="SoundOneShot"/>
+    <CActorSound id="CarrierRepairDroneHealSound" parent="SoundOneShot"/>
+    <CActorSound id="SynoidCossackLapterShotLaunchSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Abil.Sharpshooter.SourcePrepStart" Send="Create"/>
+        <On Terms="Abil.Sharpshooter.SourcePrepStop" Send="Destroy"/>
+    </CActorSound>
+    <CActorSound id="SynoidCossackLapterImpactSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Effect.ChopperSharpshooterAU" Send="Create"/>
+    </CActorSound>
+    <CActorAction id="GreaterWarDroneAttackAnotherSide" parent="GenericAttack" effectImpact="SynoidGreaterWarDronePersistentOuterLocation" effectLaunch="SynoidGreaterWarDroneLMAnotherSide">
+        <LaunchSiteOps Ops="SOpAttachWeapon01"/>
+        <LaunchAssets Model="SynoidGreaterWarDroneAttackLaunch" Sound="Civilian_AttackLaunch"/>
+        <Missile value="SynoidGreaterWarDroneAttackMissile2"/>
+        <ImpactMap index="None" Model="WarDroneImpact2" Sound="Terran_SingleBulletAttackImpact"/>
+    </CActorAction>
+    <CActorModel id="SynoidIronFletcherPowerCharged" parent="ModelAddition">
+        <EditorCategories value=""/>
+        <On Terms="UnitCreation.SynoidChargedIronFletcher" Send="Create"/>
+        <On Terms="UnitDeath.SynoidChargedIronFletcher" Send="AnimBracketStop"/>
+        <On Terms="AbilMorph.*.Finish; MorphFrom SynoidChargingIronFletcher; MorphTo SynoidChargedIronFletcher" Send="Create"/>
+        <On Terms="ActorCreation" Send="SetOpacity 0.500000"/>
+        <On Terms="Behavior.AR2_Synoid@ChargedIronFletcherBehavior.Off" Send="SetScale 3.000000,2.000000,3.000000"/>
+        <On Terms="Behavior.AR2_Synoid@ChargedIronFletcherBehavior.Off" Send="ModelSwap NeedleSpinesWeapon"/>
+        <On Terms="Behavior.AR2_Synoid@ChargedIronFletcherBehavior.Off" Send="SetTintColor {255,128,0 3.000000}"/>
+        <HostSiteOps Ops="SOpAttachWeapon SOpMoveBackByDot25"/>
+        <Model value="SynoidIronFletcherCharged"/>
+        <Supporter Subject="_Unit" Scope="Caster"/>
+    </CActorModel>
+    <CActorModel id="SynoidIronFletcherPowerCharging" parent="ModelAddition">
+        <EditorCategories value=""/>
+        <On Terms="UnitCreation.SynoidChargingIronFletcher" Send="Create"/>
+        <On Terms="AbilMorph.*.Finish; MorphFrom IronFletcher; MorphTo SynoidChargingIronFletcher" Send="Create"/>
+        <On Terms="ActionDamage" Send="ActionDamagePhysics"/>
+        <On Terms="UnitDeath.SynoidChargingIronFletcher" Send="Destroy"/>
+        <HostSiteOps Ops="SOpAttachWeapon"/>
+    </CActorModel>
+    <CActorBeamSimple id="SynoidBloodletterAttackBeam" parent="BeamSimpleAnimationStyleContinuous">
+        <Macros value="ActionTargetTeleportDestroy"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.100000 SynoidBloodletterAttackActorTimer"/>
+        <On Terms="TimerExpired" Send="AnimBracketStop BSD"/>
+    </CActorBeamSimple>
+    <CActorModel id="SynodBuoyPowerCharging3rdsupport" parent="ModelAddition">
+        <EditorCategories value=""/>
+        <On Terms="UnitCreation.SynoidBuoyCharging" Send="Create"/>
+        <On Terms="AbilMorph.*.Finish; MorphFrom Buoy; MorphTo SynoidBuoyCharging" Send="Create"/>
+        <On Terms="ActionDamage" Send="ActionDamagePhysics"/>
+        <On Terms="AbilMorph.*.Finish; MorphFrom SynoidBuoyCharging; MorphTo SynoidBuoyCharged" Send="Destroy"/>
+        <HostSiteOps Ops="SOpMoveUpByDot5"/>
+    </CActorModel>
+    <CActorSiteOpRotator id="SynoidSOpFixWeaponRotation">
+        <EditorCategories value=""/>
+        <LocalAxis value="0.000000,0.000000,90.000000"/>
+    </CActorSiteOpRotator>
+    <CActorModel id="SynoidSummonWarDroneImpact" parent="ModelAnimationStyleOneShot">
+        <FogVisibility value="Visible"/>
+        <On Terms="Effect.SatComWarDronesCU.Start" Send="Create"/>
+        <HostSiteOps Ops="SOpMoveUpBy5Dot5"/>
+    </CActorModel>
+    <CActorModel id="SynoidBuoyPowerCharging" parent="ModelAddition">
+        <EditorCategories value=""/>
+        <On Terms="UnitCreation.SynoidBuoyCharging" Send="Create"/>
+        <On Terms="AbilMorph.*.Finish; MorphFrom Buoy; MorphTo SynoidBuoyCharging" Send="Create"/>
+        <On Terms="ActionDamage" Send="ActionDamagePhysics"/>
+        <On Terms="UnitDeath.SynoidBuoyCharging" Send="Destroy"/>
+        <HostSiteOps Ops="SOpMoveUpByDot5"/>
+    </CActorModel>
+    <CActorModel id="SynoidBuoyPowerCharged" parent="ModelAddition">
+        <EditorCategories value=""/>
+        <On Terms="UnitCreation.SynoidBuoyCharged" Send="Create"/>
+        <On Terms="UnitDeath.SynoidBuoyCharged" Send="AnimBracketStop"/>
+        <On Terms="AbilMorph.*.Finish; MorphFrom SynoidBuoyCharging; MorphTo SynoidBuoyCharged" Send="Create"/>
+        <HostSiteOps Ops="SOpMoveUpByDot5"/>
+    </CActorModel>
+    <CActorModel id="SynodBuoyPowerCharging2ndsupport" parent="ModelAddition">
+        <EditorCategories value=""/>
+        <On Terms="UnitCreation.SynoidBuoyCharging" Send="Create"/>
+        <On Terms="AbilMorph.*.Finish; MorphFrom Buoy; MorphTo SynoidBuoyCharging" Send="Create"/>
+        <On Terms="ActionDamage" Send="ActionDamagePhysics"/>
+        <On Terms="AbilMorph.*.Finish; MorphFrom SynoidBuoyCharging; MorphTo SynoidBuoyCharged" Send="Destroy"/>
+        <HostSiteOps Ops="SOpMoveUpByDot5"/>
+    </CActorModel>
+    <CActorSound id="SynoidEnthralledHittingImpactSound" parent="SoundOneShot">
+        <VisibleTo index="All" value="1"/>
+        <On Terms="Effect.Predator2.Start" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachTarget"/>
+        <Sound value="SynoidEnthralledHittingImpact"/>
+    </CActorSound>
+    <CActorModel id="SynoidEnthralledHittingImpact" parent="ModelAnimationStyleOneShot">
+        <VisibleTo index="All" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On index="0" Terms="Effect.Predator2.Start" Send="Create"/>
+        <On index="1" Terms="Effect.Predator2.Start" Send="TimerSet 0.000000,1.400000 {Enthralled Hitting Impact}"/>
+        <On index="2" Terms="TimerExpired.SynoidEnthralledHittingImpact" Send="Destroy"/>
+        <On Terms="Effect.Predator2.Start" Send="SetFacing 330.000000"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <AutoScaleFactor value="1.000000"/>
+    </CActorModel>
+    <CActorSiteOpLocalOffset id="SOpSynoidMindControlTower">
+        <LocalOffset value="-1.000000,-1.000000,-5.000000"/>
+    </CActorSiteOpLocalOffset>
+    <CActorSound id="SynoidAnathemaHomingMissileImpactSound2" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Effect.AnathemaHomingWeaponLeftLM.Start" Send="Create"/>
+        <On Terms="Effect.AnathemaHomingWeaponRightLM.Start" Send="Create"/>
+        <Sound value="Uni_DeathFXFire"/>
+    </CActorSound>
+    <CActorSound id="SynoidAnathemaHomingMissileLaunchSound" parent="SoundOneShot">
+        <Flags index="VisionTestCenterOnly" value="1"/>
+        <FogVisibility value="Dimmed"/>
+        <On Terms="Effect.AnathemaHomingWeaponLeftLM.Start" Send="Create"/>
+        <On Terms="Effect.AnathemaHomingWeaponRightLM.Start" Send="Create"/>
+        <Sound value="Synoid_Anathema_Homing_Missile"/>
+    </CActorSound>
+    <CActorAction id="SynoidUmpireMPAttack" parent="GenericAttack" effectImpact="SynoidUmpireMPDamage" effectLaunch="SynoidUmpireMPLM">
+        <LaunchAttachQuery Methods="AMFilterWeapon" Fallback="Air"/>
+        <LaunchAssets Model="ALLRACE2UmpireMPWeapon" Sound="Locust_Spit"/>
+        <Missile value="ALLRACE2UmpireMPAttackMissile"/>
+        <ImpactMap index="None" Sound="Locust_Spit_impact"/>
+        <ImpactPhysics Name="AcidSpit" MatchKeys="Basic" Physics="LocustAttackDeathForce">
+            <Flags index="ExpectsOtherForces" value="1"/>
+        </ImpactPhysics>
+        <LaunchSiteOps Ops="SOpAttachCenter SOpMoveDownBy1"/>
+        <LaunchSite value="VikingFighterAttack"/>
+        <LaunchSiteFallback value="MutaliskAttackAirDeathForce"/>
+        <LaunchSound value="RoachAttack"/>
+    </CActorAction>
+    <CActorMissile id="ALLRACE2UmpireMPAttackMissile" parent="GenericAttackMissile" unitName="SynoidUmpireSwarmtMPWeapon">
+        <Model value="ALLRACE2UmpireMPWeapon"/>
+    </CActorMissile>
+    <CActorSound id="SynoidUmpireCraftAttackSound" parent="SoundOneShot">
+        <On Terms="WeaponStart.SynoidUmpireSwarm" Send="Create"/>
+        <Sound value="Roach_AttackLaunchMelee"/>
+    </CActorSound>
+    <CActorAction id="SynoidBioAttackActor" parent="GenericAttackBase">
+        <On Terms="Effect.AR2Synoid@BioBattery.Start" Send="Create"/>
+        <On Terms="Effect.SynoidBioBatteryDamage; FromEffectTreeDescendant" Send="ActionDamage"/>
+        <On Terms="Effect.AR2Synoid@BioBattery.Stop" Send="Destroy"/>
+        <LaunchAttachQuery Methods="Weapon 1"/>
+        <Beam value="SynoidBioAttackBeam"/>
+        <HostImpactSource Subject="VoidRaySwarmEnhancedAttack" ReachAcrossEffectTrees="1"/>
+        <ImpactSiteOps Ops="SOpAttachHarness SOpAttachVolumeNoVizEnhance SOpForwardLaunchGuide"/>
+        <ActionFlags index="AlignedImpactsAndDamages" value="1"/>
+        <ActionFlags index="LaunchForceSite" value="1"/>
+    </CActorAction>
+    <CActorBeamSimple id="SynoidBioAttackBeam" parent="BeamSimpleAnimationStyleContinuous">
+        <Aliases value="_VoidRaySwarmAttackBeam"/>
+        <Macros value="ActionTargetTeleportDestroy"/>
+        <Supporter Subject="_Unit" Scope="Caster" Actor="Find"/>
+        <On Terms="ActorCreation" Target="::Host" Send="Signal VoidRaySwarmAttackBeamModel"/>
+        <On Terms="Signal.*.PowerDown" Send="AnimClear Attack"/>
+        <On Terms="Signal.*.PowerDown" Send="AnimPlay Attack Attack,02"/>
+        <On Terms="Signal.*.PowerUp" Send="AnimClear Attack"/>
+        <On Terms="Signal.*.PowerUp" Send="AnimPlay Attack Attack,06"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="Effect.AR2Synoid@BioBattery; At Effect" Send="TimerSet 0.125000 DelayDestroy"/>
+        <On Terms="Effect.Synoid@BioBatteryRight; At Effect" Send="TimerSet 0.125000 DelayDestroy"/>
+        <On Terms="Effect.Synoid@BioBatteryFarRight; At Effect" Send="TimerSet 0.125000 DelayDestroy"/>
+        <On Terms="Effect.Synoid@BioBatteryFarLeft; At Effect" Send="TimerSet 0.125000 DelayDestroy"/>
+        <On Terms="TimerExpired; TimerName DelayDestroy" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="SetTintColor {0,236,255 2.000000}"/>
+        <Host Subject="_Unit" Scope="Caster" Actor="Find"/>
+        <Model value="VoidRayAttackBeam"/>
+        <Scale value="0.100000,1.000000,0.100000"/>
+    </CActorBeamSimple>
+    <CActorModel id="SynoidBuildImpactStart" parent="ModelAnimationStyleOneShot">
+        <ModelFlags index="AllowHitTest" value="0"/>
+        <Model value="SynoidBuildImpact"/>
+    </CActorModel>
+    <CActorAction id="SynoidCrematorInterception" parent="GenericAttack" effectAttack="SynoidCrematorInterceptionBeam">
+        <LaunchAssets Sound="Archon_AttackLaunch"/>
+        <BeamScope value="Caster"/>
+        <ImpactSiteOps Ops="SOpAttachHarness SOpAttachVolumeNoVizEnhance VoidRaySOpForwardLaunch"/>
+        <ImpactMap index="None" Model="" Sound="Archon_AttackImpact"/>
+        <ActionFlags index="ImpactMonitorsTeleports" value="1"/>
+    </CActorAction>
+    <CActorBeamSimple id="SynoidCrematorInterceptionBeam" parent="BeamSimpleAnimationStyleOneShot">
+        <Macros value="ActionTargetTeleportDestroy"/>
+        <Model value="SynoidCrematorInterceptionAttackBeam"/>
+        <Scale value="0.500000"/>
+        <On Terms="ActorCreation" Send="SetTintColor 0,255,64"/>
+    </CActorBeamSimple>
+    <CActorModel id="SynoidGlow" parent="ModelAddition">
+        <Scale value="20.000000"/>
+    </CActorModel>
+    <CActorAction id="FireTankAttack" parent="GenericAttackBase" effectAttack="MengskFirebatCreatePersistent">
+        <On Terms="Effect.FireTankSet.Start; At Caster" Send="Create"/>
+        <On Terms="Effect.MengskFirebatDamage.Start; At Caster; FromEffectTreeDescendant" Send="ActionDamage"/>
+        <LaunchAttachQuery Methods="Weapon"/>
+        <LaunchAssets Model="FiretankAttackFlame" Sound="FirebatAttackLaunch"/>
+        <LaunchModel value="FireTankAttackModel"/>
+        <ImpactMap index="None" Model="FirebatAttackImpact" Sound="Firebat_AttackImpact"/>
+    </CActorAction>
+    <CActorModel id="FireTankAttackModel" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <On Terms="ActorCreation; ValidateUnit BearclawNozzlesPurchased" Send="SetScale 2.250000,1.800000,1.000000"/>
+    </CActorModel>
+    <CActorFoliageFXSpawner id="FireTankFoliageFXSpawner" parent="FoliageFXSpawnerFire">
+        <On Terms="Effect.FireTankSearchArea.Start" Send="Create"/>
+        <Radius value="0.600000"/>
+    </CActorFoliageFXSpawner>
+    <CActorModel id="FireTankImpactModelFlames" parent="ModelAnimationStyleOneShot">
+        <Terms value="Cap 1"/>
+        <On Terms="Effect.FireTankDamage.Start; At Target" Send="Create"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachRandomDamage"/>
+    </CActorModel>
+    <CActorSound id="SatCom_AirRaid_Whistle" parent="SoundOneShot">
+        <Sound value="Satcom_AirRaid_Whistle"/>
+    </CActorSound>
+    <CActorModel id="DeathCustomAddition" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Aliases value="_Snapshot"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.062500 NoSpam"/>
+        <On Terms="TimerExpired; TimerName NoSpam; !AnimPlayingName BSD" Send="Destroy"/>
+        <On Terms="ModelSwap" Send="Create WaspDeathAdjustment"/>
+        <On Terms="ModelSwap" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <Host Subject="_Selectable"/>
+        <Model value="Invisible"/>
+    </CActorModel>
+    <CActorModel id="AnathemaEMPCursorModel" parent="TerranCursorModel" abil="AnathemaLightningStorm">
+        <On index="4" Terms="Abil.AnathemaLightningStorm.ButtonHoverOn" Send="Create"/>
+        <On Terms="Abil.AnathemaLightningStorm.ButtonHoverOff" Send="Destroy"/>
+        <Model value="TerranAOECursorSplat"/>
+        <Scale value="6.500000"/>
+    </CActorModel>
+    <CActorModel id="ChopperSharpshooterPowerUp" parent="ModelAnimationStyleOneShot">
+        <On Terms="Abil.Sharpshooter.SourcePrepStart" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create TitanMechGunShotChargeSound"/>
+        <Host Subject="_Unit"/>
+        <HostSiteOps Ops="SOpAttachHead"/>
+    </CActorModel>
+    <CActorUnit id="Ghost2" parent="GenericUnitBase" unitName="Ghost2">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="PhysicsDeathsVoidGround"/>
+        <AnimBlendTime value="-0.800000"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PortraitModel value="GhostPortrait"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.400000"/>
+            <RangeDown value="0.400000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <BarOffset value="50"/>
+        <BarWidth value="55"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Ghost.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-ghost.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel0.dds"/>
+        <SelectAbilCmd value="EMP,Execute"/>
+        <SoundArray index="Ready" value="Ghost_Ready"/>
+        <SoundArray index="Help" value="Ghost_Help"/>
+        <SoundArray index="What" value="Ghost_What"/>
+        <SoundArray index="Yes" value="Ghost_Yes"/>
+        <SoundArray index="Attack" value="Ghost_Attack"/>
+        <SoundArray index="Pissed" value="Ghost_Pissed"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-ghost.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Ghost.dds"/>
+        </Wireframe>
+        <On Terms="UnitDeath" Send="Create DeathCustomAddition ZergSmallUnitDeath"/>
+        <DeathArray index="Normal" SoundLink="Ghost_Explode"/>
+    </CActorUnit>
+    <CActorAction id="HellchoirMissileAttack" parent="GenericAttack" effectImpact="ServitorBU" effectLaunch="HellchoirMissilePodsLM">
+        <LaunchAttachQuery Methods="AMPatternServitorMissile"/>
+        <LaunchAssets Model="MengskThorAAAttackLaunch" Sound="Servitor_Missile_Launch"/>
+        <Missile value="HellChoirMissile"/>
+        <ImpactMap index="None" Sound="Banshee_AttackImpact2"/>
+    </CActorAction>
+    <CActorMissile id="HellChoirMissile" parent="GenericAttackMissile" unitName="HellchoirMissiles">
+        <On Terms="ActorDestruction" Send="Create HailstormMissileVolleyDeath"/>
+        <Model value="HellchoirMissilesWeapon"/>
+    </CActorMissile>
+    <CActorAction id="PhalanxChargeAttack" parent="GenericAttack" effectAttack="PhalanxSpellU" effectImpact="" effectLaunch="">
+        <On index="1" Terms="Effect.Start; FromEffectTreeDescendant" Send="ActionImpact"/>
+        <On index="2" Terms="Effect.Stop; FromEffectTreeDescendant" Send="ActionImpactPhysics"/>
+        <On index="6" Terms="Effect.Start; At Caster" Send="Create"/>
+        <LaunchAttachQuery Methods="AMPatternChopper"/>
+        <LaunchAssets Model="GhostSnipeAttackLaunch" Sound="Phalanx_Attack_LaunchFire"/>
+        <BeamScope value="Caster"/>
+        <ImpactMap index="None" Model="PhalanxAttackImpact2" Sound="PenetratingShotImpact" ModelReaction="WarHoundAttackImpactReaction"/>
+        <ImpactMap index="Shield" Sound="WarHoundAttackImpactShield" ModelReaction="WarHoundAttackImpactReactionShield"/>
+        <ImpactPhysics Name="RailgunImpact" MatchKeys="Basic" Physics="RailgunAttackDeathForce"/>
+        <DamageMap index="None" Model="WarHoundAttackDamage" Sound="WarHoundAttackDamage" ModelReaction="WarHoundAttackDamageReaction"/>
+        <DamageMap index="Shield" Sound="WarHoundAttackDamageShield" ModelReaction="WarHoundAttackDamageReactionShield"/>
+        <ActionFlags index="LaunchForceSite" value="1"/>
+    </CActorAction>
+    <CActorBeamSimple id="PhalanxChargeAttackBeam" parent="BeamSimpleAnimationStyleOneShot">
+        <Macros value="ActionTargetTeleportDestroy"/>
+        <Model value="PhalanxAttackBeam2"/>
+        <Scale value="1.250000"/>
+    </CActorBeamSimple>
+    <CActorBeamSimple id="PulseCannonTrackingBeam" parent="BeamSimpleAnimationStyleContinuous">
+        <On Terms="Effect.ChannelSnipeCombatRB.Start" Send="Destroy"/>
+        <HostLaunch Subject="_Unit" Actor="Find"/>
+        <HostLaunchSiteOps Ops="SOpAttachWeapon"/>
+        <HostImpactSiteOps Ops="SOpTargetUnit SOpAttachHead"/>
+    </CActorBeamSimple>
+    <CActorRange id="HellstormProtectRange" parent="MissileTurretProtectRange" weapon="SynoidHailstormMissilePods2">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <Weapon value="SynoidHailstormMissilePods2"/>
+    </CActorRange>
+    <CActorRange id="ChopperSharpshooterRange" parent="RangeAbil" abil="Sharpshooter"/>
+    <CActorAction id="PhalanxAttack" parent="GenericAttack" effectAttack="AR2_Synoid@KaroleanWalkerCreateDummy" effectImpact="KillRemove" effectLaunch="">
+        <On index="6" Terms="Effect.KillRemove.Stop" Send="TimerSet 0.500000,0.300000"/>
+        <On Terms="TimerExpired" Send="Destroy"/>
+        <LaunchAssets Model="GhostSnipeAttackLaunch" Sound="Phalanx_Attack_LaunchFire"/>
+        <BeamScope value="Caster"/>
+        <ImpactSiteOps Ops="SOpTargetPointStationary" HoldPosition="1"/>
+        <ImpactSite value="SOpTargetPointStationary"/>
+        <ImpactPointSite value="SOpTargetPointStationary"/>
+        <ImpactMap index="None" Sound="RailGun_Impact"/>
+        <ImpactMap index="Shield" Sound="RailGun_Impact"/>
+        <DamageSiteOps Ops="SOpTargetPointStationary"/>
+        <DamageSite value="GenericAttackImpactPointSite"/>
+    </CActorAction>
+    <CActorBeamSimple id="PhalanxAttackBeam" parent="BeamSimpleAnimationStyleOneShot">
+        <Scale value="1.250000"/>
+        <HostImpact Effect="PhalanxWeapPer"/>
+        <HostImpactSiteOps Ops="SOpTargetPointStationary"/>
+    </CActorBeamSimple>
+    <CActorMissile id="AnathemaHomingWeaponAttackMissile" parent="GenericAttackMissileNoEvents" unitName="AnathemaHomingWeaponLM">
+        <On Terms="UnitBirth.AnathemaHomingWeaponLM" Send="Create"/>
+        <On Terms="UnitBirth" Send="AnimBracketStart Lifetime Stand Stand {} OpeningPlayForever"/>
+        <On Terms="UnitDeath" Send="Destroy"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <Model value="KimeraHomingLMWeapon"/>
+    </CActorMissile>
+    <CActorAction id="AnathemaHomingWeaponLeftAttack" parent="GenericAttack" effectImpact="AnathemaHomingWeaponDamage" effectLaunch="AnathemaHomingWeaponLeftLM">
+        <LaunchAttachQuery Methods="AMFilterWeapon13"/>
+        <LaunchAssets Model="AnathemaHomingLaunch" Sound="MothershipVoid_AttackImpact"/>
+        <Missile value="AnathemaHomingWeaponAttackMissile"/>
+        <ImpactMap index="None" Model="KimeraHomingImpact" Sound="Scout_AirAttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact"/>
+    </CActorAction>
+    <CActorAction id="AnathemaHomingWeaponRightAttack" parent="GenericAttack" effectImpact="AnathemaHomingWeaponDamage" effectLaunch="AnathemaHomingWeaponRightLM">
+        <LaunchAttachQuery Methods="AMFilterWeapon12"/>
+        <LaunchAssets Sound="MothershipVoid_AttackImpact"/>
+        <Missile value="AnathemaHomingWeaponAttackMissile"/>
+        <ImpactMap index="None" Model="KimeraHomingImpact" Sound="Scout_AirAttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact"/>
+    </CActorAction>
+    <CActorAction id="ChopperAttack" parent="GenericAttack" effectAttack="ChopperU" effectImpact="" effectLaunch="">
+        <On index="1" Terms="Effect.Start; FromEffectTreeDescendant" Send="ActionImpact"/>
+        <On index="2" Terms="Effect.Stop; FromEffectTreeDescendant" Send="ActionImpactPhysics"/>
+        <On index="6" Terms="Effect.Start; At Caster" Send="Create"/>
+        <LaunchAttachQuery Methods="AMPatternChopper"/>
+        <LaunchAssets Model="WarHoundAttackLaunch" Sound="SkyTank_MissileBarrage_AttackLaunch"/>
+        <BeamScope value="Caster"/>
+        <ImpactMap index="None" Sound="Nova_SniperRifle_AttackLaunch_MechySweetener" ModelReaction="WarHoundAttackImpactReaction"/>
+        <ImpactMap index="Shield" Sound="WarHoundAttackImpactShield" ModelReaction="WarHoundAttackImpactReactionShield"/>
+        <ImpactPhysics Name="RailgunImpact" MatchKeys="Basic" Physics="RailgunAttackDeathForce"/>
+        <DamageMap index="None" Model="WarHoundAttackDamage" Sound="WarHoundAttackDamage" ModelReaction="WarHoundAttackDamageReaction"/>
+        <DamageMap index="Shield" Sound="WarHoundAttackDamageShield" ModelReaction="WarHoundAttackDamageReactionShield"/>
+        <ActionFlags index="LaunchForceSite" value="1"/>
+    </CActorAction>
+    <CActorAction id="ChopperSharpshooterAttack" parent="GenericAttack" effectAttack="ChopperSharpshooterAU" effectImpact="" effectLaunch="">
+        <On index="1" Terms="Effect.Start; FromEffectTreeDescendant" Send="ActionImpact"/>
+        <On index="2" Terms="Effect.Stop; FromEffectTreeDescendant" Send="ActionImpactPhysics"/>
+        <On index="6" Terms="Effect.Start; At Caster" Send="Create"/>
+        <LaunchRequest Subject="_ImpactGuide" Actor="Find"/>
+        <LaunchAssets Model="WarHoundAttackLaunch" Sound="Chopper_Ricochet"/>
+        <BeamScope value="Caster"/>
+        <ImpactMap index="None" Sound="Fenix_CleaveAttackImpact" ModelReaction="WarHoundAttackImpactReaction"/>
+        <ImpactMap index="Shield" Sound="WarHoundAttackImpactShield" ModelReaction="WarHoundAttackImpactReactionShield"/>
+        <ImpactPhysics Name="RailgunImpact" MatchKeys="Basic" Physics="RailgunAttackDeathForce"/>
+        <DamageMap index="None" Model="WarHoundAttackDamage" Sound="WarHoundAttackDamage" ModelReaction="WarHoundAttackDamageReaction"/>
+        <DamageMap index="Shield" Sound="WarHoundAttackDamageShield" ModelReaction="WarHoundAttackDamageReactionShield"/>
+        <ActionFlags index="LaunchForceSite" value="1"/>
+    </CActorAction>
+    <CActorBeamSimple id="ChopperAttackBeam" parent="BeamSimpleAnimationStyleOneShot">
+        <Macros value="ActionTargetTeleportDestroy"/>
+    </CActorBeamSimple>
+    <CActorBeamSimple id="ChopperSharpshooterAttackBeam" parent="BeamSimpleAnimationStyleOneShot">
+        <Macros value="ActionTargetTeleportDestroy"/>
+        <On Terms="ActorCreation" Send="SetTintColor {255,0,0 6.000000}"/>
+    </CActorBeamSimple>
+    <CActorModel id="SynoidMineAttackMissileDeath">
+        <On Terms="Effect.SynoidMineWeaponSearchDamage.Start; At Caster" Send="Create"/>
+        <On Terms="ActorCreation" Send="$Death"/>
+        <On Terms="AnimDone; AnimName Death" Send="Destroy"/>
+        <Model value="ProtossLargeTriggeredExplosion"/>
+        <Scale value="0.700000"/>
+    </CActorModel>
+    <CActorSound id="SynoidMine_AttackImpact" parent="SoundOneShot">
+        <On Terms="Effect.SynoidMineWeaponSearchDamage.Start; At Caster" Send="Create"/>
+        <Sound value="SJCloakedMine_AttackImpact"/>
+    </CActorSound>
+    <CActorAction id="SynoidMineAttack" parent="GenericAttack" effectImpact="SynoidMineAttackImpactDummy" effectLaunch="SynoidMineAttackLM">
+        <LaunchAttachQuery Methods="Weapon"/>
+        <ImpactMap index="None" Model="SJCloakedMineAttackFizzleDeath" Sound="SJCloakedMine_AttackFizzleImpact"/>
+        <Beam value="HunterSeekerTrackingBeam"/>
+        <Missile value="HunterSeekerAttackMissile"/>
+    </CActorAction>
+    <CActorSound id="SatCom_AirRaid" parent="SoundOneShot">
+        <EditorCategories value=""/>
+    </CActorSound>
+    <CActorSound id="SynoidGriffinWeaponSoundStart" parent="SoundOneShot">
+        <On Terms="Effect.AR2Synoid@BioBattery.Start" Send="Create"/>
+        <Sound value="Raven_PointDefenseDroneAttackLaunch"/>
+    </CActorSound>
+    <CActorSound id="SynoidGriffinBioBatterySoundEnd" parent="SoundOneShot">
+        <On Terms="WeaponStop.Synoifbiobattery.AttackStop" Send="Create"/>
+        <On Terms="Effect.AR2Synoid@BioBattery.Stop" Send="Create"/>
+        <Sound value="VoidRay_WeaponEnd"/>
+    </CActorSound>
+    <CActorAction id="SynoidGreaterWarDroneAttack2" parent="GenericAttack" effectImpact="SynoidGreaterWarDronePersistent2" effectLaunch="SynoidGreaterWarDroneLM2">
+        <LaunchAssets Model="SynoidGreaterWarDroneAttackLaunch" Sound="Civilian_AttackLaunch"/>
+        <Missile value="SynoidGreaterWarDroneAttackMissile2"/>
+        <ImpactMap index="None" Model="WarDroneImpact2" Sound="Terran_SingleBulletAttackImpact"/>
+        <LaunchSiteOps Ops="SOpAttachWeapon"/>
+    </CActorAction>
+    <CActorMissile id="SynoidGreaterWarDroneAttackMissile2" parent="GenericAttackMissile" unitName="SynoidSJGriffonWeapon22">
+        <On index="1" Terms="UnitBirth" Send="AnimBracketStart Lifetime {} Turbo"/>
+        <On Terms="ActorCreation" Send="SetTintColor {255,128,0 3.000000}"/>
+        <Model value="SynoidGreaterWarDroneWeapon2"/>
+    </CActorMissile>
+    <CActorSound id="SynoidGreaterWarDroneImpact2" parent="SoundOneShot">
+        <On Terms="Effect.ALLRACE2GreaterWarDroneImpactDamage2.Start; At Effect" Send="Create"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.100000"/>
+        <On Terms="TimerExpired" Send="Destroy"/>
+        <Sound value="Thor_AntiAirAttackImpact"/>
+    </CActorSound>
+    <CActorAction id="HellRoundsAttackLeft" parent="GenericAttack" effectImpact="HellRoundsU" effectLaunch="HellRoundsLLM">
+        <LaunchAttachQuery Methods="AMFilterWeapon01"/>
+        <LaunchAssets Model="AtrocityAttackLaunch" Sound="HellRoundsAttackLaunch"/>
+        <ImpactMap index="None" Model="HellRoundsAttackImpact" Sound="HellRoundsWeaponImpact"/>
+    </CActorAction>
+    <CActorMissile id="HellRoundsAttackLeftMissile" parent="GenericAttackMissile" unitName="MengskWraithAirWeaponLeft2">
+        <Model value="HellRoundsWeaponLeft"/>
+    </CActorMissile>
+    <CActorAction id="HellRoundsAttackRight" parent="GenericAttack" effectImpact="HellRoundsU" effectLaunch="HellRoundsRLM">
+        <LaunchAttachQuery Methods="AMFilterWeapon"/>
+        <LaunchAssets Model="AtrocityAttackLaunch" Sound="HellRoundsAttackLaunch"/>
+        <ImpactMap index="None" Model="HellRoundsAttackImpact" Sound="HellRoundsWeaponImpact"/>
+    </CActorAction>
+    <CActorMissile id="HellRoundsAttackRightMissile" parent="GenericAttackMissile" unitName="MengskWraithAirWeaponRight2">
+        <Model value="HellRoundsWeaponRight"/>
+    </CActorMissile>
+    <CActorModel id="LightsOutStartImpact" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.LightsOut.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter Raven_DefensiveMatrixDeath"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorMissile id="MycoChoirReleaseMissile" parent="GenericAttackMissile" unitName="MycoChoirReleaseWeapon">
+        <Model value="AutoTurretReleaseWeapon2"/>
+    </CActorMissile>
+    <CActorModel id="SynoidBuildChannelC" parent="ModelAnimationStyleContinuous">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <On Terms="ActorDestruction" Send="AnimBracketStart BSD Birth Stand Death"/>
+        <On Terms="ActorCreation" Send="$Birth,Stand"/>
+        <On Terms="AnimDone; AnimName Birth" Send="AnimPlay Birth {} PlayForever"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="SynoidBuildImpactC"/>
+        <Scale value="1.250000,1.250000,1.750000"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorBeamSimple id="ProspectorAttackBeam" parent="GenericAttackBeam"/>
+    <CActorModel id="ProcessorBuild" parent="MissileTurretBuild">
+        <On Terms="AbilMorph.*.Finish" Send="AnimPlay BirthD Birth,D"/>
+        <On Terms="AbilMorph.*.Cancel" Send="Destroy"/>
+        <On Terms="Signal.*.Finished" Send="AnimPlay BirthD Birth,D"/>
+        <On Terms="Signal.*.Cancel" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="Create SynoidBuildImpactStart"/>
+        <On Terms="ActorCreation" Send="Create SynoidBuildChannel"/>
+        <On Terms="ActorCreation" Send="Create SynoidBuildChannelB"/>
+        <On Terms="UnitConstruction.*.Finish" Target="SynoidBuildChannel" Send="Destroy"/>
+        <On Terms="UnitConstruction.*.Finish" Target="SynoidBuildChannelB" Send="Destroy"/>
+        <On Terms="AbilMorph.*.Finish" Target="SynoidBuildChannel" Send="Destroy"/>
+        <On Terms="AbilMorph.*.Finish" Target="SynoidBuildChannelB" Send="Destroy"/>
+        <Model value="ProcessorBuild"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="SynoidBuildChannel" parent="ModelAnimationStyleContinuous">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <On Terms="Signal.*.ConstructionFinish" Send="AnimBracketStart BSD Birth Stand Death"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="SynoidBuildChannelImpact"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="SynoidBuildChannelB" parent="ModelAnimationStyleContinuous">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <On Terms="Signal.*.ConstructionFinish" Send="Destroy"/>
+        <On Terms="Behavior.LightsOut.On" Send="Create"/>
+        <On Terms="Behavior.LightsOut.Off" Send="Destroy"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="SynoidBuildImpactB"/>
+        <Scale value="1.250000,1.250000,1.750000"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorSound id="WarDroneImpact" parent="SoundOneShot">
+        <On Terms="Effect.WarDroneImpactDamage.Start; At Effect" Send="Create"/>
+        <Sound value="Thor_AntiAirAttackImpact"/>
+    </CActorSound>
+    <CActorModel id="HealEmitterImpact" parent="ModelAddition">
+        <On Terms="Behavior.HealingEmitterImpact.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create SynoidDarkArchonConfusionImpactActorSound"/>
+        <On Terms="Behavior.HealingEmitterImpact.Off" Send="TimerSet 0.500000 Wait"/>
+        <On Terms="TimerExpired; TimerName Wait" Send="AnimBracketStop BSD"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+        <AutoScaleFactor value="1.000000"/>
+    </CActorModel>
+    <CActorModel id="HydraliskFrenzyModel2" parent="ModelAddition">
+        <Inherits index="TintColor" value="0"/>
+        <On Terms="Behavior.HydraliskFrenzy.On" Send="Create"/>
+        <On Terms="Behavior.HydraliskFrenzy.Off" Send="AnimBracketStop BSD"/>
+        <HostSiteOps Ops="SOpAttachWeapon"/>
+        <Model value="ZerglingHoloModel"/>
+        <AutoScaleFactor value="0.500000"/>
+    </CActorModel>
+    <CActorModel id="CalldownWarDrone" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Effect.SatComWarDronesCU.Start; At Effect" Send="Create"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter WidowMine_Attack"/>
+        <On Terms="Effect.SatComWarDronesCU.Stop" Send="AnimBracketStop BSD"/>
+        <On Terms="Effect.SatComWarDronesCU.Stop" Target="SoundEmitter" Send="Destroy"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpMoveByDot25"/>
+        <Model value="CalldownWarDroneBeacon"/>
+        <Scale value="2.650000"/>
+    </CActorModel>
+    <CActorModelMaterial id="RegenGlaze" parent="GlazeParent">
+        <On Terms="Behavior.HealingEmitterImpact.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="ModelMaterialApplyTo ::Main"/>
+        <On Terms="Behavior.HealingEmitterImpact.Off" Send="Destroy"/>
+        <ModelFlags index="AutomateGlobalLoops" value="1"/>
+    </CActorModelMaterial>
+    <CActorModel id="SatComSpBotsBehaviorModel" parent="ModelAnimationStyleContinuous">
+        <Macros value="GlobalLoopMacro"/>
+        <Macros value="GlobalLoopMacroMore"/>
+        <Inherits index="Visibility" value="1"/>
+        <On Terms="Behavior.SpyBotRevelation.On" Send="Create"/>
+        <On Terms="Behavior.SpyBotRevelation.Off" Send="AnimBracketStop BSD"/>
+        <On Terms="ActorCreation" Send="SetScale"/>
+        <On Terms="ActorCreation" Send="SetScale 1.000000 1.000000"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+        <Model value="OracleRevelationBehaviorModel2"/>
+        <AutoScaleFactor value="1.000000"/>
+    </CActorModel>
+    <CActorSplat id="SatComSpyBotsCursorSplat" parent="ProtossCursorSplat" abil="SatComSpybots">
+        <Model value="TerranAOECursorSplat"/>
+    </CActorSplat>
+    <CActorModel id="OracleRevelationModel2" parent="ModelAnimationStyleOneShot">
+        <On Terms="Effect.SpyBotsSearch.Start" Send="Create"/>
+        <On Terms="ActorCreation" Send="TimerSet 1.500000 DelayDeath"/>
+        <On Terms="TimerExpired; TimerName DelayDeath" Send="Destroy"/>
+        <HostSiteOps Ops="SOpShadow OracleRevelationOffSet"/>
+        <Model value="OracleRevelationModel"/>
+    </CActorModel>
+    <CActorRange id="SatComSpyBotsRange" parent="RangeAbil" abil="SatComSpybots"/>
+    <CActorSound id="Oracle_RevelationLaunch2_Sound2" parent="SoundOneShot">
+        <On Terms="Effect.SpyBotsSearch.Start" Send="Create"/>
+        <Sound value="Oracle_RevelationCast2"/>
+    </CActorSound>
+    <CActorSound id="Oracle_RevelationLaunch_Sound2" parent="SoundOneShot">
+        <On Terms="Effect.SpyBotsSearch.Start" Send="Create"/>
+        <Sound value="Oracle_RevelationCast"/>
+    </CActorSound>
+    <CActorAction id="PredatorAttack2" parent="GenericAttack" effectAttack="Predator2">
+        <LaunchAttachQuery Methods="Weapon"/>
+        <LaunchAssets Sound="Predator_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Predator_AttackImpact"/>
+        <ImpactMap index="Flesh" Model="BloodTargetImpact"/>
+        <ShieldFlashType value="Header"/>
+    </CActorAction>
+    <CActorSound id="Psi_Frenzy" parent="SoundOneShot">
+        <On Terms="Abil.Stimpack2.SourceCastStart" Send="Create"/>
+        <Sound value="Psi_StructurePowerUp2"/>
+    </CActorSound>
+    <CActorModel id="ObeliskEffect2" parent="ModelAnimationStyleContinuous">
+        <Inherits index="BaseModelScale" value="1"/>
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Scale" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <On Terms="Behavior.EmpProduction.On" Send="Create"/>
+        <On Terms="BehaviorLevel.EmpProduction.Start" Send="Create ObeliskEffect"/>
+        <On Terms="BehaviorLevel.EmpProduction.Start" Send="Destroy"/>
+        <On Terms="Behavior.EmpProduction.Off" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="Create SoundEmitter"/>
+        <Host Subject="_Unit"/>
+        <Model value="TimeWarp2"/>
+        <AutoScaleFactor value="0.750000"/>
+    </CActorModel>
+    <CActorSound id="TimeWarpImpactSound2" parent="SoundOneShot">
+        <On Terms="BehaviorLevel.EmpProduction.Start; Level 1" Send="Create"/>
+        <On Terms="BehaviorLevel.TimeWarpResearch.Start; Level 1" Send="Create"/>
+        <On Terms="BehaviorLevel.SOAGlobalChronoProd.Start; Level 1" Send="Create"/>
+        <On Terms="BehaviorLevel.SOAGlobalChronoResearch.Start; Level 1" Send="Create"/>
+        <Host Subject="_Unit"/>
+        <Sound value="PsiDecimator_PreExplosion_PowerFlux"/>
+    </CActorSound>
+    <CActorUnit id="SynoidNomad" parent="GenericUnitStandard" unitName="NOMAD">
+        <Aliases value="_UnitLarge"/>
+        <Macros value="BuildAnim"/>
+        <Macros value="RavenSpellAnim"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <Macros value="PhysicsDeathsSwarmAir"/>
+        <Macros value="PhysicsDeathsVoidAir"/>
+        <On Terms="Abil.SeekerMissile.SourceCastStart" Send="$Spell"/>
+        <On Terms="Abil.PlacePointDefenseDrone.SourceCastStart" Send="$Spell"/>
+        <On Terms="Abil.BuildAutoTurret.SourceCastStart" Send="$Spell"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Raven_Land"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit HaveVoidShade" Send="DeathCustomize Shadow"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit HaveTerrazineShadow" Send="DeathCustomize Shadow"/>
+        <On Terms="Abil.RavenScramblerMissile.SourceCastStart" Send="$Spell"/>
+        <On Terms="Abil.RavenRepairDrone.SourceCastStart" Send="$Spell"/>
+        <On Terms="Abil.RavenShredderMissile.SourceCastStart" Send="$Spell"/>
+        <HostSiteOps Ops="SOpBankerRaven"/>
+        <Model value="Umpire"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Umpire"/>
+        <DeathArray index="Normal" ModelLink="UmpireDeath" SoundLink="Raven_Explode"/>
+        <DeathCustoms>
+            <ActorModel value="RavenDeathRagdoll"/>
+            <ModelLink value="RavenDeathRagdoll"/>
+            <Name value="RagdollBasic"/>
+            <PhysicsMatchKeysOrdered value="BasicAir,Basic"/>
+            <BodySquibs Name="Basic" Model="TerranSquibDeathRagdoll"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms>
+            <ModelLink value="DeathVoidShadowSmall"/>
+            <SoundLink value="ShadowUnit_DeathFX"/>
+            <VoiceLink value="ShadowUnit_DeathVox"/>
+            <Name value="Shadow"/>
+        </DeathCustoms>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionFlier"/>
+        <PhysicsMatchKeysOrdered value="BasicAir,Basic"/>
+        <PlacementModel value="Umpire"/>
+        <PortraitModel value="PortraitUmpireCraft"/>
+        <StandAnimTurnTime value="3"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.250000,0.500000"/>
+            <RangeDown value="5.000000"/>
+            <RangeDownFade value="1.000000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleMassive15"/>
+        </TerrainSquibs>
+        <BarOffset value="55"/>
+        <ErrorArray Error="CantBuildLocationInvalid" Sound="e_cmdBuildTechRequirementsNotMet_Terr"/>
+        <ErrorArray Error="CantFindPlacementLocation" Sound="e_cmdBuildTechRequirementsNotMet_Terr"/>
+        <ErrorArray Error="CantBuildOnThat" Sound="e_cmdBuildTechRequirementsNotMet_Terr"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Raven.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-raven.dds"/>
+        <HighlightTooltip value="Unit/Name/SynoidNomad"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-shipplatinglevel0.dds"/>
+        <SoundArray index="Ready" value="Raven_Ready"/>
+        <SoundArray index="Help" value="Raven_Help"/>
+        <SoundArray index="What" value="Raven_What"/>
+        <SoundArray index="Yes" value="Raven_Yes"/>
+        <SoundArray index="Pissed" value="Raven_Pissed"/>
+        <SoundArray index="Movement" value="Raven_Movement"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-sciencevessel.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Raven.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorModel id="TeastBuildBeaconLight" parent="ModelAnimationStyleContinuous">
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <AcceptedTransfers index="Rotation" value="0"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="TeastBuildBeacon"/>
+        <Scale value="2.050000"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="SynoidBuild" parent="TerranBuildingBuild">
+        <On Terms="Signal.*.Finished" Send="AnimPlay BirthD Birth,D"/>
+        <On Terms="ActorCreation" Send="Create SynoidBuildChannel"/>
+        <On Terms="UnitConstruction.*.Finish" Send="AnimPlay BirthD Birth,D"/>
+        <On Terms="ActorCreation" Send="Create SynoidBuildChannelB"/>
+        <On Terms="AbilMorph.UpgradeToSuperGarrison.Start" Send="Create"/>
+        <On Terms="AbilMorph.UpgradeToSuperGarrison.Finish" Send="AnimPlay BirthD Birth,D"/>
+        <On Terms="AbilMorph.UpgradeToSuperAssembly.Start" Send="Create"/>
+        <On Terms="AbilMorph.UpgradeToSuperAssembly.Finish" Send="AnimPlay BirthD Birth,D"/>
+        <On Terms="AbilMorph.UpgradeToSuperHangar.Start" Send="Create"/>
+        <On Terms="AbilMorph.UpgradeToSuperHangar.Finish" Send="AnimPlay BirthD Birth,D"/>
+        <On Terms="ActorDestruction" Target="SynoidBuildChannel" Send="Destroy"/>
+        <On Terms="ActorDestruction" Target="SynoidBuildChannelB" Send="Destroy"/>
+        <On Terms="ActorDestruction" Target="SynoidBuildChannelC" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="Create SynoidBuildChannelC"/>
+    </CActorModel>
+    <CActorSplat id="SelectionBuildRadiusSplat">
+        <Aliases value="_Scalable"/>
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="SelectionLocalUpdate.*.Stop" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="SetTintColor {255,153,0 16.000000} 4.000000 Bounce start"/>
+        <On Terms="UnitPlayerChange" Send="FilterUpdate"/>
+        <On Terms="SetTintColor" Send="SetTintColor {255,128,0 6.000000} 2.000000 Bounce"/>
+        <HostSiteOps Ops="SOpAttachOrigin"/>
+        <FadeOut value="0.000000"/>
+        <HoldTime value="-1.000000"/>
+        <Layer value="PowerLayer"/>
+        <Model value="PointDefenseRadius"/>
+        <Scale value="6.500000"/>
+        <Host Subject="_Selectable"/>
+    </CActorSplat>
+    <CActorSound id="IronFletcherStackImpactSound" parent="SoundOneShot">
+        <On Terms="Behavior.IronFletcherStack.DamageHandled" Send="Create"/>
+        <Sound value="ArbiterMP_AttackImpact"/>
+    </CActorSound>
+    <CActorModel id="IronFletcherStackImpactModel" parent="ModelAnimationStyleOneShot">
+        <Aliases value="_Snapshot"/>
+        <Flags index="SuppressSaveLoad" value="0"/>
+        <Inherits index="CastShadows" value="1"/>
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="CreepEngulfment" value="1"/>
+        <Inherits index="Decal" value="1"/>
+        <Inherits index="ModelMaterials" value="1"/>
+        <Inherits index="Opacity" value="1"/>
+        <Inherits index="Scale" value="1"/>
+        <Inherits index="TeamColor" value="1"/>
+        <Inherits index="TimeScale" value="1"/>
+        <Inherits index="TintColor" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Inherits index="WarpGroup" value="1"/>
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death"/>
+        <On index="1" Terms="ActorOrphan" Send="Destroy"/>
+        <On index="2" Terms="AnimBracketState.*.AfterClosing; !AnimBracketExitReason ModelSwap; AnimName BSD" Send="Destroy"/>
+        <On Terms="Behavior.IronFletcherStack.DamageHandled" Send="Create"/>
+        <On Terms="Behavior.IronFletcherStack.Off" Send="AnimBracketStop BSD"/>
+        <Host Subject="_Selectable"/>
+        <Model value="IronFletcherStackImpact"/>
+        <AutoScaleFactor value="0.400000"/>
+        <ModelFlags index="UseSyncSeed" value="1"/>
+    </CActorModel>
+    <CActorModel id="CorsairMPDisruptionWebImpact2" parent="ModelAnimationStyleContinuous">
+        <On Terms="Effect.CorsairMPDisruptionWebCreatePersistent2.Start" Send="Create"/>
+        <On Terms="Effect.CorsairMPDisruptionWebCreatePersistent2.Stop" Send="AnimBracketStop BSD"/>
+        <Model value="CorsairMPDisruptionWebImpact"/>
+        <Scale value="0.600000"/>
+        <ModelFlags index="AutomateGlobalLoops" value="1"/>
+    </CActorModel>
+    <CActorSound id="CorsairMPDisruptionWebLaunchSound2" parent="SoundOneShot">
+        <On Terms="Effect.CorsairMPDisruptionWebCreatePersistent2.Start" Send="Create"/>
+        <Sound value="CorsairMP_DisruptionWebLaunch"/>
+    </CActorSound>
+    <CActorSiteOpRotationExplicit id="AssemblyFacing">
+        <Forward value="1.000000,-1.000000,0.000000"/>
+    </CActorSiteOpRotationExplicit>
+    <CActorModel id="GriffonMatrixRadius" parent="ModelAnimationStyleContinuous">
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <On Terms="Behavior.GriffonWeaponSwapDefense.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="$Stand PlayForever"/>
+        <On Terms="Behavior.GriffonWeaponSwapDefense.Off" Send="TimerSet 1.062500 FadeOut"/>
+        <On Terms="Behavior.GriffonWeaponSwapDefense.Off" Send="SetOpacity 0.000000 1.000000"/>
+        <On Terms="TimerExpired; TimerName Fadeout" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="SetOpacity"/>
+        <On Terms="ActorCreation" Send="TimerSet 0.062500 FadeIn"/>
+        <On Terms="TimerExpired; TimerName FadeIn" Send="SetOpacity 0.600000 0.500000"/>
+        <On Terms="ActorCreation" Send="SetTintColor {255,255,255 2.500000} 1.200000 Bounce"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="PointDefenseRadius"/>
+        <Scale value="1.540000"/>
+        <AcceptedTransfers index="Rotation" value="0"/>
+    </CActorModel>
+    <CActorModel id="TeastBuildBeaconSmoke" parent="ModelAnimationStyleContinuous">
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <AcceptedTransfers index="Rotation" value="0"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="TeastBuildSmoke"/>
+        <Scale value="2.050000"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="AssemblyPlaceholder">
+        <Aliases value="_Main"/>
+        <Aliases value="_Unit"/>
+        <Aliases value="_Selectable"/>
+        <Filter index="Neutral" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="ActorCreation; ModelIsLowQuality" Send="SetOpacity 0.300000"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Placement"/>
+        <On Terms="ActorCreation" Send="$Stand PlayForever"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="Signal.*.HidePlacement" Send="SetVisibility"/>
+        <On Terms="Signal.*.ShowPlacement" Send="SetVisibility 1"/>
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="ClearTeamColor"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise AssemblyFacing"/>
+        <Model value="PlacementModel"/>
+        <Scale value="0.750000"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CActorModel id="AssemblyPlacement" parent="PlacementModel">
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="ClearTeamColor"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise AssemblyFacing"/>
+        <Scale value="0.750000"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CActorMissile id="IronFletcherAttackMissile" parent="GenericAttackMissile" unitName="IronFletcherWeapon">
+        <Model value="Invisible"/>
+    </CActorMissile>
+    <CActorBeamSimple id="IronFletcherBeam" parent="GenericAttackBeam">
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <On Terms="Effect.IronFletcherLM.Start; At Caster" Send="Create"/>
+        <On Terms="Effect.WarHound.Start" Send="Create WarHoundImpactHoldingSite"/>
+        <On Terms="Effect.WarHound.Start" Send="RefSet ::HostImpact WarHoundImpactHoldingSite"/>
+        <Host Subject="_Selectable"/>
+        <HostLaunch Subject="_Selectable" Actor="Find"/>
+        <HostLaunchSiteOps Ops="SOpAttachWeapon" HoldPosition="1" HoldRotation="1"/>
+        <HostImpact Subject="_Missile" Actor="Find"/>
+        <HostImpactSiteOps Ops="SOpAttachCenter"/>
+    </CActorBeamSimple>
+    <CActorModel id="SynoidBuildVisual" parent="ModelAddition">
+        <Aliases index="0" removed="1"/>
+        <Inherits index="BaseModelScale" value="0"/>
+        <Inherits index="CastShadows" value="0"/>
+        <Inherits index="CloakEffect" value="0"/>
+        <Inherits index="CreepEngulfment" value="0"/>
+        <Inherits index="Decal" value="0"/>
+        <Inherits index="ModelMaterials" value="0"/>
+        <Inherits index="Opacity" value="0"/>
+        <Inherits index="Scale" value="0"/>
+        <Inherits index="TeamColor" value="0"/>
+        <Inherits index="TimeScale" value="0"/>
+        <Inherits index="TintColor" value="0"/>
+        <Inherits index="Visibility" value="0"/>
+        <Inherits index="WarpGroup" value="0"/>
+        <AcceptedTransfers index="Position" value="0"/>
+        <AcceptedTransfers index="Rotation" value="0"/>
+        <EditorCategories value=""/>
+        <Model value="HitTestSphere"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="SynoidWarbotPlaceholder">
+        <Aliases value="_Main"/>
+        <Aliases value="_Unit"/>
+        <Aliases value="_Selectable"/>
+        <Filter index="Neutral" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="ActorCreation; ModelIsLowQuality" Send="SetOpacity 0.300000"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Placement"/>
+        <On Terms="ActorCreation" Send="$Stand PlayForever"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="Signal.*.HidePlacement" Send="SetVisibility"/>
+        <On Terms="Signal.*.ShowPlacement" Send="SetVisibility 1"/>
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="AnimSetPausedAll"/>
+        <On Terms="ActorCreation" Send="ClearTeamColor"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise"/>
+        <Model value="PlacementModel"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CActorModel id="CommandOutpostPlaceholder">
+        <Aliases value="_Main"/>
+        <Aliases value="_Unit"/>
+        <Aliases value="_Selectable"/>
+        <Filter index="Neutral" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="ActorCreation; ModelIsLowQuality" Send="SetOpacity 0.300000"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Placement"/>
+        <On Terms="ActorCreation" Send="$Stand PlayForever"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="Signal.*.HidePlacement" Send="SetVisibility"/>
+        <On Terms="Signal.*.ShowPlacement" Send="SetVisibility 1"/>
+        <On Terms="ActorCreation" Send="Create TownhallBuildRangeSplat"/>
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="AnimSetPausedAll"/>
+        <On Terms="ActorCreation" Send="ClearTeamColor"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise"/>
+        <Model value="PlacementModel"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CActorModel id="SynoidWarbotPlacement" parent="PlacementModel">
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="AnimSetPausedAll"/>
+        <On Terms="ActorCreation" Send="ClearTeamColor"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CActorModel id="AnathemaLightningStormImpactModel" parent="ModelAnimationStyleContinuous">
+        <Inherits index="CloakEffect" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <On Terms="Behavior.AnathemaLightningStormStun.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="AnimBracketStart GL_BSD GLbirth GLstand GLdeath"/>
+        <On Terms="ActorCreation" Send="AnimBracketStart $BSD"/>
+        <On Terms="Behavior.AnathemaLightningStormStun.Off" Send="AnimBracketStop BSD"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter"/>
+        <Model value="SynoidAnathemaEMPPSIScrambler"/>
+        <AutoScaleFactor value="1.000000"/>
+    </CActorModel>
+    <CActorModel id="AnathemaLightningStormModel" parent="ModelAnimationStyleOneShot">
+        <On Terms="Abil.AnathemaLightningStorm.SourceCastStart" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachCenter SJHyperionLightningStormOffset" HoldPosition="1" HoldRotation="1"/>
+        <Model value="SJHyperionLightningStormModel"/>
+    </CActorModel>
+    <CActorModel id="ArtilleryMortarTargetModel" parent="ModelAnimationStyleOneShot">
+        <Remove Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On Terms="ActorCreation" Send="$Birth"/>
+        <On Terms="AnimDone; AnimName Birth" Send="$Stand PlayForever"/>
+        <On Terms="Signal.*.Destroy" Send="SetOpacity 0.000000 0.700000"/>
+        <On Terms="Signal.*.Destroy" Send="TimerSet 0.700000 DelayDestroy"/>
+        <On Terms="TimerExpired; TimerName DelayDestroy" Send="Destroy"/>
+        <On Terms="Effect.HailfireMissileOrdinanceCreatePersistent.Start; At Target" Send="Create"/>
+        <On Terms="ActorCreation" Send="TimerSet 2.500000 Kill"/>
+        <On Terms="TimerExpired; TimerName Kill" Send="Destroy"/>
+        <On Terms="Effect.PhalanxWeapPer.Start; At Effect" Send="Create"/>
+        <Scale value="1.500000"/>
+    </CActorModel>
+    <CActorModel id="ArtilleryMortarSplat" parent="ModelAnimationStyleContinuous">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="Effect.HailfireMissileOrdinanceDummy.Start; At Effect" Send="Create"/>
+        <On Terms="Effect.HailfireMissileOrdinanceDummy.Stop" Send="AnimBracketStop BSD"/>
+        <Model value="ArtilleryMortarCursor"/>
+    </CActorModel>
+    <CActorSound id="Spell_ElectricFieldGenerator2" parent="SoundOneShot">
+        <On Terms="Abil.AnathemaLightningStorm.SourceCastStart" Send="Create"/>
+        <Sound value="Spell_ElectricFieldGenerator"/>
+    </CActorSound>
+    <CActorAction id="MortarArtilleryWeaponAttack" parent="GenericAttack" effectImpact="HailfireMissileOrdinanceDamage" effectLaunch="HailfireMissileOrdinanceLM">
+        <LaunchAttachQuery Methods="AMFilterWeapon02"/>
+        <LaunchAssets Model="FeedbackLaunch" Scale="3.000000,3.000000,12.000000" Sound="tMengskPalace_cannonGunFire_Attack"/>
+        <Missile value="MortarArtilleryWeaponMissile"/>
+        <ImpactMap index="None" Model="HailfireMortarAttackImpact" Sound="Raven_HunterSeekerAttackImpact" ModelReaction="HellstormMissileVolleyImpactReaction"/>
+        <ImpactMap index="Shield" Sound="HellstormMissileVolleyImpactShield" ModelReaction="HellstormMissileVolleyImpactReactionShield"/>
+        <DamageMap index="None" Model="HellstormMissileVolleyDamage" Sound="HellstormMissileVolleyDamage" ModelReaction="HellstormMissileVolleyDamageReaction"/>
+        <DamageMap index="Shield" Sound="" ModelReaction=""/>
+    </CActorAction>
+    <CActorForceSphere id="MortarArtilleryWeaponAttackImpactForce">
+        <On Terms="Effect.HailfireMissileOrdinanceDamage.Start" Send="Create"/>
+        <HostSiteOps Ops="SOpTargetPoint SOpForwardLaunchGuide SOp2DRotation SOpRandomPointInCircleDot35"/>
+        <Duration value="0.150000"/>
+        <Magnitude value="25.000000,12.000000"/>
+        <Radius value="2.150000,0.200000"/>
+    </CActorForceSphere>
+    <CActorModel id="MortarArtilleryWeaponAttackLaunchModelLeft" parent="ModelAnimationStyleOneShot">
+        <On Terms="Effect.HailfireMissileOrdinanceCreatePersistent.Start" Send="Create"/>
+        <Host Subject="_Unit"/>
+        <HostSiteOps Ops="SOpAttachWeaponLeft SOpPointUp1By1"/>
+        <Model value="SynoidOdinGroundAttackLaunch"/>
+    </CActorModel>
+    <CActorModel id="MortarArtilleryWeaponAttackLaunchModelRight" parent="ModelAnimationStyleOneShot">
+        <On Terms="Effect.HailfireMissileOrdinanceCreatePersistent.Start" Send="Create"/>
+        <Host Subject="_Unit"/>
+        <HostSiteOps Ops="SOpAttachWeaponRight SOpPointUp1By1"/>
+        <Model value="SynoidOdinGroundAttackLaunch"/>
+    </CActorModel>
+    <CActorMissile id="MortarArtilleryWeaponMissile" parent="GenericAttackMissileWithDeathAnim" unitName="MortarArtilleryWeaponMissile">
+        <Model value="HailfireArtilleryWeapon"/>
+        <DeathArray index="Normal" ModelLink="HailfireArtilleryWeapon"/>
+    </CActorMissile>
+    <CActorRange id="BuildRangeL">
+        <Flags index="SuppressSaveLoad" value="1"/>
+        <Filter index="Ally" value="1"/>
+        <Filter index="Neutral" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="SelectionLocalUpdate.*.Start; ValidateUnit BuildRangeLargeBC" Send="Create"/>
+        <On Terms="SelectionLocalUpdate.*.Stop" Send="Destroy"/>
+        <On Terms="ActorCreation.CommandOutpostPlaceholder" Send="Create"/>
+        <On Terms="ActorCreation.CommandOutpostPlacementModel" Send="Create"/>
+        <Range value="15.000000"/>
+        <IconArcLength value="1.750000"/>
+    </CActorRange>
+    <CActorAction id="HellstormTurretAirAttack" parent="GenericAttack" effectImpact="HellstormAAMDmg" effectLaunch="HellstormAAMLM">
+        <LaunchAttachQuery Methods="" Fallback="Weapon"/>
+        <LaunchAssets Model="MengskThorAAAttackLaunch" Sound="SiegeTank_AttackLaunch"/>
+        <ImpactMap index="None" Model="LiberatorAGAttackImpact" Sound="VultureSpiderMineAttackImpact"/>
+        <ImpactPhysics Name="JavelinImpact" MatchKeys="Basic" Physics="ThorAAAttackForce"/>
+    </CActorAction>
+    <CActorMissile id="HellstormTurretAirAttackMissile" parent="GenericAttackMissile" unitName="HellstormTurretAirWeapon">
+        <DeathActorModel value="SynoidHailstormMissileVolleyDeath"/>
+        <DeathActorModelLow value="SynoidHailstormMissileVolleyDeath"/>
+    </CActorMissile>
+    <CActorSiteOpLocalOffset id="SOpMoveUpBy5Dot5">
+        <LocalOffset value="0.000000,0.000000,5.500000"/>
+    </CActorSiteOpLocalOffset>
+    <CActorModel id="PropsectorTeamGlow" parent="SynoidGlow">
+        <On Terms="ActorCreation" Send="SetOpacity 0.600000"/>
+        <Scale value="0.800000"/>
+        <AutoScaleFactor value="1.000000"/>
+    </CActorModel>
+    <CActorUnit id="BioSynth" parent="TerranBuildingEx" unitName="BioSynthFacility">
+        <Aliases index="2" removed="1"/>
+        <Macros index="1" value="QueueAnim"/>
+        <Macros value="BuildAnim"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <Macros value="SnowVisualUnitMacroMP"/>
+        <On index="69" Terms="UnitConstruction.BioSynthFacility.Start" Send="Create SynoidBuild"/>
+        <HostSiteOps Ops="TerranBuildingFacing"/>
+        <Model value="BioSynth"/>
+        <ModelFlags index="OutlineOccluder" value="0"/>
+        <CreepHeightClass value=""/>
+        <CreepRateGrow value=""/>
+        <CreepRateShrink value=""/>
+        <BuildModel value="HitTestSphere"/>
+        <DeathArray index="Normal" ActorModel="AR2SynoidTriggeredExplosion" ModelLink="AR2SynoidTriggeredExplosion" VoiceLink=""/>
+        <DeathArray index="Remove" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Blast" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Disintegrate" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Eat" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Electrocute" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Eviscerate" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Fire" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Freeze" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Impact" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Morph" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Reincarnation" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Silentkill" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Squish" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="Timeout" ActorModel="AR2SynoidTriggeredExplosion"/>
+        <DeathArray index="UnderConstruction" ActorModel="AR2SynoidTriggeredExplosion" AnimProps=""/>
+        <DeathArray index="Salvage" ActorModel="AR2SynoidTriggeredExplosion" AnimProps="Death" ModelLink="AR2SynoidTriggeredExplosion"/>
+        <DeathActorModel value="AR2SynoidTriggeredExplosion"/>
+        <DeathActorModelLow value="UnitDeathModelBug"/>
+        <PlacementModel value="BioSynth"/>
+        <PlacementActorModel value="BiosynthPlacement"/>
+        <PlaceholderActorModel value="BiosynthPlaceholder"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <AbilSoundArray/>
+        <BarOffset value="125"/>
+        <BarWidth value="138"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-biosynth.dds"/>
+        </GroupIcon>
+        <GroupSoundArray index="What" value=""/>
+        <GroupSoundArray index="Yes" value=""/>
+        <GroupSoundArray index="Attack" value=""/>
+        <GroupSoundArray index="Board" value=""/>
+        <HeroIcon value="Assets\Textures\btn-missing-kaeo.dds"/>
+        <HighlightTooltip value="Unit/Name/BioSynth"/>
+        <NameOffset value="125"/>
+        <SoundArray index="Birth" value=""/>
+        <SoundArray index="Ready" value=""/>
+        <SoundArray index="Help" value=""/>
+        <SoundArray index="What" value=""/>
+        <SoundArray index="Yes" value=""/>
+        <SoundArray index="Attack" value=""/>
+        <SoundArray index="Pissed" value=""/>
+        <SoundArray index="Movement" value=""/>
+        <SoundArray index="Turning" value=""/>
+        <SoundArray index="Board" value=""/>
+        <SoundArray index="Construction" value=""/>
+        <SoundArray index="Click" value=""/>
+        <SoundArray index="ClickError" value=""/>
+        <SoundArray index="Highlight" value=""/>
+        <StatusBarFlags index="Shields" value="0"/>
+        <StatusBarFlags index="Energy" value="0"/>
+        <StatusBarFlags index="Cargo" value="0"/>
+        <StatusBarFlags index="Duration" value="0"/>
+        <UnitFlags index="ShowBlobShadow" value="0"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-building-biosynth.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-biosynth.dds"/>
+        </Wireframe>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+    </CActorUnit>
+    <CActorModelMaterial id="UmpoweredGlaze" parent="GlazeParent">
+        <On Terms="Behavior.SynoidUnPowered.On" Send="Create"/>
+        <On Terms="ActorCreation" Send="ModelMaterialApplyTo ::Main"/>
+        <On Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death"/>
+        <On Terms="Behavior.SynoidUnPowered.Off" Send="AnimBracketStop BSD"/>
+        <On Terms="ActorCreation" Send="SetTintColor 149,149,149 2.000000"/>
+        <On Terms="ActorDestruction" Send="ClearTintColor"/>
+        <Model value="UnpoweredGlaze"/>
+        <ModelFlags index="AutomateGlobalLoops" value="1"/>
+    </CActorModelMaterial>
+    <CActorModel id="CommandOutpostPlacementModel">
+        <Aliases value="_Main"/>
+        <Aliases value="_Unit"/>
+        <Aliases value="_Selectable"/>
+        <Filter index="Neutral" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="ActorCreation; ModelIsLowQuality" Send="SetOpacity 0.300000"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Placement"/>
+        <On Terms="ActorCreation" Send="$Stand PlayForever"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="Signal.*.HidePlacement" Send="SetVisibility"/>
+        <On Terms="Signal.*.ShowPlacement" Send="SetVisibility 1"/>
+        <On Terms="ActorCreation" Send="Create TownhallBuildRangeSplat"/>
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="ClearTeamColor"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CActorAction id="HellstormMissileVolley" parent="GenericAttack" effectImpact="SynoidHailstormMissilePodsDamage2" effectLaunch="SynoidHailstormMissilePodsLaunchMissile2">
+        <LaunchAttachQuery Methods=""/>
+        <LaunchAssets Model="MengskThorAAAttackLaunch" Sound="MissileTurret_HellstormAttackLaunch"/>
+        <ImpactMap index="None" Model="SynoidHailstormMissileVolleyDeath" Sound="Banshee_AttackImpact2"/>
+        <ImpactModel value="SynoidHailstormMissileVolleyDeath"/>
+    </CActorAction>
+    <CActorMissile id="HellstormMissileVolleyMissile" parent="GenericAttackMissile" unitName="SynoidHailstormMissilesWeapon2">
+        <DeathActorModel value="SynoidHailstormMissileVolleyDeath"/>
+        <DeathActorModelLow value="SynoidHailstormMissileVolleyDeath"/>
+    </CActorMissile>
+    <CActorAction id="WarhoundStingerAttack" parent="GenericAttack" effectImpact="WarhoundStingerU" effectLaunch="WarhoundStingerLM">
+        <LaunchAssets Model="MagrailMunition_Launch" Sound="Loki_CannonLaunch"/>
+        <Missile value="WarhoundStingerMissile"/>
+        <ImpactMap index="None" Sound="Raven_HunterSeekerAttackImpact"/>
+        <LaunchAttachQuery Methods="AMFilterWeapon01"/>
+    </CActorAction>
+    <CActorMissile id="WarhoundStingerMissile" parent="GenericAttackMissile" unitName="WarhoundStinger">
+        <Model value="WarhoundStingerWeapon"/>
+    </CActorMissile>
+    <CActorUnit id="SynoidWarbotSynoid" parent="GenericUnitBase" unitName="ARESSynoid">
+        <Aliases value="_UnitLarge"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit IsWarbotB" Send="DeathCustomize Variation2"/>
+        <On Terms="UnitDeathCustomize; ValidateUnit IsWarbotC" Send="DeathCustomize Variation3"/>
+        <On Terms="Effect.WarbotARight.Start; At Caster" Send="AnimPlay Attack Attack,Right"/>
+        <On Terms="Effect.WarbotALeft.Start; At Caster" Send="AnimPlay Attack Attack,Left"/>
+        <On Terms="Effect.WarbotBPersistent.Start" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.WarbotB.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="WeaponStart.WarbotC.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.WarbotC.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="WeaponStart.WarbotC.AttackStart" Send="TimerSet 1.000000 KillBeam"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Work"/>
+        <On Terms="AnimBracketState.*.BeforeOpening; AnimName Morph" Send="AnimGroupRemove Work"/>
+        <On Terms="UnitMovementUpdate.*.Walk" Send="TimerSet 0.250000 KillBeam"/>
+        <On Terms="TimerExpired; TimerName KillBeam" Target="SynoidWarbotCAttackBeam" Send="Destroy"/>
+        <On Terms="Behavior.WarbotA.On" Send="AnimGroupApply A"/>
+        <On Terms="Behavior.WarbotA.On" Send="AnimBracketStart Morph Stand,Work,End IGNORE Stand,Work,Start"/>
+        <On Terms="Behavior.WarbotA.Off" Send="AnimBracketStop Morph"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName Morph" Send="AnimGroupRemove A"/>
+        <On Terms="Behavior.WarbotB.On" Send="AnimGroupApply B"/>
+        <On Terms="Behavior.WarbotB.On" Send="AnimBracketStart Morph Stand,Work,End IGNORE Stand,Work,Start"/>
+        <On Terms="Behavior.WarbotB.Off" Send="AnimBracketStop Morph"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName Morph" Send="AnimGroupRemove B"/>
+        <On Terms="Behavior.WarbotC.On" Send="AnimGroupApply C"/>
+        <On Terms="Behavior.WarbotC.On" Send="AnimBracketStart Morph Stand,Work,End IGNORE Stand,Work,Start"/>
+        <On Terms="Behavior.WarbotC.Off" Send="AnimBracketStop Morph"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName Morph" Send="AnimGroupRemove C"/>
+        <On Terms="AnimBracketState.*.AfterClosing; AnimName Morph" Send="AnimGroupApply Work"/>
+        <On Terms="UnitConstruction" Send="SetFacing 225.000000"/>
+        <Model value="SynoidWarbot"/>
+        <BuildModel value="SynoidWarbot"/>
+        <DeathArray index="Normal" ModelLink="SynoidWarbotDeath" SoundLink="Terran_ExplosionLarge"/>
+        <DeathCustoms ModelLink="SynoidWarbotDeathB" Name="Variation2"/>
+        <DeathCustoms ModelLink="SynoidWarbotDeathC" Name="Variation3"/>
+        <DeathActorModelLow value="UnitDeathModel"/>
+        <PlacementModel value="SynoidWarbot"/>
+        <PlacementSound value="Terran_BuildingPlacement"/>
+        <PlacementActorModel value="SynoidWarbotPlacement"/>
+        <PlaceholderActorModel value="SynoidWarbotPlaceholder"/>
+        <PortraitModel value="SynoidARESPortrait"/>
+        <BarOffset value="180"/>
+        <BarWidth value="138"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-warbot.dds"/>
+        </GroupIcon>
+        <HighlightTooltip value="Unit/Name/WarbotSynoid"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-vehicleplatinglevel0.dds"/>
+        <NameOffset value="40"/>
+        <SoundArray index="Ready" value="SynoidWarbot_Ready"/>
+        <SoundArray index="What" value="SynoidWarbot_What"/>
+        <SoundArray index="Yes" value="SynoidWarbot_Yes"/>
+        <SoundArray index="Attack" value="SynoidWarbot_Attack"/>
+        <SoundArray index="Pissed" value="SynoidWarbot_Pissed"/>
+        <UnitBorderNormalColor value="150,150,150"/>
+        <UnitBorderSubgroupColor value="255,255,255"/>
+        <UnitFlags index="SuppressStandIntro" value="1"/>
+        <UnitFlags index="SuppressWalkIntro" value="1"/>
+        <UnitFlags index="SuppressWalkOutro" value="1"/>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-ares.dds"/>
+        <UnitKillRank Text="UnitKillRank/WarbotSynoid"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-terran-warbot.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorSite id="SynoidWarbotCAttackDamageSite" parent="SiteUNIT">
+        <HostSiteOps Ops="HellionAttackDamageSiteOpForward" HoldRotation="1"/>
+    </CActorSite>
+    <CActorAction id="SynoidWarbotCAttack" parent="GenericAttackBase">
+        <BeamScope value="Caster"/>
+        <LaunchAttachQuery Methods="SynoidWarbotCFilter"/>
+        <LaunchAssets Model="" Sound="SynoidWarbot_FlameThrowerAttackLaunch"/>
+        <ImpactMap index="None" Sound="SynoidWarbot_FlameThrowerAttackImpact"/>
+        <DamageSite value="HellionAttackDamageSite"/>
+        <On Terms="Effect.WarbotCCP.Start; At Caster" Send="Create"/>
+        <On Terms="Effect.WarbotC.Start; At Caster; FromEffectTreeDescendant" Send="ActionDamage"/>
+    </CActorAction>
+    <CActorTurret id="SynoidWarbotTurret">
+        <On Terms="TurretEnable.Warbot" Send="Create"/>
+    </CActorTurret>
+    <CActorSiteOpBanker id="SOpSynoidBankerWraith" parent="SOpBanker">
+        <RollAngleMax value="75.000000"/>
+        <RollInRate value="23.450001"/>
+        <RollOutRate value="18.799999"/>
+    </CActorSiteOpBanker>
+    <CActorBeamSimple id="SynoidNanoRepairBeam" parent="BeamSimpleAnimationStyleContinuous">
+        <On Terms="Effect.NanoRepair.TargetStop" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="SetTintColor 0,115,255"/>
+        <HostLaunch Subject="::global.NanoRepairLaunch"/>
+        <HostImpact Subject="::global.NanoRepairImpact"/>
+    </CActorBeamSimple>
+    <CActorMissile id="SynoidHailstormMissileVolleyMissile" parent="GenericAttackMissile" unitName="SynoidHailstormMissilesWeapon">
+        <On Terms="ActorDestruction" Send="Create HailstormMissileVolleyDeath"/>
+    </CActorMissile>
+    <CActorModel id="SynoidHailstormMissileVolleyDeath" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Inherits index="BaseModelScale" value="1"/>
+        <Inherits index="Scale" value="1"/>
+    </CActorModel>
+    <CActorAction id="SynoidHailstormMissileVolley" parent="GenericAttack" effectImpact="SynoidHailstormMissilePodsDamage" effectLaunch="SynoidHailstormMissilePodsLaunchMissile">
+        <LaunchAttachQuery Methods=""/>
+        <LaunchAssets Sound="MissileTurret_HellstormAttackLaunch"/>
+        <ImpactMap index="None" Sound="MissileTurret_HellstormAttackImpact"/>
+    </CActorAction>
+    <CActorRange id="SynoidYamatoRange" parent="RangeAbil" abil="SynoidYamato"/>
+    <CActorAction id="SynoidYamatoAAttack" parent="GenericAttack" effectImpact="SynoidYamatoADamage" effectLaunch="SynoidYamatoA">
+        <LaunchAttachQuery Methods="Weapon 12"/>
+        <LaunchAssets Sound="SynoidCapitalShip_YamatoAttackLaunch"/>
+        <ImpactSiteOps Ops="SOpForwardLaunchGuide SOp2DRotation" HoldPosition="1"/>
+        <ImpactAttachQuery Methods="Origin"/>
+        <ImpactMap index="None" Sound="Protoss_ExplosionLarge"/>
+        <ImpactMap index="Miss" Model="None"/>
+        <ShieldFlashType value="Full"/>
+    </CActorAction>
+    <CActorAction id="SynoidYamatoBAttack" parent="GenericAttack" effectImpact="SynoidYamatoBDamage" effectLaunch="SynoidYamatoB">
+        <LaunchAttachQuery Methods="Weapon 13"/>
+        <LaunchAssets Sound="SynoidCapitalShip_YamatoAttackLaunch"/>
+        <ImpactSiteOps Ops="SOpForwardLaunchGuide SOp2DRotation" HoldPosition="1"/>
+        <ImpactAttachQuery Methods="Origin"/>
+        <ImpactMap index="None" Sound="Protoss_ExplosionLarge"/>
+        <ImpactMap index="Miss" Model="None"/>
+        <ShieldFlashType value="Full"/>
+    </CActorAction>
+    <CActorSound id="SynoidCapitalShip_YamatoAttackChargeUp" parent="SoundContinuous">
+        <Host Subject="_Selectable"/>
+        <On Terms="Abil.SJPirateYamato.SourcePrepStart" Send="Create"/>
+        <On Terms="Abil.SJPirateYamato.SourcePrepStop" Send="Destroy"/>
+    </CActorSound>
+    <CActorSound id="SynoidFireSuppressionBots_Loop" parent="SoundContinuous"/>
+</Catalog>

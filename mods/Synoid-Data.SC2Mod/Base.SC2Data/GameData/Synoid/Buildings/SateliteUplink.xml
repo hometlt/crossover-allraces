@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilEffectInstant id="SynoidSalvageRefundSateliteUplink" parent="Refund">
+        <Name value="Abil/Name/SynoidSalvageRefundSateliteUplink"/>
+        <DataCollection value="SynoidSalvageRefundHellStorm"/>
+        <Cost>
+            <Resource index="Minerals" value="-125"/>
+            <Display index="Minerals" value="1"/>
+            <Display index="Vespene" value="1"/>
+            <Vital index="Life" value="680"/>
+        </Cost>
+        <AINotifyEffect value="SynoidSalvageRefundHellStorm"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="SynoidSalvage">
+            <Flags index="ToSelection" value="1"/>
+        </CmdButtonArray>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+    </CAbilEffectInstant>
+    <CAbilResearch id="SatUplinkResearch">
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <InfoArray index="Research1" Time="60" Upgrade="CommandExplosiveGenerator">
+            <Resource index="Minerals" value="100"/>
+            <Resource index="Vespene" value="100"/>
+            <Button DefaultButtonFace="ResearchExplosiveDrop" Requirements="LearnExplosiveGenerator"/>
+        </InfoArray>
+        <InfoArray index="Research2" Time="90" Upgrade="HellstormJavelinMissiles">
+            <Resource index="Minerals" value="75"/>
+            <Resource index="Vespene" value="50"/>
+            <Button DefaultButtonFace="ResearchJavelinMissiles" Requirements="LearnJavelinMissiles"/>
+        </InfoArray>
+        <InfoArray index="Research3" Time="80" Upgrade="PredatorEMPShockwave">
+            <Resource index="Minerals" value="125"/>
+            <Resource index="Vespene" value="100"/>
+            <Button DefaultButtonFace="LinkEMPShockwave" Requirements="LearnEMPShockwave"/>
+        </InfoArray>
+        <InfoArray index="Research4" Time="110" Upgrade="DroneFabricationUpgrade">
+            <Button DefaultButtonFace="LinkWarDroneFabricationOverdrive" Requirements="LearnWarDroneUpgrade"/>
+        </InfoArray>
+        <InfoArray index="Research25" Time="160" Upgrade="SynoidInfantryArmorLevel1">
+            <Resource index="Minerals" value="100"/>
+            <Resource index="Vespene" value="100"/>
+            <Button DefaultButtonFace="SynoidInfantryArmorLevel1" Requirements="LearnSynoidInfantryArmor1"/>
+        </InfoArray>
+        <InfoArray index="Research26" Time="200" Upgrade="SynoidInfantryArmorLevel2">
+            <Resource index="Minerals" value="150"/>
+            <Resource index="Vespene" value="150"/>
+            <Button DefaultButtonFace="SynoidInfantryArmorLevel2" Requirements="LearnSynoidInfantryArmor2"/>
+        </InfoArray>
+        <InfoArray index="Research27" Time="220" Upgrade="SynoidInfantryArmorLevel3">
+            <Resource index="Minerals" value="200"/>
+            <Resource index="Vespene" value="200"/>
+            <Button DefaultButtonFace="SynoidInfantryArmorLevel3" Requirements="LearnSynoidInfantryArmor3"/>
+        </InfoArray>
+        <InfoArray index="Research28" Time="160" Upgrade="SynoidInfantryWeaponsLevel1">
+            <Resource index="Minerals" value="100"/>
+            <Resource index="Vespene" value="100"/>
+            <Button DefaultButtonFace="SynoidInfantryWeaponsLevel1" Requirements="LearnSynoidInfantryWeapon1"/>
+        </InfoArray>
+        <InfoArray index="Research29" Time="200" Upgrade="SynoidInfantryWeaponsLevel2">
+            <Resource index="Minerals" value="150"/>
+            <Resource index="Vespene" value="150"/>
+            <Button DefaultButtonFace="SynoidInfantryWeaponsLevel2" Requirements="LearnSynoidInfantryWeapon2"/>
+        </InfoArray>
+        <InfoArray index="Research30" Time="220" Upgrade="SynoidInfantryWeaponsLevel3">
+            <Resource index="Minerals" value="200"/>
+            <Resource index="Vespene" value="200"/>
+            <Button DefaultButtonFace="SynoidInfantryWeaponsLevel3" Requirements="LearnSynoidInfantryWeapon3"/>
+        </InfoArray>
+        <Activity value="UI/Uplinking"/>
+    </CAbilResearch>
+    <CActorModel id="SatUplinkPlaceholder">
+        <Aliases value="_Main"/>
+        <Aliases value="_Unit"/>
+        <Aliases value="_Selectable"/>
+        <Filter index="Neutral" value="1"/>
+        <Filter index="Enemy" value="1"/>
+        <FogVisibility value="Visible"/>
+        <On Terms="ActorCreation; ModelIsLowQuality" Send="SetOpacity 0.300000"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Placement"/>
+        <On Terms="ActorCreation" Send="$Stand PlayForever"/>
+        <On Terms="ActorOrphan" Send="Destroy"/>
+        <On Terms="Signal.*.HidePlacement" Send="SetVisibility"/>
+        <On Terms="Signal.*.ShowPlacement" Send="SetVisibility 1"/>
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="AnimSetPausedAll"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Work Work {} Instant"/>
+        <On Terms="ActorCreation" Send="ClearTeamColor"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise ExtractorBuildFacing"/>
+        <Model value="PlacementModel"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CActorModel id="SatUplinkPlacement" parent="PlacementModel">
+        <On Terms="ActorCreation" Send="SetTintColor {128,255,0 6.000000}"/>
+        <On Terms="ActorCreation" Send="SetCastShadows"/>
+        <On Terms="ActorCreation" Send="AnimSetPausedAll"/>
+        <On Terms="ActorCreation" Send="AnimGroupApply Work Work {} Instant"/>
+        <On Terms="ActorCreation" Send="ClearTeamColor"/>
+        <HostSiteOps Ops="SOpShadowAsyncPrecise ExtractorBuildFacing"/>
+        <ModelFlags index="WireframeRender" value="1"/>
+    </CActorModel>
+    <CActorUnit id="SateliteUplink" parent="TerranBuildingEx" unitName="SateliteUplink">
+        <Aliases value="_UnitHuge"/>
+        <HostSiteOps Ops="ExtractorBuildFacing"/>
+        <CreepHeightClass value="Medium"/>
+        <DeathArray index="UnderConstruction" ModelLink="TerranBuildingDeath" SoundLink="EngineeringBay_Explode"/>
+        <PlacementModel value="SateliteUplink"/>
+        <PortraitModel value="SynoidBuildingPortrait"/>
+        <BarOffset value="110"/>
+        <BarWidth value="135"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\wireframe-terran-psidisintegratorpowerlink.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\wireframe-terran-psidisintegratorpowerlink.dds"/>
+        <NameOffset value="110"/>
+        <SoundArray index="Ready" value="EngineeringBay_Ready"/>
+        <SoundArray index="What" value="EngineeringBay_What"/>
+        <UnitIcon value="Assets\Textures\wireframe-terran-psidisintegratorpowerlink.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\wireframe-terran-psidisintegratorpowerlink.dds"/>
+        </Wireframe>
+        <On index="69" Terms="UnitConstruction.SateliteUplink.Start" Send="Create SynoidBuild"/>
+        <On Terms="Abil.que5.Start" Send="AnimGroupRemove Stand,Work"/>
+        <On Terms="Abil.que5.Stop" Send="AnimGroupApply Stand,Work Stand,Work,Start Stand,Work,End"/>
+        <On Terms="UnitBirth" Send="AnimGroupApply Stand,Work Stand,Work,Start Stand,Work,End"/>
+        <BuildModel value="HitTestSphere"/>
+        <DeathActorModel value="UnitDeathModelBug"/>
+        <DeathActorModelLow value="UnitDeathModelBug"/>
+        <PlacementActorModel value="SatUplinkPlacement"/>
+        <PlaceholderActorModel value="SatUplinkPlaceholder"/>
+        <AbilSoundArray/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-swann-hellarmor.dds"/>
+    </CActorUnit>
+    <CActorModel id="UnitDeathModelBug" parent="UnitDeathModel">
+        <On Terms="ActorCreation" Send="TimerSet 6.000000 Unbug"/>
+        <On Terms="TimerExpired; TimerName Unbug" Send="SetOpacity 0.000000 4.000000"/>
+        <On Terms="TimerExpired; TimerName Unbug" Send="TimerSet 4.000000 D"/>
+        <On Terms="TimerExpired; TimerName D" Send="Destroy"/>
+        <Model value="UnitDeathModelBug"/>
+    </CActorModel>
+    <CBehaviorBuff id="SwapToJavelinMissiles">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Synoid,AbilityorEffectType:Structures"/>
+        <Requirements value="HellstormJavelinMissiles"/>
+        <InitialEffect value="MissileTurretWeaponSwapSwitchToHailstorm"/>
+        <Modification>
+            <WeaponEnableArray value="HellstormTurretAirWeapon"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CModel id="SateliteUplink" parent="EngineeringBayBase">
+        <Model value="Assets\Doodads\TerrainObjectDisintegratorPowerLinkDoodad\TerrainObjectDisintegratorPowerLinkDoodad.m3"/>
+        <Radius value="1.300000"/>
+        <ScaleMax value="0.550000,0.550000,0.550000"/>
+        <ScaleMin value="0.550000,0.550000,0.550000"/>
+        <EditorCategories value="Race:Synoid"/>
+    </CModel>
+    <CRequirement id="LearnSynoidInfantryArmor1">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Show" Link="EqCountUpgradeSynoidInfantryArmorLevel1QueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirement id="LearnSynoidInfantryArmor2">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="AndEq3864317103CountUpgradeSynoidInfantryArmorLevel1CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat"/>
+        <NodeArray index="Show" Link="EqCountUpgradeSynoidInfantryArmorLevel2QueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirement id="LearnSynoidInfantryArmor3">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="AndEq1890381192CountUpgradeSynoidInfantryArmorLevel2CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat"/>
+        <NodeArray index="Show" Link="EqCountUpgradeSynoidInfantryArmorLevel3QueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirement id="LearnSynoidInfantryWeapon1">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Show" Link="EqCountUpgradeSynoidInfantryWeaponsLevel1QueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirement id="LearnSynoidInfantryWeapon2">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="AndEq2674615841CountUpgradeSynoidInfantryWeaponsLevel1CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat"/>
+        <NodeArray index="Show" Link="EqCountUpgradeSynoidInfantryWeaponsLevel2QueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirement id="LearnSynoidInfantryWeapon3">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="AndEq2521347109CountUpgradeSynoidInfantryWeaponsLevel2CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat"/>
+        <NodeArray index="Show" Link="EqCountUpgradeSynoidInfantryWeaponsLevel3QueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirement id="LearnWarDroneUpgrade">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Show" Link="EqCountUpgradeDroneFabricationUpgradeQueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirement id="EMPShockwaveResearched">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="CountUpgradePredatorEMPShockwaveCompleteOnly3128686876TechTreeCheat"/>
+    </CRequirement>
+    <CRequirement id="HellstormJavelinMissiles">
+        <EditorCategories value="Race:Synoid"/>
+        <NodeArray index="Show" Link="AndCountUpgradeHellstormJavelinMissilesCompleteOnly3501494175EqCountBehaviorSwapToJavelinMissilesCompleteOnlyAtUnit0"/>
+    </CRequirement>
+    <CRequirement id="ExplosiveGeneratorResearched">
+        <EditorCategories value="Race:Synoid,TechType:Unit"/>
+        <CanBeSuppressed index="Use" value="0"/>
+        <NodeArray index="Use" Link="CountUpgradeCommandExplosiveGeneratorCompleteOnly1354254058TechTreeCheat"/>
+    </CRequirement>
+    <CRequirement id="LearnExplosiveGenerator">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Show" Link="EqCountUpgradeCommandExplosiveGeneratorQueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirement id="LearnEMPShockwave">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Show" Link="EqCountUpgradePredatorEMPShockwaveQueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirement id="LearnJavelinMissiles">
+        <EditorCategories value="Race:Synoid,TechType:Upgrade"/>
+        <NodeArray index="Show" Link="EqCountUpgradeHellstormJavelinMissilesQueuedOrBetter0"/>
+    </CRequirement>
+    <CRequirementAnd id="AndCountUpgradeHellstormJavelinMissilesCompleteOnly3501494175EqCountBehaviorSwapToJavelinMissilesCompleteOnlyAtUnit0">
+        <OperandArray value="CountUpgradeHellstormJavelinMissilesCompleteOnly3501494175"/>
+        <OperandArray value="EqCountBehaviorSwapToJavelinMissilesCompleteOnlyAtUnit0"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndEq1890381192CountUpgradeSynoidInfantryArmorLevel2CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat">
+        <OperandArray value="Eq1890381192CountUpgradeSynoidInfantryArmorLevel2CompleteOnly1"/>
+        <OperandArray value="CountUnitMunitionsDepotCompleteOnlyTechTreeCheat"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndEq2521347109CountUpgradeSynoidInfantryWeaponsLevel2CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat">
+        <OperandArray value="Eq2521347109CountUpgradeSynoidInfantryWeaponsLevel2CompleteOnly1"/>
+        <OperandArray value="CountUnitMunitionsDepotCompleteOnlyTechTreeCheat"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndEq2674615841CountUpgradeSynoidInfantryWeaponsLevel1CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat">
+        <OperandArray value="Eq2674615841CountUpgradeSynoidInfantryWeaponsLevel1CompleteOnly1"/>
+        <OperandArray value="CountUnitMunitionsDepotCompleteOnlyTechTreeCheat"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndEq3864317103CountUpgradeSynoidInfantryArmorLevel1CompleteOnly1CountUnitMunitionsDepotCompleteOnlyTechTreeCheat">
+        <OperandArray value="Eq3864317103CountUpgradeSynoidInfantryArmorLevel1CompleteOnly1"/>
+        <OperandArray value="CountUnitMunitionsDepotCompleteOnlyTechTreeCheat"/>
+    </CRequirementAnd>
+    <CRequirementCountBehavior id="CountBehaviorSwapToJavelinMissilesCompleteOnlyAtUnit">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SwapToJavelinMissiles" State="CompleteOnlyAtUnit"/>
+    </CRequirementCountBehavior>
+    <CRequirementCountUnit id="CountUnitSateliteUplinkCompleteOnly383681811">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SateliteUplink" State="CompleteOnly"/>
+    </CRequirementCountUnit>
+    <CRequirementCountUpgrade id="CountUpgradeCommandExplosiveGeneratorCompleteOnly1354254058TechTreeCheat">
+        <Count Link="CommandExplosiveGenerator" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeCommandExplosiveGeneratorQueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="CommandExplosiveGenerator" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeDroneFabricationUpgradeQueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="DroneFabricationUpgrade" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeHellstormJavelinMissilesCompleteOnly3501494175">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="HellstormJavelinMissiles" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeHellstormJavelinMissilesQueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="HellstormJavelinMissiles" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradePredatorEMPShockwaveCompleteOnly3128686876TechTreeCheat">
+        <Count Link="PredatorEMPShockwave" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradePredatorEMPShockwaveQueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="PredatorEMPShockwave" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidInfantryArmorLevel1CompleteOnly">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidInfantryArmorLevel1" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidInfantryArmorLevel1QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidInfantryArmorLevel1" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidInfantryArmorLevel2CompleteOnly">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidInfantryArmorLevel2" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidInfantryArmorLevel2QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidInfantryArmorLevel2" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidInfantryArmorLevel3QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidInfantryArmorLevel3" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidInfantryWeaponsLevel1CompleteOnly">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidInfantryWeaponsLevel1" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidInfantryWeaponsLevel1QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidInfantryWeaponsLevel1" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidInfantryWeaponsLevel2CompleteOnly">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidInfantryWeaponsLevel2" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidInfantryWeaponsLevel2QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidInfantryWeaponsLevel2" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeSynoidInfantryWeaponsLevel3QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="SynoidInfantryWeaponsLevel3" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementEq id="Eq1890381192CountUpgradeSynoidInfantryArmorLevel2CompleteOnly1">
+        <OperandArray index="0" value="CountUpgradeSynoidInfantryArmorLevel2CompleteOnly"/>
+        <OperandArray index="1" value="1"/>
+    </CRequirementEq>
+    <CRequirementEq id="Eq2521347109CountUpgradeSynoidInfantryWeaponsLevel2CompleteOnly1">
+        <OperandArray index="0" value="CountUpgradeSynoidInfantryWeaponsLevel2CompleteOnly"/>
+        <OperandArray index="1" value="1"/>
+    </CRequirementEq>
+    <CRequirementEq id="Eq2674615841CountUpgradeSynoidInfantryWeaponsLevel1CompleteOnly1">
+        <OperandArray index="0" value="CountUpgradeSynoidInfantryWeaponsLevel1CompleteOnly"/>
+        <OperandArray index="1" value="1"/>
+    </CRequirementEq>
+    <CRequirementEq id="Eq3864317103CountUpgradeSynoidInfantryArmorLevel1CompleteOnly1">
+        <OperandArray index="0" value="CountUpgradeSynoidInfantryArmorLevel1CompleteOnly"/>
+        <OperandArray index="1" value="1"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountBehaviorSwapToJavelinMissilesCompleteOnlyAtUnit0">
+        <OperandArray index="0" value="CountBehaviorSwapToJavelinMissilesCompleteOnlyAtUnit"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountUpgradeCommandExplosiveGeneratorQueuedOrBetter0">
+        <OperandArray index="0" value="CountUpgradeCommandExplosiveGeneratorQueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountUpgradeDroneFabricationUpgradeQueuedOrBetter0">
+        <OperandArray index="0" value="CountUpgradeDroneFabricationUpgradeQueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountUpgradeHellstormJavelinMissilesQueuedOrBetter0">
+        <OperandArray index="0" value="CountUpgradeHellstormJavelinMissilesQueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountUpgradePredatorEMPShockwaveQueuedOrBetter0">
+        <OperandArray index="0" value="CountUpgradePredatorEMPShockwaveQueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountUpgradeSynoidInfantryArmorLevel1QueuedOrBetter0">
+        <OperandArray index="0" value="CountUpgradeSynoidInfantryArmorLevel1QueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountUpgradeSynoidInfantryArmorLevel2QueuedOrBetter0">
+        <OperandArray index="0" value="CountUpgradeSynoidInfantryArmorLevel2QueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountUpgradeSynoidInfantryArmorLevel3QueuedOrBetter0">
+        <OperandArray index="0" value="CountUpgradeSynoidInfantryArmorLevel3QueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountUpgradeSynoidInfantryWeaponsLevel1QueuedOrBetter0">
+        <OperandArray index="0" value="CountUpgradeSynoidInfantryWeaponsLevel1QueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountUpgradeSynoidInfantryWeaponsLevel2QueuedOrBetter0">
+        <OperandArray index="0" value="CountUpgradeSynoidInfantryWeaponsLevel2QueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CRequirementEq id="EqCountUpgradeSynoidInfantryWeaponsLevel3QueuedOrBetter0">
+        <OperandArray index="0" value="CountUpgradeSynoidInfantryWeaponsLevel3QueuedOrBetter"/>
+        <OperandArray index="1" value="0"/>
+    </CRequirementEq>
+    <CUnit id="SateliteUplink" parent="ARSynoidDataSyndBuilding">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Phased" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="850"/>
+        <LifeMax value="850"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="125"/>
+        <RepairTime value="35"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5"/>
+        <AbilArray Link="SatUplinkResearch"/>
+        <AbilArray Link="SalvageBunkerRefund"/>
+        <AbilArray Link="NukePackArmCharge"/>
+        <AbilArray Link="SynoidSalvageRefundSateliteUplink"/>
+        <BehaviorArray Link="RegenBioSteel"/>
+        <BehaviorArray Link="SynoidUnPowered"/>
+        <CardLayouts>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="ResearchJavelinMissiles" Type="AbilCmd" AbilCmd="SatUplinkResearch,Research2" Row="1" Column="0"/>
+            <LayoutButtons Face="SynoidInfantryWeaponsLevel1" Type="AbilCmd" AbilCmd="SatUplinkResearch,Research28" Row="0" Column="0"/>
+            <LayoutButtons Face="SynoidInfantryWeaponsLevel2" Type="AbilCmd" AbilCmd="SatUplinkResearch,Research29" Row="0" Column="0"/>
+            <LayoutButtons Face="SynoidInfantryWeaponsLevel3" Type="AbilCmd" AbilCmd="SatUplinkResearch,Research30" Row="0" Column="0"/>
+            <LayoutButtons Face="SynoidInfantryArmorLevel1" Type="AbilCmd" AbilCmd="SatUplinkResearch,Research25" Row="0" Column="1"/>
+            <LayoutButtons Face="SynoidInfantryArmorLevel2" Type="AbilCmd" AbilCmd="SatUplinkResearch,Research26" Row="0" Column="1"/>
+            <LayoutButtons Face="SynoidInfantryArmorLevel3" Type="AbilCmd" AbilCmd="SatUplinkResearch,Research27" Row="0" Column="1"/>
+            <LayoutButtons Face="SynoidSalvage" Type="AbilCmd" AbilCmd="SynoidSalvageRefundSateliteUplink,Execute" Row="2" Column="2"/>
+            <LayoutButtons Face="NukePackArm" Type="AbilCmd" AbilCmd="NukePackArmCharge,On" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.25"/>
+        <SeparationRadius value="1.25"/>
+        <Footprint value="Footprint3x3Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <ScoreMake value="125"/>
+        <ScoreKill value="125"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="18"/>
+        <MinimapRadius value="1.75"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <GlossaryPriority value="15"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+    </CUnit>
+    <CUpgrade id="CommandExplosiveGenerator">
+        <Flags index="TechTreeCheat" value="1"/>
+        <Flags index="UpgradeCheat" value="0"/>
+        <InfoTooltipPriority value="2"/>
+        <Icon value="Assets\Textures\btn-progression-hornerhan-8-supplydepot.dds"/>
+        <Race value="Synd"/>
+        <ScoreResult value="BuildOrder"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:Talents"/>
+        <AffectedUnitArray value="MycoChoir"/>
+    </CUpgrade>
+    <CUpgrade id="DroneFabricationUpgrade">
+        <EffectArray Operation="Set" Reference="Effect,SatComWarDronesCP,PeriodCount" Value="3"/>
+        <EffectArray Operation="Set" Reference="Abil,SatComDeployWarDrones,Cost[0].Resource[Minerals]" Value="115"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:Talents"/>
+        <AffectedUnitArray value="SatComTower"/>
+    </CUpgrade>
+    <CUpgrade id="HellstormJavelinMissiles">
+        <Flags index="UpgradeCheat" value="0"/>
+        <EffectArray Operation="Set" Reference="Weapon,HellstormTurretAirWeapon,Options[Disabled]" Value="0"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:Talents"/>
+        <AffectedUnitArray value="HellstormTurret"/>
+        <Race value="Synd"/>
+        <Icon value="Assets\Textures\btn-ability-stetmann-hydraliskmissilepoweron.dds"/>
+    </CUpgrade>
+    <CUpgrade id="PredatorEMPShockwave">
+        <Flags index="UpgradeCheat" value="0"/>
+        <EditorCategories value="Race:Synoid,UpgradeType:Talents"/>
+        <AffectedUnitArray value="EnthralledSynoid"/>
+        <Race value="Synd"/>
+    </CUpgrade>
+    <CUpgrade id="SynoidInfantryArmorLevel1" parent="SynoidInfantryArmors">
+        <Name value="Upgrade/Name/SynoidInfantryArmorLevel1"/>
+        <EffectArray Operation="Set" Reference="Actor,Cremator,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel1.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Prospector,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel1.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Servitor,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel1.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Bloodletter,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel1.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Atrocity,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel1.dds"/>
+        <EffectArray Reference="Unit,Atrocity,ShieldArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,Atrocity,ShieldArmor" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="SynoidInfantryArmorLevel2" parent="SynoidInfantryArmors">
+        <Name value="Upgrade/Name/SynoidInfantryArmorLevel2"/>
+        <Icon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Cremator,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Prospector,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Servitor,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Bloodletter,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Atrocity,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel2.dds"/>
+        <EffectArray Reference="Unit,Atrocity,ShieldArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,Atrocity,ShieldArmor" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="SynoidInfantryArmorLevel3" parent="SynoidInfantryArmors">
+        <Name value="Upgrade/Name/SynoidInfantryArmorLevel3"/>
+        <Icon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Cremator,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Prospector,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Servitor,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Bloodletter,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Actor,Atrocity,LifeArmorIcon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel3.dds"/>
+        <EffectArray Reference="Unit,Atrocity,ShieldArmorLevel" Value="1"/>
+        <EffectArray Reference="Unit,Atrocity,ShieldArmor" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="SynoidInfantryWeaponsLevel1" parent="SynoidInfantryWeapons">
+        <Name value="Upgrade/Name/SynoidInfantryWeaponsLevel1"/>
+        <Icon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel1.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,Bloodletter,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel1.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,Servitor,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel1.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,Prospector,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel1.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,AtrocityMissiles,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel1.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,ServitorB,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel1.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,SynoidCrematorDeflectionBeam,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel1.dds"/>
+        <EffectArray Reference="Weapon,SynoidCrematorDeflectionBeam,Level" Value="1"/>
+        <EffectArray Reference="Effect,SynoidCrematorInterceptionBeam,Amount" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="SynoidInfantryWeaponsLevel2" parent="SynoidInfantryWeapons">
+        <Name value="Upgrade/Name/SynoidInfantryWeaponsLevel2"/>
+        <Icon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,Bloodletter,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,Servitor,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,Prospector,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,AtrocityMissiles,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,ServitorB,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel2.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,SynoidCrematorDeflectionBeam,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel2.dds"/>
+        <EffectArray Reference="Weapon,SynoidCrematorDeflectionBeam,Level" Value="1"/>
+        <EffectArray Reference="Effect,SynoidCrematorInterceptionBeam,Amount" Value="1"/>
+    </CUpgrade>
+    <CUpgrade id="SynoidInfantryWeaponsLevel3" parent="SynoidInfantryWeapons">
+        <Name value="Upgrade/Name/SynoidInfantryWeaponsLevel3"/>
+        <Icon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,Bloodletter,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,Servitor,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,Prospector,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,AtrocityMissiles,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,ServitorB,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel3.dds"/>
+        <EffectArray Operation="Set" Reference="Weapon,SynoidCrematorDeflectionBeam,Icon" Value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionweaponslevel3.dds"/>
+        <EffectArray Reference="Weapon,SynoidCrematorDeflectionBeam,Level" Value="1"/>
+        <EffectArray Reference="Effect,SynoidCrematorInterceptionBeam,Amount" Value="1"/>
+    </CUpgrade>
+    <CValidatorPlayerRequirement id="EMPShockwaveResearch">
+        <Find value="1"/>
+        <Value value="EMPShockwaveResearched"/>
+    </CValidatorPlayerRequirement>
+    <CValidatorPlayerRequirement id="HasExplosiveGenerator">
+        <Value value="ExplosiveGeneratorResearched"/>
+    </CValidatorPlayerRequirement>
+</Catalog>

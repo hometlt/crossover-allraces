@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorUnit id="Atrocity" parent="GenericUnitBase" unitName="Atrocity">
+        <Aliases value="_UnitLarge"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <On Terms="WeaponStart.AtrocityMissiles.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.AtrocityMissiles.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="UnitBirth.Atrocity" Send="TerrainSquibActivateGroup RippleStandard"/>
+        <Scale value="0.800000"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <DeathArray index="Normal" ModelLink="GoliathDeath" SoundLink="Goliath_Explode"/>
+        <DeathCustoms>
+            <ModelLink value="DeathVoidShadowMedium"/>
+            <SoundLink value="ShadowUnit_DeathFX"/>
+            <VoiceLink value="ShadowUnit_DeathVox"/>
+            <Name value="Shadow"/>
+        </DeathCustoms>
+        <DeathActorModel value="GoliathDeath"/>
+        <PortraitModel value="Hydralisk_RCZ_Portrait"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="1.000000"/>
+            <RangeDown value="1.000000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleMassive2"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="3.6093"/>
+        <BarOffset value="75"/>
+        <BarWidth value="66"/>
+        <GroupIcon>
+            <Image value="Assets\Icons\Synoid\wireframe-unit-alienmech.dds"/>
+        </GroupIcon>
+        <GroupSoundArray index="Birth" value="Goliath_Ready_NP"/>
+        <GroupSoundArray index="Ready" value="Goliath_Ready_NP"/>
+        <GroupSoundArray index="Help" value="Goliath_Death_NP"/>
+        <GroupSoundArray index="What" value="Goliath_What_NP"/>
+        <GroupSoundArray index="Yes" value="Goliath_Attack_NP"/>
+        <GroupSoundArray index="Attack" value="Goliath_Attack_NP"/>
+        <GroupSoundArray index="Pissed" value="Goliath_What_NP"/>
+        <HeroIcon value="Assets\Icons\Synoid\btn-synoid-unit-blight.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel0.dds"/>
+        <ShieldArmorIcon value="Assets\Textures\btn-upgrade-stetmann-zerglinghardenedshield.dds"/>
+        <SoundArray index="Birth" value=""/>
+        <SoundArray index="Ready" value="Synoid_Atrocity_Ready"/>
+        <SoundArray index="Pissed" value="Goliath_What_NP"/>
+        <StatusColors index="Shields">
+            <ColorArray index="0" value="255,255,255,0"/>
+        </StatusColors>
+        <UnitIcon value="Assets\Icons\Synoid\btn-synoid-unit-blight.dds"/>
+        <Wireframe>
+            <Image value="Assets\Icons\Synoid\wireframe-unit-alienmech.dds"/>
+        </Wireframe>
+        <WireframeShield>
+            <Image value="Assets\Icons\Synoid\wireframe-synoid-unit-shield1.dds"/>
+            <Image value="Assets\Icons\Synoid\wireframe-synoid-unit-shield2.dds"/>
+            <Image value="Assets\Icons\Synoid\wireframe-synoid-unit-shield3.dds"/>
+        </WireframeShield>
+        <WireframeShieldColor value="0,255,255,0"/>
+    </CActorUnit>
+    <CActorModel id="AtrocityShieldImpactModel" parent="ModelAnimationStyleOneShot">
+        <Flags index="SuppressSaveLoad" value="0"/>
+        <On Terms="UnitDamaged.Atrocity; ValidateUnit hasShields" Send="Create"/>
+        <HostSiteOps Ops="SOpAttachTarget SOpMoveUpBy1"/>
+        <Model value="AtrocityShieldImpact"/>
+    </CActorModel>
+    <CActorModelMaterial id="AtrocityShieldImpactGlaze" parent="GlazeParent">
+        <On index="0" Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce"/>
+        <On Terms="ActorCreation" Send="ModelMaterialApplyTo ::Main"/>
+        <On Terms="ActorCreation" Send="AnimBracketStart BSD Birth Stand Death"/>
+        <On Terms="UnitDamaged.Atrocity" Send="Create"/>
+        <Model value="AtrocityShieldImpact"/>
+        <ModelFlags index="AutomateGlobalLoops" value="1"/>
+    </CActorModelMaterial>
+    <CModel id="Atrocity" parent="Unit" Race="Terran">
+        <Model value="Assets\Units\Alien_Eviscerator (Blight).m3"/>
+        <AttachProps Id="Ref_TurretZ">
+            <Keys index="Turret" value="0"/>
+        </AttachProps>
+        <AttachProps Id="Ref_Weapon">
+            <Keys index="SetA" value="0"/>
+        </AttachProps>
+        <AttachProps Id="Ref_Weapon 01">
+            <Keys index="SetA" value="0"/>
+        </AttachProps>
+        <AttachProps Id="Ref_Weapon 02">
+            <Keys index="SetB" value="0"/>
+        </AttachProps>
+        <AttachProps Id="Ref_Weapon 03">
+            <Keys index="SetB" value="2"/>
+        </AttachProps>
+        <AttachProps Id="Ref_Weapon 04">
+            <Keys index="SetB" value="4"/>
+        </AttachProps>
+        <AttachProps Id="Ref_Weapon 05">
+            <Keys index="SetB" value="1"/>
+        </AttachProps>
+        <AttachProps Id="Ref_Weapon 06">
+            <Keys index="SetB" value="3"/>
+        </AttachProps>
+        <AttachProps Id="Ref_Weapon 07">
+            <Keys index="SetB" value="5"/>
+        </AttachProps>
+        <Occlusion value="Show"/>
+        <PlanetPanelCamera value="Star2CameraHigh09"/>
+        <Radius value="0.650000"/>
+        <ScaleMax value="0.650000,0.650000,0.650000"/>
+        <ScaleMin value="0.650000,0.650000,0.650000"/>
+        <SelectionRadius value="0.999700"/>
+        <ShadowRadius value="0.999700"/>
+        <TechPurchaseCamera value="TechPurchaseGoliath"/>
+        <!--        <TextureDeclares Prefix="Goliath_">-->
+        <!--            <Adaptions TriggerOnSubstring="_Diffuse" Slot="main"/>-->
+        <!--            <Adaptions TriggerOnSubstring="_Specular" Slot="main"/>-->
+        <!--        </TextureDeclares>-->
+        <UnitGlossaryCamera value="Star2CameraHigh09"/>
+        <EditorCategories value="Race:Synoid"/>
+        <!--        <Variations Probability="1">-->
+        <!--            <TextureExpressionsForEditor Slot="main" Expression="RequireAll diffuse"/>-->
+        <!--        </Variations>-->
+    </CModel>
+    <CSound id="Synoid_Atrocity_Ready" parent="TerranReady">
+        <EditorCategories value="Race:Synoid"/>
+        <AssetArray File="Assets\Sounds\Ravager_Vox_Ready01.ogg" Pitch="12.340000,12.340000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Ravager_Vox_Ready02.ogg" Pitch="13.710000,13.710000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Ravager_Vox_Ready03.ogg" Pitch="17.139999,17.139999" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Ravager_Vox_Ready04.ogg" Pitch="10.290000,10.290000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Ravager_Vox_Ready05.ogg" Pitch="13.710000,13.710000" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Ravager_Vox_Ready06.ogg" Pitch="8.230000,8.230000" FacialGroup=""/>
+        <AssetArrayTemplate File="LocalizedData\Sounds\VO\Zerg\^TemplateParam2^.ogg" FacialFile="LocalizedData\Sounds\VO\Zerg\^TemplateParam1^.fxe"/>
+        <Pitch value="-1.000000,1.000000"/>
+        <Volume value="-3.000000,-3.000000"/>
+    </CSound>
+    <CUnit id="Atrocity" parent="ARSynoidDataSyndUnit">
+        <Subtitle value="UnitSubtitle/SynoidSynth"/>
+        <DeathRevealRadius value="3"/>
+        <Mob value="Campaign"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Locust" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <Attributes index="Psionic" value="1"/>
+        <LifeStart value="110"/>
+        <LifeMax value="110"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranVehiclePlating"/>
+        <ShieldRegenDelay value="20"/>
+        <ShieldRegenRate value="5"/>
+        <Speed value="2.3007"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="115.1875"/>
+        <StationaryTurningRate value="999.8437"/>
+        <TurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <Food value="-2"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="125"/>
+        <CostResource index="Vespene" value="50"/>
+        <RepairTime value="33.3332"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="30"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <WeaponArray Link="AtrocityMissiles" Turret="Goliath"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+        </CardLayouts>
+        <Radius value="0.625"/>
+        <SeparationRadius value="0.65"/>
+        <CargoSize value="2"/>
+        <ScoreMake value="175"/>
+        <ScoreKill value="175"/>
+        <SubgroupPriority value="6"/>
+        <MinimapRadius value="0.65"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <GlossaryPriority value="10"/>
+        <GlossaryStrongArray value="Mutalisk"/>
+        <GlossaryStrongArray value="VoidRay"/>
+        <GlossaryStrongArray value="Scout"/>
+        <GlossaryStrongArray value="Battlecruiser"/>
+        <GlossaryWeakArray value="Zergling"/>
+        <GlossaryWeakArray value="Zealot"/>
+        <GlossaryWeakArray value="Marauder"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+            <ChanceArray index="Turn" value="33"/>
+        </Fidget>
+        <ShieldArmorName value="Unit/ShieldArmorName/SynoidPsi-Barrier"/>
+        <HotkeyCategory value="Unit/Category/SynoidUnits"/>
+        <ShieldsStart value="50"/>
+        <ShieldsMax value="50"/>
+        <LifeArmor value="1"/>
+        <ShieldArmor value="1"/>
+    </CUnit>
+</Catalog>
