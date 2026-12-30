@@ -3613,10 +3613,10 @@
         <On Terms="UnitMovementUpdate.*.Walk; ValidateUnit TR17IsSieged" Send="Create TR17WheelSpark_Left"/>
         <On Terms="UnitMovementUpdate.*.Walk; ValidateUnit TR17IsSieged" Send="Create TR17WheelSpark_Right"/>
         <On Terms="UnitMovementUpdate.*.Stand" Target="_WheelSpark" Send="AnimBracketStop BSD"/>
-        <On Terms="Behavior.TR17Unsieged.On" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-tr17.dds"/>
+        <On Terms="Behavior.TR17Unsieged.On" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-tr17.dds"/>
         <On Terms="Behavior.TR17Unsieged.On" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-TR17.dds"/>
         <On Terms="Behavior.TR17Unsieged.On" Send="SetWireframe 0 Assets\Textures\wireframe-upl-TR17.dds"/>
-        <On Terms="Behavior.TR17Sieged.On" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-tr17-sieged.dds"/>
+        <On Terms="Behavior.TR17Sieged.On" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-tr17-sieged.dds"/>
         <On Terms="Behavior.TR17Sieged.On" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-TR17-sieged.dds"/>
         <On Terms="Behavior.TR17Sieged.On" Send="SetWireframe 0 Assets\Textures\wireframe-upl-TR17-sieged.dds"/>
         <DeathArray index="Normal" AnimProps="Death,01" ModelLink="TR17Death" SoundLink="TR17_Death"/>

@@ -717,20 +717,20 @@
     </CActorModel>
     <CActorUnit id="UPLAnimalControlOfficer" parent="LOTC_CivilianBase" unitName="UPLAnimalControlOfficer"/>
     <CActorUnit id="UPLDetectiveFemale" parent="LOTC_CivilianBase" unitName="UPLDetectiveFemale">
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-upldetectivefemale.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-upldetectivefemale.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLDetectiveFemale.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLDetectiveFemale.dds"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-upldetectivefemale-pistol.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-upldetectivefemale-pistol.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLDetectiveFemale-pistol.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLDetectiveFemale-pistol.dds"/>
         <HeroIcon value="Assets\Icons\upl\btn-upl-unit-upldetectivefemale.dds"/>
     </CActorUnit>
     <CActorUnit id="UPLDetectiveMale" parent="LOTC_CivilianBase" unitName="UPLDetectiveMale">
         <HeroIcon value="Assets\Icons\upl\btn-upl-unit-upldetectivemale.dds"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-upldetectivemale.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-upldetectivemale.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLDetectiveMale.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLDetectiveMale.dds"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-upldetectivemale-pistol.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-upldetectivemale-pistol.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLDetectiveMale-pistol.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLDetectiveMale-pistol.dds"/>
     </CActorUnit>
@@ -1054,28 +1054,28 @@
         <On Terms="UnitPortrait.*.Customize; ModelVariation 0" Send="PortraitCustomize UPLPoliceOfficerPortrait"/>
         <On Terms="UnitPortrait.*.Customize; ModelVariation 1" Send="PortraitCustomize UPLPoliceOfficer2Portrait"/>
         <On Terms="ActorCreation; ModelVariation 1" Send="SetSoundSuffix Alt"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0; ModelVariation 0" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-uplpoliceofficer00.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0; ModelVariation 0" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-uplpoliceofficer00.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0; ModelVariation 0" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer00.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0; ModelVariation 0" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer00.dds"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1; ModelVariation 0" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-uplpoliceofficer00-pistol.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1; ModelVariation 0" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-uplpoliceofficer00-pistol.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1; ModelVariation 0" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer00-pistol.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1; ModelVariation 0" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer00-pistol.dds"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 2; ModelVariation 0" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-uplpoliceofficer00-rifle.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 2; ModelVariation 0" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-uplpoliceofficer00-rifle.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 2; ModelVariation 0" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer00-rifle.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 2; ModelVariation 0" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer00-rifle.dds"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 3; ModelVariation 0" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-uplpoliceofficer00-shotgun.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 3; ModelVariation 0" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-uplpoliceofficer00-shotgun.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 3; ModelVariation 0" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer00-shotgun.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 3; ModelVariation 0" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer00-shotgun.dds"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0; ModelVariation 1" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-uplpoliceofficer01.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0; ModelVariation 1" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-uplpoliceofficer01.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0; ModelVariation 1" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer01.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 0; ModelVariation 1" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer01.dds"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1; ModelVariation 1" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-uplpoliceofficer01-pistol.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1; ModelVariation 1" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-uplpoliceofficer01-pistol.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1; ModelVariation 1" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer01-pistol.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 1; ModelVariation 1" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer01-pistol.dds"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 2; ModelVariation 1" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-uplpoliceofficer01-rifle.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 2; ModelVariation 1" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-uplpoliceofficer01-rifle.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 2; ModelVariation 1" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer01-rifle.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 2; ModelVariation 1" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer01-rifle.dds"/>
-        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 3; ModelVariation 1" Send="SetUnitIcon Assets\Icons\UPL\btn-unit-upl-uplpoliceofficer01-shotgun.dds"/>
+        <On Terms="StatusSet.*.Weapon; IsStatus Weapon 3; ModelVariation 1" Send="SetUnitIcon Assets\Icons\UPL\btn-upl-unit-uplpoliceofficer01-shotgun.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 3; ModelVariation 1" Send="SetWireframe 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer01-shotgun.dds"/>
         <On Terms="StatusSet.*.Weapon; IsStatus Weapon 3; ModelVariation 1" Send="SetGroupIcon 0 Assets\Textures\wireframe-upl-UPLPoliceOfficer01-shotgun.dds"/>
         <On Terms="UnitDeath.UPLPoliceOfficer; ModelVariation 0" Target="_DeathModel" Send="StatusSet Variation 0"/>

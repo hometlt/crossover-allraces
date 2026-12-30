@@ -167,7 +167,7 @@
         <GroupIcon>
             <Image value="Assets\Textures\wireframe-upl-##id##.dds"/>
         </GroupIcon>
-        <UnitIcon value="Assets\Icons\UPL\btn-unit-upl-##id##.dds"/>
+        <UnitIcon value="Assets\Icons\UPL\btn-upl-unit-##id##.dds"/>
         <Wireframe>
             <Image value="Assets\Textures\wireframe-upl-##id##.dds"/>
         </Wireframe>
@@ -229,9 +229,9 @@
             <AttachQuery Methods="AMFilterCenter"/>
             <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleMassive3"/>
         </TerrainSquibs>
-        <HeroIcon value="Assets\Icons\UPL\btn-building-upl-##unitName##.dds"/>
+        <HeroIcon value="Assets\Icons\UPL\btn-upl-building-##unitName##.dds"/>
         <LifeArmorIcon value="Assets\Icons\upl\btn-upl-upgrade-buildingarmor.dds"/>
-        <UnitIcon value="Assets\Icons\UPL\btn-building-upl-##unitName##.dds"/>
+        <UnitIcon value="Assets\Icons\UPL\btn-upl-building-##unitName##.dds"/>
     </CActorUnit>
     <CActorModel id="LotCuplRoutheTankUnobtaniumArmor" parent="ModelAddition">
         <EditorCategories value=""/>

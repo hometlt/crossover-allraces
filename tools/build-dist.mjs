@@ -54,13 +54,17 @@ const compactResolved = process.argv.includes('--compact-resolved')
 assert(!compactResolved || resolved, '--compact-resolved requires --resolved')
 const legacyTiberium = process.argv.includes('--tiberium')
 assert(!(pvp && (assetsOnly || cnc || resolved || legacyTiberium)), '--pvp builds only the merged All Races and Brood War data')
+// One data mod plus the source asset mods packed one by one by pack-assets-each.mjs.
+const separateAssets = process.argv.includes('--separate-assets')
+assert(!separateAssets || (cnc && !resolved && !pvp), '--separate-assets builds the merged CNC data')
 const withTiberium = cnc || legacyTiberium
 const withBroodWar = !assetsOnly && (explicitBroodWar || !legacyTiberium || cnc)
 const tibExportPageBytes = 32 * 1024 * 1024
 const tibName = 'tib-data.SC2Mod'
 // PvP 2 computers are played by ViseAI, generated from its sources for every build.
 const pvpAIName = pvp2 ? 'ViseAI.SC2Mod' : 'AllRaces2-AI.SC2Mod'
-const sharedMods = integratedPvp2 ? ['RTSNaval.SC2Mod','RTSShared.SC2Mod','RTSPower.SC2Mod'] : []
+const sharedMods = integratedPvp2 ? ['RTSNaval.SC2Mod','RTSShared.SC2Mod','RTSPower.SC2Mod']
+  : separateAssets ? ['RTSNaval.SC2Mod','RTSShared.SC2Mod','RTSPower.SC2Mod','RTSAircraft.SC2Mod','ViseAIData.SC2Mod'] : []
 const libraryMods = path.join(install,'Mods','crossover-library','mods')
 const extraInputs = new Map([
   ...(!assetsOnly && !pvp ? [['Hyperwar-Versus-Vise-Data.SC2Mod', 'crossover-warcraft']] : []),
@@ -104,8 +108,9 @@ try {
   const inputDirectory = name => path.join(evoNames.includes(name) ? prepared : (extraInputs.get(name) ?? mods), name)
   context = await sources.openModContext({schemaVersion:1,target:root,baseMods:buildInputs,locales:pvp2 ? SC2_LOCALES.map(({id})=>id) : ['enUS']})
   assert.deepEqual(context.unresolved, [])
-  const selected = context.layers.filter(layer => layer.role === 'base' && buildInputs.includes(path.basename(layer.sourcePath)))
-  assert.deepEqual(selected.map(layer=>path.basename(layer.sourcePath)).sort(),[...buildInputs].sort())
+  const selected = context.layers.filter(layer => layer.role === 'base' && buildInputs.some(name => name.toLowerCase() === path.basename(layer.sourcePath).toLowerCase()))
+  // A dependency may spell a folder differently (scion-Data for scion-data).
+  assert.deepEqual(selected.map(layer=>path.basename(layer.sourcePath).toLowerCase()).sort(),buildInputs.map(name=>name.toLowerCase()).sort())
   for (const name of evoNames) {
     const layer = selected.find(layer=>path.basename(layer.sourcePath)===name)
     const stagedHeader = await readFile(path.join(prepared,name,'DocumentHeader'))
@@ -304,12 +309,12 @@ try {
       componentList.bytes = Buffer.from(manifest)
     }
     const dist = path.join(root, 'dist')
-    const sourcesReport = pvp2 ? undefined : JSON.parse(await readFile(path.join(dist,'AllRaces-Assets.build.json'),'utf8'))
-    const activeAssetPackages = pvp2 ? [] : sourcesReport.withScion ? assetPackages.filter(name=>name!==assetPackages[1]) : assetPackages
+    const sourcesReport = pvp2 || separateAssets ? undefined : JSON.parse(await readFile(path.join(dist,'AllRaces-Assets.build.json'),'utf8'))
+    const activeAssetPackages = sourcesReport === undefined ? [] : sourcesReport.withScion ? assetPackages.filter(name=>name!==assetPackages[1]) : assetPackages
     if (sourcesReport) assert.deepEqual(sourcesReport.packages.map(entry=>entry.name),activeAssetPackages)
     const verifyAssetHeaders = async name => {
       const aggregate = await openMpqArchiveLayer(path.join(dist,name),{
-        maxArchiveBytes:1024**3,maxEntryBytes:256*1024**2,maxEntries:32768,
+        maxArchiveBytes:1024**3,maxEntryBytes:256*1024**2,maxEntries:131072,
       })
       try {
         const info = parseDocumentInfo(Buffer.from(await aggregate.read('DocumentInfo',1024**2)).toString('utf8'))
@@ -323,7 +328,7 @@ try {
     const bundled = new Set(sourcesReport?.packages.flatMap(entry=>entry.sources.map(name=>name.toLowerCase())))
     // CNC: the chain's asset mods are packaged by build-cnc-assets.mjs; depend on those archives instead.
     const pvp2AssetPrefix = integratedPvp2 ? 'PvP2-Integrated-' : 'PvP2-'
-    const manifest = pvp2 ? pvp2AssetPrefix+'Assets.build.json' : 'CNC-Assets.build.json'
+    const manifest = separateAssets ? 'Separate-Assets.build.json' : pvp2 ? pvp2AssetPrefix+'Assets.build.json' : 'CNC-Assets.build.json'
     const cncAssets = cnc || pvp ? JSON.parse(await readFile(path.join(dist,manifest),'utf8')) : undefined
     const pvpAssetGroups = cncAssetGroups.filter(group=>group.pvp).map(({name})=>pvp2 ? name.replace(/^CNC-/,pvp2AssetPrefix) : name)
     const packedAssets = cncAssets?.packages.filter(({name}) => !pvp || pvpAssetGroups.some(group =>
@@ -343,7 +348,9 @@ try {
     const dataLayers = new Map(selected.map(layer=>[path.basename(layer.sourcePath).toLowerCase(),layer.id]))
     const dependencies = new Set()
     function isLibraryDependency(dependency) {
-      return /(?:^|,)file:Mods\/crossover-library\/(?:mods\/|dist\/)?(?:RTSNaval|RTSShared|RTSPower|ViseAIData)(?:-PvP2)?\.SC2Mod$/i.test(dependency.replaceAll('\\','/'))
+      const file = dependency.replaceAll('\\','/')
+      if (separateAssets && /(?:^|,)file:Mods\/crossover-library\/(?:mods\/|dist\/)?RTSAircraft\.SC2Mod$/i.test(file)) return true
+      return /(?:^|,)file:Mods\/crossover-library\/(?:mods\/|dist\/)?(?:RTSNaval|RTSShared|RTSPower|ViseAIData)(?:-PvP2)?\.SC2Mod$/i.test(file)
     }
     // The export names a package of a mods folder source `Mods/<name>`: the game needs its real path.
     const realPaths = new Map()
@@ -354,7 +361,7 @@ try {
     async function retain(reference, chain = new Set()) {
       const named = reference.match(/(?:^|,)file:(.+)$/i)?.[1]?.replaceAll('\\','/')
       const local = realPaths.get(named?.match(/^Mods\/([^/]+)$/i)?.[1].toLowerCase()) ?? named
-      if (integratedPvp2 && isLibraryDependency(reference)) return
+      if ((integratedPvp2 || separateAssets) && isLibraryDependency(reference)) return
       if (prepared && local && /(?:^|\/)scevo-(?:core|multi)\.sc2mod$/i.test(local)) return
       if (local && cncReplaced(local)) return
       const name = local?.toLowerCase().match(/^mods\/crossover-allraces\/mods\/([^/]+)$/)?.[1]
@@ -437,6 +444,7 @@ try {
       for (const [key,asset] of sharedAssets) if (!alreadyPacked.has(key)) files.push(asset)
       report.integratedShared = {mods:sharedMods,assets:sharedAssets.size}
     }
+    // With separate assets the libraries' asset files ship in the common-assets pack (pack-asset-groups.mjs).
     assert(files.some(file => file.path === 'DocumentHeader'), 'Missing native DocumentHeader')
     const prefix = pvp ? 'AllRaces-PvP' : cnc ? 'AllRaces-CNC' : 'AllRaces' + (explicitBroodWar ? '-BroodWar' : '') + (legacyTiberium ? '-Tiberium' : '')
     const defaultStem = integratedPvp2 ? 'AllRaces-PvP2-Integrated-Data' : pvp2 ? 'AllRaces-PvP2-Data' : prefix + (compactResolved ? '-Resolved-Compact' : resolved ? '-Resolved' : '-Merged')
