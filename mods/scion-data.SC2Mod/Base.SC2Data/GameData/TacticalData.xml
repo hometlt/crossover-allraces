@@ -42,6 +42,7 @@
     <CTacticalSet id="Courier">
         <Array value="CourierCloak"/>
         <Array value="CourierCloakOff"/>
+        <Array value="TacCourierOpticalDisruption"/>
     </CTacticalSet>
     <CTacticalOrder id="CourierCloakOff">
         <Abil value="CourierCloak"/>
@@ -114,6 +115,7 @@
     <CTacticalSet id="Processor">
         <Array value="ProcessorSystemRecharge"/>
         <Array value="ProcessorMove"/>
+        <Array value="TacProcessorStaticMode"/>
     </CTacticalSet>
     <CTacticalOrder id="ProcessorMove">
         <Abil value="move"/>
@@ -170,6 +172,7 @@
     <CTacticalSet id="Tesla">
         <Array value="TeslaConstructShockCharge"/>
         <Array value="TeslaLaunchShockCharge"/>
+        <Array value="TacLaunchCloakCharge"/>
     </CTacticalSet>
     <CTacticalOrder id="TeslaConstructShockCharge">
         <Abil value="ConstructTeslaCharge"/>

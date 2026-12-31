@@ -1675,7 +1675,7 @@
         <AbilArray index="4" removed="1"/>
         <AbilArray index="5" removed="1"/>
         <ScoreMake value="0"/>
-        <TacticalAI value="TalDarimLitany"/>
+        <TacticalAI value="TacTalDarimLitany"/>
         <SubgroupPriority value="1"/>
         <GlossaryCategory value=""/>
         <GlossaryPriority value="0"/>
@@ -1696,7 +1696,7 @@
         </CardLayouts>
     </CUnit>
     <CUnit id="TalDarimWarPrism" parent="ARTalDarimDataPrTDUnit">
-        <TacticalAI value="TacTalDarimDrainSupplicant"/>
+        <TacticalAI value="TacTalDarimWarPrism"/>
         <DeathRevealRadius value="3"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
@@ -1777,6 +1777,7 @@
         <HotkeyCategory value="Unit/Category/TalDarimUnits"/>
     </CUnit>
     <CUnit id="TalDarimWarPrismTurret" parent="TalDarimWarPrism">
+        <TacticalAI value="TacTalDarimWarPrismTurret"/>
         <Name value="Unit/Name/TalDarimWarPrismTurret"/>
         <Description value="Button/Tooltip/TalDarimWarPrismTurret"/>
         <FlagArray index="Turnable" value="0"/>
@@ -2874,7 +2875,7 @@
         <SubgroupPriority value="7"/>
         <MinimapRadius value="0.625"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAI value="Immortal"/>
+        <TacticalAI value="TacTalDarimVanguard"/>
         <GlossaryCategory value="Unit/Category/TalDarimUnits"/>
         <GlossaryPriority value="110"/>
         <GlossaryStrongArray value="SiegeTankSieged"/>

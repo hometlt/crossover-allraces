@@ -602,6 +602,7 @@
         <GlossaryWeakArray value="Roach"/>
     </CUnit>
     <CUnit id="Blitzer" parent="CUnitGenetron">
+        <TacticalAI value="TacBlitzer"/>
         <Attributes index="Armored" value="1"/>
         <LifeStart value="135"/>
         <LifeMax value="135"/>
@@ -1487,6 +1488,7 @@
         <TechTreeProducedUnitArray value="Tesla"/>
     </CUnit>
     <CUnit id="Mole" parent="CUnitGenetron">
+        <TacticalAI value="TacMole"/>
         <FlagArray index="AlwaysThreatens" value="1"/>
         <FlagArray index="AISupport" value="1"/>
         <FlagArray index="AIPressForwardDisabled" value="1"/>
@@ -1569,13 +1571,14 @@
         </CardLayouts>
         <CargoSize value="0"/>
         <ScoreResult value=""/>
-        <TacticalAI value="MoleBurrowed"/>
+        <TacticalAI value="TacMoleRooted"/>
         <GlossaryCategory value=""/>
         <GlossaryAlias value=""/>
         <Footprint value="FootprintMoleSieged"/>
         <EquipmentArray index="0" removed="1"/>
     </CUnit>
     <CUnit id="MoleBurrowed" parent="MoleRooted">
+        <TacticalAI value="TacMoleBurrowed"/>
         <FlagArray index="Cloaked" value="1"/>
         <FlagArray index="Buried" value="1"/>
         <Collide index="Ground" value="0"/>
@@ -2072,6 +2075,7 @@
         <MinimapRadius value="0.625"/>
     </CUnit>
     <CUnit id="Jupiter" parent="CUnitGenetronAir">
+        <TacticalAI value="TacJupiter"/>
         <Attributes index="Armored" value="1"/>
         <LifeStart value="200"/>
         <LifeMax value="200"/>
@@ -3382,7 +3386,6 @@
         <SeparationRadius value="0.75"/>
         <SubgroupPriority value="81"/>
         <MinimapRadius value="0.75"/>
-        <TacticalAIThink value="AIThinkXayithoan"/>
         <GlossaryPriority value="18"/>
         <TacticalAIFilters value="-;Neutral"/>
         <Sight value="11"/>

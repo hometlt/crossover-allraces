@@ -273,7 +273,7 @@
         <SubgroupPriority value="90"/>
         <MinimapRadius value="1"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAI value="SiegeTank"/>
+        <TacticalAI value="TacCitadelAAT"/>
         <AIEvalFactor value="1.5"/>
         <TechAliasArray value="Alias_SiegeTank"/>
         <GlossaryCategory value="Unit/Category/UEDUnits"/>
@@ -355,7 +355,6 @@
         <SubgroupPriority value="81"/>
         <MinimapRadius value="0.625"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAIThink value="AIThinkHellion"/>
         <TechAliasArray value="Alias_Hellion"/>
         <TechAliasArray value="Alias_Hellion"/>
         <GlossaryCategory value="Unit/Category/UEDUnits"/>
@@ -489,7 +488,7 @@
         <ScoreResult value="BuildOrder"/>
         <SubgroupPriority value="82"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAI value="Roach"/>
+        <TacticalAI value="TacGarmrDownUED"/>
         <LeaderAlias value="Garmr"/>
         <HotkeyAlias value="Garmr"/>
         <SelectAlias value="Garmr"/>
@@ -791,7 +790,7 @@
         <ScoreResult value="BuildOrder"/>
         <SubgroupPriority value="80"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAI value="Roach"/>
+        <TacticalAI value="TacGarmr"/>
         <GlossaryCategory value="Unit/Category/UEDUnits"/>
         <GlossaryPriority value="65"/>
         <GlossaryStrongArray value="Hellion"/>
@@ -1051,7 +1050,6 @@
         <SubgroupPriority value="80"/>
         <MinimapRadius value="1.5"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAIThink value="AIThinkBattleCruiser"/>
         <AIEvalFactor value="0.9"/>
         <Mass value="0.6"/>
         <TechAliasArray value="Alias_BattlecruiserClass"/>
@@ -1205,7 +1203,7 @@
         <BehaviorArray Link="UnitDeathPrevention"/>
     </CUnit>
     <CUnit id="SupportShuttle" parent="ARUEDDataUEDUnit">
-        <TacticalAI value="TacSupportShuttle"/>
+        <TacticalAI value="TacSupportShuttleSet"/>
         <DeathRevealRadius value="3"/>
         <FlagArray index="AIThreatGround" value="1"/>
         <FlagArray index="AIThreatAir" value="1"/>
@@ -1746,7 +1744,7 @@
         <SubgroupPriority value="79"/>
         <MinimapRadius value="0.75"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAI value="Banshee"/>
+        <TacticalAI value="TacStrikefighter"/>
         <GlossaryCategory value="Unit/Category/UEDUnits"/>
         <GlossaryPriority value="210"/>
         <GlossaryStrongArray value="SiegeTank"/>
