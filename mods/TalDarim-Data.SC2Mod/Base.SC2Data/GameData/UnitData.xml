@@ -1696,7 +1696,7 @@
         </CardLayouts>
     </CUnit>
     <CUnit id="TalDarimWarPrism" parent="ARTalDarimDataPrTDUnit">
-        <TacticalAI value="XTacTalDarimDrainSupplicant"/>
+        <TacticalAI value="TacTalDarimDrainSupplicant"/>
         <DeathRevealRadius value="3"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
@@ -2638,7 +2638,7 @@
         <LifeRegenRate value="-12.5"/>
     </CUnit>
     <CUnit id="TalDarimDestroyer" parent="ARTalDarimDataPrTDUnit">
-        <TacticalAI value="XTacTalDarimDrainSupplicant"/>
+        <TacticalAI value="TacTalDarimDrainSupplicant"/>
         <DeathRevealRadius value="3"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>

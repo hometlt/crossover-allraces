@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Catalog>
     <!--
-        XTac tactical AI for Synoid units (31.12.2026). Data only, like the stock Marine, Banshee
+        Tac tactical AI for Synoid units (31.12.2026). Data only, like the stock Marine, Banshee
         and HighTemplar: the engine runs the unit's TacticalAI set when TacticalAIThink is empty.
         These units named stock Blizzard think functions (AIThinkGhost, AIThinkBaneling,
         AIThinkBattleCruiser, AIThinkRaven, AIThinkCyclone) whose abilities they do not have,
@@ -14,93 +14,93 @@
     <CValidatorLocationEnumArea id="TacticalBloodletterCloakThreatSearchEmpty" parent="TacticalCloakThreatSearchEmpty" unitLink="Bloodletter"/>
     <CValidatorCombine id="TacticalBloodletterCloakOn" parent="TacticalCloakSharedOn" unitLink="Bloodletter"/>
     <CValidatorCombine id="TacticalBloodletterCloakOff" parent="TacticalCloakSharedOff" unitLink="Bloodletter"/>
-    <CTargetFindBestPoint id="XTacBloodletterUltrasonicPulse">
+    <CTargetFindBestPoint id="TacBloodletterUltrasonicPulse">
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="3"/>
         <MinScore value="1"/>
         <Effect value="UltrasonicPulseSearchArea"/>
     </CTargetFindBestPoint>
-    <CTargetFindBestPoint id="XTacBloodletterPsionicPulse">
+    <CTargetFindBestPoint id="TacBloodletterPsionicPulse">
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="2"/>
         <MinScore value="1"/>
         <Effect value="PsionicPulseSearchArea"/>
     </CTargetFindBestPoint>
-    <CTacticalOrder id="XTacBloodletterUltrasonicPulse">
+    <CTacticalOrder id="TacBloodletterUltrasonicPulse">
         <Abil value="ALLRACE2SynoidUltrasonicPulse"/>
-        <TargetFind value="XTacBloodletterUltrasonicPulse"/>
+        <TargetFind value="TacBloodletterUltrasonicPulse"/>
     </CTacticalOrder>
-    <CTacticalOrder id="XTacBloodletterPsionicPulse">
+    <CTacticalOrder id="TacBloodletterPsionicPulse">
         <Abil value="BloodLetterPsionicPulse"/>
-        <TargetFind value="XTacBloodletterPsionicPulse"/>
+        <TargetFind value="TacBloodletterPsionicPulse"/>
     </CTacticalOrder>
-    <CTacticalOrder id="XTacBloodletterCloak">
+    <CTacticalOrder id="TacBloodletterCloak">
         <Abil value="SynoidBloodletterCloaking"/>
         <Validator value="TacticalBloodletterCloakOn"/>
     </CTacticalOrder>
-    <CTacticalOrder id="XTacBloodletterDecloak">
+    <CTacticalOrder id="TacBloodletterDecloak">
         <Abil value="SynoidBloodletterCloaking"/>
         <AbilCmdIndex value="1"/>
         <Validator value="TacticalBloodletterCloakOff"/>
     </CTacticalOrder>
-    <CTacticalSet id="XTacBloodletter">
-        <Array value="XTacBloodletterUltrasonicPulse"/>
-        <Array value="XTacBloodletterPsionicPulse"/>
-        <Array value="XTacBloodletterCloak"/>
-        <Array value="XTacBloodletterDecloak"/>
+    <CTacticalSet id="TacBloodletter">
+        <Array value="TacBloodletterUltrasonicPulse"/>
+        <Array value="TacBloodletterPsionicPulse"/>
+        <Array value="TacBloodletterCloak"/>
+        <Array value="TacBloodletterDecloak"/>
     </CTacticalSet>
 
     <!-- BomberBot: detonate (PiercingCharge, radius 1.2) with 2+ enemy ground units next to it. -->
-    <CValidatorLocationEnumArea id="XTacBomberBotTargets" parent="HostileSearch">
+    <CValidatorLocationEnumArea id="TacBomberBotTargets" parent="HostileSearch">
         <Count value="2"/>
         <AreaArray Radius="1.5"/>
         <SearchFlags index="ExtendByUnitRadius" value="1"/>
         <SearchFilters value="Ground,Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
     </CValidatorLocationEnumArea>
-    <CTacticalOrder id="XTacBomberBot">
+    <CTacticalOrder id="TacBomberBot">
         <Abil value="SynoidDetonate"/>
-        <Validator value="XTacBomberBotTargets"/>
+        <Validator value="TacBomberBotTargets"/>
     </CTacticalOrder>
 
     <!-- MidasIgniter: detonate (MidasTouchSA, radius 4 after 1 s) with 3+ enemy units within 3. -->
-    <CValidatorLocationEnumArea id="XTacMidasIgniterTargets" parent="HostileSearch">
+    <CValidatorLocationEnumArea id="TacMidasIgniterTargets" parent="HostileSearch">
         <Count value="3"/>
         <AreaArray Radius="3"/>
         <SearchFlags index="ExtendByUnitRadius" value="1"/>
         <SearchFilters value="Visible;Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable"/>
     </CValidatorLocationEnumArea>
-    <CTacticalOrder id="XTacMidasIgniter">
+    <CTacticalOrder id="TacMidasIgniter">
         <Abil value="SynoidMidasDetonate"/>
-        <Validator value="XTacMidasIgniterTargets"/>
+        <Validator value="TacMidasIgniterTargets"/>
     </CTacticalOrder>
 
     <!-- SynoidCapitalShip: fire pool (radius 1.5) on 2+ enemy ground units. -->
-    <CTargetFindBestPoint id="XTacSynoidCapitalShipFirePool">
+    <CTargetFindBestPoint id="TacSynoidCapitalShipFirePool">
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="2"/>
         <MinScore value="1"/>
         <Effect value="SynoidFirepoolAAOE"/>
     </CTargetFindBestPoint>
-    <CTacticalOrder id="XTacSynoidCapitalShip">
+    <CTacticalOrder id="TacSynoidCapitalShip">
         <Abil value="FirePoolYamato"/>
-        <TargetFind value="XTacSynoidCapitalShipFirePool"/>
+        <TargetFind value="TacSynoidCapitalShipFirePool"/>
     </CTacticalOrder>
 
     <!-- UmpireCraft: speed boost (4.2 s, cooldown 28 s) while it fights. -->
-    <CTacticalOrder id="XTacUmpireCraft">
+    <CTacticalOrder id="TacUmpireCraft">
         <Abil value="ALLRACE2UmpireCraftRush"/>
         <Validator value="AICasterInCombat"/>
     </CTacticalOrder>
 
     <!-- MediTruck: keep the heal aura (HealSearch) switched on. -->
-    <CValidatorUnitCompareBehaviorCount id="XTacMediTruckHealOff">
+    <CValidatorUnitCompareBehaviorCount id="TacMediTruckHealOff">
         <WhichUnit Value="Caster"/>
         <Behavior value="HealSearch"/>
         <Compare value="Eq"/>
         <Value value="0"/>
     </CValidatorUnitCompareBehaviorCount>
-    <CTacticalOrder id="XTacMediTruck">
+    <CTacticalOrder id="TacMediTruck">
         <Abil value="MeditruckHeal"/>
-        <Validator value="XTacMediTruckHealOff"/>
+        <Validator value="TacMediTruckHealOff"/>
     </CTacticalOrder>
 </Catalog>

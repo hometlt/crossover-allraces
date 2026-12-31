@@ -643,7 +643,7 @@
         <SubgroupPriority value="93"/>
         <MinimapRadius value="0.375"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAI value="XTacPoliticalAdvisor"/>
+        <TacticalAI value="TacPoliticalAdvisor"/>
         <AIEvalFactor value="1.2"/>
         <GlossaryCategory value="Unit/Category/UEDUnits"/>
         <GlossaryPriority value="70"/>
@@ -719,7 +719,7 @@
         <SubgroupPriority value="78"/>
         <MinimapRadius value="0.375"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAI value="XTacLazarus"/>
+        <TacticalAI value="TacLazarus"/>
         <AIEvalFactor value="1.2"/>
         <GlossaryCategory value="Unit/Category/UEDUnits"/>
         <GlossaryPriority value="70"/>
@@ -1205,7 +1205,7 @@
         <BehaviorArray Link="UnitDeathPrevention"/>
     </CUnit>
     <CUnit id="SupportShuttle" parent="ARUEDDataUEDUnit">
-        <TacticalAI value="XTacSupportShuttle"/>
+        <TacticalAI value="TacSupportShuttle"/>
         <DeathRevealRadius value="3"/>
         <FlagArray index="AIThreatGround" value="1"/>
         <FlagArray index="AIThreatAir" value="1"/>

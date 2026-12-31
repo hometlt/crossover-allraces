@@ -1,34 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Catalog>
     <!--
-        XTac tactical AI for UED units (31.12.2026). Data only: the engine runs the unit's
+        Tac tactical AI for UED units (31.12.2026). Data only: the engine runs the unit's
         TacticalAI set when TacticalAIThink is empty. Lazarus and PoliticalAdvisor named the stock
         AIThinkGhost and TacticalAI Ghost (EMP, Snipe, stock cloak), SupportShuttle and
         TransportShuttle the stock AIThinkMedivac; none of those abilities is on these units.
     -->
-    <CTacticalOrder id="XTacUEDTossGrenade">
+    <CTacticalOrder id="TacUEDTossGrenade">
         <Abil value="UEDTossGrenade"/>
-        <TargetFind value="XTacUEDTossGrenade"/>
+        <TargetFind value="TacUEDTossGrenade"/>
     </CTacticalOrder>
-    <CTacticalOrder id="XTacUEDOpticalFlare">
+    <CTacticalOrder id="TacUEDOpticalFlare">
         <Abil value="OpticalFlare"/>
-        <TargetFind value="XTacUEDOpticalFlare"/>
+        <TargetFind value="TacUEDOpticalFlare"/>
     </CTacticalOrder>
-    <CTacticalOrder id="XTacUEDOnwardComrades">
+    <CTacticalOrder id="TacUEDOnwardComrades">
         <Abil value="OnwardComrades"/>
         <Validator value="AICasterInCombat"/>
     </CTacticalOrder>
-    <CTacticalSet id="XTacLazarus">
-        <Array value="XTacUEDTossGrenade"/>
-        <Array value="XTacUEDOpticalFlare"/>
+    <CTacticalSet id="TacLazarus">
+        <Array value="TacUEDTossGrenade"/>
+        <Array value="TacUEDOpticalFlare"/>
     </CTacticalSet>
-    <CTacticalSet id="XTacPoliticalAdvisor">
-        <Array value="XTacUEDOnwardComrades"/>
-        <Array value="XTacUEDTossGrenade"/>
-        <Array value="XTacUEDOpticalFlare"/>
+    <CTacticalSet id="TacPoliticalAdvisor">
+        <Array value="TacUEDOnwardComrades"/>
+        <Array value="TacUEDTossGrenade"/>
+        <Array value="TacUEDOpticalFlare"/>
     </CTacticalSet>
-    <CTacticalOrder id="XTacSupportShuttle">
+    <CTacticalOrder id="TacSupportShuttle">
         <Abil value="PsionicSuppressionField"/>
-        <TargetFind value="XTacUEDPsionicSuppressionField"/>
+        <TargetFind value="TacUEDPsionicSuppressionField"/>
     </CTacticalOrder>
 </Catalog>

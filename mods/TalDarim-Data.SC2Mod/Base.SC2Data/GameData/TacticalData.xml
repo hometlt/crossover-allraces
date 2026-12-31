@@ -30,11 +30,11 @@
         <Array value="TalDarimRiddlerEnshroud"/>
     </CTacticalSet>
     <!--
-        XTac tactical AI (31.12.2026): TalDarimDestroyer and TalDarimWarPrism (TalDarimWarPrismTurret
+        Tac tactical AI (31.12.2026): TalDarimDestroyer and TalDarimWarPrism (TalDarimWarPrismTurret
         inherits it) named stock AIThinkVoidRay / AIThinkWarpPrism, whose abilities they do not have.
         They drain a supplicant below half life, like the Custodes.
     -->
-    <CTacticalOrder id="XTacTalDarimDrainSupplicant">
+    <CTacticalOrder id="TacTalDarimDrainSupplicant">
         <Abil value="TalDarimDrainSupplicant"/>
         <Validator value="CasterLifeLT50Percent"/>
     </CTacticalOrder>

@@ -5,7 +5,7 @@ AIThinkBaneling, AIThinkMedivac, наборы Ghost, Baneling, SiegeTank, HighTe
 способностей (Snipe, EMP, VolatileBurst, MedivacSpeedBoost, PsiStorm...) у этих юнитов нет, поэтому
 обработчики ничего не делали. Обработчики сняты, тактика задана данными (`CTacticalOrder`, стоковые
 шаблоны валидаторов), без Galaxy и без новых зависимостей. Решение пользователя: данные по умолчанию,
-общие шаблоны XTac вместо копий обработчиков Blizzard.
+общие шаблоны Tac вместо копий обработчиков Blizzard.
 
 Обработчики changeling-юнитов (AIThinkChangeling*) и зданий не тронуты:
 они работают без способностей юнита (движение, загрузка, данные).
@@ -14,17 +14,17 @@ AIThinkBaneling, AIThinkMedivac, наборы Ghost, Baneling, SiegeTank, HighTe
 
 | Юнит | Мод | Было | Стало |
 | --- | --- | --- | --- |
-| Bloodletter | Synoid | AIThinkGhost, TacticalAI SpecterUnit | `XTacBloodletter`: ALLRACE2SynoidUltrasonicPulse и BloodLetterPsionicPulse по лучшей точке (3+ и 2+ цели), невидимость SynoidBloodletterCloaking по шаблону стокового Banshee (вкл. при угрозе, выкл. без угрозы) |
-| BomberBot | Synoid | AIThinkBaneling, TacticalAI Baneling | `XTacBomberBot`: SynoidDetonate при 2+ наземных врагах в 1.5 |
-| MidasIgniter | Synoid | AIThinkBaneling, TacticalAI Baneling | `XTacMidasIgniter`: SynoidMidasDetonate при 3+ врагах (не здания) в 3 |
-| SynoidCapitalShip | Synoid | AIThinkBattleCruiser, TacticalAI TeastCapitalShip | `XTacSynoidCapitalShip`: FirePoolYamato по лучшей точке (2+ наземных) |
-| UmpireCraft | Synoid | AIThinkRaven | `XTacUmpireCraft`: ALLRACE2UmpireCraftRush в бою |
-| MediTruck | Synoid | AIThinkCyclone, TacticalAI SiegeTank | `XTacMediTruck`: включить MeditruckHeal, если HealSearch выключен |
-| Lazarus | UED | AIThinkGhost, TacticalAI Ghost | `XTacLazarus`: UEDTossGrenade (3+), OpticalFlare (3+) по лучшей точке |
-| PoliticalAdvisor | UED | AIThinkGhost, TacticalAI Ghost | `XTacPoliticalAdvisor`: OnwardComrades в бою, граната и вспышка как у Lazarus |
-| SupportShuttle | UED | AIThinkMedivac | `XTacSupportShuttle`: PsionicSuppressionField по лучшей точке (3+) |
-| TalDarimDestroyer, TalDarimWarPrism (и Turret) | Tal'Darim | AIThinkVoidRay, AIThinkWarpPrism | `XTacTalDarimDrainSupplicant`: TalDarimDrainSupplicant ниже 50 % здоровья, как Custodes |
-| UmojanSpecOpsDropship | Umojan | AIThinkMedivac | `XTacUmojanSpecOpsDropship`: UmojanDeepDiveSpec по шаблону невидимости стокового Banshee |
+| Bloodletter | Synoid | AIThinkGhost, TacticalAI SpecterUnit | `TacBloodletter`: ALLRACE2SynoidUltrasonicPulse и BloodLetterPsionicPulse по лучшей точке (3+ и 2+ цели), невидимость SynoidBloodletterCloaking по шаблону стокового Banshee (вкл. при угрозе, выкл. без угрозы) |
+| BomberBot | Synoid | AIThinkBaneling, TacticalAI Baneling | `TacBomberBot`: SynoidDetonate при 2+ наземных врагах в 1.5 |
+| MidasIgniter | Synoid | AIThinkBaneling, TacticalAI Baneling | `TacMidasIgniter`: SynoidMidasDetonate при 3+ врагах (не здания) в 3 |
+| SynoidCapitalShip | Synoid | AIThinkBattleCruiser, TacticalAI TeastCapitalShip | `TacSynoidCapitalShip`: FirePoolYamato по лучшей точке (2+ наземных) |
+| UmpireCraft | Synoid | AIThinkRaven | `TacUmpireCraft`: ALLRACE2UmpireCraftRush в бою |
+| MediTruck | Synoid | AIThinkCyclone, TacticalAI SiegeTank | `TacMediTruck`: включить MeditruckHeal, если HealSearch выключен |
+| Lazarus | UED | AIThinkGhost, TacticalAI Ghost | `TacLazarus`: UEDTossGrenade (3+), OpticalFlare (3+) по лучшей точке |
+| PoliticalAdvisor | UED | AIThinkGhost, TacticalAI Ghost | `TacPoliticalAdvisor`: OnwardComrades в бою, граната и вспышка как у Lazarus |
+| SupportShuttle | UED | AIThinkMedivac | `TacSupportShuttle`: PsionicSuppressionField по лучшей точке (3+) |
+| TalDarimDestroyer, TalDarimWarPrism (и Turret) | Tal'Darim | AIThinkVoidRay, AIThinkWarpPrism | `TacTalDarimDrainSupplicant`: TalDarimDrainSupplicant ниже 50 % здоровья, как Custodes |
+| UmojanSpecOpsDropship | Umojan | AIThinkMedivac | `TacUmojanSpecOpsDropship`: UmojanDeepDiveSpec по шаблону невидимости стокового Banshee |
 
 ## Только снят пустой обработчик
 
@@ -37,7 +37,7 @@ SynoidChargedIronFletcher, WalkerBeacon, WalkerBeaconBurrowed, RailCannonWalker.
 SynoidIronFletcherChargePower, AnathemaWeaponSwap и AnathemaLightningStorm (оглушает сам корабль
 на 10 с), NukePackArmCharge, SynoidCensorBrainWashLink, WalkerBeaconBurrow/Unburrow,
 TalDarimWarPrismTurretMode, ProjectedGravityShield, CloakingDrone, ZHBRStationarity. Им нужен порог
-на Galaxy (XTacAI) или описание задуманного поведения.
+на Galaxy (TacAI) или описание задуманного поведения.
 
 ## Не проверено
 

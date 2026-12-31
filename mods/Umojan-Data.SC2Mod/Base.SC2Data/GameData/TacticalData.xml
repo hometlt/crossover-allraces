@@ -102,20 +102,20 @@
         <Validator value="UmojanAIAloeTacticalUnsiege"/>
     </CTacticalOrder>
     <!--
-        XTac tactical AI (31.12.2026): UmojanSpecOpsDropship named the stock AIThinkMedivac, whose
+        Tac tactical AI (31.12.2026): UmojanSpecOpsDropship named the stock AIThinkMedivac, whose
         abilities it does not have. It cloaks (UmojanDeepDiveSpec) under threat like the stock Banshee.
     -->
-    <CTacticalOrder id="XTacUmojanSpecOpsDropshipCloak">
+    <CTacticalOrder id="TacUmojanSpecOpsDropshipCloak">
         <Abil value="UmojanDeepDiveSpec"/>
         <Validator value="TacticalUmojanSpecOpsDropshipCloakOn"/>
     </CTacticalOrder>
-    <CTacticalOrder id="XTacUmojanSpecOpsDropshipDecloak">
+    <CTacticalOrder id="TacUmojanSpecOpsDropshipDecloak">
         <Abil value="UmojanDeepDiveSpec"/>
         <AbilCmdIndex value="1"/>
         <Validator value="TacticalUmojanSpecOpsDropshipCloakOff"/>
     </CTacticalOrder>
-    <CTacticalSet id="XTacUmojanSpecOpsDropship">
-        <Array value="XTacUmojanSpecOpsDropshipCloak"/>
-        <Array value="XTacUmojanSpecOpsDropshipDecloak"/>
+    <CTacticalSet id="TacUmojanSpecOpsDropship">
+        <Array value="TacUmojanSpecOpsDropshipCloak"/>
+        <Array value="TacUmojanSpecOpsDropshipDecloak"/>
     </CTacticalSet>
 </Catalog>
