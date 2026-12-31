@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <!-- XTac tactical AI (31.12.2026): area targets for UED casters, see TacticalData.xml. -->
+    <CTargetFindBestPoint id="XTacUEDTossGrenade">
+        <Flags index="EvaluateCmd" value="1"/>
+        <MinCount value="3"/>
+        <MinScore value="2"/>
+        <Effect value="SearchAreaStrikeGrenate"/>
+    </CTargetFindBestPoint>
+    <CTargetFindBestPoint id="XTacUEDOpticalFlare">
+        <Flags index="EvaluateCmd" value="1"/>
+        <MinCount value="3"/>
+        <MinScore value="1"/>
+        <Effect value="SearchAreaBlidingFlash"/>
+    </CTargetFindBestPoint>
+    <CTargetFindBestPoint id="XTacUEDPsionicSuppressionField">
+        <Flags index="EvaluateCmd" value="1"/>
+        <MinCount value="3"/>
+        <MinScore value="1"/>
+        <Effect value="EMPSearch2"/>
+    </CTargetFindBestPoint>
+</Catalog>

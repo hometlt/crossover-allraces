@@ -763,4 +763,10 @@
         <WhichUnit Value="Caster"/>
         <Attacker Value="Target"/>
     </CValidatorUnitCompareAttackPriority>
+    <!-- XTac tactical AI (31.12.2026): stock Banshee cloak rule for UmojanSpecOpsDropship. -->
+    <CValidatorUnitCompareAttackPriority id="UnitThreatensUmojanSpecOpsDropship" parent="UnitThreatens" unitLink="UmojanSpecOpsDropship"/>
+    <CValidatorLocationEnumArea id="TacticalUmojanSpecOpsDropshipCloakThreatSearch" parent="TacticalCloakThreatSearch" unitLink="UmojanSpecOpsDropship"/>
+    <CValidatorLocationEnumArea id="TacticalUmojanSpecOpsDropshipCloakThreatSearchEmpty" parent="TacticalCloakThreatSearchEmpty" unitLink="UmojanSpecOpsDropship"/>
+    <CValidatorCombine id="TacticalUmojanSpecOpsDropshipCloakOn" parent="TacticalCloakSharedOn" unitLink="UmojanSpecOpsDropship"/>
+    <CValidatorCombine id="TacticalUmojanSpecOpsDropshipCloakOff" parent="TacticalCloakSharedOff" unitLink="UmojanSpecOpsDropship"/>
 </Catalog>

@@ -16,6 +16,7 @@
         <EditorCategories value="ObjectType:Projectile,ObjectFamily:Melee"/>
     </CUnit>
     <CUnit id="UmojanSpecOpsDropship">
+        <TacticalAI value="XTacUmojanSpecOpsDropship"/>
         <DeathRevealRadius value="3"/>
         <Race value="TerU"/>
         <Mob value="Multiplayer"/>
@@ -80,7 +81,6 @@
         <SubgroupPriority value="35"/>
         <MinimapRadius value="0.75"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAIThink value="AIThinkMedivac"/>
         <AIEvalFactor value="0.2"/>
         <GlossaryCategory value="Unit/Category/UmojanUnits"/>
         <GlossaryPriority value="115"/>
@@ -3440,7 +3440,6 @@
         <SubgroupPriority value="95"/>
         <MinimapRadius value="0.75"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAIThink value="AIThinkVikingAssault"/>
         <GlossaryCategory value="Unit/Category/UmojanUnits"/>
         <GlossaryPriority value="70"/>
         <GlossaryWeakArray value="Hydralisk"/>

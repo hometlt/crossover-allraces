@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <!--
+        XTac tactical AI for Synoid units (31.12.2026). Data only, like the stock Marine, Banshee
+        and HighTemplar: the engine runs the unit's TacticalAI set when TacticalAIThink is empty.
+        These units named stock Blizzard think functions (AIThinkGhost, AIThinkBaneling,
+        AIThinkBattleCruiser, AIThinkRaven, AIThinkCyclone) whose abilities they do not have,
+        so those functions did nothing; they are removed from the units.
+    -->
+
+    <!-- Bloodletter: cloak like the stock Banshee, pulses on groups of enemies. -->
+    <CValidatorUnitCompareAttackPriority id="UnitThreatensBloodletter" parent="UnitThreatens" unitLink="Bloodletter"/>
+    <CValidatorLocationEnumArea id="TacticalBloodletterCloakThreatSearch" parent="TacticalCloakThreatSearch" unitLink="Bloodletter"/>
+    <CValidatorLocationEnumArea id="TacticalBloodletterCloakThreatSearchEmpty" parent="TacticalCloakThreatSearchEmpty" unitLink="Bloodletter"/>
+    <CValidatorCombine id="TacticalBloodletterCloakOn" parent="TacticalCloakSharedOn" unitLink="Bloodletter"/>
+    <CValidatorCombine id="TacticalBloodletterCloakOff" parent="TacticalCloakSharedOff" unitLink="Bloodletter"/>
+    <CTargetFindBestPoint id="XTacBloodletterUltrasonicPulse">
+        <Flags index="EvaluateCmd" value="1"/>
+        <MinCount value="3"/>
+        <MinScore value="1"/>
+        <Effect value="UltrasonicPulseSearchArea"/>
+    </CTargetFindBestPoint>
+    <CTargetFindBestPoint id="XTacBloodletterPsionicPulse">
+        <Flags index="EvaluateCmd" value="1"/>
+        <MinCount value="2"/>
+        <MinScore value="1"/>
+        <Effect value="PsionicPulseSearchArea"/>
+    </CTargetFindBestPoint>
+    <CTacticalOrder id="XTacBloodletterUltrasonicPulse">
+        <Abil value="ALLRACE2SynoidUltrasonicPulse"/>
+        <TargetFind value="XTacBloodletterUltrasonicPulse"/>
+    </CTacticalOrder>
+    <CTacticalOrder id="XTacBloodletterPsionicPulse">
+        <Abil value="BloodLetterPsionicPulse"/>
+        <TargetFind value="XTacBloodletterPsionicPulse"/>
+    </CTacticalOrder>
+    <CTacticalOrder id="XTacBloodletterCloak">
+        <Abil value="SynoidBloodletterCloaking"/>
+        <Validator value="TacticalBloodletterCloakOn"/>
+    </CTacticalOrder>
+    <CTacticalOrder id="XTacBloodletterDecloak">
+        <Abil value="SynoidBloodletterCloaking"/>
+        <AbilCmdIndex value="1"/>
+        <Validator value="TacticalBloodletterCloakOff"/>
+    </CTacticalOrder>
+    <CTacticalSet id="XTacBloodletter">
+        <Array value="XTacBloodletterUltrasonicPulse"/>
+        <Array value="XTacBloodletterPsionicPulse"/>
+        <Array value="XTacBloodletterCloak"/>
+        <Array value="XTacBloodletterDecloak"/>
+    </CTacticalSet>
+
+    <!-- BomberBot: detonate (PiercingCharge, radius 1.2) with 2+ enemy ground units next to it. -->
+    <CValidatorLocationEnumArea id="XTacBomberBotTargets" parent="HostileSearch">
+        <Count value="2"/>
+        <AreaArray Radius="1.5"/>
+        <SearchFlags index="ExtendByUnitRadius" value="1"/>
+        <SearchFilters value="Ground,Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+    </CValidatorLocationEnumArea>
+    <CTacticalOrder id="XTacBomberBot">
+        <Abil value="SynoidDetonate"/>
+        <Validator value="XTacBomberBotTargets"/>
+    </CTacticalOrder>
+
+    <!-- MidasIgniter: detonate (MidasTouchSA, radius 4 after 1 s) with 3+ enemy units within 3. -->
+    <CValidatorLocationEnumArea id="XTacMidasIgniterTargets" parent="HostileSearch">
+        <Count value="3"/>
+        <AreaArray Radius="3"/>
+        <SearchFlags index="ExtendByUnitRadius" value="1"/>
+        <SearchFilters value="Visible;Player,Ally,Neutral,Structure,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+    </CValidatorLocationEnumArea>
+    <CTacticalOrder id="XTacMidasIgniter">
+        <Abil value="SynoidMidasDetonate"/>
+        <Validator value="XTacMidasIgniterTargets"/>
+    </CTacticalOrder>
+
+    <!-- SynoidCapitalShip: fire pool (radius 1.5) on 2+ enemy ground units. -->
+    <CTargetFindBestPoint id="XTacSynoidCapitalShipFirePool">
+        <Flags index="EvaluateCmd" value="1"/>
+        <MinCount value="2"/>
+        <MinScore value="1"/>
+        <Effect value="SynoidFirepoolAAOE"/>
+    </CTargetFindBestPoint>
+    <CTacticalOrder id="XTacSynoidCapitalShip">
+        <Abil value="FirePoolYamato"/>
+        <TargetFind value="XTacSynoidCapitalShipFirePool"/>
+    </CTacticalOrder>
+
+    <!-- UmpireCraft: speed boost (4.2 s, cooldown 28 s) while it fights. -->
+    <CTacticalOrder id="XTacUmpireCraft">
+        <Abil value="ALLRACE2UmpireCraftRush"/>
+        <Validator value="AICasterInCombat"/>
+    </CTacticalOrder>
+
+    <!-- MediTruck: keep the heal aura (HealSearch) switched on. -->
+    <CValidatorUnitCompareBehaviorCount id="XTacMediTruckHealOff">
+        <WhichUnit Value="Caster"/>
+        <Behavior value="HealSearch"/>
+        <Compare value="Eq"/>
+        <Value value="0"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CTacticalOrder id="XTacMediTruck">
+        <Abil value="MeditruckHeal"/>
+        <Validator value="XTacMediTruckHealOff"/>
+    </CTacticalOrder>
+</Catalog>

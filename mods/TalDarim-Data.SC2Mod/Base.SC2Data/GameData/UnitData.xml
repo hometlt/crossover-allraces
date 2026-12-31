@@ -791,7 +791,6 @@
         <SubgroupPriority value="18"/>
         <MinimapRadius value="1.375"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAIThink value="AIThinkMothership"/>
         <AIEvalFactor value="0.8"/>
         <GlossaryCategory value="Unit/Category/TalDarimUnits"/>
         <GlossaryPriority value="190"/>
@@ -1697,6 +1696,7 @@
         </CardLayouts>
     </CUnit>
     <CUnit id="TalDarimWarPrism" parent="ARTalDarimDataPrTDUnit">
+        <TacticalAI value="XTacTalDarimDrainSupplicant"/>
         <DeathRevealRadius value="3"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
@@ -1770,7 +1770,6 @@
         <SubgroupPriority value="13"/>
         <MinimapRadius value="1"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAIThink value="AIThinkWarpPrism"/>
         <AIEvalFactor value="0"/>
         <TechAliasArray value="TalDarim_Alias_WarPrism"/>
         <GlossaryCategory value="Unit/Category/TalDarimUnits"/>
@@ -2639,6 +2638,7 @@
         <LifeRegenRate value="-12.5"/>
     </CUnit>
     <CUnit id="TalDarimDestroyer" parent="ARTalDarimDataPrTDUnit">
+        <TacticalAI value="XTacTalDarimDrainSupplicant"/>
         <DeathRevealRadius value="3"/>
         <Mob value="Multiplayer"/>
         <FlagArray index="PreventDestroy" value="1"/>
@@ -2710,7 +2710,6 @@
         <SubgroupPriority value="14"/>
         <MinimapRadius value="1"/>
         <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
-        <TacticalAIThink value="AIThinkVoidRay"/>
         <GlossaryCategory value="Unit/Category/TalDarimUnits"/>
         <GlossaryPriority value="150"/>
         <GlossaryStrongArray value="Battlecruiser"/>

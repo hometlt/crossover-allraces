@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <!--
+        XTac tactical AI for UED units (31.12.2026). Data only: the engine runs the unit's
+        TacticalAI set when TacticalAIThink is empty. Lazarus and PoliticalAdvisor named the stock
+        AIThinkGhost and TacticalAI Ghost (EMP, Snipe, stock cloak), SupportShuttle and
+        TransportShuttle the stock AIThinkMedivac; none of those abilities is on these units.
+    -->
+    <CTacticalOrder id="XTacUEDTossGrenade">
+        <Abil value="UEDTossGrenade"/>
+        <TargetFind value="XTacUEDTossGrenade"/>
+    </CTacticalOrder>
+    <CTacticalOrder id="XTacUEDOpticalFlare">
+        <Abil value="OpticalFlare"/>
+        <TargetFind value="XTacUEDOpticalFlare"/>
+    </CTacticalOrder>
+    <CTacticalOrder id="XTacUEDOnwardComrades">
+        <Abil value="OnwardComrades"/>
+        <Validator value="AICasterInCombat"/>
+    </CTacticalOrder>
+    <CTacticalSet id="XTacLazarus">
+        <Array value="XTacUEDTossGrenade"/>
+        <Array value="XTacUEDOpticalFlare"/>
+    </CTacticalSet>
+    <CTacticalSet id="XTacPoliticalAdvisor">
+        <Array value="XTacUEDOnwardComrades"/>
+        <Array value="XTacUEDTossGrenade"/>
+        <Array value="XTacUEDOpticalFlare"/>
+    </CTacticalSet>
+    <CTacticalOrder id="XTacSupportShuttle">
+        <Abil value="PsionicSuppressionField"/>
+        <TargetFind value="XTacUEDPsionicSuppressionField"/>
+    </CTacticalOrder>
+</Catalog>
