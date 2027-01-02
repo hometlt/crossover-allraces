@@ -1,22 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Catalog>
     <!-- Tac tactical AI (31.12.2026): area targets for UED casters, see TacticalData.xml. -->
-    <CTargetFindBestPoint id="TacUEDTossGrenade">
+    <CTargetFindEffect id="TacUEDTossGrenadeSearch">
+        <Effect value="SearchAreaStrikeGrenate"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacUEDTossGrenadeBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="3"/>
         <MinScore value="2"/>
         <Effect value="SearchAreaStrikeGrenate"/>
     </CTargetFindBestPoint>
-    <CTargetFindBestPoint id="TacUEDOpticalFlare">
+    <CTargetFindSet id="TacUEDTossGrenade">
+        <Type value="Sequential"/>
+        <Array value="TacUEDTossGrenadeSearch"/>
+        <Array value="TacUEDTossGrenadeBest"/>
+    </CTargetFindSet>
+    <CTargetFindEffect id="TacUEDOpticalFlareSearch">
+        <Effect value="SearchAreaBlidingFlash"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacUEDOpticalFlareBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="3"/>
         <MinScore value="1"/>
         <Effect value="SearchAreaBlidingFlash"/>
     </CTargetFindBestPoint>
-    <CTargetFindBestPoint id="TacUEDPsionicSuppressionField">
+    <CTargetFindSet id="TacUEDOpticalFlare">
+        <Type value="Sequential"/>
+        <Array value="TacUEDOpticalFlareSearch"/>
+        <Array value="TacUEDOpticalFlareBest"/>
+    </CTargetFindSet>
+    <CTargetFindEffect id="TacUEDPsionicSuppressionFieldSearch">
+        <Effect value="EMPSearch2"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacUEDPsionicSuppressionFieldBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="3"/>
         <MinScore value="1"/>
         <Effect value="EMPSearch2"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacUEDPsionicSuppressionField">
+        <Type value="Sequential"/>
+        <Array value="TacUEDPsionicSuppressionFieldSearch"/>
+        <Array value="TacUEDPsionicSuppressionFieldBest"/>
+    </CTargetFindSet>
 </Catalog>

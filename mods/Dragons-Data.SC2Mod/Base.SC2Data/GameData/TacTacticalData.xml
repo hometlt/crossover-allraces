@@ -11,18 +11,36 @@
             <SortArray value="TSLifeLargestFirst"/>
         </TargetSorts>
     </CTargetFindEnumArea>
-    <CTargetFindBestPoint id="TacHandofPowerCrushingGravity">
+    <CTargetFindEffect id="TacHandofPowerCrushingGravitySearch">
+        <Effect value="HandofPowerCrushingGravitySearchArea1"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacHandofPowerCrushingGravityBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="2"/>
         <MinScore value="1"/>
         <Effect value="HandofPowerCrushingGravitySearchArea1"/>
     </CTargetFindBestPoint>
-    <CTargetFindBestPoint id="TacHandofPowerShroud">
+    <CTargetFindSet id="TacHandofPowerCrushingGravity">
+        <Type value="Sequential"/>
+        <Array value="TacHandofPowerCrushingGravitySearch"/>
+        <Array value="TacHandofPowerCrushingGravityBest"/>
+    </CTargetFindSet>
+    <CTargetFindEffect id="TacHandofPowerShroudSearch">
+        <Effect value="HandofPowerShroudSearchArea"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacHandofPowerShroudBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="3"/>
         <MinScore value="1"/>
         <Effect value="HandofPowerShroudSearchArea"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacHandofPowerShroud">
+        <Type value="Sequential"/>
+        <Array value="TacHandofPowerShroudSearch"/>
+        <Array value="TacHandofPowerShroudBest"/>
+    </CTargetFindSet>
     <CTargetFindEnumArea id="TacHornedMagusFireShield">
         <Abil value="HornedMagusFireShield"/>
         <ExtendRadius value="1"/>
@@ -33,16 +51,25 @@
             <SortArray value="TSLifeLargestFirst"/>
         </TargetSorts>
     </CTargetFindEnumArea>
-    <CTargetFindBestPoint id="TacHornedMagusFrenzy">
+    <CTargetFindEffect id="TacHornedMagusFrenzySearch">
+        <Effect value="HornedMagusFrenzySearchArea"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacHornedMagusFrenzyBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="3"/>
         <MinScore value="1"/>
         <Effect value="HornedMagusFrenzySearchArea"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacHornedMagusFrenzy">
+        <Type value="Sequential"/>
+        <Array value="TacHornedMagusFrenzySearch"/>
+        <Array value="TacHornedMagusFrenzyBest"/>
+    </CTargetFindSet>
     <CTacticalOrder id="TacArkwyrmTerritorialDive">
         <Abil value="ArkwyrmTerritorialDive"/>
         <TargetFind value="TacArkwyrmTerritorialDive"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear12N1"/>
     </CTacticalOrder>
     <CTacticalOrder id="TacAscendedHunterFission">
         <Abil value="AscendedHunterFission"/>

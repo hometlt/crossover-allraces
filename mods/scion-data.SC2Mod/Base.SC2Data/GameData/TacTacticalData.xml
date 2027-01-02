@@ -43,12 +43,21 @@
             <SortArray value="TSDistance"/>
         </TargetSorts>
     </CTargetFindEnumArea>
-    <CTargetFindBestPoint id="TacCruxConvergence">
+    <CTargetFindEffect id="TacCruxConvergenceSearch">
+        <Effect value="CruxConvergenceSA"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacCruxConvergenceBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="2"/>
         <MinScore value="1"/>
         <Effect value="CruxConvergenceSA"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacCruxConvergence">
+        <Type value="Sequential"/>
+        <Array value="TacCruxConvergenceSearch"/>
+        <Array value="TacCruxConvergenceBest"/>
+    </CTargetFindSet>
     <CTargetFindEnumArea id="TacCruxLightningBolt">
         <Abil value="CruxLightningBolt"/>
         <ExtendRadius value="1"/>
@@ -69,12 +78,21 @@
             <SortArray value="TSLifeLargestFirst"/>
         </TargetSorts>
     </CTargetFindEnumArea>
-    <CTargetFindBestPoint id="TacGyreShackle">
+    <CTargetFindEffect id="TacGyreShackleSearch">
+        <Effect value="GyreShackleSA"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacGyreShackleBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="3"/>
         <MinScore value="1"/>
         <Effect value="GyreShackleSA"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacGyreShackle">
+        <Type value="Sequential"/>
+        <Array value="TacGyreShackleSearch"/>
+        <Array value="TacGyreShackleBest"/>
+    </CTargetFindSet>
     <CTargetFindEnumArea id="TacInciterELORProtocol">
         <Abil value="InciterELORProtocol"/>
         <ExtendRadius value="1"/>
@@ -95,12 +113,21 @@
             <SortArray value="TSLifeLargestFirst"/>
         </TargetSorts>
     </CTargetFindEnumArea>
-    <CTargetFindBestPoint id="TacLaunchCloakCharge">
+    <CTargetFindEffect id="TacLaunchCloakChargeSearch">
+        <Effect value="CloakChargeFieldSA"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacLaunchCloakChargeBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="3"/>
         <MinScore value="1"/>
         <Effect value="CloakChargeFieldSA"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacLaunchCloakCharge">
+        <Type value="Sequential"/>
+        <Array value="TacLaunchCloakChargeSearch"/>
+        <Array value="TacLaunchCloakChargeBest"/>
+    </CTargetFindSet>
     <CTargetFindEnumArea id="TacMoleTurnTurret">
         <Abil value="MoleTurnTurret"/>
         <ExtendRadius value="1"/>
@@ -121,12 +148,21 @@
             <SortArray value="TSLifeLargestFirst"/>
         </TargetSorts>
     </CTargetFindEnumArea>
-    <CTargetFindBestPoint id="TacProtectiveCloud">
+    <CTargetFindEffect id="TacProtectiveCloudSearch">
+        <Effect value="ProtectiveCloudSA"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacProtectiveCloudBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="3"/>
         <MinScore value="1"/>
         <Effect value="ProtectiveCloudSA"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacProtectiveCloud">
+        <Type value="Sequential"/>
+        <Array value="TacProtectiveCloudSearch"/>
+        <Array value="TacProtectiveCloudBest"/>
+    </CTargetFindSet>
     <CTargetFindEnumArea id="TacTorrentLunaMineMissile">
         <Abil value="TorrentLunaMineMissile"/>
         <ExtendRadius value="1"/>
@@ -158,12 +194,21 @@
             <SortArray value="TSDistance"/>
         </TargetSorts>
     </CTargetFindEnumArea>
-    <CTargetFindBestPoint id="TacWardShellDome">
+    <CTargetFindEffect id="TacWardShellDomeSearch">
+        <Effect value="WardShellDomeDummySA"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacWardShellDomeBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="2"/>
         <MinScore value="1"/>
         <Effect value="WardShellDomeDummySA"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacWardShellDome">
+        <Type value="Sequential"/>
+        <Array value="TacWardShellDomeSearch"/>
+        <Array value="TacWardShellDomeBest"/>
+    </CTargetFindSet>
     <CTargetFindEnumArea id="TacXayithoanWatcher">
         <Abil value="XayithoanWatcher"/>
         <ExtendRadius value="1"/>
@@ -177,7 +222,7 @@
     <CTacticalOrder id="TacAdaptiveInjection">
         <Abil value="AdaptiveInjection"/>
         <TargetFind value="TacAdaptiveInjection"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear12N1"/>
     </CTacticalOrder>
     <CTacticalOrder id="TacApertureKeyhole">
         <Abil value="ApertureKeyhole"/>
@@ -194,7 +239,7 @@
     </CTacticalOrder>
     <CTacticalOrder id="TacBlindingBurst">
         <Abil value="BlindingBurst"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear8N1"/>
     </CTacticalOrder>
     <CTacticalOrder id="TacBlitzerOverdrive">
         <Abil value="BlitzerOverdrive"/>
@@ -207,7 +252,7 @@
     <CTacticalOrder id="TacCourierOpticalDisruption">
         <Abil value="CourierOpticalDisruption"/>
         <TargetFind value="TacCourierOpticalDisruption"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear12N1"/>
     </CTacticalOrder>
     <CTacticalOrder id="TacCoveringSpray">
         <Abil value="CoveringSpray"/>
@@ -237,11 +282,11 @@
     </CTacticalOrder>
     <CTacticalOrder id="TacGyreAnnex">
         <Abil value="GyreAnnex"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear8N1"/>
     </CTacticalOrder>
     <CTacticalOrder id="TacGyreInflux">
         <Abil value="GyreInflux"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear8N1"/>
     </CTacticalOrder>
     <CTacticalOrder id="TacGyreShackle">
         <Abil value="GyreShackle"/>
@@ -273,7 +318,7 @@
     <CTacticalOrder id="TacLaunchCloakCharge">
         <Abil value="LaunchCloakCharge"/>
         <TargetFind value="TacLaunchCloakCharge"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear12N1"/>
     </CTacticalOrder>
     <CTacticalOrder id="TacMendlingSacrificialMutation">
         <Abil value="MendlingSacrificialMutation"/>
@@ -321,7 +366,7 @@
     <CTacticalOrder id="TacProtectiveCloud">
         <Abil value="ProtectiveCloud"/>
         <TargetFind value="TacProtectiveCloud"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear12N1"/>
     </CTacticalOrder>
     <CTacticalOrder id="TacReverbRB">
         <Abil value="ReverbRB"/>
@@ -338,7 +383,7 @@
     <CTacticalOrder id="TacTorrentLunaMineMissile">
         <Abil value="TorrentLunaMineMissile"/>
         <TargetFind value="TacTorrentLunaMineMissile"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear12N1"/>
     </CTacticalOrder>
     <CTacticalOrder id="TacTorrentLunaMines">
         <Abil value="TorrentLunaMines"/>
@@ -361,7 +406,7 @@
     <CTacticalOrder id="TacXayithoanWatcher">
         <Abil value="XayithoanWatcher"/>
         <TargetFind value="TacXayithoanWatcher"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear12N1"/>
     </CTacticalOrder>
     <CTacticalSet id="Aperture">
         <Array value="TacApertureKeyhole"/>

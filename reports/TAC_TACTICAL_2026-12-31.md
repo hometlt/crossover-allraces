@@ -103,3 +103,9 @@ Umojan-, Hybrids-Data; затем бой компьютера (`--computer`) с 
 3. В игре: компьютер против компьютера или Battle Studio (`check-tactics`) на main и на ветке с одним сидом; смотреть, что способности из таблицы применяются, а переключатели не «мигают».
 
 В старых `TacticalData.xml` Umojan и Scion есть ссылки на способности, которых нет в данных: `UmojanMistDecoy`, `UmojanPowertotheWeapon`, `RevenantBomb`. Это было и до этой ветки.
+
+## Исправления после проверки в игре, 02.01.2027
+
+- Удары по площади (23): `CTargetFindBestPoint` без предварительного поиска целей не срабатывает никогда. Теперь это набор `Sequential` из поиска (`…Search`) и точки (`…Best`, `DamageBase` 20), как `EMP` и `PsiStorm` у Blizzard.
+- Способности на всю карту (`BurrowChargeRevD2`, `LuxoriaDuneTempest`, `LuxoriaOasisManifestation`, `LuxoriaSolarDecree`): точка не находится при дальности способности больше примерно 250. ИИ выбирает врага, вокруг которого есть нужное число целей (`…Cluster`); сама способность не менялась.
+- Юниты без оружия (20 правил): `AICasterInCombat` для них всегда ложно, условие заменено на «враг рядом».

@@ -14,18 +14,36 @@
     <CValidatorLocationEnumArea id="TacticalBloodletterCloakThreatSearchEmpty" parent="TacticalCloakThreatSearchEmpty" unitLink="Bloodletter"/>
     <CValidatorCombine id="TacticalBloodletterCloakOn" parent="TacticalCloakSharedOn" unitLink="Bloodletter"/>
     <CValidatorCombine id="TacticalBloodletterCloakOff" parent="TacticalCloakSharedOff" unitLink="Bloodletter"/>
-    <CTargetFindBestPoint id="TacBloodletterUltrasonicPulse">
+    <CTargetFindEffect id="TacBloodletterUltrasonicPulseSearch">
+        <Effect value="UltrasonicPulseSearchArea"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacBloodletterUltrasonicPulseBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="3"/>
         <MinScore value="1"/>
         <Effect value="UltrasonicPulseSearchArea"/>
     </CTargetFindBestPoint>
-    <CTargetFindBestPoint id="TacBloodletterPsionicPulse">
+    <CTargetFindSet id="TacBloodletterUltrasonicPulse">
+        <Type value="Sequential"/>
+        <Array value="TacBloodletterUltrasonicPulseSearch"/>
+        <Array value="TacBloodletterUltrasonicPulseBest"/>
+    </CTargetFindSet>
+    <CTargetFindEffect id="TacBloodletterPsionicPulseSearch">
+        <Effect value="PsionicPulseSearchArea"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacBloodletterPsionicPulseBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="2"/>
         <MinScore value="1"/>
         <Effect value="PsionicPulseSearchArea"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacBloodletterPsionicPulse">
+        <Type value="Sequential"/>
+        <Array value="TacBloodletterPsionicPulseSearch"/>
+        <Array value="TacBloodletterPsionicPulseBest"/>
+    </CTargetFindSet>
     <CTacticalOrder id="TacBloodletterUltrasonicPulse">
         <Abil value="ALLRACE2SynoidUltrasonicPulse"/>
         <TargetFind value="TacBloodletterUltrasonicPulse"/>
@@ -76,12 +94,21 @@
     </CTacticalOrder>
 
     <!-- SynoidCapitalShip: fire pool (radius 1.5) on 2+ enemy ground units. -->
-    <CTargetFindBestPoint id="TacSynoidCapitalShipFirePool">
+    <CTargetFindEffect id="TacSynoidCapitalShipFirePoolSearch">
+        <Effect value="SynoidFirepoolAAOE"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacSynoidCapitalShipFirePoolBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="2"/>
         <MinScore value="1"/>
         <Effect value="SynoidFirepoolAAOE"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacSynoidCapitalShipFirePool">
+        <Type value="Sequential"/>
+        <Array value="TacSynoidCapitalShipFirePoolSearch"/>
+        <Array value="TacSynoidCapitalShipFirePoolBest"/>
+    </CTargetFindSet>
     <CTacticalOrder id="TacSynoidCapitalShip">
         <Abil value="FirePoolYamato"/>
         <TargetFind value="TacSynoidCapitalShipFirePool"/>

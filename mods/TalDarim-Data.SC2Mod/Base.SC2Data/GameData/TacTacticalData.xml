@@ -21,12 +21,21 @@
             <SortArray value="TSLifeLargestFirst"/>
         </TargetSorts>
     </CTargetFindEnumArea>
-    <CTargetFindBestPoint id="TacTalDarimDeathStarVaporize">
+    <CTargetFindEffect id="TacTalDarimDeathStarVaporizeSearch">
+        <Effect value="TalDarimDeathStarVaporizeSearch1"/>
+    </CTargetFindEffect>
+    <CTargetFindBestPoint id="TacTalDarimDeathStarVaporizeBest">
+        <DamageBase value="20"/>
         <Flags index="EvaluateCmd" value="1"/>
         <MinCount value="2"/>
         <MinScore value="1"/>
         <Effect value="TalDarimDeathStarVaporizeSearch1"/>
     </CTargetFindBestPoint>
+    <CTargetFindSet id="TacTalDarimDeathStarVaporize">
+        <Type value="Sequential"/>
+        <Array value="TacTalDarimDeathStarVaporizeSearch"/>
+        <Array value="TacTalDarimDeathStarVaporizeBest"/>
+    </CTargetFindSet>
     <CTacticalOrder id="TacTalDarimAscendantMindBlast">
         <Abil value="TalDarimAscendantMindBlast"/>
         <TargetFind value="TacTalDarimAscendantMindBlast"/>
@@ -43,7 +52,7 @@
     </CTacticalOrder>
     <CTacticalOrder id="TacTalDarimDrainSupplicantMonitor">
         <Abil value="TalDarimDrainSupplicantMonitor"/>
-        <Validator value="AICasterInCombat"/>
+        <Validator value="TacEnemyNear8N1"/>
     </CTacticalOrder>
     <CTacticalOrder id="TacTalDarimWarPrismTurretMode">
         <Abil value="TalDarimWarPrismTurretMode"/>
